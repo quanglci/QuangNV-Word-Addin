@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Added actual Word COM utility implementations for scratch whitespace and page numbering, developer ribbon only; C# and Word NOT_RUN",
+  "status": "Added per-draft issuer fields and isolated Word scratch signature gap adapter; C# and Word NOT_RUN; no production release",
   "source": {
-    "name": "LCI_Office_2.0_M003E_WordAdapters_Source.zip",
-    "drive_id": "1fzS_38q2zoN6j8TSJ_NhehbFQmsYXj99",
-    "sha256": "3dfc30aa19725d46974259fe372de61e05cd7e7a6ef4232df974dc616cfbf30e",
-    "bytes": 575984
+    "name": "LCI_Office_2.0_M003E_IssuerAndSignature_Source.zip",
+    "drive_id": "1q7oCxYQh4KcW6k4SeEbd732IXVced5aB",
+    "sha256": "0610e7f74c9fe5aee7bad67bc77ea0248975d48602d0adc657561f750e693293",
+    "bytes": 582422
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,14 +20,14 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 254,
+    "manifest": 259,
     "word": "0/80",
     "csharp": "NOT_RUN",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged; existing 228 draft model roundtrips rerun PASS; new Ribbon XML/project links structurally verified; DraftFileWriterTests NOT_RUN; existing 6942 independent utility reference cases rerun PASS; ribbon XML and project links verified; new COM commands NOT_RUN"
+    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged; existing 228 draft model roundtrips rerun PASS; new Ribbon XML/project links structurally verified; DraftFileWriterTests NOT_RUN; existing 6942 independent utility reference cases rerun PASS; ribbon XML and project links verified; new COM commands NOT_RUN; 297 independent scratch gap arithmetic cases PASS; 228 DOCX reference roundtrips and prior Party gap model rerun PASS; issuer C# tests and new COM command NOT_RUN"
   },
-  "resume": "Continue grouped production implementation: actual existing-document normalization and safe writes/rollback, approved production Ribbon/profile, AI, remaining utilities, VSTO build and Word x86/x64, installer/OTA. Scratch whitespace and page numbering source added; actual compile and Word pagination/Undo tests required before widening scope. No intermediate owner confirmations or standalone patch releases. Preserve release hold.",
-  "working_checkpoint": "M003E_WORD_ADAPTERS",
+  "resume": "Continue grouped production implementation, prioritize actual header/format normalization with safe document boundary and rollback, remaining AI/utilities, approved production Ribbon/profile, VSTO compile and Word x86/x64, signed installer/OTA. Issuer dialog and scratch signature gap source added, no stored issuer profiles. No intermediate owner confirmation or standalone patch releases. Do not widen scratch mutation before runtime evidence. Keep release hold.",
+  "working_checkpoint": "M003E_ISSUER_SIGNATURE",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
