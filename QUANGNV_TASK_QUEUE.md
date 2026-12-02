@@ -5,9 +5,10 @@
 - [x] M003E3 partial: consolidated validation entrypoint and Word Party star/seven-line signature evidence checks prepared (NOT_RUN).
 - [x] M003E4 partial: offline log evidence audit, 368 synthetic assertions passed; Word/C# NOT_RUN.
 - [x] M003E5 partial: integrated catalog draft signature spacing and footer styles for both profiles; offline models PASS; C#/Word NOT_RUN.
+- [x] Grouped M003E offline source: utility contracts and bound full header evidence; 6942 reference cases and 14 Python suites PASS; C#/Word NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
 - [ ] Verify AI, utilities, approved UI, installer, signing, antivirus and OTA rollback; only then consider release.
 
-Rules: preserve V1 frozen; 20 administrative + 18 Party templates; Party seven single 13pt blank paragraphs; no intermediate owner confirmations; no rebuild from scratch; one Universal installer; hold OTA changes. Save source/hash/evidence after each completed technical step. Read canonical handover for detailed constraints. Never mark unexecuted tests as passed.
+Rules: owner requests grouped development and a single accumulated delivery, no standalone minor patches. Preserve V1 frozen; 20 administrative + 18 Party templates; Party seven single 13pt blank paragraphs; no intermediate owner confirmations; no rebuild from scratch; one Universal installer; hold OTA changes. Save source/hash/evidence after each completed technical step. Read canonical handover for detailed constraints. Never mark unexecuted tests as passed.
