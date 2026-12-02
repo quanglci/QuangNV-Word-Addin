@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "M003E5 partial: actual catalog draft footer rule source integrated, independent Python models pass; C# and Word NOT_RUN",
+  "status": "Grouped partial offline development: four utility source contracts and complete header evidence binding; C# and Word NOT_RUN; production implementation remains incomplete",
   "source": {
-    "name": "LCI_Office_2.0_M003E5_VSTO_Source.zip",
-    "drive_id": "1DhLLDLFPBnR4s5j0nhBIDVjcOeTeC2XB",
-    "sha256": "8dde2e20c997de0c4174ee84e9f204cc995f0ed8abbb4e990914009922217a48",
-    "bytes": 552745
+    "name": "LCI_Office_2.0_M003E_Consolidated_Source.zip",
+    "drive_id": "15M5xHkDmJaVrlyooCSZtPqCbjgWgUEgW",
+    "sha256": "e0b8e36ecb4bc9e598bcbef44f997e25517fada13cd57bedaaac114ab03188b2",
+    "bytes": 563440
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,15 +20,15 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 242,
+    "manifest": 247,
     "word": "0/80",
     "csharp": "NOT_RUN",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS"
+    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged"
   },
-  "resume": "Continue substantive offline implementation where feasible (actual Word adapter geometry binding source, legal clause mapping, production UI/AI/utilities parity, packaging contract). Consolidated C# build and actual Word validation remain required. Footer draft rules now implemented in source, not runtime-proven. Preserve release hold; no intermediate owner confirmation. No empty milestones.",
-  "working_checkpoint": "M003E5",
-  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates",
+  "resume": "Owner explicitly requests one grouped delivery, no further standalone minor patches or approvals. Complete substantive production implementation and consolidated verification: actual Word geometry binding and safe mutations/rollback, production ribbon/AI/utilities and legal mapping, VSTO build, Office x86/x64 validation, installer/OTA migration. Current core utility and header bound sources are uncompiled. Prefer substantive grouped work, no empty milestones. No release or owner intermediate validation requests.",
+  "working_checkpoint": "M003E_CONSOLIDATED_OFFLINE",
+  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
     "No Microsoft Word runtime here; public GitHub repository must not receive private source"
