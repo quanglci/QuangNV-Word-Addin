@@ -4,6 +4,7 @@
 - [x] M003E1/E2 partial: synthetic transaction, scope and full inventory guard, 16 DOCX roundtrips and 48 simulated aborts (C# and Word NOT_RUN).
 - [x] M003E3 partial: consolidated validation entrypoint and Word Party star/seven-line signature evidence checks prepared (NOT_RUN).
 - [x] M003E4 partial: offline log evidence audit, 368 synthetic assertions passed; Word/C# NOT_RUN.
+- [x] M003E5 partial: integrated catalog draft signature spacing and footer styles for both profiles; offline models PASS; C#/Word NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
