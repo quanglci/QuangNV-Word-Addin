@@ -1,0 +1,9 @@
+# QUANGNV — Hàng đợi công việc
+
+- [x] M003D: Party star and header text candidates (historical checkpoint).
+- [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
+- [ ] Complete style/format binding and legal-rule audit.
+- [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
+- [ ] Verify AI, utilities, approved UI, installer, signing, antivirus and OTA rollback; only then consider release.
+
+Rules: preserve V1 frozen; 20 administrative + 18 Party templates; Party seven single 13pt blank paragraphs; no intermediate owner confirmations; no rebuild from scratch; one Universal installer; hold OTA changes. Save source/hash/evidence after each completed technical step. Read canonical handover for detailed constraints. Never mark unexecuted tests as passed.
