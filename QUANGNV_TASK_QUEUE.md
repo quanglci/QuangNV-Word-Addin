@@ -8,6 +8,7 @@
 - [x] Grouped M003E offline source: utility contracts and bound full header evidence; 6942 reference cases and 14 Python suites PASS; C#/Word NOT_RUN.
 - [x] Integrated draft creation source: new DOCX save/open via diagnostic Ribbon, no overwrite; 76-case C# test suite registered but NOT_RUN.
 - [x] Word utility adapter source: scratch whitespace and PAGE field commands linked to diagnostic Ribbon; C#/Word NOT_RUN.
+- [x] Issuer input and scratch signature command source added; 297 independent range cases PASS, C#/Word NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
