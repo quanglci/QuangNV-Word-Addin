@@ -1,6 +1,7 @@
 # QUANGNV — Hàng đợi công việc
 
 - [x] M003D: Party star and header text candidates (historical checkpoint).
+- [x] M003E1/E2 partial: synthetic transaction, scope and full inventory guard, 16 DOCX roundtrips and 48 simulated aborts (C# and Word NOT_RUN).
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
