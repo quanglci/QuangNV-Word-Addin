@@ -10,6 +10,7 @@
 - [x] Word utility adapter source: scratch whitespace and PAGE field commands linked to diagnostic Ribbon; C#/Word NOT_RUN.
 - [x] Issuer input and scratch signature command source added; 297 independent range cases PASS, C#/Word NOT_RUN.
 - [x] Party star scratch Word command source added; 21844 independent offset model cases PASS; C#/Word NOT_RUN.
+- [x] Consolidated validation entrypoint now builds direct Word adapters and 12-group scratch runner alongside 80-case probe; actual C#/Word NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
