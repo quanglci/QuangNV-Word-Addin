@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "M003E1 partial: synthetic C# transaction source added; not compiled",
+  "status": "M003E2 partial: scope/inventory binding and synthetic DOCX trials; C# and Word NOT_RUN",
   "source": {
-    "name": "LCI_Office_2.0_M003E1_VSTO_Source.zip",
-    "drive_id": "1c-PJ_c7bHGvuSGdYOgouiSvsEiukqaFq",
-    "sha256": "77a69fbd85447aa1b278842eafbf281fcae2291b1fb7aae789b5df343a36afa8",
-    "bytes": 536459
+    "name": "LCI_Office_2.0_M003E2_VSTO_Source.zip",
+    "drive_id": "13oDmGR07xOlPVH3XsjgSc1Ohpx0OuwVg",
+    "sha256": "cca20452df09bb0683856d40eb6473c85bb1eca8c025e728ff598bb9ce242170",
+    "bytes": 541241
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,12 +20,12 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 228,
+    "manifest": 232,
     "word": "0/80",
-    "csharp": "NOT_RUN",
+    "csharp": "NOT_RUN (28 fixture groups registered)",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "M003D M003C M003B M002Y rerun PASS"
+    "python": "16 synthetic DOCX package roundtrips; 48 simulated aborts; M003D/M003C/M003B/M002Y reference reruns PASS"
   },
-  "resume": "Compile and run SyntheticRuleTrialTests (18 fixture groups), then bind actual synthetic document geometry and rollback. Do not treat synthetic model as Word mutation or measured evidence.",
-  "working_checkpoint": "M003E1"
+  "resume": "Compile/run cumulative C# suite, including 28 SyntheticRuleTrial fixture groups. Bind actual Word geometry and rollback on synthetic copies; keep controlled OOXML trials distinct from Word measurement. Continue autonomous technical steps; no intermediate owner confirmations. No OTA change.",
+  "working_checkpoint": "M003E2"
 }
