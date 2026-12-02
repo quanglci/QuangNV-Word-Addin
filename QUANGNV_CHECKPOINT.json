@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "M003E2 partial: scope/inventory binding and synthetic DOCX trials; C# and Word NOT_RUN",
+  "status": "M003E3 partial: consolidated Windows review adds actual Party star/7-line signature checks; execution pending",
   "source": {
-    "name": "LCI_Office_2.0_M003E2_VSTO_Source.zip",
-    "drive_id": "13oDmGR07xOlPVH3XsjgSc1Ohpx0OuwVg",
-    "sha256": "cca20452df09bb0683856d40eb6473c85bb1eca8c025e728ff598bb9ce242170",
-    "bytes": 541241
+    "name": "LCI_Office_2.0_M003E3_VSTO_Source.zip",
+    "drive_id": "1mzsbth6UMGHPbyJzu49Vwe8JIDkzTbxW",
+    "sha256": "8bed35de9e4e084c4b1656aa998292784eec462860a7b830d6130b5142546d31",
+    "bytes": 544253
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,12 +20,17 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 232,
+    "manifest": 235,
     "word": "0/80",
-    "csharp": "NOT_RUN (28 fixture groups registered)",
+    "csharp": "NOT_RUN",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "16 synthetic DOCX package roundtrips; 48 simulated aborts; M003D/M003C/M003B/M002Y reference reruns PASS"
+    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS"
   },
-  "resume": "Compile/run cumulative C# suite, including 28 SyntheticRuleTrial fixture groups. Bind actual Word geometry and rollback on synthetic copies; keep controlled OOXML trials distinct from Word measurement. Continue autonomous technical steps; no intermediate owner confirmations. No OTA change.",
-  "working_checkpoint": "M003E2"
+  "resume": "Prioritize actual compilation and runtime: KiemTraTongHop_M003E.cmd combines cumulative core build/tests and 80-case Word review. Bind verified actual geometry/rollback on synthetic copies. No public CI with private source. No repeated owner action until consolidated gate. Continue implementation autonomously wherever supported; no new milestone for unchanged work.",
+  "working_checkpoint": "M003E3",
+  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates",
+  "blockers": [
+    "No local C# compiler; dot.net DNS unavailable",
+    "No Microsoft Word runtime here; public GitHub repository must not receive private source"
+  ]
 }
