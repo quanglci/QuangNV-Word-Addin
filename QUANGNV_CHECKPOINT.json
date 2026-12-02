@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "pending implementation",
+  "status": "M003E1 partial: synthetic C# transaction source added; not compiled",
   "source": {
-    "name": "LCI_Office_2.0_M003D_VSTO_Source.zip",
-    "drive_id": "1LQovmXRCafA62tX8kEPyWmDUlFYhQO1_",
-    "sha256": "22bf0ece594729789c05042062e198eae00c2ede9a78a5622c2f0190110b5e48",
-    "bytes": 533609
+    "name": "LCI_Office_2.0_M003E1_VSTO_Source.zip",
+    "drive_id": "1c-PJ_c7bHGvuSGdYOgouiSvsEiukqaFq",
+    "sha256": "77a69fbd85447aa1b278842eafbf281fcae2291b1fb7aae789b5df343a36afa8",
+    "bytes": 536459
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,10 +20,12 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest_previous": 225,
+    "manifest": 228,
     "word": "0/80",
     "csharp": "NOT_RUN",
-    "inherited_regressions": "224 NOT_RUN"
+    "inherited_regressions": "224 NOT_RUN",
+    "python": "M003D M003C M003B M002Y rerun PASS"
   },
-  "resume": "Implement role-specific line application on synthetic documents, verified geometry and rollback; preserve approved rules; no live Word mutation until validated. Save actual changed source and evidence before advancing checkpoint."
+  "resume": "Compile and run SyntheticRuleTrialTests (18 fixture groups), then bind actual synthetic document geometry and rollback. Do not treat synthetic model as Word mutation or measured evidence.",
+  "working_checkpoint": "M003E1"
 }
