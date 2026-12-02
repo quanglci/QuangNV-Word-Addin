@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "M003E3 partial: consolidated Windows review adds actual Party star/7-line signature checks; execution pending",
+  "status": "M003E4 partial: independently tested offline Word batch log audit; C# and Word remain NOT_RUN",
   "source": {
-    "name": "LCI_Office_2.0_M003E3_VSTO_Source.zip",
-    "drive_id": "1mzsbth6UMGHPbyJzu49Vwe8JIDkzTbxW",
-    "sha256": "8bed35de9e4e084c4b1656aa998292784eec462860a7b830d6130b5142546d31",
-    "bytes": 544253
+    "name": "LCI_Office_2.0_M003E4_VSTO_Source.zip",
+    "drive_id": "1ny5avOWEMNo-i32hLUe05f9H7dA4aR6N",
+    "sha256": "63da4999a3cf0848e1e7b61e813e4c44127e9362c8bad886dfafd76c7376af35",
+    "bytes": 548926
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,14 +20,14 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 235,
+    "manifest": 239,
     "word": "0/80",
     "csharp": "NOT_RUN",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS"
+    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS"
   },
-  "resume": "Prioritize actual compilation and runtime: KiemTraTongHop_M003E.cmd combines cumulative core build/tests and 80-case Word review. Bind verified actual geometry/rollback on synthetic copies. No public CI with private source. No repeated owner action until consolidated gate. Continue implementation autonomously wherever supported; no new milestone for unchanged work.",
-  "working_checkpoint": "M003E3",
+  "resume": "Prioritize implementation tasks feasible offline, including legal-rule mapping and measured-evidence binding; compile C# and run consolidated actual Word review when Windows available. Use tools/M003E4_EvidenceAudit.py to audit genuine WordBatchReviewLog.txt; scope evidence only, never release authorization. Do not rerun unchanged models or create empty milestones.",
+  "working_checkpoint": "M003E4",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
