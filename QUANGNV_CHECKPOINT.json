@@ -28,11 +28,21 @@
     "word_adapter": "0/12 NOT_RUN",
     "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
   },
-  "resume": "Owner requests complete all feasible work in grouped delivery. Actual runtime gate now builds core, all Word adapters, 80-case read-only probe and 12-group direct scratch test via KiemTraTongHop_M003E.cmd. No C#/Word execution here. Prioritize obtaining safe compiler/Word environment and actual production normalization and approved Ribbon/AI/utilities; do not repeatedly add model suites or claim tests passed. Preserve release hold, V1 and OTA; no intermediate owner confirmation. VSTO host build has separate isolation requirement.",
+  "resume": "Owner requests one consolidated test run rather than separate tests. Use test_bundle entrypoint on an authorized isolated Windows/Word test profile; scan binaries at one gate, return one result ZIP including compile failures. Fix all verified errors together. VSTO, production implementation, 224 inherited regressions, x86/x64 and release remain separate gates. No intermediate approvals or standalone patch releases. Automation paused at runtime blocker. Preserve OTA and release hold.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
     "No Microsoft Word runtime here; public GitHub repository must not receive private source"
-  ]
+  ],
+  "test_bundle": {
+    "name": "LCI_Office_2.0_KiemThu_MotLan.zip",
+    "drive_id": "1ZwjyRZmuqiYgt5qsMfaxeTgT1U8GuuYz",
+    "sha256": "44f13d3b9a980aa3eff7a69ea0b731f01f9a88a51a8a9a6bf00334937f83d4d1",
+    "bytes": 575184,
+    "entrypoint": "CHAY_KIEM_THU.cmd",
+    "result": "KetQua_LCI_*.zip",
+    "scope": "15 core suites, 80 Word read-only base cases plus width trials, 12 direct scratch groups; no VSTO registration, no installer/OTA, 224 inherited NOT_RUN",
+    "status": "Static archive/script checks PASS; Windows execution NOT_RUN"
+  }
 }
