@@ -4,12 +4,12 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Grouped partial offline development: four utility source contracts and complete header evidence binding; C# and Word NOT_RUN; production implementation remains incomplete",
+  "status": "New-document create/save/open implementation linked to developer VSTO ribbon; C# and Word not run; production integration incomplete",
   "source": {
-    "name": "LCI_Office_2.0_M003E_Consolidated_Source.zip",
-    "drive_id": "15M5xHkDmJaVrlyooCSZtPqCbjgWgUEgW",
-    "sha256": "e0b8e36ecb4bc9e598bcbef44f997e25517fada13cd57bedaaac114ab03188b2",
-    "bytes": 563440
+    "name": "LCI_Office_2.0_M003E_IntegratedDraft_Source.zip",
+    "drive_id": "1QvEhyWdsmQiJUD87tOvGsKrXmv4aoJmU",
+    "sha256": "9000eb05d262c19a16d16e3e4e13d5c87d201fc5faa8fc56acdab4dc58c59e87",
+    "bytes": 569567
   },
   "handover": "QUANGNV_PROJECT_STATE.md",
   "queue": "QUANGNV_TASK_QUEUE.md",
@@ -20,14 +20,14 @@
   },
   "release_hold": true,
   "validation": {
-    "manifest": 247,
+    "manifest": 251,
     "word": "0/80",
     "csharp": "NOT_RUN",
     "inherited_regressions": "224 NOT_RUN",
-    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged"
+    "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged; existing 228 draft model roundtrips rerun PASS; new Ribbon XML/project links structurally verified; DraftFileWriterTests NOT_RUN"
   },
-  "resume": "Owner explicitly requests one grouped delivery, no further standalone minor patches or approvals. Complete substantive production implementation and consolidated verification: actual Word geometry binding and safe mutations/rollback, production ribbon/AI/utilities and legal mapping, VSTO build, Office x86/x64 validation, installer/OTA migration. Current core utility and header bound sources are uncompiled. Prefer substantive grouped work, no empty milestones. No release or owner intermediate validation requests.",
-  "working_checkpoint": "M003E_CONSOLIDATED_OFFLINE",
+  "resume": "Continue grouped substantive production integration: actual existing-document normalization and rollback, approved production Ribbon and issuer profile, AI and utilities, VSTO build and Word x86/x64, installer and OTA. New-document writer/Word opener implemented in source; validate its 76-case C# suite and live Word before approval. Do not confuse diagnostic Ribbon with approved UI. Avoid intermediate owner confirmations and minor patch releases.",
+  "working_checkpoint": "M003E_INTEGRATED_DRAFT",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
