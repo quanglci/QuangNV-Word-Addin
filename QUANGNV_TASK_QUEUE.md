@@ -21,6 +21,7 @@
 - [ ] Resolve security incident with independent assessment; no rerun or replacement of flagged package.
 - [x] V2 bound placement review: exact final-line rectangle check, null anchor guard, bound synthetic transaction dispatch; cumulative 28-entry source proposal, 16 new fixture groups NOT_RUN.
 - [x] V2 draft and offline update guard review: shared issuer rules, retained failure artifacts, final readback, V2-only signed descriptor validation, 18 fixture groups NOT_RUN; cumulative 31-entry review.
+- [x] V2 snapshot and border scope guards: XML pre-tree depth/node bound, strict main part/body, unknown direct border style and complex table/property refusal; cumulative 34-entry review, 16 new fixture groups NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
