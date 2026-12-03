@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Use latest consolidated 266-entry review-only tree. Combined structural diagnostic linked to existing fixture-only probe, not production normalization. Stable 16 missing binary targets and independent security/toolchain assessment remain. Avoid repeat reviews; no execution pending clearance, no public private source or OTA change.",
+  "resume": "Stable-first critical path: three historical Go receipt matches newly documented; OTA Center and AI Config mismatch remains, exact toolchain and independent security assessment pending. V2 combined 266-entry tree retained. Avoid repetitive scope reviews; no flagged execution, public private source or OTA change.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -162,7 +162,7 @@
   "delivery_strategy": {
     "priority": "Stable V1 derivative first, V2 continues in parallel",
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
-    "stable_next": "Use 38-target provenance matrix. Obtain independently assessed and reviewed source/build provenance for 16 binary targets; do not fetch flagged or quarantined content by alternate routes. Preserve exact 22 data/source targets. Legacy installation is refused by current baseline preflight; keep gate, verify approved migration separately. Only after security clearance, build from reviewed source and run consolidated 224 regression list and installer/rollback checks on Office x86/x64. No stable installer yet.",
+    "stable_next": "Prioritize exact approved lineage for OTA Center and AI Config mismatching archived compile-only receipts, and compiler/reference/resource fingerprints. Three Go historical output receipt links now exact hash+size; no binary bytes recovered. Do not redo known comparisons, retrieve blocked content or build/execute while hold remains. Independent security assessment and isolated Office x86/x64 acceptance required.",
     "v2_next": "Continue substantive static integration only from 266-entry consolidated tree. Combined header/summary/appendix diagnostic now linked; do not repeat. Actual C#/Word normalization and rollback, approved UI and production parity require safe validation after clearance.",
     "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
@@ -182,6 +182,16 @@
         "ai_config": "Compile-only 386/amd64 hashes differ from frozen target",
         "drive_comment_id": "doco.Z4QkdJNpiG3P5KeMpSzr3g",
         "status_detail": "No new binary bytes, compilation, runtime, security clearance, or release."
+      },
+      "toolchain_followup": {
+        "date": "2026-12-03",
+        "status": "HISTORICAL_RECEIPT_REFINEMENT_ONLY",
+        "matches": "3 exact SHA256 and size matches: progressui_386, resultui_386, RibbonLauncher_386",
+        "mismatches": "OTA_Center 386/amd64 and AI Config compile-only outputs do not match R2 target",
+        "source_consistency": "progressui/resultui main_windows.go and FullSetup go.mod byte-identical across R2 and Preflight",
+        "toolchain": "Historical FullSetup receipt Go 1.23.2 Windows/386; .NET v4 AnyCPU recipes known, exact compiler/reference/resource fingerprints missing; AI Config compile-only icon resource absent",
+        "drive_comment_id": "doco.fPG27UNTdLKxUiOUCLPyOw",
+        "remaining": "16 missing binaries unchanged; no compile or security clearance."
       }
     }
   }
