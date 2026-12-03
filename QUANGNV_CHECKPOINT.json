@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Owner-approved parallel work: Demo 01 frozen and blocked pending independent assessment and authorized isolated Word x64; main V1-derived source advanced with offline recovery assessment, no Windows execution. SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "Main V1-derived source advanced with regression-proven readback boundary fix; Demo 01 remains frozen pending independent assessment and authorized isolated Word x64. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -618,17 +618,32 @@
         }
       },
       "main_working_source": {
-        "name": "LCI_Office_2.0_Main_Recovery_SOURCE_REVIEW_ONLY.zip",
-        "drive_id": "1z1qYkC5bdK6_2nGaDJM7ehr_YnZy9qRL",
-        "sha256": "2ed1c1b1fa2b6ad6afe5ea421d616759b67d994ada48ffe42914dea193e82dda",
-        "bytes": 2280009,
-        "manifest_entries": 201,
+        "name": "LCI_Office_2.0_Main_Readback_SOURCE_REVIEW_ONLY.zip",
+        "drive_id": "107efgC0eNc_Bioj0jrmNhv9eTyeXPNlQ",
+        "sha256": "fde747153a17008253d999f7dae9ea35c822f168067514703857038c426329ac",
+        "bytes": 2309461,
+        "manifest_entries": 205,
+        "parent_main_sha256": "2ed1c1b1fa2b6ad6afe5ea421d616759b67d994ada48ffe42914dea193e82dda",
         "parent_demo_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
         "parent_demo_unchanged": true,
-        "status": "SOURCE_REVIEW_ONLY / SECURITY_HOLD / RELEASE_HOLD / WINDOWS_NOT_RUN. Owner requested concurrent main-project progress while frozen Demo awaits assessment. One cumulative V1-derived full-project working copy, not revived standalone V2. Added only working/DeploymentContract/recovery.go and recovery_test.go with two evidence files; all 197 prior entries unchanged. Pure Go journal-bound recovery assessment distinguishes missing readback, exact before, exact after, both, known partial and unknown/modified contents. Refuses unknown paths or unexpected hashes; terminal disagreements require review; interrupted applying/restoring does not commit even if exact after matches. No actual restore or permission to mutate. 390 new leaf scenario subtests across four operations, three Windows/Office combinations and five phases; all existing and new Go tests PASS (9 top-level, 504 total subtest nodes), go vet exit 0 on Linux 1.23.2 offline standard library, synthetic signed memory fixtures and existing temp-file journal tests only. 201/201 manifest hashes and ZIP CRC checked; Drive hash, size, private access verified. No Windows/Word build, actual installer, registration, AV change, OTA, or security clearance.",
-        "evidence": "evidence/main/RecoveryAssessment_20261203.json",
-        "test_log": "evidence/main/RecoveryAssessment_GoTest.jsonl",
-        "next": "Independent source-only work on authenticated recovery and readback interfaces, safe AI/data-only components or verified requirements with concrete gaps; no Windows adapter execution, runner, replacement executable, integration into frozen Demo or deployment until qualified assessment. Preserve one V1-derived lineage. Reconcile any future Demo fixes by exact source diffs; reassess exact merged candidate, then consolidated tests."
+        "status": "SOURCE_REVIEW_ONLY / SECURITY_HOLD / RELEASE_HOLD / WINDOWS_NOT_RUN. Recovered and verified completed but previously uncheckpointed readback-boundary correction. Concrete defect: exactObserved accepted nil as an observed empty scope; install Begin/ConfirmRestored, uninstall Finish and journal Restored/Committed could accept missing evidence. Before-fix regression failed in all three platform combinations. Shared predicate rejects nil; explicit empty map remains valid. Test fixtures now provide explicit empty observations. New boundary suite covers four operations and three platform pairs; invalid terminal evidence must leave phase and journal bytes unchanged, valid terminal read/reopen accepted, missing recovery evidence rejected. Existing and new Go contract tests PASS (10 top-level, 543 subtest nodes, 39 new group nodes including 24 terminal leaf cases), go vet exit 0 as recorded in prior retained evidence. 198/201 old entries identical, three changed, four added; 205/205 SHA-256 and CRC independently reverified in this turn, stored existing private Drive file hash and size matched (duplicate upload avoided). No Windows/Word, actual deployment, registry, installer or security clearance. No change to frozen Demo, V1 or OTA.",
+        "evidence": "evidence/main/ReadbackBoundary_20261203.json",
+        "test_log": "evidence/main/ReadbackBoundary_20261203_GoTest.jsonl",
+        "before_log": "evidence/main/ReadbackBoundary_20261203_Before.txt",
+        "previous": {
+          "name": "LCI_Office_2.0_Main_Recovery_SOURCE_REVIEW_ONLY.zip",
+          "drive_id": "1z1qYkC5bdK6_2nGaDJM7ehr_YnZy9qRL",
+          "sha256": "2ed1c1b1fa2b6ad6afe5ea421d616759b67d994ada48ffe42914dea193e82dda",
+          "bytes": 2280009,
+          "manifest_entries": 201,
+          "parent_demo_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
+          "parent_demo_unchanged": true,
+          "status": "SOURCE_REVIEW_ONLY / SECURITY_HOLD / RELEASE_HOLD / WINDOWS_NOT_RUN. Owner requested concurrent main-project progress while frozen Demo awaits assessment. One cumulative V1-derived full-project working copy, not revived standalone V2. Added only working/DeploymentContract/recovery.go and recovery_test.go with two evidence files; all 197 prior entries unchanged. Pure Go journal-bound recovery assessment distinguishes missing readback, exact before, exact after, both, known partial and unknown/modified contents. Refuses unknown paths or unexpected hashes; terminal disagreements require review; interrupted applying/restoring does not commit even if exact after matches. No actual restore or permission to mutate. 390 new leaf scenario subtests across four operations, three Windows/Office combinations and five phases; all existing and new Go tests PASS (9 top-level, 504 total subtest nodes), go vet exit 0 on Linux 1.23.2 offline standard library, synthetic signed memory fixtures and existing temp-file journal tests only. 201/201 manifest hashes and ZIP CRC checked; Drive hash, size, private access verified. No Windows/Word build, actual installer, registration, AV change, OTA, or security clearance.",
+          "evidence": "evidence/main/RecoveryAssessment_20261203.json",
+          "test_log": "evidence/main/RecoveryAssessment_GoTest.jsonl",
+          "next": "Independent source-only work on authenticated recovery and readback interfaces, safe AI/data-only components or verified requirements with concrete gaps; no Windows adapter execution, runner, replacement executable, integration into frozen Demo or deployment until qualified assessment. Preserve one V1-derived lineage. Reconcile any future Demo fixes by exact source diffs; reassess exact merged candidate, then consolidated tests."
+        },
+        "next": "Address only concrete remaining independent technical gaps in main project, prioritize ownership and completeness of trusted readback contract or safe independent language/data functionality. No repeat of completed checks, deployment adapter execution, runner, installer or merge into frozen Demo before qualified assessment and authorized environment."
       }
     },
     "execution_mode": {
