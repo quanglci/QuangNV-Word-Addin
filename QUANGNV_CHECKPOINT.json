@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Single V1-derived upgrade priority, not parallel standalone rewrite. Need complete independently safe editable V1 baseline including approved VBA source and dependency/toolchain provenance, 16 absent binary targets not recovered. Preserve source, UI, all approved functionality; use V2 only as reviewed feature reference. Existing security/release gates remain. No new source or runnable build in this decision.",
+  "resume": "Single V1-derived track: directly modified V1 Module1.bas in working_vba for approved Party signature gap. Continue from this exact module, not standalone V2. Source change not Word-verified; do not reopen unrelated 602 preserved procedures. Validate Word semantics/rollback after clearance. Remaining V1 dependencies and security gates unresolved.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -253,7 +253,16 @@
       "strategy": "Develop on separate V1-derived source working copy, preserve approved V1 functionality, UI, templates and interfaces; port only necessary independently reviewed compatible V2 feature changes. Do not require recreating standalone V2 parity. Do not modify original installed binaries or frozen archives.",
       "first_task": "Identify complete authorized, independently safe original editable VBA/DOTM source and dependent source/toolchain inputs for V1 baseline; use already documented lineage without redoing inventories. 22/38 exact source/data targets archived, 16 binary targets absent, including DOTM, AI, COM and OTA components. A working installed V1 or old binary alone is not complete editable source or safety evidence. Do not retrieve blocked samples or their alternate copies.",
       "scope": "One integrated delivery, Office x64 isolated trial then x86 acceptance; no new V2 guard-only packages; existing V2 review retained unchanged as reference.",
-      "security": "Unresolved affected chain remains on SECURITY_HOLD and RELEASE_HOLD. Only independent safe source analysis/edits until qualified assessment and authorized isolated environment; no rerun/repackaging of flagged chain, no replacement executable to bypass, no OTA change."
+      "security": "Unresolved affected chain remains on SECURITY_HOLD and RELEASE_HOLD. Only independent safe source analysis/edits until qualified assessment and authorized isolated environment; no rerun/repackaging of flagged chain, no replacement executable to bypass, no OTA change.",
+      "working_vba": {
+        "drive_id": "12_94HlpJWpanEyJjTofRtyh_LK2Oz-AG",
+        "name": "QuangNV_V1_to_LCI20_PartySignature_REVIEW_ONLY_20261203.zip",
+        "sha256": "9f51f1e792af2f54e0570f151778075e23d9969a894857bc858c7d3d89d39938",
+        "bytes": 162412,
+        "base_module_sha256": "6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d",
+        "module_sha256": "705bdc1b0263865d7d1eb6373efbd4922acefbad2e9fd64373e583d0a6f1eb37",
+        "status": "REVIEW_ONLY; 10 original source manifest entries verified. V1 editable Module1.bas directly modified: one existing Party footer procedure, one new helper for 7 blank 13pt single-spaced paragraphs, 602 existing procedures unchanged including administrative signature. Reject protected/tracked/ambiguous and object-bearing ranges; exact blank-only replacement. Word compile/runtime and complete rollback NOT_VERIFIED; possible partial mutation on error requires review. No runner, binary or OTA. Other V1 dependencies unresolved."
+      }
     }
   },
   "trial_target": {
