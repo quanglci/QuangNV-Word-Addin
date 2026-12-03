@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Trial-first: source scan and behavioral CSV already recorded. New focused COM isolation and file identity review complete, exact triggering action unknown. No additional package or redundant source scan. Independent security assessment and isolated Windows environment remain execution gates; keep frozen source and OTA.",
+  "resume": "Concrete read-only DOCX audit fix saved in 267-entry review-only tree. No repeated source scans, no launcher changes. Actual runnable Beta remains blocked by security assessment and toolchain/runtime. Owner reports separate Windows 11/Office 2024 x64/Microsoft Defender computer at workplace with data backed up, office-hours access only; isolation and authorization unverified. Use next office-hours opportunity only after clearance.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -143,19 +143,27 @@
       "status": "Google Drive denied download 403 cannotDownloadAbusiveFile (malware or spam). No download, no bypass, no binary use. Treat separately from Kaspersky incident; no malware verdict or inference that all source is safe."
     },
     "consolidated_source_tree": {
-      "drive_id": "1HvmdD7LoMRt4RRTwRgOzu56YJPplikzd",
-      "name": "LCI_Office_2.0_M003E_CombinedStructure_REVIEW_ONLY_20261203.zip",
-      "sha256": "ea2419e15d2a9cc6b241c2d1a49f5b6dc47e052646bf3733d1978449d73a8b58",
-      "bytes": 604041,
-      "manifest_entries": 266,
-      "status": "REVIEW_ONLY / SECURITY_HOLD. Existing fixture diagnostic now has proposed combined header/summary/appendix structural report using one bounded main-story snapshot; 3 source/test files changed, 262 prior entries unchanged, 1 evidence file added; 4 new C# checks NOT_RUN; no text/paths emitted by new report, no mutation authorization. Original launcher excluded; no actual build, Word or OTA. Canonical unchanged.",
+      "drive_id": "1lILPN30oFeTFPLnke3GzeoKUjQtNIock",
+      "name": "LCI_Office_2.0_M003E_DocxAudit_REVIEW_ONLY_20261203.zip",
+      "sha256": "e17379b4bab453eb1915a2f9e73ff68232ead23b5c77768ea7c64ce5e2603119",
+      "bytes": 605433,
+      "manifest_entries": 267,
+      "status": "REVIEW_ONLY / SECURITY_HOLD. Concrete independent read-only DOCX audit fix: disallow write/delete sharing, bound actual decompressed bytes, reject ambiguous main part, cap XML depth/node count before tree construction, strict document/body. Two files modified, 264 prior entries unchanged, one evidence item added, 267 hashes and CRC verified; three direct C# checks added NOT_RUN. Does not establish atomic file identity; no launcher, compile, actual Word or OTA changes.",
       "previous": {
-        "drive_id": "1NXx6s6d_GuqKLhHAfCWclfsLraw8T4IR",
-        "name": "LCI_Office_2.0_M003E_ConsolidatedTree_REVIEW_ONLY_20261203.zip",
-        "sha256": "6d8623780560d87ff4b66b4113804641ec8ee82feb125f2f7fda66689c4526d4",
-        "bytes": 601048,
-        "manifest_entries": 265,
-        "status": "REVIEW_ONLY / SECURITY_HOLD. Exact 25-path mapped overlay applied to separate review tree; 215 base entries byte-identical, 24 replaced, one new core source, 23 review-history files, two new evidence/readme files; 25 original CMD omitted with hashes recorded, no replacement launcher. 40 explicit compile links, 25 core files, 11 XML/project metadata documents and six unchanged regression CSV verified statically. No execution, compiler, Word, installer or OTA. Canonical source unchanged."
+        "drive_id": "1HvmdD7LoMRt4RRTwRgOzu56YJPplikzd",
+        "name": "LCI_Office_2.0_M003E_CombinedStructure_REVIEW_ONLY_20261203.zip",
+        "sha256": "ea2419e15d2a9cc6b241c2d1a49f5b6dc47e052646bf3733d1978449d73a8b58",
+        "bytes": 604041,
+        "manifest_entries": 266,
+        "status": "REVIEW_ONLY / SECURITY_HOLD. Existing fixture diagnostic now has proposed combined header/summary/appendix structural report using one bounded main-story snapshot; 3 source/test files changed, 262 prior entries unchanged, 1 evidence file added; 4 new C# checks NOT_RUN; no text/paths emitted by new report, no mutation authorization. Original launcher excluded; no actual build, Word or OTA. Canonical unchanged.",
+        "previous": {
+          "drive_id": "1NXx6s6d_GuqKLhHAfCWclfsLraw8T4IR",
+          "name": "LCI_Office_2.0_M003E_ConsolidatedTree_REVIEW_ONLY_20261203.zip",
+          "sha256": "6d8623780560d87ff4b66b4113804641ec8ee82feb125f2f7fda66689c4526d4",
+          "bytes": 601048,
+          "manifest_entries": 265,
+          "status": "REVIEW_ONLY / SECURITY_HOLD. Exact 25-path mapped overlay applied to separate review tree; 215 base entries byte-identical, 24 replaced, one new core source, 23 review-history files, two new evidence/readme files; 25 original CMD omitted with hashes recorded, no replacement launcher. 40 explicit compile links, 25 core files, 11 XML/project metadata documents and six unchanged regression CSV verified statically. No execution, compiler, Word, installer or OTA. Canonical source unchanged."
+        }
       }
     },
     "assessment_package": {
@@ -251,6 +259,11 @@
     },
     "first_trial_scope": "Limited non-production Word trial on isolated authorized Windows after independent security assessment; standard audited compiler/toolchain, exact source hash, compile all affected code and core suites, verify output hashes/scan, run disposable synthetic document smoke tests for header/summary/appendix diagnostics, draft creation, whitespace, page number, Party star, signature spacing, preserve evidence. No production install, no user document, no OTA, no distribution, no assertion of full parity. Run actual 80 Word/12 adapter/224 regression and both Office architectures before release. Stable recovery proceeds only where independently safe.",
     "gate": "Independent qualified assessment of unresolved Kaspersky detection and affected chain; no rerun/repackaging/exclusions/bypass. Authorized isolated Windows with Word and verified tooling, required evidence and owner action only when necessary.",
-    "stop_rework": "Freeze source and tests for first candidate, no new small guard or model-test batches unless concrete defect blocks trial; change only verified affected modules; one grouped evidence set after clearance. No artificial deadline-driven security relaxation."
+    "stop_rework": "Freeze source and tests for first candidate, no new small guard or model-test batches unless concrete defect blocks trial; change only verified affected modules; one grouped evidence set after clearance. No artificial deadline-driven security relaxation.",
+    "candidate_review_update": {
+      "drive_id": "1lILPN30oFeTFPLnke3GzeoKUjQtNIock",
+      "sha256": "e17379b4bab453eb1915a2f9e73ff68232ead23b5c77768ea7c64ce5e2603119",
+      "status": "proposed read-only audit fix; independent assessment required; original trial source remains pinned"
+    }
   }
 }
