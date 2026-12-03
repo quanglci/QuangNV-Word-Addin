@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Stable-first; independent security assessment, exact toolchain and real Word validation remain. Latest 48-entry V2 review includes summary, Party star and package stream guards; 11 new C# checks NOT_RUN; static positive fixture and project link verification plus exact overlay mapping. No flagged execution, public private source or OTA change.",
+  "resume": "Stable-first: 16 missing binary targets, exact build/toolchain provenance and independent security assessment remain. V2 consolidated source review tree (265 entries) incorporates all 25 mapped source changes, preserves all six regression CSVs. No launcher in tree, no build/run pending clearance; no public private source, canonical or OTA change. Avoid redoing merge and prior scope reviews.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -141,13 +141,21 @@
       "name": "QuangNV_26.11.24.9_R5_AIStability_MaNguon.zip",
       "metadata_sha256": "2684f02242e565a46b8830c8c9bb8cb5f85f9bd18149873c4d233a8e24611639",
       "status": "Google Drive denied download 403 cannotDownloadAbusiveFile (malware or spam). No download, no bypass, no binary use. Treat separately from Kaspersky incident; no malware verdict or inference that all source is safe."
+    },
+    "consolidated_source_tree": {
+      "drive_id": "1NXx6s6d_GuqKLhHAfCWclfsLraw8T4IR",
+      "name": "LCI_Office_2.0_M003E_ConsolidatedTree_REVIEW_ONLY_20261203.zip",
+      "sha256": "6d8623780560d87ff4b66b4113804641ec8ee82feb125f2f7fda66689c4526d4",
+      "bytes": 601048,
+      "manifest_entries": 265,
+      "status": "REVIEW_ONLY / SECURITY_HOLD. Exact 25-path mapped overlay applied to separate review tree; 215 base entries byte-identical, 24 replaced, one new core source, 23 review-history files, two new evidence/readme files; 25 original CMD omitted with hashes recorded, no replacement launcher. 40 explicit compile links, 25 core files, 11 XML/project metadata documents and six unchanged regression CSV verified statically. No execution, compiler, Word, installer or OTA. Canonical source unchanged."
     }
   },
   "delivery_strategy": {
     "priority": "Stable V1 derivative first, V2 continues in parallel",
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
     "stable_next": "Use 38-target provenance matrix. Obtain independently assessed and reviewed source/build provenance for 16 binary targets; do not fetch flagged or quarantined content by alternate routes. Preserve exact 22 data/source targets. Legacy installation is refused by current baseline preflight; keep gate, verify approved migration separately. Only after security clearance, build from reviewed source and run consolidated 224 regression list and installer/rollback checks on Office x86/x64. No stable installer yet.",
-    "v2_next": "Resume pinned M003E canonical and cumulative 48-entry REVIEW_ONLY source. Exact overlay mapping available; avoid repeated scope-only reviews; prioritize source integration and actual normalization/rollback after security clearance, plus production parity.",
+    "v2_next": "Use consolidated 265-entry review-only tree for static source integration review instead of repeating 25-path overlays. No build/run pending independent security clearance. Canonical source remains pinned; actual normalization, approved UI and isolated Word evidence pending. Do not create additional scope-only milestones unless substantive defect is identified.",
     "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
     "stable_review": {
