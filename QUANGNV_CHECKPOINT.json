@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Stable-first; exact toolchain and independent security assessment remain. Cumulative V2 source now includes utility/appendix scope guards (40-entry package; 28 new fixture groups NOT_RUN). Continue substantive grouped integration, preserve approved UI and table/appendix content. No flagged execution, public private source or OTA change.",
+  "resume": "Stable-first; exact toolchain and independent security assessment remain. Cumulative V2 review includes role/transaction scope guards (42-entry package, 12 new C# assertion groups NOT_RUN; independent arithmetic reference only). No flagged execution, public private source or OTA change.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -87,35 +87,42 @@
       "response": "PENDING; delivery and case number not independently verified"
     },
     "grouped_source_review": {
-      "drive_id": "1WaeccbF9vPI2BbDuGw2S-NibmFdeBJ4J",
-      "sha256": "79d04ae5a2addad52fdf703d0717b9a1b53945c85097d712bdb1ce35f80e6f45",
-      "bytes": 95522,
-      "manifest_entries": 40,
-      "status": "REVIEW_ONLY cumulative source proposal. Four utility/appendix guards: reject multiple manual breaks/cell-end markers, ambiguous PAGE codes or noncontiguous/empty results, complex appendix structures/duplicate or unknown table border declarations, and footer spanning more than two pages. 28 new fixture groups NOT_RUN. 14 prior positive appendix border shapes statically checked; original fixtures unchanged. No canonical source, live mutation, OTA, launcher or release changes.",
+      "drive_id": "13rByUcAMh1uG9hMH5hrq8fJrYJjJpBjz",
+      "sha256": "e1b7319fc97e0c8f81bb6a22fd9012cfe9e87a5756b9ab7686aa3124de5909a6",
+      "bytes": 98187,
+      "manifest_entries": 42,
+      "status": "REVIEW_ONLY cumulative source proposal. Four role/transaction scope guards: distinct role anchors, stroke exclusion of other role text, invalid operation/argument during bounded staged-role enumeration requests undo, valid caption inventory required even for already-grouped appendix. 12 new C# assertion groups NOT_RUN. 281 independent reference arithmetic assertions PASS, not actual C#. No canonical source, live mutation, OTA, launcher or release changes.",
       "previous": {
-        "drive_id": "1w187vdflA-q_J8jTkXum4NjCgBcTmmQR",
-        "sha256": "ca845ad69b594ea66f2c461366de0036f5139ff255fd98f31af17240f9228066",
-        "bytes": 84475,
-        "manifest_entries": 34,
-        "status": "REVIEW_ONLY cumulative source proposal. Adds bounded pre-tree XML inspection, strict main part/body checks, conservative border style allowlist and simple table/row/cell/property structure guards; 16 new CoreTests fixture groups NOT_RUN. Prior draft/update/geometry/AI/UI proposals retained. No canonical source or production mutation, launcher, OTA or release change.",
+        "drive_id": "1WaeccbF9vPI2BbDuGw2S-NibmFdeBJ4J",
+        "sha256": "79d04ae5a2addad52fdf703d0717b9a1b53945c85097d712bdb1ce35f80e6f45",
+        "bytes": 95522,
+        "manifest_entries": 40,
+        "status": "REVIEW_ONLY cumulative source proposal. Four utility/appendix guards: reject multiple manual breaks/cell-end markers, ambiguous PAGE codes or noncontiguous/empty results, complex appendix structures/duplicate or unknown table border declarations, and footer spanning more than two pages. 28 new fixture groups NOT_RUN. 14 prior positive appendix border shapes statically checked; original fixtures unchanged. No canonical source, live mutation, OTA, launcher or release changes.",
         "previous": {
-          "drive_id": "172bSnHRIMTNGzcxgr4HNOX42eG3X_LGg",
-          "sha256": "c1a8022aabafed9de5d9c9653a1c9dc6c7c812218820af5cb09fdb8c1b8efbc5",
-          "bytes": 79864,
-          "manifest_entries": 31,
-          "status": "REVIEW_ONLY cumulative source proposal, retains earlier bound geometry, AI, UI and diagnostics reviews. Adds shared per-template issuer validation to DraftFileWriter, reparse checks and final readback, retains failed staging artifacts instead of deleting; offline UpdateContract verifies snapshot, canonical installed V2 version and rejects ambiguous URLs. 18 new fixture groups NOT_RUN. No canonical source, launcher, live updater or OTA change.",
+          "drive_id": "1w187vdflA-q_J8jTkXum4NjCgBcTmmQR",
+          "sha256": "ca845ad69b594ea66f2c461366de0036f5139ff255fd98f31af17240f9228066",
+          "bytes": 84475,
+          "manifest_entries": 34,
+          "status": "REVIEW_ONLY cumulative source proposal. Adds bounded pre-tree XML inspection, strict main part/body checks, conservative border style allowlist and simple table/row/cell/property structure guards; 16 new CoreTests fixture groups NOT_RUN. Prior draft/update/geometry/AI/UI proposals retained. No canonical source or production mutation, launcher, OTA or release change.",
           "previous": {
-            "drive_id": "1ZE44UxTst6nrJBDCmMMMxtBQawmaUqnp",
-            "sha256": "e32424c27032dd18584654a49fbd9eb5e0d3455412b52020b937674324b15fcc",
-            "bytes": 74583,
-            "manifest_entries": 28,
-            "status": "REVIEW_ONLY cumulative source candidate, preserves previous 23-file review (AI/retention/Close/diagnostics/template dispatch), adds bound geometry and null anchor guards in 3 core files and 16 synthetic test groups in existing suite. C#/Word NOT_RUN; not applied to canonical source; no live writer or production release.",
+            "drive_id": "172bSnHRIMTNGzcxgr4HNOX42eG3X_LGg",
+            "sha256": "c1a8022aabafed9de5d9c9653a1c9dc6c7c812218820af5cb09fdb8c1b8efbc5",
+            "bytes": 79864,
+            "manifest_entries": 31,
+            "status": "REVIEW_ONLY cumulative source proposal, retains earlier bound geometry, AI, UI and diagnostics reviews. Adds shared per-template issuer validation to DraftFileWriter, reparse checks and final readback, retains failed staging artifacts instead of deleting; offline UpdateContract verifies snapshot, canonical installed V2 version and rejects ambiguous URLs. 18 new fixture groups NOT_RUN. No canonical source, launcher, live updater or OTA change.",
             "previous": {
-              "drive_id": "1s9L_jDbnRai4LItenz9Fbdkhl0x73NpS",
-              "sha256": "df8b0638004d15f8cd4fb6aa2f12dd32c07e21bd136cc445832b45bd78942f26",
-              "bytes": 64895,
-              "manifest_entries": 23,
-              "status": "REVIEW_ONLY cumulative candidate, includes earlier AI/retention/Close/readback changes. Added two legacy template callback aliases, exact tag dispatch and locked selection in existing draft dialog; original diagnostic XML unchanged. Four original V1 Ribbon references archived, all 38 tags/labels match each of three menus (114 occurrences), 199 action occurrences inventoried, 85 other occurrences not ported/validated. C# and Word NOT_RUN. No activated production UI, executable, launcher or security clearance."
+              "drive_id": "1ZE44UxTst6nrJBDCmMMMxtBQawmaUqnp",
+              "sha256": "e32424c27032dd18584654a49fbd9eb5e0d3455412b52020b937674324b15fcc",
+              "bytes": 74583,
+              "manifest_entries": 28,
+              "status": "REVIEW_ONLY cumulative source candidate, preserves previous 23-file review (AI/retention/Close/diagnostics/template dispatch), adds bound geometry and null anchor guards in 3 core files and 16 synthetic test groups in existing suite. C#/Word NOT_RUN; not applied to canonical source; no live writer or production release.",
+              "previous": {
+                "drive_id": "1s9L_jDbnRai4LItenz9Fbdkhl0x73NpS",
+                "sha256": "df8b0638004d15f8cd4fb6aa2f12dd32c07e21bd136cc445832b45bd78942f26",
+                "bytes": 64895,
+                "manifest_entries": 23,
+                "status": "REVIEW_ONLY cumulative candidate, includes earlier AI/retention/Close/readback changes. Added two legacy template callback aliases, exact tag dispatch and locked selection in existing draft dialog; original diagnostic XML unchanged. Four original V1 Ribbon references archived, all 38 tags/labels match each of three menus (114 occurrences), 199 action occurrences inventoried, 85 other occurrences not ported/validated. C# and Word NOT_RUN. No activated production UI, executable, launcher or security clearance."
+              }
             }
           }
         }
@@ -133,7 +140,7 @@
     "priority": "Stable V1 derivative first, V2 continues in parallel",
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
     "stable_next": "Use 38-target provenance matrix. Obtain independently assessed and reviewed source/build provenance for 16 binary targets; do not fetch flagged or quarantined content by alternate routes. Preserve exact 22 data/source targets. Legacy installation is refused by current baseline preflight; keep gate, verify approved migration separately. Only after security clearance, build from reviewed source and run consolidated 224 regression list and installer/rollback checks on Office x86/x64. No stable installer yet.",
-    "v2_next": "Resume pinned M003E canonical source and cumulative 40-entry REVIEW_ONLY source; utility/appendix scope guards now reviewed. Prioritize actual normalization/geometry/rollback integration, approved UI/AI and isolated Windows tests after clearance. Do not repeat completed reviews.",
+    "v2_next": "Resume pinned M003E canonical source and cumulative 42-entry REVIEW_ONLY source. Role/transaction and appendix guards reviewed; prioritize actual normalization/geometry/rollback integration and production parity after security clearance; do not repeat already-completed reviews or count synthetic tests as runtime.",
     "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
     "stable_review": {
