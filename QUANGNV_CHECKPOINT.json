@@ -218,6 +218,14 @@
       "bytes": 2499,
       "findings": "Owner read-only report: Windows/PowerShell x64; csc and MSBuild 4.8.9221.0 and Word 16.0.20625.20142 Authenticode Valid Microsoft; Go NotSigned, provenance not established. Kaspersky and Defender registered; Defender not running, no matching Defender detection events returned in seven days. Kaspersky live protection not established by registration. No LCI code executed or AV configuration changed. No independent incident assessment or isolation established.",
       "next": "Verify Kaspersky active protection through its console and obtain independent qualified incident assessment and authorized isolated Word environment. No repeat basic tool presence checks. Do not infer release/demo clearance."
+    },
+    "additional_owner_system_watcher_export": {
+      "date": "2026-12-03",
+      "name": "BC 1.csv",
+      "bytes": 12845,
+      "rows": 28,
+      "findings": "Two distinct process IDs and two PDM:Trojan.Win32.Generic behavioral detections of CHAY_KIEM_THU.cmd, with termination, deletion and completed rollback. Second incident newly documented. Temporary files affected include ThisAddIn.Designer.xml, M002R_HeaderInventoryTests.py, M002R_HeaderInventory.py; two report files restored in each rollback. Report does not identify triggering instruction or prove individual files malicious. No fresh execution requested. Raw report remains private.",
+      "decision": "Keep affected chain stopped; no repeat diagnostic execution, no bypass. Independent assessment of both incidents and exact current source required; V2-only demo remains pending authorized isolated Windows."
     }
   },
   "delivery_strategy": {

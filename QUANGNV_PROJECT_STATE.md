@@ -4140,3 +4140,7 @@ Chủ dự án yêu cầu ghi nhớ và bắt buộc áp dụng cho mọi bản 
 
 ## Demo 01 — retire obsolete debug command reader (2026-12-03)
 - Verified parent source SHA256 f2a7d0d8178cf7e2fbaa0cc35441a7e28c4c2acdc538a0cd97bb9c75af90a839 and 190 manifest entries. TT_KiemThuLenh in active Module1.bas was a file-driven debug reader/dispatcher/deleter; only its declaration was found in active source reference search. Replaced its body with no-op while retaining callable name; exact remaining Module1 bytes unchanged. Other debug routines unchanged and still in independent review scope. No causal attribution to earlier detection or safety claim. 189/190 prior entries unchanged, one changed, one evidence item added. 191/191 hashes and CRC verified. Private Drive LCI_Office_2.0_Demo_DebugReview_SOURCE_ONLY.zip, 2244468 bytes, SHA256 8b40356371e975505e9ca9811531f19bd18316acf1ea6011a5c0161b30a1e5ed, ID 1vUkWosM4Ef1AfYNld-JFV7r2-vukYolK. No compilation, Word execution, installer or OTA. Security/release holds remain; V1 untouched.
+
+
+## Additional owner System Watcher evidence — 2026-12-03
+Received 28-row CSV export (12845 bytes) with two distinct behavioral detection/remediation sequences for CHAY_KIEM_THU.cmd, including two completed rollbacks. Temporary XML/Python files affected and two report files restored per sequence. This is additional evidence of recurrence, not identification of a triggering instruction, maliciousness of each file, or clearance. Keep both holds and do not rerun the affected chain. No source or binary changes. Raw report remains private.
