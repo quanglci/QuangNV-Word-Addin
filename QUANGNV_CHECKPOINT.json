@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "LCI Office 2.0 integrated inherited VBA workspace assembled; candidate source inputs collected. Production integration, security assessment and real runtime acceptance incomplete.",
+  "status": "V2 source-level configuration separation partially integrated, original DOTM reference located by metadata, actual V2 output components and full isolation not yet complete. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "V1 is frozen and is only the functional baseline, V2 the sole product. Use integrated_source working/WordVBA as sole active inherited VBA tree; preserve latest Module1.bas. Integrate only necessary reviewed V2 changes, approved V2 UI and component contracts; candidate_components are archived inputs, not verified build targets. Prioritize substantive integration and actual trial after clearance; no standalone V1 development or repetitive review packages.",
+  "resume": "Continue sole V2 inherited workspace from delivery_strategy.upgrade_route.independent_working_source; preserve V1 frozen. Complete V2 isolation of helper/component settings, COM/Ribbon identity, deployment scope and separately signed OTA channel. No old binary repack or substitute runner; recover approved source inputs and build verified V2 artifacts only after qualified independent assessment. No repeated inventories.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -293,6 +293,20 @@
             "No Word runtime, dotnet or csc in current environment. No new code execution, compilation, runnable package, published OTA change or security clearance."
           ],
           "required": "Keep V1 frozen; complete V2's independent component and release identities, verified payloads, compiler/Word acceptance, and obtain qualified independent security assessment of prior behavior (not necessarily Kaspersky itself). Do not rerun or repackage affected chain to bypass detection."
+        }
+      },
+      "independent_working_source": {
+        "name": "LCI_Office_2.0_Integrated_Independent_Source_REVIEW_ONLY.zip",
+        "drive_id": "1XwtfjFa6SwOMnHqbCkeH2pTmRYRYLZHV",
+        "sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
+        "bytes": 2092072,
+        "manifest_entries": 155,
+        "parent_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+        "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
+        "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. 150/153 prior files byte-identical; 3 VBA source files modified; 2 additions. Separate registry settings LCIOffice2 and 11 data path references for V2, do not import V1 keys/settings silently. Removed inherited V1 updater AutoExec and AI configuration direct launcher in review; existing callbacks retained with unavailable message, temporary security/integration hold, not feature acceptance. 9 remaining Module1 legacy helper paths, COM, AI component settings and V2 release identity unresolved. No execution/build/OTA.",
+        "recovered": {
+          "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
+          "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
         }
       }
     },
