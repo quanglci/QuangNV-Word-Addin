@@ -15,6 +15,7 @@
 - [x] SECURITY_HOLD review: actual V1 read-only manifest/receipt/OTA/COM verification tests PASS (7 tests, 62 subtests); no V2 runtime or release proof.
 - [x] Recovered Windows logs: core, 15 suite builds and Word adapter/batch compiled; runtime unverified.
 - [x] Cumulative review-only source: AI profile, retention, Close warnings, grouped diagnostics and 38 legacy template dispatch; not compiled or applied to canonical V2.
+- [x] Stable review: 38-target provenance matrix, 22 exact archived data/source targets recovered; 16 binaries absent, candidate source associations only; 224 original cases consolidated for x86/x64, NOT_RUN. New Google Drive security block recorded.
 - [ ] **Priority Stable:** identify exact V1 baseline and approved fixes, compare existing release lineage, prepare separate stable candidate without changing frozen V1 or published OTA; verify security, build, both Office architectures and rollback before release.
 - [ ] Resolve security incident with independent assessment; no rerun or replacement of flagged package.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
