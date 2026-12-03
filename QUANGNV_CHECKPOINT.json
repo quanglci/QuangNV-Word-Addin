@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Demo 01 frozen Word Core inputs and acceptance binding reviewed; owner reports both Kaspersky support submissions. Await qualified assessment and authorized isolated Word x64. NOT_COMPILED / WORD_NOT_RUN / SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "Owner-approved parallel work: Demo 01 frozen and blocked pending independent assessment and authorized isolated Word x64; main V1-derived source advanced with offline recovery assessment, no Windows execution. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -616,6 +616,19 @@
           "vet": "go vet ./...; Write-Host KET QUA: $LASTEXITCODE; KET QUA: 0",
           "qualification": "Screenshots show package PASS and selected architecture/foreign/modified/missing subtests. Full verbose log and test ZIP hash not captured on owner PC; not an independent count of 44 subtests on that PC. Earlier mistyped vet command superseded by successful corrected command. Logic-only tests; no actual Word, COM registration, install, rollback, OTA, AV clearance or x86 runtime evidence."
         }
+      },
+      "main_working_source": {
+        "name": "LCI_Office_2.0_Main_Recovery_SOURCE_REVIEW_ONLY.zip",
+        "drive_id": "1z1qYkC5bdK6_2nGaDJM7ehr_YnZy9qRL",
+        "sha256": "2ed1c1b1fa2b6ad6afe5ea421d616759b67d994ada48ffe42914dea193e82dda",
+        "bytes": 2280009,
+        "manifest_entries": 201,
+        "parent_demo_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
+        "parent_demo_unchanged": true,
+        "status": "SOURCE_REVIEW_ONLY / SECURITY_HOLD / RELEASE_HOLD / WINDOWS_NOT_RUN. Owner requested concurrent main-project progress while frozen Demo awaits assessment. One cumulative V1-derived full-project working copy, not revived standalone V2. Added only working/DeploymentContract/recovery.go and recovery_test.go with two evidence files; all 197 prior entries unchanged. Pure Go journal-bound recovery assessment distinguishes missing readback, exact before, exact after, both, known partial and unknown/modified contents. Refuses unknown paths or unexpected hashes; terminal disagreements require review; interrupted applying/restoring does not commit even if exact after matches. No actual restore or permission to mutate. 390 new leaf scenario subtests across four operations, three Windows/Office combinations and five phases; all existing and new Go tests PASS (9 top-level, 504 total subtest nodes), go vet exit 0 on Linux 1.23.2 offline standard library, synthetic signed memory fixtures and existing temp-file journal tests only. 201/201 manifest hashes and ZIP CRC checked; Drive hash, size, private access verified. No Windows/Word build, actual installer, registration, AV change, OTA, or security clearance.",
+        "evidence": "evidence/main/RecoveryAssessment_20261203.json",
+        "test_log": "evidence/main/RecoveryAssessment_GoTest.jsonl",
+        "next": "Independent source-only work on authenticated recovery and readback interfaces, safe AI/data-only components or verified requirements with concrete gaps; no Windows adapter execution, runner, replacement executable, integration into frozen Demo or deployment until qualified assessment. Preserve one V1-derived lineage. Reconcile any future Demo fixes by exact source diffs; reassess exact merged candidate, then consolidated tests."
       }
     },
     "execution_mode": {
@@ -631,7 +644,15 @@
       ],
       "reporting": "Persist real technical progress; no minor standalone patch deliveries, duplicate reviews, artificial milestones or routine blocker reports. Existing hourly automation updated. No intermediate confirmations; request only indispensable owner action.",
       "release": "Preserve frozen V1/V2, SECURITY_HOLD, RELEASE_HOLD and OTA 26.11.25.2. No deadline promise.",
-      "demo_priority": "Preserve frozen PageLayout source and single hash-bound acceptance plan. Both Kaspersky submissions owner-reported; avoid duplicate reports, minor patches and repeated tool checks. Resolve only evidenced blockers; assess exact current source/incident scope and authorize isolated environment before build, approved output scan and actual Word acceptance. Preserve V1, OTA and both holds."
+      "demo_priority": "Preserve frozen PageLayout source and single hash-bound acceptance plan. Both Kaspersky submissions owner-reported; avoid duplicate reports, minor patches and repeated tool checks. Resolve only evidenced blockers; assess exact current source/incident scope and authorize isolated environment before build, approved output scan and actual Word acceptance. Preserve V1, OTA and both holds.",
+      "parallel_work": {
+        "date": "2026-12-03",
+        "owner_approved": true,
+        "demo": "Freeze exact independent_working_source and acceptance plan; first Word x64 trial remains highest priority once G1/G2 met. Do not introduce deferred features into Demo's first trial.",
+        "main": "Continue only on upgrade_route.main_working_source based on exact frozen Demo. Prioritize concrete independently safe source-level gaps in recovery, Universal architecture, AI/data and approved remaining functions. Do not build/execute affected chain or retrieve blocked samples. Keep source changes private; actual Windows/Word, signing and deployment remain gated.",
+        "integration": "Merge only reviewed compatible source changes after independent assessment covering exact candidate, resolve any intervening Demo corrections, confirm UI/38 templates and regression scope. Reverify merged outputs and both architectures before one Universal installer. No OTA change until final release clearance.",
+        "reporting": "One accumulating main source checkpoint, no duplicate reviews or small standalone deliveries. Retain exact separate Demo pointer; do not confuse Go tests with Windows/Word acceptance."
+      }
     }
   },
   "trial_target": {
