@@ -79,3 +79,5 @@ Rules: owner requests grouped development and a single accumulated delivery, no 
 - [x] Demo-first source scope: OTA group removed from both active Ribbon XMLs, 38 template tags retained, six passive C# project descriptors added. Not built or runnable. Defer production OTA/Universal/x86 acceptance until Demo; preserve V1/security gates.
 
 - [x] Owner toolchain presence confirmed, no repeat. Demo COM source no longer hides two global built-in Home groups; parsed XML otherwise unchanged. Runtime independence and security gates remain open.
+
+- [x] Demo 01 grouped 38-template creation flow integrated into the latest private V1-derived source review: strict exact tag/profile selection, creation failure/state handling, completion marker, retained partial draft and truthful COM dispatch log. 38 valid/250 invalid model cases PASS (not VBA), 193-entry integrity verified; all 38 templates preserved. Actual Word/C#/VBA NOT_RUN; after clearance include full template path and disposable-document failure injection in concentrated acceptance. No new release or standalone runnable patch.
