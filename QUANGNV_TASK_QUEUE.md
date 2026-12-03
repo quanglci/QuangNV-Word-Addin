@@ -26,6 +26,7 @@
 - [x] V2 grouped role/transaction guards: distinct anchors, cross-role stroke exclusion, interrupted inventory undo requirement, valid caption scope even for no-change; 42-entry review, 12 C# groups NOT_RUN, 281 independent arithmetic assertions PASS.
 - [x] V2 summary/Party star/package stream guards and exact cumulative source overlay mapping: 48-entry review, 11 new C# checks NOT_RUN, 90 positive summary fixture structures and 40 compile item paths statically checked.
 - [x] V2 consolidated 265-entry review-only source tree: exact 25-path overlay, 40 compile links and 25 core files, 11 XML documents, six original CSVs intact; all 25 CMD omitted, no replacement runner; C#/Word NOT_RUN.
+- [x] V2 combined structural report linked to existing fixture diagnostic: header/summary/appendix review, 266-entry consolidated tree, four C# checks NOT_RUN; no production mutation.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
