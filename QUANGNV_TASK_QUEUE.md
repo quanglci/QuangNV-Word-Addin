@@ -71,3 +71,5 @@ Rules: owner requests grouped development and a single accumulated delivery, no 
 
 - [x] V2 offline signed payload byte verification and deployment transition core (install/update/rollback/uninstall decisions and before/after readback); 5 Go groups/44 subtests PASS, go vet PASS; no OS mutation.
 - [ ] Real Windows adapter with durable journal/crash recovery, authenticated ownership and immutable file binding; V2-only registration and signed deployment inputs. Preserve security hold and do not reuse V1 binaries.
+
+- [x] Owner Windows amd64 independent deployment core test: package PASS 1.588s and corrected go vet exit 0 (screenshots; full log/local hash not captured). No repeat on unchanged source. Actual Word/installer/security acceptance remains open.

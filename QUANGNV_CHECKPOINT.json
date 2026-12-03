@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "V2 offline payload and deployment transition core compiled and unit-tested; actual Windows installer, OTA, durable rollback, trusted binary payloads and Word acceptance not yet complete. SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "Owner Windows amd64 offline deployment core package test PASS and go vet exit 0; actual installer, Windows adapters, trusted binaries, Word and security acceptance remain incomplete. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Continue from sole V2 integrated DeploymentCore source. Reuse tested VerifyPayload/Selected/Begin/Finish/ConfirmRestored functions; do not redo pure contracts or identity inventory. Real Windows deployment adapter, durable journal/crash recovery, trust binding and V2-only registration/uninstall scope remain to implement and independently assess. Build actual payload and run isolated Word x86/x64 only after clearance; no flagged chain execution/repackaging or V1 mutation.",
+  "resume": "Continue from sole V2 integrated DeploymentCore source. Reuse tested VerifyPayload/Selected/Begin/Finish/ConfirmRestored functions; do not redo pure contracts or identity inventory. Real Windows deployment adapter, durable journal/crash recovery, trust binding and V2-only registration/uninstall scope remain to implement and independently assess. Build actual payload and run isolated Word x86/x64 only after clearance; no flagged chain execution/repackaging or V1 mutation. Owner Windows pure core test accepted from screenshots; do not ask to repeat unless relevant source changes. Do not mistake logical architecture cases for actual Office x86/x64 runtime.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -349,6 +349,15 @@
               }
             }
           }
+        },
+        "owner_windows_core_test": {
+          "date": "2026-12-03",
+          "status": "PASS_OWNER_SCREENSHOTS",
+          "package": "LCI_Office_2.0_KiemThu_Loi_DocLap.zip",
+          "environment": "Go 1.27.4 windows/amd64, PowerShell 5.1 (owner screenshots)",
+          "test": "go test -count=1 -v ./...; package lcioffice2/deploymentcontract PASS, 1.588s",
+          "vet": "go vet ./...; Write-Host KET QUA: $LASTEXITCODE; KET QUA: 0",
+          "qualification": "Screenshots show package PASS and selected architecture/foreign/modified/missing subtests. Full verbose log and test ZIP hash not captured on owner PC; not an independent count of 44 subtests on that PC. Earlier mistyped vet command superseded by successful corrected command. Logic-only tests; no actual Word, COM registration, install, rollback, OTA, AV clearance or x86 runtime evidence."
         }
       }
     },
