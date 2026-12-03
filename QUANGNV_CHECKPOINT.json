@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Demo 01 grouped page-layout source correction completed; active V1-derived Word Core candidate ready for concentrated independent source review, not compiled or runnable. SECURITY_HOLD / RELEASE_HOLD remain.",
+  "status": "Demo 01 Word Core source frozen; concentrated x64 acceptance plan prepared and saved privately. Source unchanged. NOT_COMPILED / WORD_NOT_RUN / SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -630,7 +630,7 @@
       ],
       "reporting": "Persist real technical progress; no minor standalone patch deliveries, duplicate reviews, artificial milestones or routine blocker reports. Existing hourly automation updated. No intermediate confirmations; request only indispensable owner action.",
       "release": "Preserve frozen V1/V2, SECURITY_HOLD, RELEASE_HOLD and OTA 26.11.25.2. No deadline promise.",
-      "demo_priority": "Owner-approved Word-first minimal Demo: preserve 38 templates, normalizer, native Word utilities and issuer/options forms; retain add/edit/select and preview-before-save, defer destructive issuer deletion, AI, cross-machine configuration transfer, OTA, Universal installer and unverified helpers. Freeze source for concentrated acceptance and address only concrete Demo blockers. No unnecessary owner PC setup. Independent security assessment and authorized isolation required before execution."
+      "demo_priority": "Freeze reviewed Word Core PageLayout candidate and use single hash-bound x64 acceptance plan. No further cosmetic patches, repetitive model counts or duplicate checklists. Advance only upon substantive evidence, a specific blocking defect or documented independent clearance and authorized isolated test environment. Preserve both holds; no AV bypass, OTA/installer, V1 or public source changes."
     }
   },
   "trial_target": {
@@ -660,7 +660,35 @@
     "active_working_review": {
       "drive_id": "1zJtuZb9TBvvFTbQhrslNh1ZnvA4NAfqz",
       "sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
-      "status": "Active Word Core source review; freeze for concentrated independent assessment and acceptance planning. Not compiled, not runnable, security not cleared. Historical V2 reference pinned."
+      "status": "Active frozen Word Core source review; matching consolidated x64 acceptance plan prepared separately; source unchanged, not compiled/runnable, no security clearance."
+    },
+    "acceptance_plan": {
+      "date": "2026-12-03",
+      "name": "LCI_Office_2.0_Demo01_AcceptancePlan_20261203.zip",
+      "drive_id": "1HTIjz4eu6xSiRozSQx2WLTyrp_4BBZfB",
+      "sha256": "234f266adee47e61fc0c29b2258ac1ac2fcfc5474d20cf6930ced369828a4f4a",
+      "bytes": 27682,
+      "source_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
+      "source_drive_id": "1zJtuZb9TBvvFTbQhrslNh1ZnvA4NAfqz",
+      "source_manifest_entries": 197,
+      "active_review_inputs": 15,
+      "status": "PLAN_ONLY / 0_EXECUTED / SECURITY_HOLD / RELEASE_HOLD",
+      "planned_scenarios": 118,
+      "template_path_scenarios": 76,
+      "other_targeted_scenarios": 42,
+      "smoke_scenarios": 27,
+      "core_scenarios": 91,
+      "inherited_224": "Preserved exact original combined CSV, all NOT_RUN; overlapping cases and scope differences noted separately; not additive independent test counts.",
+      "contents": [
+        "README.md",
+        "DEMO01_ACCEPTANCE.json",
+        "ORIGINAL_224_REGRESSIONS.csv",
+        "SOURCE_BINDING.json",
+        "RUN_RECORD_TEMPLATE.json",
+        "SHA256.json"
+      ],
+      "verification": "5/5 package hash entries and ZIP CRC verified; source SHA/197 entries verified locally, 38 tag/label pairs identical across both VBA XML and embedded Home COM, 224 historical IDs unique and results NOT_RUN, original combined CSV byte-identical. Drive hash, size and private access confirmed. No source change, binary, build, launcher, actual Word or security clearance.",
+      "next": "G1 qualified independent assessment of both documented behavioral incidents and exact source; G2 authorized isolated Word x64 with active protection; G3 reviewed toolchain/build output provenance and security assessment; G4 execute 27 smoke then remaining 91 in-scope scenarios only after clearance. Preserve source freeze and investigate only evidenced blockers."
     }
   }
 }
