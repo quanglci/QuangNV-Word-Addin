@@ -28,7 +28,7 @@
     "word_adapter": "0/12 NOT_RUN",
     "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
   },
-  "resume": "Owner requests one consolidated test run rather than separate tests. Use test_bundle entrypoint on an authorized isolated Windows/Word test profile; scan binaries at one gate, return one result ZIP including compile failures. Fix all verified errors together. VSTO, production implementation, 224 inherited regressions, x86/x64 and release remain separate gates. No intermediate approvals or standalone patch releases. Automation paused at runtime blocker. Preserve OTA and release hold.",
+  "resume": "SECURITY_HOLD on one-run package. Prioritize offline security review, independent compilation of trusted source in appropriate environment and vendor assessment; no rerun or replacement intended to bypass detection. Keep V1/OTA unchanged, one grouped test delivery only after clearance. Preserve all NOT_RUN gates.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
@@ -43,6 +43,15 @@
     "entrypoint": "CHAY_KIEM_THU.cmd",
     "result": "KetQua_LCI_*.zip",
     "scope": "15 core suites, 80 Word read-only base cases plus width trials, 12 direct scratch groups; no VSTO registration, no installer/OTA, 224 inherited NOT_RUN",
-    "status": "Static archive/script checks PASS; Windows execution NOT_RUN"
+    "status": "SECURITY_HOLD: Kaspersky PDM:Trojan.Win32.Generic behavioral detection on CHAY_KIEM_THU.cmd, 2026-12-03. Process terminated and file deleted. Do not run or redistribute pending security assessment. No verified C#/Word results."
+  },
+  "security_incident": {
+    "date": "2026-12-03",
+    "status": "UNRESOLVED",
+    "detection": "PDM:Trojan.Win32.Generic",
+    "launcher_sha256": "371ad3a49abf17bd17c68b43c1d8c2cb331bcd54e6bfbc8f88a795f7d13efaa8",
+    "source_archive_verified": true,
+    "assessment": "Original bundle and embedded source byte match; launcher and inner CMD inspected statically; no malware verdict or evidence for false positive. No external sample submission.",
+    "next": "Security review of source and test execution chain; vendor assessment with owner authorization if samples must be submitted. Use standard audited build/test tooling and isolated Windows test environment only after clearance. Keep single consolidated result archive; no disabling protection, exclusions, or alternative execution of flagged code."
   }
 }
