@@ -675,7 +675,76 @@
           "Dedicated automatic Undo changed to native Undo guidance; compare user-visible expected outcome with V1 and resolve any difference before full V2 acceptance"
         ],
         "traceability": "Reuse exact existing 224 original V1 regression IDs and six CSVs without rewriting their expected outcomes; map each V1 function, Ribbon action and FIX10/R2 fix to active main source, evidence and x64/x86 acceptance. Add only missing coverage and explicitly approved V2 requirements. A source match, model test or existing Go PASS is not Word feature parity; 224 inherited cases remain NOT_RUN. Maintain an open gap list until every in-scope approved V1 function is verified and any material deviations are owner-approved.",
-        "priority": "Before adding unrelated enhancements, restore and verify known V1 parity gaps in substantive independent groups on main_working_source. Preserve frozen minimal Demo as trial only, not full-product scope. Do not reintroduce unsafe original mechanisms solely to match V1. Security and release gates remain unchanged."
+        "priority": "Before adding unrelated enhancements, restore and verify known V1 parity gaps in substantive independent groups on main_working_source. Preserve frozen minimal Demo as trial only, not full-product scope. Do not reintroduce unsafe original mechanisms solely to match V1. Security and release gates remain unchanged.",
+        "read_only_preparation": {
+          "date": "2026-12-03",
+          "status": "STATIC_UI_COMPARISON_ONLY / DEVELOPMENT_PAUSED / NOT_RUNTIME_PARITY",
+          "source_sha256": "fde747153a17008253d999f7dae9ea35c822f168067514703857038c426329ac",
+          "v1_reference": "Four archived V1 XML references already contained in exact main archive; not independently established as owner's newest local V1. Stable reference SHA-256 5383b630c7d61d7cf7ebe4b4d8e5f4f22f2a355cad13ff40f938c8adb9814f46",
+          "method": "Compared ID/idQ/idMso, retained order, literal attributes and template tag-label pairs from two VBA XMLs and two embedded C# Ribbon XMLs against four reference XMLs; no project execution, source edits, or actual Word test.",
+          "surfaces": [
+            {
+              "surface": "VBA classic",
+              "reference_ids": 71,
+              "current_ids": 62,
+              "missing_ids": 9,
+              "changed_attributes_on_retained": 1,
+              "template_pairs": "38/38 exact"
+            },
+            {
+              "surface": "VBA 2010+",
+              "reference_ids": 71,
+              "current_ids": 62,
+              "missing_ids": 9,
+              "changed_attributes_on_retained": 1,
+              "template_pairs": "38/38 exact"
+            },
+            {
+              "surface": "COM Extras reference",
+              "reference_ids": 15,
+              "current_ids": 15,
+              "missing_ids": 0,
+              "changed_attributes_on_retained": 2,
+              "limitation": "Reference/alternate surface; not evidence of active separate registration."
+            },
+            {
+              "surface": "COM Unified/Home+custom tab",
+              "reference_ids": 91,
+              "current_ids": 87,
+              "missing_ids": 4,
+              "changed_attributes_on_retained": 0,
+              "template_pairs": "38/38 exact"
+            }
+          ],
+          "retained_order": "Same in all four comparisons; namespace and parent hierarchy/actual UI rendering not established by ID/attribute comparisons.",
+          "gaps": [
+            "Two VBA surfaces omit same 9 ID-bearing XML elements: delete issuer button, configuration export/import buttons, AI group/configuration button, update group/check button/version label/notification checkbox. These are repeated UI elements, not 18 distinct missing functions. Version label must use V2 version identity, not copied V1 text.",
+            "Unified COM omits two AI proofreading buttons and two built-in-group visibility overrides (clipboard/styles are no longer hidden). Review desired safe equivalent UI; do not globally hide other Word UI without approved scope.",
+            "Issuer extraction help text changed to preview-before-save; two alternate Extras orientation tooltips changed. These are explicit behavior/description differences requiring review against owner-approved intent.",
+            "Archived Unified XML label differs from handover requirement for severity marks ('Chỉ dấu loại VB' vs 'Chỉ dấu mức độ VB'); validate actual latest approved V1 UI, do not silently pick one."
+          ],
+          "regressions": {
+            "count": 224,
+            "unique_ids": 224,
+            "status": "NOT_RUN on both Office architectures",
+            "same_bytes": "Combined ledger in exact main and stable review archives is byte-identical.",
+            "original_groups": {
+              "Regression_Matrix": 135,
+              "FIX08": 10,
+              "FIX09": 22,
+              "FIX10": 29,
+              "FIX10_R1": 8,
+              "FIX10_R2": 20
+            },
+            "priority_examples": [
+              "FIX09-REGRESS-01 (Ribbon/AI/OTA and inherited utilities)",
+              "EX-A19 (AI marks and formatting)",
+              "EX-A13/EX-A14/EX-A20/EX-A21 (content, complex objects, style, links)",
+              "F08-07 (expected own-record undo on failure; cannot waive original behavior without review)"
+            ]
+          },
+          "next_after_clearance": "First use existing Demo acceptance and source lineage, then close issuer/configuration, AI/Ribbon, advanced Word behavior, approved installer/OTA gaps on main source; validate latest V1 label/visibility expectations and all 224 inherited scenarios plus approved V2 requirements. No new tests or build during owner pause."
+        }
       }
     },
     "execution_mode": {
