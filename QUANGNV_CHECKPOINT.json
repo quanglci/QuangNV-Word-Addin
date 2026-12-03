@@ -774,6 +774,24 @@
           ],
           "verification": "Exact V1 editable archive, main and stable review SHA-256 and ZIP CRC verified locally. Three report entries hash verified, report ZIP CRC clean; private Drive hash/size verified. No project code executed, source edited, build, Word, Windows or security clearance.",
           "limitations": "Static lexical comparison not a complete call graph, compiled signatures, actual Word output or proof of owner's latest local V1; routing index is proposed triage only. Both source archives unchanged and pause maintained."
+        },
+        "concentrated_execution_route": {
+          "date": "2026-12-03",
+          "status": "PREPARATION_ONLY / OWNER_PAUSE / ALL_WORD_CASES_NOT_RUN",
+          "main_sha256": "fde747153a17008253d999f7dae9ea35c822f168067514703857038c426329ac",
+          "demo_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
+          "demo_plan_sha256": "234f266adee47e61fc0c29b2258ac1ac2fcfc5474d20cf6930ced369828a4f4a",
+          "parity_review_sha256": "8be3797c1d4b1b8d0ffedf68bab11a8c5777998e38c8aa8127ccc4ed7c4e47a0",
+          "verification": "Read exact local copies of the plan, parity review and main archives; verified their SHA-256 against checkpoint. 224 unique historical routing IDs, 118 unique Demo case IDs; all statuses NOT_RUN. The original ledger bytes in Demo plan hash-match routing source_ledger_sha256. All 166 explicit case-to-inherited-ID associations resolve; 84 unique historical IDs referenced, 140 without an explicit Demo association. 33 historical IDs linked from SMOKE cases (9 also CORE); 51 linked only from CORE. All 15 active Word input hashes in Demo binding equal the current main archive's corresponding bytes. These are relationship and input identity checks, not executed cases, coverage equivalence or clearance.",
+          "execution_order": [
+            "G1 and G2: qualified independent assessment of the two incidents and exact candidate(s), scope and authorized isolated Windows/Word; confirm owner authorization to resume. Do not rely on historical scan alone.",
+            "G3 and G4: independently reviewed build/output identity and scan; use existing 27 SMOKE, then 91 CORE on frozen Demo x64. Stop on any blocking safety or functionality defect.",
+            "Reconcile actual Demo findings with main; group A issuer/configuration and B Word-core parity, C AI/dictionary/UI, D Universal and OTA, using existing grouped review and 224 routing records. Reassess exact integrated source/builds, no reintroduction of unsafe legacy mechanisms.",
+            "Full release candidate: run existing inherited requirements on both architectures plus approved V2/missing coverage, reuse evidence only when exact tested inputs, outputs, configuration, architecture and complete expected behavior match and qualified reviewer accepts. Retest changed or affected functions and integration, preserve original expectations. One Universal installer and approved OTA only after release gates."
+          ],
+          "evidence_reuse": "Use existing DEMO01_ACCEPTANCE.json cases[].related_inherited_ids and REGRESSION_ROUTING.json rows[].case_id; no duplicate matrix. Record one observed evidence ID linked to eligible cases only if all of each case's original expected behavior is proven on the exact relevant artifact and environment. 84 linked IDs are candidates for evidence sharing, not 84 completed or skippable tests; 140 unlinked need explicit routing/verification. Original nine scope/history notes remain open (F08-07, FIX09-REGRESS-01, ARCH01, EX-A19, HC-10-CREATE, HC-11-CREATE, EX-A13, EX-A02, DANG-R1-08). Exact current Word inputs do not prove future merged candidate equivalence. No change to test ledgers or new test results.",
+          "stop_preparation": "The consolidated source inventory, parity delta, routing and existing acceptance plan are sufficient for the next permitted stage. Do not create further repetitive review packs, model tests or artificial progress. Wait for qualified assessment/owner-authorized resume or a concrete new issue.",
+          "limits": "No source or test plan modification, no project execution, actual Word, security clearance, or release. Owner pause unchanged."
         }
       }
     },
