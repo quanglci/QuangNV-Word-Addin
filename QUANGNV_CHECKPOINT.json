@@ -210,6 +210,14 @@
       "required": "Independent assessment, authorized isolated environment, restricted synthetic workspace, explicit identity controls and separated compilation/scan/execution; stop on context change. No diagnosis of specific behavioral trigger.",
       "drive_comment_id": "doco.pQW_QOP5g9dRR3x7YI2M0A",
       "source_unchanged": true
+    },
+    "owner_environment_report": {
+      "date": "2026-12-03",
+      "status": "TOOLCHAIN_SIGNATURES_PARTIALLY_VERIFIED_OWNER_REPORT",
+      "report_sha256": "8c0a8c6b12faaed7bf4d0acf2a5d3fac8fcee13d42d0a99f340667ff65cf477b",
+      "bytes": 2499,
+      "findings": "Owner read-only report: Windows/PowerShell x64; csc and MSBuild 4.8.9221.0 and Word 16.0.20625.20142 Authenticode Valid Microsoft; Go NotSigned, provenance not established. Kaspersky and Defender registered; Defender not running, no matching Defender detection events returned in seven days. Kaspersky live protection not established by registration. No LCI code executed or AV configuration changed. No independent incident assessment or isolation established.",
+      "next": "Verify Kaspersky active protection through its console and obtain independent qualified incident assessment and authorized isolated Word environment. No repeat basic tool presence checks. Do not infer release/demo clearance."
     }
   },
   "delivery_strategy": {
