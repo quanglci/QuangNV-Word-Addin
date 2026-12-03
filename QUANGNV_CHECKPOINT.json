@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Trial-first. New concrete defect: old Build.cmd executed 15 tests before later scan prompt. Assessment ZIP saved, exact frozen source unchanged, only static file scan requested. No execution or release while hold remains. Independent security assessment and isolated Windows remain gates; avoid redundant source packages.",
+  "resume": "Trial-first. Owner supplied Kaspersky Plus scan screenshot: 356 objects, 1 second, no detected threat, associated source-only ZIP contextually; scanned path/hash not visible. Evidence saved privately. No need to repeat source scan. Original PDM incident unresolved; require independent assessment of affected chain and authorized isolated Windows before execution. Frozen candidate and OTA unchanged.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -167,7 +167,18 @@
       "status": "STATIC_SCAN_ONLY / SECURITY_HOLD",
       "finding": "Historical Build.cmd runs 15 compiled test EXEs before later scan prompt in KiemTraTongHop_M003E.cmd via BuildWordAdapter.cmd. Workflow defect, not established cause of PDM detection.",
       "evidence": "266/266 source hashes matched, original 267 ZIP entries byte-identical, two assessment files added; CRC clean; no top-level PE magic, Windows launcher or executable extensions, unsafe ZIP paths/symlinks; five DOCX inspected for macro/embedded/ActiveX/external relationships, none detected by limited static checks. No AV scan, build, execution or verdict.",
-      "owner_action": "Scan assessment ZIP only using normal Kaspersky file scan; return detailed result and existing detection report if available. No unpack/build/run or exclusion. Static scan cannot resolve behavioral incident alone; independent assessment remains required."
+      "owner_action": "Do not repeat source ZIP scan for same evidence. Obtain original behavioral detection detailed report or vendor/security specialist assessment; keep protection enabled. No execution pending independent clearance.",
+      "owner_scan": {
+        "date": "2026-12-03",
+        "status": "USER_REPORTED_STATIC_SCAN_NO_THREATS_WITH_SCREENSHOT",
+        "product": "Kaspersky Plus",
+        "objects_scanned": 356,
+        "duration_seconds": 1,
+        "detected_threats": 0,
+        "evidence_drive_id": "1NyM005tKjWNVH34rHqhhfeqDWCdBwlYb",
+        "evidence_sha256": "54b1b5645473e2dd4dfefa3d5a3b243c8d1c643591665f03d323c086ab5d1bcc",
+        "limitation": "Screenshot does not identify scanned ZIP filename, path or hash; association with assessment ZIP is contextual, not independently verified. Static scan of source-only package does not clear prior behavioral detection or compiled binaries."
+      }
     }
   },
   "delivery_strategy": {
