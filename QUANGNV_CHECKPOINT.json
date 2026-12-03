@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "V2 AI configuration data path contract aligned and pure unit tests passed; remaining Windows components and full integration/acceptance blocked. SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "V2 COM/Ribbon and companion identities proposed in integrated source; offline V2-only Universal payload contract tests passed. Actual installer/OTA, trusted binaries and Windows/Word/security acceptance unresolved. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Use cumulative independent_working_source with AI Center/VBA data paths aligned. V1 frozen. Next substantive V2 integration: independent vetted COM/Ribbon identity, approved UI and all helper/component scopes; no launch of inherited V1 helpers or release chain pending independent clearance. 16 V2 outputs need verified builds; no old binary substitution.",
+  "resume": "Continue sole V2 workspace from independent_working_source, working/COM, working/AI_UI, working/DeploymentContract and working/WordVBA. Do not redo identity or offline manifest checks. Remaining: actual V2-specific deployment/uninstall/rollback engine, trusted helper and OTA binding, release public key, assign/readback VBA project name LCIOffice2, compile/output verification and isolated real Word on x86/x64 after independent security clearance. No execution/repackaging of flagged chain. V1 frozen and OTA untouched.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -296,30 +296,44 @@
         }
       },
       "independent_working_source": {
-        "name": "LCI_Office_2.0_Integrated_AI_ConfigPaths_REVIEW_ONLY.zip",
-        "drive_id": "1JES4Ez3czmIaIx1nRtt25Lr6uqKmdKG7",
-        "sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
-        "bytes": 2101012,
-        "manifest_entries": 158,
-        "parent_sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
-        "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
-        "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Cumulative V2 configuration separation: AI Center core, Windows profile and UI startup source now share LCIOffice2_AI paths with VBA. Absolute APPDATA and validated provider required; no migration of V1 settings. 4 independent Go unit groups and 11 subtests PASS (no network or Windows code); 3 changed files, 3 added evidence/test files, 152/155 prior hashes unchanged, 158 hashes and CRC checked. Windows UI, actual API integration, reparse isolation, COM, 9 helper paths, independent signed OTA and 16 V2 outputs NOT_VERIFIED. VBA launcher remains unavailable; no Windows build or execution.",
+        "name": "LCI_Office_2.0_Integrated_Components_REVIEW_ONLY.zip",
+        "drive_id": "15y_cL0h5niplxTYYQ7izDUccVPCv-Mpv",
+        "sha256": "e86ffa3124c068cbe6a0d590fcb7ecaae98eaae5f2157604106e1f9385783a83",
+        "bytes": 2224204,
+        "manifest_entries": 174,
+        "parent_sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
+        "module_sha256": "3b124145ccb46836e1fbe71223febe69d8f8f713d7963ee3b3eeb112d411141d",
+        "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. V2 grouped source integration: selected 3 COM files in working/COM, separate Home CLSID/ProgID and 4 Ribbon XML namespace references, 8 qualified Word macro calls; utility linked as internal managed class, no path-based load of V1 DLL. 13 COM callback names and 38 template tags checked statically. 7 helper UI sources in working/AI_UI, 6 helper executable and 3 progress directory references isolated in VBA; 598/604 procedures unchanged; helper compile-time hold false. DeploymentContract proposes 33 payload targets (17 binaries across common/x86/x64, 16 data) with mapping and offline strict RSA-SHA256 signed manifest validator: 2 Go groups/25 subtests PASS. 154/158 previous entries unchanged, 4 changed, 16 added; 174 hashes and CRC verified. No C# or Windows helper compile, DOTM project assignment, actual installer or OTA engine integration, release key, Word runtime, AV or independent clearance. All prior archived components remain references, no old binary substitution. No new executable or launcher.",
         "recovered": {
           "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
           "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
         },
         "previous": {
-          "name": "LCI_Office_2.0_Integrated_Independent_Source_REVIEW_ONLY.zip",
-          "drive_id": "1XwtfjFa6SwOMnHqbCkeH2pTmRYRYLZHV",
-          "sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
-          "bytes": 2092072,
-          "manifest_entries": 155,
-          "parent_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+          "name": "LCI_Office_2.0_Integrated_AI_ConfigPaths_REVIEW_ONLY.zip",
+          "drive_id": "1JES4Ez3czmIaIx1nRtt25Lr6uqKmdKG7",
+          "sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
+          "bytes": 2101012,
+          "manifest_entries": 158,
+          "parent_sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
           "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
-          "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. 150/153 prior files byte-identical; 3 VBA source files modified; 2 additions. Separate registry settings LCIOffice2 and 11 data path references for V2, do not import V1 keys/settings silently. Removed inherited V1 updater AutoExec and AI configuration direct launcher in review; existing callbacks retained with unavailable message, temporary security/integration hold, not feature acceptance. 9 remaining Module1 legacy helper paths, COM, AI component settings and V2 release identity unresolved. No execution/build/OTA.",
+          "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Cumulative V2 configuration separation: AI Center core, Windows profile and UI startup source now share LCIOffice2_AI paths with VBA. Absolute APPDATA and validated provider required; no migration of V1 settings. 4 independent Go unit groups and 11 subtests PASS (no network or Windows code); 3 changed files, 3 added evidence/test files, 152/155 prior hashes unchanged, 158 hashes and CRC checked. Windows UI, actual API integration, reparse isolation, COM, 9 helper paths, independent signed OTA and 16 V2 outputs NOT_VERIFIED. VBA launcher remains unavailable; no Windows build or execution.",
           "recovered": {
             "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
             "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
+          },
+          "previous": {
+            "name": "LCI_Office_2.0_Integrated_Independent_Source_REVIEW_ONLY.zip",
+            "drive_id": "1XwtfjFa6SwOMnHqbCkeH2pTmRYRYLZHV",
+            "sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
+            "bytes": 2092072,
+            "manifest_entries": 155,
+            "parent_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+            "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
+            "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. 150/153 prior files byte-identical; 3 VBA source files modified; 2 additions. Separate registry settings LCIOffice2 and 11 data path references for V2, do not import V1 keys/settings silently. Removed inherited V1 updater AutoExec and AI configuration direct launcher in review; existing callbacks retained with unavailable message, temporary security/integration hold, not feature acceptance. 9 remaining Module1 legacy helper paths, COM, AI component settings and V2 release identity unresolved. No execution/build/OTA.",
+            "recovered": {
+              "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
+              "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
+            }
           }
         }
       }

@@ -63,3 +63,8 @@ Historical and remaining backlog (retain evidence; no repeat of completed tasks)
 - [ ] Verify AI, utilities, approved UI, installer, signing, antivirus and OTA rollback; only then consider release.
 
 Rules: owner requests grouped development and a single accumulated delivery, no standalone minor patches. Preserve V1 frozen; 20 administrative + 18 Party templates; Party seven single 13pt blank paragraphs; no intermediate owner confirmations; no rebuild from scratch; one Universal installer; hold OTA changes. Save source/hash/evidence after each completed technical step. Read canonical handover for detailed constraints. Never mark unexecuted tests as passed.
+
+- [x] Grouped V2 source integration: isolated COM/Ribbon identities, same-assembly utility, qualified macro calls, seven UI sources and nine VBA helper references. Static only; helper execution disabled.
+- [x] Offline V2 Universal payload scope/signature contract, 33 targets, 2 Go groups/25 subtests PASS. No production key or deployment engine.
+- [ ] Actual V2 installer/uninstaller/rollback and OTA binding, independent release key and verified payloads; no execution or bypass of prior flagged chain.
+- [ ] After independent assessment: compile C#/VBA and Windows helper outputs, verify V2 project identity and real Word x86/x64 coexistence, full regression/AV/signing, then one Universal installer.
