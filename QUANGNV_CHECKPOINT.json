@@ -74,6 +74,11 @@
       "sha256": "be0a2f7b9b1cf5334e1ca90d9d36b0b6b20743e0cc889eab6b6c7acc3a779374",
       "bytes": 13286,
       "status": "Original read-only V1 Go manifest scope, template and installation receipts, OTA component and COM string verification: 7 tests, 62 subtests PASS, no skips, local isolated synthetic fixture tests; not V2 execution. No new source port, no installer or registry/Word/network access. V2 requires own reviewed signed target scope, not V1 allowlist."
+    },
+    "vendor_contact": {
+      "status": "OWNER_REPORTED_EMAIL_SENT",
+      "date": "2026-12-03",
+      "response": "PENDING; delivery and case number not independently verified"
     }
   }
 }
