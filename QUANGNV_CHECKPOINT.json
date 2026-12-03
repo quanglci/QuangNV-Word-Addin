@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Demo 01 Word Core source frozen; concentrated x64 acceptance plan prepared and saved privately. Source unchanged. NOT_COMPILED / WORD_NOT_RUN / SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "Demo 01 frozen Word Core inputs and acceptance binding reviewed; owner reports both Kaspersky support submissions. Await qualified assessment and authorized isolated Word x64. NOT_COMPILED / WORD_NOT_RUN / SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -57,7 +57,7 @@
     "detection": "PDM:Trojan.Win32.Generic",
     "launcher_sha256": "371ad3a49abf17bd17c68b43c1d8c2cb331bcd54e6bfbc8f88a795f7d13efaa8",
     "source_archive_verified": true,
-    "assessment": "Original bundle and embedded source byte match; launcher and inner CMD inspected statically; no malware verdict or evidence for false positive. No external sample submission.",
+    "assessment": "Original bundle and embedded source byte match; launcher and inner CMD inspected statically; no malware verdict or evidence for false positive. Owner now reports submissions to both support channels; exact attachments, receipt and any external sample submission remain unverified.",
     "next": "Security review of source and test execution chain; vendor assessment with owner authorization if samples must be submitted. Use standard audited build/test tooling and isolated Windows test environment only after clearance. Keep single consolidated result archive; no disabling protection, exclusions, or alternative execution of flagged code.",
     "static_review": {
       "drive_id": "1zIIt-_DfdOm5GeMglgaKLewHRw93p5W0",
@@ -82,9 +82,10 @@
       "status": "Original read-only V1 Go manifest scope, template and installation receipts, OTA component and COM string verification: 7 tests, 62 subtests PASS, no skips, local isolated synthetic fixture tests; not V2 execution. No new source port, no installer or registry/Word/network access. V2 requires own reviewed signed target scope, not V1 allowlist."
     },
     "vendor_contact": {
-      "status": "OWNER_REPORTED_EMAIL_SENT",
+      "status": "OWNER_REPORTED_SUBMITTED_TO_BOTH_SUPPORT_CHANNELS",
       "date": "2026-12-03",
-      "response": "PENDING; delivery and case number not independently verified"
+      "response": "PENDING; receipt, ticket IDs, exact attachments and scope of vendor review not independently verified.",
+      "scope_note": "Owner reports submissions to both channels discussed in chat. Historical assessment ZIP and behavioral CSV were recommended attachments; exact transmitted files not verified. Current frozen Word Core source is a different candidate; require qualified written assessment covering both incidents and exact source before execution."
     },
     "grouped_source_review": {
       "drive_id": "16t8-ZDEZn5SDFyNBPpbCffXjAdsA3Oa0",
@@ -630,7 +631,7 @@
       ],
       "reporting": "Persist real technical progress; no minor standalone patch deliveries, duplicate reviews, artificial milestones or routine blocker reports. Existing hourly automation updated. No intermediate confirmations; request only indispensable owner action.",
       "release": "Preserve frozen V1/V2, SECURITY_HOLD, RELEASE_HOLD and OTA 26.11.25.2. No deadline promise.",
-      "demo_priority": "Freeze reviewed Word Core PageLayout candidate and use single hash-bound x64 acceptance plan. No further cosmetic patches, repetitive model counts or duplicate checklists. Advance only upon substantive evidence, a specific blocking defect or documented independent clearance and authorized isolated test environment. Preserve both holds; no AV bypass, OTA/installer, V1 or public source changes."
+      "demo_priority": "Preserve frozen PageLayout source and single hash-bound acceptance plan. Both Kaspersky submissions owner-reported; avoid duplicate reports, minor patches and repeated tool checks. Resolve only evidenced blockers; assess exact current source/incident scope and authorize isolated environment before build, approved output scan and actual Word acceptance. Preserve V1, OTA and both holds."
     }
   },
   "trial_target": {
@@ -660,7 +661,7 @@
     "active_working_review": {
       "drive_id": "1zJtuZb9TBvvFTbQhrslNh1ZnvA4NAfqz",
       "sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
-      "status": "Active frozen Word Core source review; matching consolidated x64 acceptance plan prepared separately; source unchanged, not compiled/runnable, no security clearance."
+      "status": "Frozen exact Word Core source and x64 acceptance plan; all 15 active bound inputs matched during build-readiness source inspection. Owner reports both support submissions; no clearance or compilation."
     },
     "acceptance_plan": {
       "date": "2026-12-03",
@@ -689,6 +690,24 @@
       ],
       "verification": "5/5 package hash entries and ZIP CRC verified; source SHA/197 entries verified locally, 38 tag/label pairs identical across both VBA XML and embedded Home COM, 224 historical IDs unique and results NOT_RUN, original combined CSV byte-identical. Drive hash, size and private access confirmed. No source change, binary, build, launcher, actual Word or security clearance.",
       "next": "G1 qualified independent assessment of both documented behavioral incidents and exact source; G2 authorized isolated Word x64 with active protection; G3 reviewed toolchain/build output provenance and security assessment; G4 execute 27 smoke then remaining 91 in-scope scenarios only after clearance. Preserve source freeze and investigate only evidenced blockers."
+    },
+    "build_readiness_review": {
+      "date": "2026-12-03",
+      "status": "STATIC_INPUT_REVIEW_ONLY / BUILD_NOT_AUTHORIZED / NOT_COMPILED",
+      "source_sha256": "23ca6bbccff73f796ff72316ea9a13f36dc5000b442e41ecd108146553919016",
+      "acceptance_plan_sha256": "234f266adee47e61fc0c29b2258ac1ac2fcfc5474d20cf6930ced369828a4f4a",
+      "findings": [
+        "Read actual frozen source and matching acceptance plan ZIPs; both exact archive SHA-256 match and CRC clean; 15/15 active input hashes match source binding.",
+        "COM project declares three existing C# inputs, .NET Framework 4.8, AnyCPU, Prefer32Bit=false, RegisterForComInterop=false, five framework references and no ProjectReference or PackageReference declarations. This is not a resolved dependency or compiler test.",
+        "WordVBA input set contains 3 BAS modules, 3 FRM/FRX pairs and both Ribbon XMLs; BAS/FRM text is ASCII and Module1 maximum physical line length is 747; all seven distinct literal V2Macro calls observed in selected COM files match Module1 procedure names. VBA compilation and dynamic callbacks are not verified.",
+        "No DOTM, DLL, EXE, CMD, BAT or PS1 file in frozen archive. Actual V2 macro-enabled template authoring and verified project identity, signed/approved output assessment and COM registration/load in authorized isolated Word x64 remain outstanding."
+      ],
+      "required_outputs": [
+        "LCIOffice2.dotm (actual VBA project LCIOffice2, verified module/form and Ribbon binding)",
+        "LCIOffice2.Home.dll (reviewed framework/architecture, COM identity and approved output)"
+      ],
+      "review_boundary": "Do not reuse V1 binaries or run historical launchers. No build, registration, macro execution, installer, release or AV change. Gate G1 vendor/qualified independent assessment and G2 authorized isolated Word x64 remain blocked. Source and acceptance plan unchanged.",
+      "next": "When qualified assessment and environment evidence arrive, review their exact scope and current source binding, then approved separated build/output verification followed by 27 SMOKE and 91 CORE. No additional patch or checklist absent a concrete blocker."
     }
   }
 }
