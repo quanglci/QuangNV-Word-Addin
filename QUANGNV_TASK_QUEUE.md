@@ -9,6 +9,7 @@
 - [x] Assemble integrated V2 inherited WordVBA source workspace (11 files, latest Module1.bas plus forms/modules and Ribbon); 118 archived component inputs collected separately; both 38-template menus and 22 callback names verified statically. Not a build.
 - [ ] Resolve trial-readiness blockers in integrated workspace: absent actual embedded payload/manifest, inherited V1 channel/settings/launcher identity, unverified local AI executable provenance. Static audit recorded; no runnable package or clearance.
 - [x] Partial V2 separation source: separate VBA settings and non-executable data paths; block old direct updater/AI config launch pending integration. Original DOTM metadata match; exact dictionary builder source recovered. 155-entry cumulative review archive, not runnable.
+- [x] V2 AI Center source data paths now match VBA LCIOffice2_AI; 4 pure Go groups/11 subtests PASS. No Windows compile or real API/Word test; launcher remains on hold.
 - [ ] Resolve remaining nine VBA legacy helper/progress paths, COM and AI configuration identities, distinct V2 template/startup, installer scope and signed OTA channel; integrate vetted V2 outputs. Do not use old V1 binaries as substitute.
 - [ ] Selectively integrate reviewed compatible V2 features into V1-derived source; no independent V2 rewrite or guard-only milestones. Preserve approved UI/functionality. Security hold unchanged.
 - [ ] After required independent assessment, isolated Word x64 trial, then x86 and Universal acceptance; keep published OTA frozen until release gates pass.
