@@ -13,6 +13,9 @@
 - [x] Consolidated validation entrypoint now builds direct Word adapters and 12-group scratch runner alongside 80-case probe; actual C#/Word NOT_RUN.
 - [x] SECURITY_HOLD review: V1 pure Go AI profile, rollback selection and retry tests executed PASS; V2 C# profile and artifact retention review candidate prepared, NOT_RUN and not applied to canonical source.
 - [x] SECURITY_HOLD review: actual V1 read-only manifest/receipt/OTA/COM verification tests PASS (7 tests, 62 subtests); no V2 runtime or release proof.
+- [x] Recovered Windows logs: core, 15 suite builds and Word adapter/batch compiled; runtime unverified.
+- [x] Cumulative review-only source: AI profile, retention, Close warnings, grouped diagnostics and 38 legacy template dispatch; not compiled or applied to canonical V2.
+- [ ] **Priority Stable:** identify exact V1 baseline and approved fixes, compare existing release lineage, prepare separate stable candidate without changing frozen V1 or published OTA; verify security, build, both Office architectures and rollback before release.
 - [ ] Resolve security incident with independent assessment; no rerun or replacement of flagged package.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
