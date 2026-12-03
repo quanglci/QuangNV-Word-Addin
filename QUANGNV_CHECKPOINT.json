@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Stable-first critical path: three historical Go receipt matches newly documented; OTA Center and AI Config mismatch remains, exact toolchain and independent security assessment pending. V2 combined 266-entry tree retained. Avoid repetitive scope reviews; no flagged execution, public private source or OTA change.",
+  "resume": "03 Dec first-trial objective: use pinned 266-entry review tree; stop repetitive review/packaging. Critical path independent security assessment and authorized isolated Windows/Word with exact toolchain provenance. No runnable package while hold remains. Separate first disposable smoke trial from full Universal release. Continue stable exact source/receipt lineage only on independent safe evidence; no duplicate comparisons.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -194,5 +194,18 @@
         "remaining": "16 missing binaries unchanged; no compile or security clearance."
       }
     }
+  },
+  "trial_target": {
+    "date": "2026-12-03",
+    "target": "Owner requests first real runnable trial this afternoon; aspiration not guaranteed",
+    "status": "BLOCKED_PENDING_SECURITY_AND_ISOLATED_WINDOWS",
+    "candidate": {
+      "drive_id": "1HvmdD7LoMRt4RRTwRgOzu56YJPplikzd",
+      "sha256": "ea2419e15d2a9cc6b241c2d1a49f5b6dc47e052646bf3733d1978449d73a8b58",
+      "scope": "Frozen V2 review-only source; not a runnable package; 266 manifest entries"
+    },
+    "first_trial_scope": "Limited non-production Word trial on isolated authorized Windows after independent security assessment; standard audited compiler/toolchain, exact source hash, compile all affected code and core suites, verify output hashes/scan, run disposable synthetic document smoke tests for header/summary/appendix diagnostics, draft creation, whitespace, page number, Party star, signature spacing, preserve evidence. No production install, no user document, no OTA, no distribution, no assertion of full parity. Run actual 80 Word/12 adapter/224 regression and both Office architectures before release. Stable recovery proceeds only where independently safe.",
+    "gate": "Independent qualified assessment of unresolved Kaspersky detection and affected chain; no rerun/repackaging/exclusions/bypass. Authorized isolated Windows with Word and verified tooling, required evidence and owner action only when necessary.",
+    "stop_rework": "Freeze source and tests for first candidate, no new small guard or model-test batches unless concrete defect blocks trial; change only verified affected modules; one grouped evidence set after clearance. No artificial deadline-driven security relaxation."
   }
 }

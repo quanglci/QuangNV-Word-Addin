@@ -1,5 +1,13 @@
 # QUANGNV — Hàng đợi công việc
 
+## Ưu tiên thử chạy thật (03/12/2026)
+- [ ] Independent security assessment and documented clearance for affected chain (BLOCKED; owner/vendor/security specialist evidence required).
+- [ ] Confirm authorized isolated Windows/Word and exact audited compiler/toolchain (BLOCKED; actual environment access required).
+- [ ] After clearance, build frozen 266-entry candidate and run grouped real Word smoke trial on disposable files; one consolidated evidence set. No production install/OTA. Do not promise today if prerequisites remain unresolved.
+- [ ] Fix only evidenced blocking failures; full 80/12/224, x86/x64, production UI/AI, Universal installer, AV/signing/rollback before release.
+
+Historical and remaining backlog (retain evidence; no repeat of completed tasks):
+
 - [x] M003D: Party star and header text candidates (historical checkpoint).
 - [x] M003E1/E2 partial: synthetic transaction, scope and full inventory guard, 16 DOCX roundtrips and 48 simulated aborts (C# and Word NOT_RUN).
 - [x] M003E3 partial: consolidated validation entrypoint and Word Party star/seven-line signature evidence checks prepared (NOT_RUN).
