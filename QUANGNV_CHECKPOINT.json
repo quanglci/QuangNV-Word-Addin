@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Preserve security hold. Owner-supplied partial logs establish successful C# compilation, not runtime tests. Group two nonfatal CS0467 Close ambiguity warnings into next reviewed source changes; do not issue a standalone patch or rerun flagged launcher. Await independent security assessment, then consolidated isolated runtime verification, VSTO and remaining production integration. No release/OTA change.",
+  "resume": "SECURITY_HOLD. Await independent security/vendor assessment; owner email sent. Grouped source review saved, prior AI/retention and CS0467 fixes plus safe readback-failure collection proposed; new revision C# NOT_RUN. Original source has partial actual Windows build evidence, not test execution. Once cleared, integrate reviewed changes in one batch and validate in isolated Windows; no rerun of flagged launcher, no exclusions, no confidential sample disclosure. Keep canonical V1/V2 and OTA unchanged; no intermediate confirmations.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -85,6 +85,13 @@
       "status": "OWNER_REPORTED_EMAIL_SENT",
       "date": "2026-12-03",
       "response": "PENDING; delivery and case number not independently verified"
+    },
+    "grouped_source_review": {
+      "drive_id": "1guAkpFWFkPX5wbmz10GyDVD5Y33K7Lg_",
+      "sha256": "83eb80c5c9fc40acba9c1c06f3b4b70e2c3a5a81beee8dabed118f61d44ba272",
+      "bytes": 24260,
+      "manifest_entries": 16,
+      "status": "REVIEW_ONLY, supersedes previous review candidate for future review; not canonical source or execution authorization. Includes prior AI/retention proposal, explicit _Document.Close for two CS0467 warnings and grouped scratch readback failure reporting for 14 assertions with idle/Undo guard; all draft, COM and context failures stop. Exact scope of 15 compiled test suites verified against owner logs; empty CoreTests_Run.txt confirms no runtime result. New changes not compiled. No launcher change or executable."
     }
   }
 }
