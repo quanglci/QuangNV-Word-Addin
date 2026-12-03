@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "03 Dec first-trial objective: use pinned 266-entry review tree; stop repetitive review/packaging. Critical path independent security assessment and authorized isolated Windows/Word with exact toolchain provenance. No runnable package while hold remains. Separate first disposable smoke trial from full Universal release. Continue stable exact source/receipt lineage only on independent safe evidence; no duplicate comparisons.",
+  "resume": "Trial-first. New concrete defect: old Build.cmd executed 15 tests before later scan prompt. Assessment ZIP saved, exact frozen source unchanged, only static file scan requested. No execution or release while hold remains. Independent security assessment and isolated Windows remain gates; avoid redundant source packages.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -157,6 +157,17 @@
         "manifest_entries": 265,
         "status": "REVIEW_ONLY / SECURITY_HOLD. Exact 25-path mapped overlay applied to separate review tree; 215 base entries byte-identical, 24 replaced, one new core source, 23 review-history files, two new evidence/readme files; 25 original CMD omitted with hashes recorded, no replacement launcher. 40 explicit compile links, 25 core files, 11 XML/project metadata documents and six unchanged regression CSV verified statically. No execution, compiler, Word, installer or OTA. Canonical source unchanged."
       }
+    },
+    "assessment_package": {
+      "date": "2026-12-03",
+      "drive_id": "1yi_0ch-IxeYh6RtC5xpsJqXHUIBQ--9C",
+      "name": "LCI_Office_2.0_HoSo_DanhGiaBaoMat_20261203.zip",
+      "sha256": "a9c6291a3f22bf930bfec9d1a033364500991ceb85e1c3939a6e7941d1d14d80",
+      "bytes": 605399,
+      "status": "STATIC_SCAN_ONLY / SECURITY_HOLD",
+      "finding": "Historical Build.cmd runs 15 compiled test EXEs before later scan prompt in KiemTraTongHop_M003E.cmd via BuildWordAdapter.cmd. Workflow defect, not established cause of PDM detection.",
+      "evidence": "266/266 source hashes matched, original 267 ZIP entries byte-identical, two assessment files added; CRC clean; no top-level PE magic, Windows launcher or executable extensions, unsafe ZIP paths/symlinks; five DOCX inspected for macro/embedded/ActiveX/external relationships, none detected by limited static checks. No AV scan, build, execution or verdict.",
+      "owner_action": "Scan assessment ZIP only using normal Kaspersky file scan; return detailed result and existing detection report if available. No unpack/build/run or exclusion. Static scan cannot resolve behavioral incident alone; independent assessment remains required."
     }
   },
   "delivery_strategy": {
