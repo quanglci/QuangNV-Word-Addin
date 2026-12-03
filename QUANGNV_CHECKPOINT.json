@@ -280,7 +280,20 @@
         "manifest_entries": 153,
         "working_vba_files": 11,
         "candidate_component_files": 118,
-        "status": "REVIEW_ONLY; active WordVBA source tree integrates latest Module1.bas with original other modules/forms and both Ribbon XMLs; both 38-template inventories (18+20) and 22 named callbacks resolve in VBA statically. Archived candidate component sources for COM/UI/AI/OTA/FullSetup collected separately; not verified binaries, not a runnable product. No launcher/executable/build/Word/OTA. 16 missing targets and security hold remain."
+        "status": "REVIEW_ONLY; active WordVBA source tree integrates latest Module1.bas with original other modules/forms and both Ribbon XMLs; both 38-template inventories (18+20) and 22 named callbacks resolve in VBA statically. Archived candidate component sources for COM/UI/AI/OTA/FullSetup collected separately; not verified binaries, not a runnable product. No launcher/executable/build/Word/OTA. 16 missing targets and security hold remain.",
+        "trial_readiness_audit": {
+          "date": "2026-12-03",
+          "status": "STATIC_REVIEW_ONLY_NOT_BUILDABLE",
+          "source_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+          "findings": [
+            "153/153 manifest hashes and archive CRC verified against exact integrated source; no malware verdict.",
+            "FullSetup/main_windows.go:30 requires embedded payload and manifest.json; neither is present at required project paths. Historical 38-target manifest is reference only; 16 executable/DLL/DOTM bytes missing, not approved. Cannot produce a genuine Universal build from this workspace.",
+            "QNV_Update.bas:21-30 AutoExec reads legacy shared QuangNV Updates preferences; line 44 resolves old BaselineV1 launcher and line 55 executes it. QNV_AIConfig.bas:7-10 invokes inherited AI Config executable based on existence only. These are V2 isolation/trust gaps, not attributed cause of earlier PDM detection.",
+            "FullSetup/release_version.go and OTA_Center/baseline.go still declare baseline V1 channel/package, OTA Center baseline-v1 feed; RibbonLauncher uses BaselineV1 root. Existing OTA manifest RSA verification and downloaded hash checks are present but do not establish V2 channel isolation or local executable provenance. Do not globally replace names or reuse historical manifest as a signed V2 release descriptor.",
+            "No Word runtime, dotnet or csc in current environment. No new code execution, compilation, runnable package, published OTA change or security clearance."
+          ],
+          "required": "Keep V1 frozen; complete V2's independent component and release identities, verified payloads, compiler/Word acceptance, and obtain qualified independent security assessment of prior behavior (not necessarily Kaspersky itself). Do not rerun or repackage affected chain to bypass detection."
+        }
       }
     },
     "execution_mode": {

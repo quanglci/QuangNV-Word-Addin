@@ -7,6 +7,7 @@
 - [x] V1 editable Module1.bas verified and directly updated for Party 7-line 13pt single gap; 602 existing procedures preserved. Source-only review, compile/runtime and rollback NOT_VERIFIED.
 - [x] V1 cumulative source: bounded Party star correction in TT10_PartyStar, prior 7-line signature gap retained; 603 other procedures preserved from previous candidate. Source only, Word/rollback NOT_VERIFIED.
 - [x] Assemble integrated V2 inherited WordVBA source workspace (11 files, latest Module1.bas plus forms/modules and Ribbon); 118 archived component inputs collected separately; both 38-template menus and 22 callback names verified statically. Not a build.
+- [ ] Resolve trial-readiness blockers in integrated workspace: absent actual embedded payload/manifest, inherited V1 channel/settings/launcher identity, unverified local AI executable provenance. Static audit recorded; no runnable package or clearance.
 - [ ] Selectively integrate reviewed compatible V2 features into V1-derived source; no independent V2 rewrite or guard-only milestones. Preserve approved UI/functionality. Security hold unchanged.
 - [ ] After required independent assessment, isolated Word x64 trial, then x86 and Universal acceptance; keep published OTA frozen until release gates pass.
 
