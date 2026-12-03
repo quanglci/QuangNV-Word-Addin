@@ -272,11 +272,25 @@
           "status": "REVIEW_ONLY; 10 original source manifest entries verified. V1 editable Module1.bas directly modified: one existing Party footer procedure, one new helper for 7 blank 13pt single-spaced paragraphs, 602 existing procedures unchanged including administrative signature. Reject protected/tracked/ambiguous and object-bearing ranges; exact blank-only replacement. Word compile/runtime and complete rollback NOT_VERIFIED; possible partial mutation on error requires review. No runner, binary or OTA. Other V1 dependencies unresolved."
         }
       }
+    },
+    "execution_mode": {
+      "date": "2026-12-03",
+      "owner_approved": true,
+      "mode": "Concentrated development, grouped integration, concentrated validation",
+      "active_source": "Latest V1-derived working_vba; V2 reference only",
+      "priority": [
+        "Recover complete authorized safe editable V1 dependencies and toolchain provenance",
+        "Integrate remaining approved features in substantive groups into one V1-derived working tree",
+        "Prepare one concentrated acceptance set; real Word trial only after independent security clearance and authorized isolation",
+        "Deliver one Universal installer after x64/x86 acceptance, signing, security and rollback gates"
+      ],
+      "reporting": "Persist real technical progress; no minor standalone patch deliveries, duplicate reviews, artificial milestones or routine blocker reports. Existing hourly automation updated. No intermediate confirmations; request only indispensable owner action.",
+      "release": "Preserve frozen V1/V2, SECURITY_HOLD, RELEASE_HOLD and OTA 26.11.25.2. No deadline promise."
     }
   },
   "trial_target": {
     "date": "2026-12-03",
-    "target": "Owner requests first real runnable trial this afternoon; aspiration not guaranteed",
+    "target": "Earliest eligible integrated V1-derived trial; supersedes old afternoon aspiration",
     "status": "BLOCKED_PENDING_SECURITY_AND_ISOLATED_WINDOWS",
     "candidate": {
       "drive_id": "1HvmdD7LoMRt4RRTwRgOzu56YJPplikzd",
@@ -290,6 +304,7 @@
       "drive_id": "1lILPN30oFeTFPLnke3GzeoKUjQtNIock",
       "sha256": "e17379b4bab453eb1915a2f9e73ff68232ead23b5c77768ea7c64ce5e2603119",
       "status": "proposed read-only audit fix; independent assessment required; original trial source remains pinned"
-    }
+    },
+    "active_route": "delivery_strategy.upgrade_route.working_vba; old V2 candidate retained for historical reference only"
   }
 }

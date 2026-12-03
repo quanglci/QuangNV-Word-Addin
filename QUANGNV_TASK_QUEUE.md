@@ -1,5 +1,7 @@
 # QUANGNV — Hàng đợi công việc
 
+**Chủ dự án chốt 03/12/2026:** phát triển tổng lực, tích hợp đồng loạt, kiểm thử tập trung trên duy nhất nguồn V1-derived mới nhất. Ưu tiên khôi phục đầu vào editable hợp lệ, tích hợp theo nhóm lớn, một bản dùng thử và một bộ kiểm thử tập trung sau clearance. Không tạo bản vá nhỏ, mốc giả hoặc báo cáo lặp. Giữ SECURITY_HOLD/RELEASE_HOLD và OTA hiện tại. Mục tiêu V2 thử chiều trước đây chỉ là lịch sử.
+
 ## Đường phát triển duy nhất: nâng cấp V1 lên V2
 - [ ] Establish complete authorized editable V1 baseline from approved safe source; use existing 38-target provenance without repeated inventory, retain 16 absent binary targets as unresolved.
 - [x] V1 editable Module1.bas verified and directly updated for Party 7-line 13pt single gap; 602 existing procedures preserved. Source-only review, compile/runtime and rollback NOT_VERIFIED.
