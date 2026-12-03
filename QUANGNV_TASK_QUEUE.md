@@ -68,3 +68,6 @@ Rules: owner requests grouped development and a single accumulated delivery, no 
 - [x] Offline V2 Universal payload scope/signature contract, 33 targets, 2 Go groups/25 subtests PASS. No production key or deployment engine.
 - [ ] Actual V2 installer/uninstaller/rollback and OTA binding, independent release key and verified payloads; no execution or bypass of prior flagged chain.
 - [ ] After independent assessment: compile C#/VBA and Windows helper outputs, verify V2 project identity and real Word x86/x64 coexistence, full regression/AV/signing, then one Universal installer.
+
+- [x] V2 offline signed payload byte verification and deployment transition core (install/update/rollback/uninstall decisions and before/after readback); 5 Go groups/44 subtests PASS, go vet PASS; no OS mutation.
+- [ ] Real Windows adapter with durable journal/crash recovery, authenticated ownership and immutable file binding; V2-only registration and signed deployment inputs. Preserve security hold and do not reuse V1 binaries.
