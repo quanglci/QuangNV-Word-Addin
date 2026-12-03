@@ -22,13 +22,19 @@
   "validation": {
     "manifest": 264,
     "word": "0/80",
-    "csharp": "NOT_RUN",
+    "csharp": "BUILD_PASS_REPORTED (core + 15 test suites + Word batch + Word adapter); test execution NOT_VERIFIED",
     "inherited_regressions": "224 NOT_RUN",
     "python": "M003E2 16 roundtrips/48 aborts; M003C and M003D reference models rerun PASS; M003E4 368 synthetic-log audit assertions PASS; M003E5 228 DOCX model roundtrips, 114 admin +114 Party signer blocks, 410 log audit assertions PASS; consolidated 6942 independent utility reference cases PASS; 14 Python suites rerun PASS; 6 original regression CSVs unchanged; existing 228 draft model roundtrips rerun PASS; new Ribbon XML/project links structurally verified; DraftFileWriterTests NOT_RUN; existing 6942 independent utility reference cases rerun PASS; ribbon XML and project links verified; new COM commands NOT_RUN; 297 independent scratch gap arithmetic cases PASS; 228 DOCX reference roundtrips and prior Party gap model rerun PASS; issuer C# tests and new COM command NOT_RUN; 21844 independent Party star text-offset cases PASS, prior Party XML model PASS; COM/C# NOT_RUN",
     "word_adapter": "0/12 NOT_RUN",
-    "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
+    "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked",
+    "windows_build": {
+      "date": "2026-12-03",
+      "source_sha256": "2f49e1bd208621e9dfb81b20e660b2bb68fd8fc6c66a24ead63c10e994a28351",
+      "scope": "Owner-provided partial TongHop.txt from 08:02 run records core, 15 C# suite builds, Word batch and Word adapter PASS. Two CS0467 warnings in WordAdapterScratchReview.cs lines 26 and 86. Office registry hint x64. No terminal summary or verified runtime results; VSTO host, Word 80 cases, direct adapter 12 groups, inherited 224, installer/OTA not verified.",
+      "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
+    }
   },
-  "resume": "SECURITY_HOLD. V1 reuse candidates and read-only original Go test evidence saved; avoid further duplicate or uncompiled equivalent ports. Critical path: independent assessment of Kaspersky incident and isolated Windows/Office environment for actual C#/Word build and grouped validation. Owner only needs direct action for vendor account/access or Windows test environment. No rerun, exclusion, restoring quarantined code, or confidential sample disclosure. Canonical V2, V1 and OTA unchanged; pending production normalization/UI/AI/installer/OTA and actual regression gates.",
+  "resume": "Preserve security hold. Owner-supplied partial logs establish successful C# compilation, not runtime tests. Group two nonfatal CS0467 Close ambiguity warnings into next reviewed source changes; do not issue a standalone patch or rerun flagged launcher. Await independent security assessment, then consolidated isolated runtime verification, VSTO and remaining production integration. No release/OTA change.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -43,7 +49,7 @@
     "entrypoint": "CHAY_KIEM_THU.cmd",
     "result": "KetQua_LCI_*.zip",
     "scope": "15 core suites, 80 Word read-only base cases plus width trials, 12 direct scratch groups; no VSTO registration, no installer/OTA, 224 inherited NOT_RUN",
-    "status": "SECURITY_HOLD: Kaspersky PDM:Trojan.Win32.Generic behavioral detection on CHAY_KIEM_THU.cmd, 2026-12-03. Process terminated and file deleted. Do not run or redistribute pending security assessment. No verified C#/Word results."
+    "status": "SECURITY_HOLD: Kaspersky PDM:Trojan.Win32.Generic unresolved; partial Windows logs now substantiate compilation of core, 15 suites and Word adapter/batch, but not successful execution. No rerun pending assessment."
   },
   "security_incident": {
     "date": "2026-12-03",
