@@ -493,6 +493,12 @@
       "sha256": "e17379b4bab453eb1915a2f9e73ff68232ead23b5c77768ea7c64ce5e2603119",
       "status": "proposed read-only audit fix; independent assessment required; original trial source remains pinned"
     },
-    "active_route": "delivery_strategy.upgrade_route.independent_working_source"
+    "active_route": "delivery_strategy.upgrade_route.independent_working_source",
+    "owner_test_environment": {
+      "date": "2026-12-03",
+      "v1": "OWNER_REPORTED_REMOVED; not independently verified",
+      "scope": "V2-only initial Demo trial; simultaneous V1/V2 coexistence acceptance deferred",
+      "limitations": "Removal of V1 does not establish isolation, trusted build outputs or independent security clearance. Keep all existing holds. Do not request repeated toolchain or Go checks."
+    }
   }
 }
