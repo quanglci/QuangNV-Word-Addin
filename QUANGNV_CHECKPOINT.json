@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Integrated durable transaction journal component tested on temporary files; prior owner Windows core PASS preserved. No actual Windows installer/OTA/Word or security clearance. SECURITY_HOLD / RELEASE_HOLD.",
+  "status": "Demo-first source preparation completed; passive C# build projects and OTA-free Demo Ribbon, not compiled or runnable. SECURITY_HOLD / RELEASE_HOLD.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Continue sole V2 independent working source from RecoveryJournal; preserve 178 previous files and owner Windows evidence. Journal component requires exclusive private storage, authentic release receipts and actual scope/Word/COM readback; hash chain not authentication. Do not repeat pure core checks unless relevant code changes. Real Windows adapter, verified binaries, production recovery, signing, Word and independent safety acceptance remain. Do not execute or repackage flagged chain.",
+  "resume": "Prioritize Demo 01 on Word x64, postpone OTA/Universal/production rollout and x86 acceptance. Use independent_working_source (Demo source). No more unrelated deployment work or repeated Go tests. Six C# project descriptors are review-only; require verified .NET toolchain, actual V2 DOTM project identity and independent safety assessment before compile/run of affected chain. No launch, macro registration, bypass or old binary repack. V1 unchanged.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -296,71 +296,94 @@
         }
       },
       "independent_working_source": {
-        "name": "LCI_Office_2.0_Integrated_RecoveryJournal_REVIEW_ONLY.zip",
-        "drive_id": "16FQjuE3eQs7EIwmAq2SAkdhU7xDwApYZ",
-        "sha256": "fac011745b0df9c7dbf092dbbc2cd1493ecdc9379672109fd8cce69d7c2f9309",
-        "bytes": 2244089,
-        "manifest_entries": 182,
-        "parent_sha256": "325bd90f8e625b4d5e145fc1f5f606962ce36b28a29ee0e0cdc6e959a8fba90a",
+        "name": "LCI_Office_2.0_Demo_Source_REVIEW_ONLY.zip",
+        "drive_id": "1kWLJVyQA2D9k5OoVxPZiM9XrmQFm2779",
+        "sha256": "9fb2412ece982f805d6568a7c15ea7e6c03fb23317cc06a3d62813e9a720a983",
+        "bytes": 2242835,
+        "manifest_entries": 189,
+        "parent_sha256": "fac011745b0df9c7dbf092dbbc2cd1493ecdc9379672109fd8cce69d7c2f9309",
         "module_sha256": "3b124145ccb46836e1fbe71223febe69d8f8f713d7963ee3b3eeb112d411141d",
-        "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Prior 178 manifest entries unchanged. Added journal.go and journal_test.go: transaction-bound canonical append-only records with phase validation, sync per write, hash-chain readback, exact managed-file observations required before terminal state, corrupted/torn/foreign log refused; failed writes poison journal. Linux Go 1.23.2 actual temporary-file write/sync/close/reopen tests; 7 top-level groups PASS, 10 new journal subtests PASS, go vet PASS. No production OS mutation, Windows durability guarantee, authenticated storage, actual Word or rollback. Prior owner Windows core test preserved (old unchanged files only). Real Windows adapter, ownership and trust binding, directory durability/crash recovery, binaries and independent security clearance remain required.",
+        "status": "SOURCE REVIEW ONLY / NOT_COMPILED / SECURITY_HOLD. Demo-first changes: both VBA Ribbon variants omit OTA group, retain all 38 template tags and other controls; two COM error messages no longer suggest V1 fallback or nonexistent installer; added 6 passive .NET Framework 4.8 MSBuild project descriptors (one combined COM library, five UI apps), explicit sources/references, no custom tasks or auto-registration. XML/static source presence checks only. 178/182 prior entries unchanged, 4 modified, 7 added, 189 SHA-256/CRC verified. No compiled outputs or actual Demo; no Word, no security clearance. V1/V2 simultaneous load unverified; AI helper launches disabled. Prior tested VBA/Go files unchanged.",
         "recovered": {
           "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
           "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
         },
         "previous": {
-          "name": "LCI_Office_2.0_Integrated_DeploymentCore_REVIEW_ONLY.zip",
-          "drive_id": "1uJme_RRRYGpP4iTI6GB6h7oPQS9xIU2s",
-          "sha256": "325bd90f8e625b4d5e145fc1f5f606962ce36b28a29ee0e0cdc6e959a8fba90a",
-          "bytes": 2231271,
-          "manifest_entries": 178,
-          "parent_sha256": "e86ffa3124c068cbe6a0d590fcb7ecaae98eaae5f2157604106e1f9385783a83",
+          "name": "LCI_Office_2.0_Integrated_RecoveryJournal_REVIEW_ONLY.zip",
+          "drive_id": "16FQjuE3eQs7EIwmAq2SAkdhU7xDwApYZ",
+          "sha256": "fac011745b0df9c7dbf092dbbc2cd1493ecdc9379672109fd8cce69d7c2f9309",
+          "bytes": 2244089,
+          "manifest_entries": 182,
+          "parent_sha256": "325bd90f8e625b4d5e145fc1f5f606962ce36b28a29ee0e0cdc6e959a8fba90a",
           "module_sha256": "3b124145ccb46836e1fbe71223febe69d8f8f713d7963ee3b3eeb112d411141d",
-          "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Prior 174 entries unchanged. Added pure Go deployment core transition.go and tests in working/DeploymentContract: verified complete signed payload streams, exact length/hash, per-Windows architecture selected destinations with separate Office validation, same release authority, strict increasing update, retained older generation rollback, reject unknown/missing/modified V2 inventory for uninstall, exact before/after readback. No OS mutation or durable journal/actual rollback/installer/OTA. 5 actual Go groups/44 subtests PASS (19 new subtests, 25 inherited); go vet PASS. Linux offline synthetic data and ephemeral test keys only. 178/178 hashes and CRC checked. Windows adapter, immutable file identity, deployment scope/registry ownership/COM/Word checks, actual compiled binary payloads, signing and security assessment still missing.",
+          "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Prior 178 manifest entries unchanged. Added journal.go and journal_test.go: transaction-bound canonical append-only records with phase validation, sync per write, hash-chain readback, exact managed-file observations required before terminal state, corrupted/torn/foreign log refused; failed writes poison journal. Linux Go 1.23.2 actual temporary-file write/sync/close/reopen tests; 7 top-level groups PASS, 10 new journal subtests PASS, go vet PASS. No production OS mutation, Windows durability guarantee, authenticated storage, actual Word or rollback. Prior owner Windows core test preserved (old unchanged files only). Real Windows adapter, ownership and trust binding, directory durability/crash recovery, binaries and independent security clearance remain required.",
           "recovered": {
             "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
             "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
           },
           "previous": {
-            "name": "LCI_Office_2.0_Integrated_Components_REVIEW_ONLY.zip",
-            "drive_id": "15y_cL0h5niplxTYYQ7izDUccVPCv-Mpv",
-            "sha256": "e86ffa3124c068cbe6a0d590fcb7ecaae98eaae5f2157604106e1f9385783a83",
-            "bytes": 2224204,
-            "manifest_entries": 174,
-            "parent_sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
+            "name": "LCI_Office_2.0_Integrated_DeploymentCore_REVIEW_ONLY.zip",
+            "drive_id": "1uJme_RRRYGpP4iTI6GB6h7oPQS9xIU2s",
+            "sha256": "325bd90f8e625b4d5e145fc1f5f606962ce36b28a29ee0e0cdc6e959a8fba90a",
+            "bytes": 2231271,
+            "manifest_entries": 178,
+            "parent_sha256": "e86ffa3124c068cbe6a0d590fcb7ecaae98eaae5f2157604106e1f9385783a83",
             "module_sha256": "3b124145ccb46836e1fbe71223febe69d8f8f713d7963ee3b3eeb112d411141d",
-            "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. V2 grouped source integration: selected 3 COM files in working/COM, separate Home CLSID/ProgID and 4 Ribbon XML namespace references, 8 qualified Word macro calls; utility linked as internal managed class, no path-based load of V1 DLL. 13 COM callback names and 38 template tags checked statically. 7 helper UI sources in working/AI_UI, 6 helper executable and 3 progress directory references isolated in VBA; 598/604 procedures unchanged; helper compile-time hold false. DeploymentContract proposes 33 payload targets (17 binaries across common/x86/x64, 16 data) with mapping and offline strict RSA-SHA256 signed manifest validator: 2 Go groups/25 subtests PASS. 154/158 previous entries unchanged, 4 changed, 16 added; 174 hashes and CRC verified. No C# or Windows helper compile, DOTM project assignment, actual installer or OTA engine integration, release key, Word runtime, AV or independent clearance. All prior archived components remain references, no old binary substitution. No new executable or launcher.",
+            "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Prior 174 entries unchanged. Added pure Go deployment core transition.go and tests in working/DeploymentContract: verified complete signed payload streams, exact length/hash, per-Windows architecture selected destinations with separate Office validation, same release authority, strict increasing update, retained older generation rollback, reject unknown/missing/modified V2 inventory for uninstall, exact before/after readback. No OS mutation or durable journal/actual rollback/installer/OTA. 5 actual Go groups/44 subtests PASS (19 new subtests, 25 inherited); go vet PASS. Linux offline synthetic data and ephemeral test keys only. 178/178 hashes and CRC checked. Windows adapter, immutable file identity, deployment scope/registry ownership/COM/Word checks, actual compiled binary payloads, signing and security assessment still missing.",
             "recovered": {
               "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
               "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
             },
             "previous": {
-              "name": "LCI_Office_2.0_Integrated_AI_ConfigPaths_REVIEW_ONLY.zip",
-              "drive_id": "1JES4Ez3czmIaIx1nRtt25Lr6uqKmdKG7",
-              "sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
-              "bytes": 2101012,
-              "manifest_entries": 158,
-              "parent_sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
-              "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
-              "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Cumulative V2 configuration separation: AI Center core, Windows profile and UI startup source now share LCIOffice2_AI paths with VBA. Absolute APPDATA and validated provider required; no migration of V1 settings. 4 independent Go unit groups and 11 subtests PASS (no network or Windows code); 3 changed files, 3 added evidence/test files, 152/155 prior hashes unchanged, 158 hashes and CRC checked. Windows UI, actual API integration, reparse isolation, COM, 9 helper paths, independent signed OTA and 16 V2 outputs NOT_VERIFIED. VBA launcher remains unavailable; no Windows build or execution.",
+              "name": "LCI_Office_2.0_Integrated_Components_REVIEW_ONLY.zip",
+              "drive_id": "15y_cL0h5niplxTYYQ7izDUccVPCv-Mpv",
+              "sha256": "e86ffa3124c068cbe6a0d590fcb7ecaae98eaae5f2157604106e1f9385783a83",
+              "bytes": 2224204,
+              "manifest_entries": 174,
+              "parent_sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
+              "module_sha256": "3b124145ccb46836e1fbe71223febe69d8f8f713d7963ee3b3eeb112d411141d",
+              "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. V2 grouped source integration: selected 3 COM files in working/COM, separate Home CLSID/ProgID and 4 Ribbon XML namespace references, 8 qualified Word macro calls; utility linked as internal managed class, no path-based load of V1 DLL. 13 COM callback names and 38 template tags checked statically. 7 helper UI sources in working/AI_UI, 6 helper executable and 3 progress directory references isolated in VBA; 598/604 procedures unchanged; helper compile-time hold false. DeploymentContract proposes 33 payload targets (17 binaries across common/x86/x64, 16 data) with mapping and offline strict RSA-SHA256 signed manifest validator: 2 Go groups/25 subtests PASS. 154/158 previous entries unchanged, 4 changed, 16 added; 174 hashes and CRC verified. No C# or Windows helper compile, DOTM project assignment, actual installer or OTA engine integration, release key, Word runtime, AV or independent clearance. All prior archived components remain references, no old binary substitution. No new executable or launcher.",
               "recovered": {
                 "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
                 "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
               },
               "previous": {
-                "name": "LCI_Office_2.0_Integrated_Independent_Source_REVIEW_ONLY.zip",
-                "drive_id": "1XwtfjFa6SwOMnHqbCkeH2pTmRYRYLZHV",
-                "sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
-                "bytes": 2092072,
-                "manifest_entries": 155,
-                "parent_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+                "name": "LCI_Office_2.0_Integrated_AI_ConfigPaths_REVIEW_ONLY.zip",
+                "drive_id": "1JES4Ez3czmIaIx1nRtt25Lr6uqKmdKG7",
+                "sha256": "32d8cbfbda4a28dfbf4de591c2a5c3f009bb6f4a397c1e973e98e7b7216c5865",
+                "bytes": 2101012,
+                "manifest_entries": 158,
+                "parent_sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
                 "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
-                "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. 150/153 prior files byte-identical; 3 VBA source files modified; 2 additions. Separate registry settings LCIOffice2 and 11 data path references for V2, do not import V1 keys/settings silently. Removed inherited V1 updater AutoExec and AI configuration direct launcher in review; existing callbacks retained with unavailable message, temporary security/integration hold, not feature acceptance. 9 remaining Module1 legacy helper paths, COM, AI component settings and V2 release identity unresolved. No execution/build/OTA.",
+                "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. Cumulative V2 configuration separation: AI Center core, Windows profile and UI startup source now share LCIOffice2_AI paths with VBA. Absolute APPDATA and validated provider required; no migration of V1 settings. 4 independent Go unit groups and 11 subtests PASS (no network or Windows code); 3 changed files, 3 added evidence/test files, 152/155 prior hashes unchanged, 158 hashes and CRC checked. Windows UI, actual API integration, reparse isolation, COM, 9 helper paths, independent signed OTA and 16 V2 outputs NOT_VERIFIED. VBA launcher remains unavailable; no Windows build or execution.",
                 "recovered": {
                   "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
                   "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
+                },
+                "previous": {
+                  "name": "LCI_Office_2.0_Integrated_Independent_Source_REVIEW_ONLY.zip",
+                  "drive_id": "1XwtfjFa6SwOMnHqbCkeH2pTmRYRYLZHV",
+                  "sha256": "de8464919c4dae6b4bed4aacaba69e7883fd0e8ee9e1804734caa2873e8686f9",
+                  "bytes": 2092072,
+                  "manifest_entries": 155,
+                  "parent_sha256": "9a63bc413cc1c94deecc10a667215dd2589023783cc1e93d344733c5b101c219",
+                  "module_sha256": "518853d1cb6169250b8f4fdcddfb0b556a451566b7fe5e924dd75fa7d419b121",
+                  "status": "REVIEW_ONLY / NOT_BUILDABLE / SECURITY_HOLD. 150/153 prior files byte-identical; 3 VBA source files modified; 2 additions. Separate registry settings LCIOffice2 and 11 data path references for V2, do not import V1 keys/settings silently. Removed inherited V1 updater AutoExec and AI configuration direct launcher in review; existing callbacks retained with unavailable message, temporary security/integration hold, not feature acceptance. 9 remaining Module1 legacy helper paths, COM, AI component settings and V2 release identity unresolved. No execution/build/OTA.",
+                  "recovered": {
+                    "dictionary_builder": "Exact archived source SHA256 53a10e8f04a7c3dd7d362b66d5b330926c81d8ab9ac65aa5451e0dc4b3a0d2a0, not executed",
+                    "dotm": "V1 archived DOTM metadata SHA256 and size match frozen target; file not downloaded, not approved, V2 requires its own compiled DOTM. 15 remaining historical binary targets not located by exact-name search; all 16 new V2 output targets still need verified builds as applicable."
+                  }
                 }
               }
+            },
+            "owner_windows_core_test": {
+              "date": "2026-12-03",
+              "status": "PASS_OWNER_SCREENSHOTS",
+              "package": "LCI_Office_2.0_KiemThu_Loi_DocLap.zip",
+              "environment": "Go 1.27.4 windows/amd64, PowerShell 5.1 (owner screenshots)",
+              "test": "go test -count=1 -v ./...; package lcioffice2/deploymentcontract PASS, 1.588s",
+              "vet": "go vet ./...; Write-Host KET QUA: $LASTEXITCODE; KET QUA: 0",
+              "qualification": "Screenshots show package PASS and selected architecture/foreign/modified/missing subtests. Full verbose log and test ZIP hash not captured on owner PC; not an independent count of 44 subtests on that PC. Earlier mistyped vet command superseded by successful corrected command. Logic-only tests; no actual Word, COM registration, install, rollback, OTA, AV clearance or x86 runtime evidence."
             }
           },
           "owner_windows_core_test": {
@@ -401,14 +424,14 @@
   },
   "trial_target": {
     "date": "2026-12-03",
-    "target": "Earliest eligible integrated V1-derived trial; supersedes old afternoon aspiration",
+    "target": "LCI Office 2.0 Demo 01 actual Word x64 first; defer OTA and Universal production package",
     "status": "BLOCKED_PENDING_SECURITY_AND_ISOLATED_WINDOWS",
     "candidate": {
       "drive_id": "1HvmdD7LoMRt4RRTwRgOzu56YJPplikzd",
       "sha256": "ea2419e15d2a9cc6b241c2d1a49f5b6dc47e052646bf3733d1978449d73a8b58",
       "scope": "Frozen V2 review-only source; not a runnable package; 266 manifest entries"
     },
-    "first_trial_scope": "Limited non-production Word trial on isolated authorized Windows after independent security assessment; standard audited compiler/toolchain, exact source hash, compile all affected code and core suites, verify output hashes/scan, run disposable synthetic document smoke tests for header/summary/appendix diagnostics, draft creation, whitespace, page number, Party star, signature spacing, preserve evidence. No production install, no user document, no OTA, no distribution, no assertion of full parity. Run actual 80 Word/12 adapter/224 regression and both Office architectures before release. Stable recovery proceeds only where independently safe.",
+    "first_trial_scope": "Authorized isolated Word x64 after independent security assessment; approved V2 UI, document formatting/templates, COM/Ribbon and utilities; AI only when trusted configuration/helpers and authorized test data are available. No OTA, no production installer; do not claim full parity. Verify V2-only scope, actual VBA project identity, compile and scan outputs, actual Word results. Simultaneous V1/V2 load not accepted; preserve V1 and test isolation before coexistence.",
     "gate": "Independent qualified assessment of unresolved Kaspersky detection and affected chain; no rerun/repackaging/exclusions/bypass. Authorized isolated Windows with Word and verified tooling, required evidence and owner action only when necessary.",
     "stop_rework": "Freeze source and tests for first candidate, no new small guard or model-test batches unless concrete defect blocks trial; change only verified affected modules; one grouped evidence set after clearance. No artificial deadline-driven security relaxation.",
     "candidate_review_update": {
@@ -416,6 +439,6 @@
       "sha256": "e17379b4bab453eb1915a2f9e73ff68232ead23b5c77768ea7c64ce5e2603119",
       "status": "proposed read-only audit fix; independent assessment required; original trial source remains pinned"
     },
-    "active_route": "delivery_strategy.upgrade_route.working_vba; old V2 candidate retained for historical reference only"
+    "active_route": "delivery_strategy.upgrade_route.independent_working_source"
   }
 }
