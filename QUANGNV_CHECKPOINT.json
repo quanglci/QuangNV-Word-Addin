@@ -744,6 +744,36 @@
             ]
           },
           "next_after_clearance": "First use existing Demo acceptance and source lineage, then close issuer/configuration, AI/Ribbon, advanced Word behavior, approved installer/OTA gaps on main source; validate latest V1 label/visibility expectations and all 224 inherited scenarios plus approved V2 requirements. No new tests or build during owner pause."
+        },
+        "grouped_read_only_review": {
+          "date": "2026-12-03",
+          "name": "LCI_Office_2.0_V1_Parity_Batch_Review_20261203.zip",
+          "drive_id": "1ZvV74Dz2dwDKrLVvy0gXFUZ8Xt68mAeg",
+          "sha256": "8be3797c1d4b1b8d0ffedf68bab11a8c5777998e38c8aa8127ccc4ed7c4e47a0",
+          "bytes": 18002,
+          "status": "READ_ONLY_PREPARATION / OWNER_PAUSE / NOT_RUNTIME_PARITY",
+          "source_sha256": "fde747153a17008253d999f7dae9ea35c822f168067514703857038c426329ac",
+          "v1_editable_archive": {
+            "drive_id": "1_AD-JCY5OXdpc0AINhYIoMNLTE9EaosU",
+            "sha256": "156663a89d6169f7328c6a4f05ae25d219903e57288e86ffb04263dbc8adac2e",
+            "module1_sha256": "6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d"
+          },
+          "findings": {
+            "module1": "603 V1 procedures, 588 current; 542 equal procedure text after boundary trim, 44 changed, 17 absent by name, 2 added. 12 absent are internal debug/test hooks, five historical helper procedures (not five proven missing user features). 6 FRM/FRX byte-identical; other 5 VBA inputs differ.",
+            "fix_records": "7 historical verification records FIX07 through FIX10 R2: 97 distinct named procedures, 94 equal text, three changed (ChuanHoa_VanBanDang, TT10_PartyStar, TT_QNV_A08_CleanupCommand), none absent. This is not proof that changes retained all formatting behavior.",
+            "ai": "Both active VBA and COM AI dispatch are Demo stubs; config callback stub and helper launch held. Five C# UI candidates compared with archived counterparts: one byte-identical, four changes limited to literal title/path differences. 17 dictionary data/source/notice files byte-identical to pinned stable review, not verified installed data.",
+            "deployment": "33 proposed V2 scope targets: 16 data/notice files and 17 binary outputs; actual V2 installer/OTA engines not integrated, historical sources still V1 identity.",
+            "regression": "All six original V1 regression CSVs byte-identical to V2 references; 224 combined rows unchanged; added separate suggested source routing index (not new tests or changed expectations), all NOT_RUN."
+          },
+          "batches": [
+            "A issuer and configuration",
+            "B 38 templates, formatting and advanced Word utilities",
+            "C AI, dictionaries and approved UI",
+            "D Universal setup and OTA",
+            "E actual consolidated integration and acceptance"
+          ],
+          "verification": "Exact V1 editable archive, main and stable review SHA-256 and ZIP CRC verified locally. Three report entries hash verified, report ZIP CRC clean; private Drive hash/size verified. No project code executed, source edited, build, Word, Windows or security clearance.",
+          "limitations": "Static lexical comparison not a complete call graph, compiled signatures, actual Word output or proof of owner's latest local V1; routing index is proposed triage only. Both source archives unchanged and pause maintained."
         }
       }
     },
