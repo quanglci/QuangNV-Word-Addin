@@ -28,9 +28,9 @@
     "word_adapter": "0/12 NOT_RUN",
     "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
   },
-  "resume": "SECURITY_HOLD. Static review recorded. Independent security assessment and isolated Windows build/test environment required before any execution; address COM instance isolation, ownership-scoped scratch cleanup and VSTO registration risks. One consolidated result archive only after clearance. Do not bypass Kaspersky, upload confidential source externally, or claim false positive. Preserve V1/OTA and NOT_RUN gates.",
+  "resume": "SECURITY_HOLD. Reuse V1 actual reviewed code rather than rebuilding. Grouped review candidate includes V1 tested pure logic and proposed V2 AI profile/retention integration, pending independent security clearance and C# compilation. Keep canonical source pinned. Remaining: actual normalization, approved UI, DPAPI/AI integration and consent, COM isolation, installer/OTA and runtime. No flagged launcher rerun or security bypass, no external confidential sample upload. Single grouped test report after clearance; no intermediate owner confirmations.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
-  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
+  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
     "No Microsoft Word runtime here; public GitHub repository must not receive private source"
@@ -62,6 +62,12 @@
       "drive_id": "1bHS_CdX_HqVwixdXz3KWsLLMiwM5PW8C",
       "sha256": "01360b7272aefec9fabd0808e5585b551eb1a5f0c01748b13b6254a980e55c19",
       "status": "Review-only diff against pinned source. git apply --check PASS on extracted LF-normalized test files; removes two test cleanup deletion paths and retains generated evidence. Not applied to canonical source, not compiled or executed. No launcher changes. Remaining production staging deletion and COM isolation require review."
+    },
+    "reuse_review_candidate": {
+      "drive_id": "1UqEsvzd4ghWsLE0UZO5v1e2kqdz-qFI8",
+      "sha256": "4a77265a325f1491d5ad20f4ff387566b3522c7263f3b2b783e6b1004205df30",
+      "bytes": 22459,
+      "status": "REVIEW_ONLY source changes against pinned V2, not applied to canonical source. V1 selected pure Go logic compiled and executed: 4 top-level tests, 7 subtests PASS (AI profile/request/response, scoped rollback, bounded retry). Proposed C# AI profile port and existing CoreTests extension linked, retention patch applied on review copy. C# NOT_RUN; no network, no actual Word/installer, no launcher changes; no execution authorization."
     }
   }
 }
