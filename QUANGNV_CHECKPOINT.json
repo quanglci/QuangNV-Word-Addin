@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Stable-first: 60/60 source associations and 38/38 historical receipt links verified. Do not repeat this review. Next obtain exact toolchain/dependency/resource and source-to-binary provenance, independent security assessment; preserve single active Home COM registration. Continue source-only V2 integration review in parallel; no flagged execution, no public private source, no OTA change, grouped delivery.",
+  "resume": "Stable-first, grouped substantive work with reduced duplicate reviews. 60/60 source associations, 38/38 receipt links verified. Stable exact toolchain/dependency/resource lineage and independent security assessment remain. V2 cumulative 28-entry REVIEW_ONLY review adds bound final-line geometry guards and 16 unrun fixture groups; continue production integration review. No flagged execution, public private source, or OTA change.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -87,11 +87,18 @@
       "response": "PENDING; delivery and case number not independently verified"
     },
     "grouped_source_review": {
-      "drive_id": "1s9L_jDbnRai4LItenz9Fbdkhl0x73NpS",
-      "sha256": "df8b0638004d15f8cd4fb6aa2f12dd32c07e21bd136cc445832b45bd78942f26",
-      "bytes": 64895,
-      "manifest_entries": 23,
-      "status": "REVIEW_ONLY cumulative candidate, includes earlier AI/retention/Close/readback changes. Added two legacy template callback aliases, exact tag dispatch and locked selection in existing draft dialog; original diagnostic XML unchanged. Four original V1 Ribbon references archived, all 38 tags/labels match each of three menus (114 occurrences), 199 action occurrences inventoried, 85 other occurrences not ported/validated. C# and Word NOT_RUN. No activated production UI, executable, launcher or security clearance."
+      "drive_id": "1ZE44UxTst6nrJBDCmMMMxtBQawmaUqnp",
+      "sha256": "e32424c27032dd18584654a49fbd9eb5e0d3455412b52020b937674324b15fcc",
+      "bytes": 74583,
+      "manifest_entries": 28,
+      "status": "REVIEW_ONLY cumulative source candidate, preserves previous 23-file review (AI/retention/Close/diagnostics/template dispatch), adds bound geometry and null anchor guards in 3 core files and 16 synthetic test groups in existing suite. C#/Word NOT_RUN; not applied to canonical source; no live writer or production release.",
+      "previous": {
+        "drive_id": "1s9L_jDbnRai4LItenz9Fbdkhl0x73NpS",
+        "sha256": "df8b0638004d15f8cd4fb6aa2f12dd32c07e21bd136cc445832b45bd78942f26",
+        "bytes": 64895,
+        "manifest_entries": 23,
+        "status": "REVIEW_ONLY cumulative candidate, includes earlier AI/retention/Close/readback changes. Added two legacy template callback aliases, exact tag dispatch and locked selection in existing draft dialog; original diagnostic XML unchanged. Four original V1 Ribbon references archived, all 38 tags/labels match each of three menus (114 occurrences), 199 action occurrences inventoried, 85 other occurrences not ported/validated. C# and Word NOT_RUN. No activated production UI, executable, launcher or security clearance."
+      }
     },
     "additional_provider_block": {
       "date": "2026-12-03",
@@ -105,7 +112,7 @@
     "priority": "Stable V1 derivative first, V2 continues in parallel",
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
     "stable_next": "Use 38-target provenance matrix. Obtain independently assessed and reviewed source/build provenance for 16 binary targets; do not fetch flagged or quarantined content by alternate routes. Preserve exact 22 data/source targets. Legacy installation is refused by current baseline preflight; keep gate, verify approved migration separately. Only after security clearance, build from reviewed source and run consolidated 224 regression list and installer/rollback checks on Office x86/x64. No stable installer yet.",
-    "v2_next": "Resume from pinned M003E_INTEGRATED_VALIDATION and cumulative 23-file REVIEW_ONLY source; review production normalization, approved UI/AI, utility and installer parity.",
+    "v2_next": "Resume pinned M003E_INTEGRATED_VALIDATION and cumulative 28-entry REVIEW_ONLY source. Bound geometry guards implemented in review copy; next review production normalization and actual measured geometry/writer, approved UI/AI, utility and installer parity. No repetition of completed source review.",
     "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
     "stable_review": {

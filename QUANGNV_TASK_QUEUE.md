@@ -19,6 +19,7 @@
 - [x] Stable source-to-receipt review: 60/60 candidate source associations and 38/38 historical receipt links match; 15 unsigned historical PE records, shared Progress COM identity, Home-only active registration constraint and AI Config compile-only hash mismatch recorded. No build or binary recovery.
 - [ ] **Priority Stable:** identify exact V1 baseline and approved fixes, compare existing release lineage, prepare separate stable candidate without changing frozen V1 or published OTA; verify security, build, both Office architectures and rollback before release.
 - [ ] Resolve security incident with independent assessment; no rerun or replacement of flagged package.
+- [x] V2 bound placement review: exact final-line rectangle check, null anchor guard, bound synthetic transaction dispatch; cumulative 28-entry source proposal, 16 new fixture groups NOT_RUN.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
