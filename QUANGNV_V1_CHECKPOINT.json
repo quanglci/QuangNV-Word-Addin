@@ -1,0 +1,90 @@
+{
+  "schema": "quangnv-v1-handover/1",
+  "updated_date": "2026-12-03",
+  "project": "QuangNV Word Add-in V1",
+  "track": "V1_ONLY",
+  "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
+  "handover": "QUANGNV_V1_HANDOVER.md",
+  "historical_reference": {
+    "commit": "ce3f22b4518ef7fac51fb78bde4587273c2ff96c",
+    "path": "QUANGNV_PROJECT_STATE.md",
+    "sections": [
+      "TT-FIX10-R2 — LINE REBUILD / APPENDIX PAGE GROUP",
+      "V1 FREEZE / V2 FUNCTIONAL PARITY BASELINE",
+      "CLEANUP 0.4 — ALL KNOWN V1 VERSIONS / FIX10 R2"
+    ],
+    "note": "Historical records are reference evidence, not the active V2 work queue."
+  },
+  "baseline": {
+    "frozen_baseline": {
+      "name": "QuangNV_V1_FIX10_R2_ChotMoc_V2.zip",
+      "drive_id": "10M7IwphdsYGULMko5leXO_Ufd9noiaqO",
+      "sha256": "b3daf5f8555737e0e48a6cb8e4bf911a6460429b4b8d7daef5568ad57cd3edb3",
+      "bytes": 2908412,
+      "role": "Frozen V1 reference, despite filename suffix ChotMoc_V2; not V2 source or runnable installer."
+    },
+    "editable_vba": {
+      "name": "QuangNV_1.0.1_RC2_TT_FIX10_R2_DEV_BUILD.zip",
+      "drive_id": "1_AD-JCY5OXdpc0AINhYIoMNLTE9EaosU",
+      "sha256": "156663a89d6169f7328c6a4f05ae25d219903e57288e86ffb04263dbc8adac2e",
+      "bytes": 233757,
+      "module1_sha256": "6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d",
+      "role": "Latest recorded editable V1 VBA base; 603 procedures and all original FIX10 R2 changes; not an authorization to run historical build scripts."
+    },
+    "original_handover_bundle": {
+      "name": "QuangNV_V1_FIX10_R2_BoNguon_BanGiao.zip",
+      "drive_id": "1gfJeP-yq1SnEoiyI3c1oBE9A-NL3nVrM",
+      "sha256": "8d1125c4823cbd4b5a845052eee6ea1c04845709d07b5c5f516cfab648647503",
+      "bytes": 2643462,
+      "role": "V1 source and component records; not a complete integrated build tree."
+    },
+    "setup_source_record": {
+      "name": "QuangNV_FIX10_R2_FullSetup_Source_Record.zip",
+      "drive_id": "148nBsEBxWreM1slEFVhnSHrMMpH9gxzg",
+      "sha256": "7344033bb089bd2ba995ce84c7aa9df9efa373add5d4ca395ff480604ddfa895",
+      "bytes": 208655,
+      "role": "Historical setup source/manifest/verification record, missing required binary payloads."
+    },
+    "stable_review": {
+      "name": "QuangNV_Stable_Consolidated_Source_Review_20261203.zip",
+      "drive_id": "14imqjiH4ipAXGW2h8hzYm4fV8Pctzmii",
+      "sha256": "5383b630c7d61d7cf7ebe4b4d8e5f4f22f2a355cad13ff40f938c8adb9814f46",
+      "bytes": 1322920,
+      "role": "Source-only provenance, 38 historical targets, 22 recovered source/data targets, 16 absent binary outputs, original 224-case regression ledger."
+    }
+  },
+  "latest_v1_working_source": null,
+  "latest_v1_local_version_verified": false,
+  "baseline_note": "Latest V1 project-record development base is 1.0.1 RC2 FIX10 R2, distinct from the published OTA 26.11.25.2. No later local V1 was independently verified. On first V1-specific change, start with exact authenticated editable base or a verified newer owner-approved V1, create a separate private V1 working copy. Never overwrite the frozen baseline.",
+  "published_ota": {
+    "version": "26.11.25.2",
+    "enabled": true,
+    "feed": "ota-universal/latest.json",
+    "blob": "5a8c72029afdcd66431e71277b68986bb303ab2e",
+    "payload_sha256": "7972ae101b6408c9a12e275a1eaf2bd7663d50c9bc3991b9e70fe92bdc1a6eed",
+    "status": "PRESERVE; re-read before any authorized release action. No publication or feed changes authorized by this handover."
+  },
+  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test.",
+  "validation": {
+    "baseline": "SOURCE_REFERENCE_ONLY",
+    "word_x86": "NOT_RUN",
+    "word_x64": "NOT_RUN",
+    "inherited_regressions": "224 original cases across six matrices, NOT_RUN",
+    "setup": "Historical review-only EXE exists in project records; no current approved installable output established; 16 historical binary targets absent from stable review.",
+    "security": "SECURITY_HOLD / RELEASE_HOLD; earlier V1 incidents and unresolved V2 incidents must not be conflated or assumed cleared. Require qualified assessment covering relevant exact source and affected artifacts and authorized isolated Windows/Word before any affected build/run. No blocked-sample recovery or antivirus bypass."
+  },
+  "rules": {
+    "preserve": [
+      "20 administrative + 18 Party templates",
+      "Home and Thể thức Văn bản UI, labels/icons/order and utilities",
+      "A01–A21, Fix V7 and FIX08–FIX10 R2, all profile-specific formatting and data preservation",
+      "Issuer configuration/transfer, AI modes/configuration/dictionaries/progress/results",
+      "Approved Universal setup, Windows/Office architecture detection, OTA consent/signature/SHA-256/rollback/uninstall"
+    ],
+    "separation": "Use only V1-specific checkpoint/handover for V1 tasks. Do not change QUANGNV_CHECKPOINT.json, QUANGNV_TASK_QUEUE.md, V2 main or Demo sources, V2 automation or frozen V1 baseline. V2-only changes (including the Party seven Single 13pt signature paragraphs) are not automatic V1 requirements. Explicitly record approved V1 improvements; propose separate reviewed port to V2 only on owner instruction.",
+    "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
+    "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
+  },
+  "next": "READY_FOR_OWNER_V1_REQUEST; no modification or deployment yet.",
+  "last_completed": "Separate V1-only handover and checkpoint established."
+}
