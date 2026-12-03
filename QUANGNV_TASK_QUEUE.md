@@ -4,6 +4,7 @@
 - [x] Security audit found historical 15-test execution before later scan prompt; source-only assessment package with exact frozen source and static report saved. Not a malware verdict or runnable build.
 - [x] Owner source-only static scan screenshot: 356 objects, 1 second, no detected threats; exact scanned path/hash not visible. Evidence saved privately; not prior behavioral clearance.
 - [x] Owner-exported Kaspersky CSV reviewed: 53 records, behavioral termination/deletion/rollback confirmed, evidence preserved privately. Exact trigger and verdict remain unknown.
+- [x] Focused execution safety review: active Word attachment is not isolation; file identity/hash race and batch ownership limitations documented. No source change or runtime clearance.
 - [ ] Independent security assessment and documented clearance for affected chain (BLOCKED; owner/vendor/security specialist evidence required).
 - [ ] Confirm authorized isolated Windows/Word and exact audited compiler/toolchain (BLOCKED; actual environment access required).
 - [ ] After clearance, build frozen 266-entry candidate and run grouped real Word smoke trial on disposable files; one consolidated evidence set. No production install/OTA. Do not promise today if prerequisites remain unresolved.

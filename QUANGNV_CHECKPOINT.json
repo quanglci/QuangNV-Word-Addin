@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Trial-first: owner CSV confirms behavioral termination and action rollback at 08:01–08:02, explains incomplete logs. Source scan recorded; earlier historical detections noted without attribution. Original CSV preserved privately. No further duplicate scan/report request. Independent security assessment and isolated Windows remain required before execution. Frozen V1/V2/OTA unchanged.",
+  "resume": "Trial-first: source scan and behavioral CSV already recorded. New focused COM isolation and file identity review complete, exact triggering action unknown. No additional package or redundant source scan. Independent security assessment and isolated Windows environment remain execution gates; keep frozen source and OTA.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -190,6 +190,18 @@
       "incident_rows": 14,
       "findings": "At 08:01:19 behavioral detection of CHAY_KIEM_THU.cmd and termination of cmd.exe; 08:02:02 deletion; 08:02:57 action rollback and related temporary source deletion/restoration of two logs. Earlier BAT/PowerShell and WINWORD.EXE behavior detections also recorded; attribution to this project not established. Exact triggering operation, malware verdict and scanned executable hash remain unverified.",
       "next": "Preserve evidence; obtain qualified independent assessment or Kaspersky response. Do not rerun, restore quarantined files, add exceptions, or infer safety from source scan. Retain frozen source and OTA. Review build chain design only; separated build/scan/run after clearance."
+    },
+    "execution_safety_review": {
+      "date": "2026-12-03",
+      "status": "STATIC_REVIEW_ONLY",
+      "findings": [
+        "WordBatchReview and ScratchReview attach to active Word; idle-document counts do not establish profile/OS isolation. Batch ownership predicate checks paths, not COM identity.",
+        "Batch and RuntimeProbe hash streams permit concurrent write/delete; hash-before-open does not prevent path substitution.",
+        "WordDraftCommand validates receipt before writable Word open, without atomic file identity."
+      ],
+      "required": "Independent assessment, authorized isolated environment, restricted synthetic workspace, explicit identity controls and separated compilation/scan/execution; stop on context change. No diagnosis of specific behavioral trigger.",
+      "drive_comment_id": "doco.pQW_QOP5g9dRR3x7YI2M0A",
+      "source_unchanged": true
     }
   },
   "delivery_strategy": {
