@@ -28,7 +28,7 @@
     "word_adapter": "0/12 NOT_RUN",
     "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
   },
-  "resume": "SECURITY_HOLD on one-run package. Prioritize offline security review, independent compilation of trusted source in appropriate environment and vendor assessment; no rerun or replacement intended to bypass detection. Keep V1/OTA unchanged, one grouped test delivery only after clearance. Preserve all NOT_RUN gates.",
+  "resume": "SECURITY_HOLD. Static review recorded. Independent security assessment and isolated Windows build/test environment required before any execution; address COM instance isolation, ownership-scoped scratch cleanup and VSTO registration risks. One consolidated result archive only after clearance. Do not bypass Kaspersky, upload confidential source externally, or claim false positive. Preserve V1/OTA and NOT_RUN gates.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches",
   "blockers": [
@@ -52,6 +52,11 @@
     "launcher_sha256": "371ad3a49abf17bd17c68b43c1d8c2cb331bcd54e6bfbc8f88a795f7d13efaa8",
     "source_archive_verified": true,
     "assessment": "Original bundle and embedded source byte match; launcher and inner CMD inspected statically; no malware verdict or evidence for false positive. No external sample submission.",
-    "next": "Security review of source and test execution chain; vendor assessment with owner authorization if samples must be submitted. Use standard audited build/test tooling and isolated Windows test environment only after clearance. Keep single consolidated result archive; no disabling protection, exclusions, or alternative execution of flagged code."
+    "next": "Security review of source and test execution chain; vendor assessment with owner authorization if samples must be submitted. Use standard audited build/test tooling and isolated Windows test environment only after clearance. Keep single consolidated result archive; no disabling protection, exclusions, or alternative execution of flagged code.",
+    "static_review": {
+      "drive_id": "1zIIt-_DfdOm5GeMglgaKLewHRw93p5W0",
+      "sha256": "95ab682b6a15d6ed5a1022c7f60992048be8cd9cc40945282e95760df3853366",
+      "status": "Partial static security review complete; no verdict; 264/264 manifest; 5 DOCX no detected macros/embedded objects/external relationships; build/test process risks recorded; no sample submitted"
+    }
   }
 }
