@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Stable-first. Read stable_review and consolidated 224 cases; exact recoverable source/data separated from 16 missing binaries. New Drive 403 security block recorded, no bypass. Continue safe source-only independent reviews, canonical V1/V2 and OTA unchanged. Security assessment, exact source/binary lineage and isolated Windows build/runtime required; no intermediate owner approval, grouped delivery.",
+  "resume": "Stable-first: 60/60 source associations and 38/38 historical receipt links verified. Do not repeat this review. Next obtain exact toolchain/dependency/resource and source-to-binary provenance, independent security assessment; preserve single active Home COM registration. Continue source-only V2 integration review in parallel; no flagged execution, no public private source, no OTA change, grouped delivery.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -113,7 +113,18 @@
       "name": "QuangNV_Stable_Consolidated_Source_Review_20261203.zip",
       "sha256": "5383b630c7d61d7cf7ebe4b4d8e5f4f22f2a355cad13ff40f938c8adb9814f46",
       "bytes": 1322920,
-      "status": "REVIEW_ONLY; 38-target lineage inventory and 22 exact source/data targets recovered (4523573 bytes), 16 binary targets absent from frozen V1 archive; 5 historical source-hash UI links, 10 historical candidate source mappings, 1 R2 VBA readback record. Consolidated 224 regression IDs from six CSVs, x86/x64 NOT_RUN. 29 outer/24 inner hash entries verified; new review 27/27 hashes. No binaries, new implementation, compile or runtime."
+      "status": "REVIEW_ONLY; 38-target lineage inventory and 22 exact source/data targets recovered (4523573 bytes), 16 binary targets absent from frozen V1 archive; 5 historical source-hash UI links, 10 historical candidate source mappings, 1 R2 VBA readback record. Consolidated 224 regression IDs from six CSVs, x86/x64 NOT_RUN. 29 outer/24 inner hash entries verified; new review 27/27 hashes. No binaries, new implementation, compile or runtime.",
+      "provenance_followup": {
+        "date": "2026-12-03",
+        "status": "REVIEW_ONLY",
+        "candidate_source_associations": "60/60 exact nested archive hash matches for 16 targets",
+        "historical_receipts": "38/38 manifest matches; historical metadata only",
+        "historical_pe": "15 unsigned PE receipt records; 10 managed CLR flags 0x1; 5 native x86 machine 0x14c",
+        "com": "Four Progress variants share identity; Home.dll selected by frozen R2; preserve one active registration and verify both Office registry views",
+        "ai_config": "Compile-only 386/amd64 hashes differ from frozen target",
+        "drive_comment_id": "doco.Z4QkdJNpiG3P5KeMpSzr3g",
+        "status_detail": "No new binary bytes, compilation, runtime, security clearance, or release."
+      }
     }
   }
 }
