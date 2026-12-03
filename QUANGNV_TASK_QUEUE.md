@@ -77,3 +77,5 @@ Rules: owner requests grouped development and a single accumulated delivery, no 
 - [x] Transaction-bound append-only journal component: real temporary-file sync/reopen tests and corruption rejection on Linux, 10 new journal subtests PASS. Real Windows adapter/durability/ownership/actual recovery still open; previous owner core test not repeated.
 
 - [x] Demo-first source scope: OTA group removed from both active Ribbon XMLs, 38 template tags retained, six passive C# project descriptors added. Not built or runnable. Defer production OTA/Universal/x86 acceptance until Demo; preserve V1/security gates.
+
+- [x] Owner toolchain presence confirmed, no repeat. Demo COM source no longer hides two global built-in Home groups; parsed XML otherwise unchanged. Runtime independence and security gates remain open.
