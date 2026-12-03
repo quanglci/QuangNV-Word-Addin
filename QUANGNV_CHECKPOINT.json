@@ -57,6 +57,11 @@
       "drive_id": "1zIIt-_DfdOm5GeMglgaKLewHRw93p5W0",
       "sha256": "95ab682b6a15d6ed5a1022c7f60992048be8cd9cc40945282e95760df3853366",
       "status": "Partial static security review complete; no verdict; 264/264 manifest; 5 DOCX no detected macros/embedded objects/external relationships; build/test process risks recorded; no sample submitted"
+    },
+    "proposed_retention_patch": {
+      "drive_id": "1bHS_CdX_HqVwixdXz3KWsLLMiwM5PW8C",
+      "sha256": "01360b7272aefec9fabd0808e5585b551eb1a5f0c01748b13b6254a980e55c19",
+      "status": "Review-only diff against pinned source. git apply --check PASS on extracted LF-normalized test files; removes two test cleanup deletion paths and retains generated evidence. Not applied to canonical source, not compiled or executed. No launcher changes. Remaining production staging deletion and COM isolation require review."
     }
   }
 }
