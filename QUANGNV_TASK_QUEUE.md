@@ -11,6 +11,8 @@
 - [x] Issuer input and scratch signature command source added; 297 independent range cases PASS, C#/Word NOT_RUN.
 - [x] Party star scratch Word command source added; 21844 independent offset model cases PASS; C#/Word NOT_RUN.
 - [x] Consolidated validation entrypoint now builds direct Word adapters and 12-group scratch runner alongside 80-case probe; actual C#/Word NOT_RUN.
+- [x] SECURITY_HOLD review: V1 pure Go AI profile, rollback selection and retry tests executed PASS; V2 C# profile and artifact retention review candidate prepared, NOT_RUN and not applied to canonical source.
+- [ ] Resolve security incident with independent assessment; no rerun or replacement of flagged package.
 - [ ] M003E: Role-specific line application on synthetic documents; measured geometry and rollback; protect ambiguous ranges and unrelated lines.
 - [ ] Complete style/format binding and legal-rule audit.
 - [ ] Consolidated C# and actual Word validation, x86/x64, 80 Word cases and 224 inherited regressions.
