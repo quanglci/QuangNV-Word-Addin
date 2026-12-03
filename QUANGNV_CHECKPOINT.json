@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "M003E production integration incomplete. Core, 15 C# suite builds, Word batch and adapter compiled per recovered Windows logs; runtime NOT_VERIFIED. SECURITY_HOLD remains. Prioritize stable V1 derivative in parallel with V2 review.",
+  "status": "M003E production integration incomplete; sole V1-derived working source now includes proposed Party signature gap and bounded Party star correction. Prior Windows build evidence only; runtime NOT_VERIFIED. SECURITY_HOLD / RELEASE_HOLD remain.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Single V1-derived track: directly modified V1 Module1.bas in working_vba for approved Party signature gap. Continue from this exact module, not standalone V2. Source change not Word-verified; do not reopen unrelated 602 preserved procedures. Validate Word semantics/rollback after clearance. Remaining V1 dependencies and security gates unresolved.",
+  "resume": "Use exact cumulative V1 Module1.bas in delivery_strategy.upgrade_route.working_vba, retaining Party signature and bounded star change. No standalone V2 development or minor review milestones; prioritize remaining authorized editable V1 dependencies and concrete trial-blocking fixes. Word/VBA and rollback after independent clearance.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -255,13 +255,22 @@
       "scope": "One integrated delivery, Office x64 isolated trial then x86 acceptance; no new V2 guard-only packages; existing V2 review retained unchanged as reference.",
       "security": "Unresolved affected chain remains on SECURITY_HOLD and RELEASE_HOLD. Only independent safe source analysis/edits until qualified assessment and authorized isolated environment; no rerun/repackaging of flagged chain, no replacement executable to bypass, no OTA change.",
       "working_vba": {
-        "drive_id": "12_94HlpJWpanEyJjTofRtyh_LK2Oz-AG",
-        "name": "QuangNV_V1_to_LCI20_PartySignature_REVIEW_ONLY_20261203.zip",
-        "sha256": "9f51f1e792af2f54e0570f151778075e23d9969a894857bc858c7d3d89d39938",
-        "bytes": 162412,
+        "drive_id": "1VTapnw6J4o3iQ-v0mjPx97EPXk_OMjn-",
+        "name": "QuangNV_V1_to_LCI20_HeaderSignature_REVIEW_ONLY_20261203.zip",
+        "sha256": "b3e8aaee6abf101c5d092bf6da9671a2ee2d66d81667cfb21bafeae4060301c6",
+        "bytes": 165517,
         "base_module_sha256": "6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d",
-        "module_sha256": "705bdc1b0263865d7d1eb6373efbd4922acefbad2e9fd64373e583d0a6f1eb37",
-        "status": "REVIEW_ONLY; 10 original source manifest entries verified. V1 editable Module1.bas directly modified: one existing Party footer procedure, one new helper for 7 blank 13pt single-spaced paragraphs, 602 existing procedures unchanged including administrative signature. Reject protected/tracked/ambiguous and object-bearing ranges; exact blank-only replacement. Word compile/runtime and complete rollback NOT_VERIFIED; possible partial mutation on error requires review. No runner, binary or OTA. Other V1 dependencies unresolved."
+        "module_sha256": "994f8ad57f78bb4951b194cc0ba4b5e253c0dc1073440f5e2ab0eab88dc5fe5b",
+        "status": "REVIEW_ONLY; cumulative V1-derived Module1.bas retains Party signature gap; TT10_PartyStar scopes ASCII-only star/blank replacement before unique number or cell end, refuses ambiguous/out-of-scope stars; 603 procedures unchanged from previous working source, 54 independent Python model assertions reported PASS, 5 manifest hashes and CRC verified. VBA/Word and transactional rollback NOT_VERIFIED. No runner, executable, installer, OTA or clearance.",
+        "previous": {
+          "drive_id": "12_94HlpJWpanEyJjTofRtyh_LK2Oz-AG",
+          "name": "QuangNV_V1_to_LCI20_PartySignature_REVIEW_ONLY_20261203.zip",
+          "sha256": "9f51f1e792af2f54e0570f151778075e23d9969a894857bc858c7d3d89d39938",
+          "bytes": 162412,
+          "base_module_sha256": "6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d",
+          "module_sha256": "705bdc1b0263865d7d1eb6373efbd4922acefbad2e9fd64373e583d0a6f1eb37",
+          "status": "REVIEW_ONLY; 10 original source manifest entries verified. V1 editable Module1.bas directly modified: one existing Party footer procedure, one new helper for 7 blank 13pt single-spaced paragraphs, 602 existing procedures unchanged including administrative signature. Reject protected/tracked/ambiguous and object-bearing ranges; exact blank-only replacement. Word compile/runtime and complete rollback NOT_VERIFIED; possible partial mutation on error requires review. No runner, binary or OTA. Other V1 dependencies unresolved."
+        }
       }
     }
   },
