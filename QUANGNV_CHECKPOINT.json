@@ -4,7 +4,7 @@
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
-  "status": "Owner reaffirmed mandatory complete latest-V1 functional parity for final LCI Office 2.0. Main and Demo source snapshots unchanged; Demo-only deferrals are open final-product gaps. Full V1 parity NOT_VERIFIED; SECURITY_HOLD / RELEASE_HOLD remain.",
+  "status": "OWNER_REQUESTED_PAUSE_PENDING_SECURITY_ASSESSMENT. Freeze both exact Demo and main V2 sources, preserve mandatory full latest-V1 functional parity and all existing security/release gates.",
   "source": {
     "name": "LCI_Office_2.0_M003E_IntegratedValidation_Source.zip",
     "drive_id": "1MN9cWCy0WhKBDveA7yae6vD1jXoxUpMz",
@@ -700,7 +700,14 @@
         "integration": "Preserve frozen Demo for first trial. Reconcile reviewed main changes against exact V1 source and all approved functionality, assess exact merged candidate, verify 224 inherited cases plus missing and approved V2 scenarios on both Office architectures. No material unapproved difference, no unsafe implementation or partial parity release. One Universal installer and approved OTA after release gates.",
         "reporting": "One accumulating main source checkpoint, no duplicate reviews or small standalone deliveries. Retain exact separate Demo pointer; do not confuse Go tests with Windows/Word acceptance."
       },
-      "parity_required": true
+      "parity_required": true,
+      "owner_pause": {
+        "date": "2026-12-03",
+        "status": "PAUSED",
+        "reason": "Owner explicitly requests waiting for security verification before continuing V2 development, superseding prior parallel development authorization for now.",
+        "automation": "Existing hourly automation verified paused; do not enable automatically.",
+        "resume": "Review actual qualified security assessment covering both behavioral incidents and relevant exact candidate; resume only when assessment supports continuation and owner authorization is confirmed. Build/run requires authorized isolated Word environment and all existing gates. Preserve full latest approved V1 parity contract. No source changes during pause."
+      }
     }
   },
   "trial_target": {
