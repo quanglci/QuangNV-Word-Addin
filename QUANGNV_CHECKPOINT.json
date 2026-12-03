@@ -28,7 +28,7 @@
     "word_adapter": "0/12 NOT_RUN",
     "latest_static": "262-entry prior manifest verified; 264-entry new manifest/CRC verified; all project XML, 14 callbacks and project links inspected, new build/run ordering and exit-code handling checked"
   },
-  "resume": "SECURITY_HOLD. Reuse V1 actual reviewed code rather than rebuilding. Grouped review candidate includes V1 tested pure logic and proposed V2 AI profile/retention integration, pending independent security clearance and C# compilation. Keep canonical source pinned. Remaining: actual normalization, approved UI, DPAPI/AI integration and consent, COM isolation, installer/OTA and runtime. No flagged launcher rerun or security bypass, no external confidential sample upload. Single grouped test report after clearance; no intermediate owner confirmations.",
+  "resume": "SECURITY_HOLD. V1 reuse candidates and read-only original Go test evidence saved; avoid further duplicate or uncompiled equivalent ports. Critical path: independent assessment of Kaspersky incident and isolated Windows/Office environment for actual C#/Word build and grouped validation. Owner only needs direct action for vendor account/access or Windows test environment. No rerun, exclusion, restoring quarantined code, or confidential sample disclosure. Canonical V2, V1 and OTA unchanged; pending production normalization/UI/AI/installer/OTA and actual regression gates.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -68,6 +68,12 @@
       "sha256": "4a77265a325f1491d5ad20f4ff387566b3522c7263f3b2b783e6b1004205df30",
       "bytes": 22459,
       "status": "REVIEW_ONLY source changes against pinned V2, not applied to canonical source. V1 selected pure Go logic compiled and executed: 4 top-level tests, 7 subtests PASS (AI profile/request/response, scoped rollback, bounded retry). Proposed C# AI profile port and existing CoreTests extension linked, retention patch applied on review copy. C# NOT_RUN; no network, no actual Word/installer, no launcher changes; no execution authorization."
+    },
+    "v1_readback_review": {
+      "drive_id": "1USFEhNf7zpr5ILLDF2njF6wcS8KWzAJz",
+      "sha256": "be0a2f7b9b1cf5334e1ca90d9d36b0b6b20743e0cc889eab6b6c7acc3a779374",
+      "bytes": 13286,
+      "status": "Original read-only V1 Go manifest scope, template and installation receipts, OTA component and COM string verification: 7 tests, 62 subtests PASS, no skips, local isolated synthetic fixture tests; not V2 execution. No new source port, no installer or registry/Word/network access. V2 requires own reviewed signed target scope, not V1 allowlist."
     }
   }
 }
