@@ -1,5 +1,12 @@
 # QUANGNV — Hàng đợi công việc
 
+## Đường phát triển duy nhất: nâng cấp V1 lên V2
+- [ ] Establish complete authorized editable V1 baseline from approved safe source; use existing 38-target provenance without repeated inventory, retain 16 absent binary targets as unresolved.
+- [ ] Selectively integrate reviewed compatible V2 features into V1-derived source; no independent V2 rewrite or guard-only milestones. Preserve approved UI/functionality. Security hold unchanged.
+- [ ] After required independent assessment, isolated Word x64 trial, then x86 and Universal acceptance; keep published OTA frozen until release gates pass.
+
+Prior trial plan and historical backlog below retained for evidence; standalone V2 implementation paused.
+
 ## Ưu tiên thử chạy thật (03/12/2026)
 - [x] Security audit found historical 15-test execution before later scan prompt; source-only assessment package with exact frozen source and static report saved. Not a malware verdict or runnable build.
 - [x] Owner source-only static scan screenshot: 356 objects, 1 second, no detected threats; exact scanned path/hash not visible. Evidence saved privately; not prior behavioral clearance.

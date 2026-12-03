@@ -34,7 +34,7 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Concrete read-only DOCX audit fix saved in 267-entry review-only tree. No repeated source scans, no launcher changes. Actual runnable Beta remains blocked by security assessment and toolchain/runtime. Owner reports separate Windows 11/Office 2024 x64/Microsoft Defender computer at workplace with data backed up, office-hours access only; isolation and authorization unverified. Use next office-hours opportunity only after clearance.",
+  "resume": "Single V1-derived upgrade priority, not parallel standalone rewrite. Need complete independently safe editable V1 baseline including approved VBA source and dependency/toolchain provenance, 16 absent binary targets not recovered. Preserve source, UI, all approved functionality; use V2 only as reviewed feature reference. Existing security/release gates remain. No new source or runnable build in this decision.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
   "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
   "blockers": [
@@ -213,10 +213,10 @@
     }
   },
   "delivery_strategy": {
-    "priority": "Stable V1 derivative first, V2 continues in parallel",
+    "priority": "Single V1-derived upgrade track toward LCI Office 2.0; freeze parallel standalone V2 development and retain V2 as reviewed feature reference only.",
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
     "stable_next": "Prioritize exact approved lineage for OTA Center and AI Config mismatching archived compile-only receipts, and compiler/reference/resource fingerprints. Three Go historical output receipt links now exact hash+size; no binary bytes recovered. Do not redo known comparisons, retrieve blocked content or build/execute while hold remains. Independent security assessment and isolated Office x86/x64 acceptance required.",
-    "v2_next": "Continue substantive static integration only from 266-entry consolidated tree. Combined header/summary/appendix diagnostic now linked; do not repeat. Actual C#/Word normalization and rollback, approved UI and production parity require safe validation after clearance.",
+    "v2_next": "Pause standalone V2 development; retain latest consolidated review-only tree as reference for selective compatible feature integration into V1-derived source.",
     "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
     "stable_review": {
@@ -246,6 +246,14 @@
         "drive_comment_id": "doco.fPG27UNTdLKxUiOUCLPyOw",
         "remaining": "16 missing binaries unchanged; no compile or security clearance."
       }
+    },
+    "upgrade_route": {
+      "date": "2026-12-03",
+      "base": "QuangNV V1 FIX10 R2 frozen archive; published OTA 26.11.25.2 unchanged",
+      "strategy": "Develop on separate V1-derived source working copy, preserve approved V1 functionality, UI, templates and interfaces; port only necessary independently reviewed compatible V2 feature changes. Do not require recreating standalone V2 parity. Do not modify original installed binaries or frozen archives.",
+      "first_task": "Identify complete authorized, independently safe original editable VBA/DOTM source and dependent source/toolchain inputs for V1 baseline; use already documented lineage without redoing inventories. 22/38 exact source/data targets archived, 16 binary targets absent, including DOTM, AI, COM and OTA components. A working installed V1 or old binary alone is not complete editable source or safety evidence. Do not retrieve blocked samples or their alternate copies.",
+      "scope": "One integrated delivery, Office x64 isolated trial then x86 acceptance; no new V2 guard-only packages; existing V2 review retained unchanged as reference.",
+      "security": "Unresolved affected chain remains on SECURITY_HOLD and RELEASE_HOLD. Only independent safe source analysis/edits until qualified assessment and authorized isolated environment; no rerun/repackaging of flagged chain, no replacement executable to bypass, no OTA change."
     }
   },
   "trial_target": {
