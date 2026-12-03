@@ -73,3 +73,5 @@ Rules: owner requests grouped development and a single accumulated delivery, no 
 - [ ] Real Windows adapter with durable journal/crash recovery, authenticated ownership and immutable file binding; V2-only registration and signed deployment inputs. Preserve security hold and do not reuse V1 binaries.
 
 - [x] Owner Windows amd64 independent deployment core test: package PASS 1.588s and corrected go vet exit 0 (screenshots; full log/local hash not captured). No repeat on unchanged source. Actual Word/installer/security acceptance remains open.
+
+- [x] Transaction-bound append-only journal component: real temporary-file sync/reopen tests and corruption rejection on Linux, 10 new journal subtests PASS. Real Windows adapter/durability/ownership/actual recovery still open; previous owner core test not repeated.
