@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_date": "2026-12-03",
+  "updated_date": "2026-12-04",
   "project": "QuangNV / LCI Office 2.0",
   "last_completed": "M003D",
   "next": "M003E",
@@ -34,9 +34,9 @@
       "other_runs": "08:01:39 source archive path not found; 08:04 partial log, no completed result."
     }
   },
-  "resume": "Demo-first, exact current source only for independent review. Owner reports V1 removed. Do not repeat basic checks, rerun affected chain, change antivirus or expand OTA/installer. Independent incident assessment and authorized isolated Word environment required before build/run. Static deletion checks are not runtime or security clearance.",
+  "resume": "V2 remains paused. Explicit owner direction required. Keep current frozen Demo and main sources; follow existing security assessment and isolated Word acceptance plan. Owner reports V2 unregister succeeded on original machine; not evidence of full deletion or clearance. No automatic V1 FIX11 port, no development or OTA release.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
-  "owner_authority": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
+  "owner_authority": "2026-12-04: owner revoked prior autonomous authority for both V1 and V2; all decisions, scope and order are owner-directed. No autonomous development or new changes without explicit instruction. Historical delegated authority below is superseded.",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
     "No Microsoft Word runtime here; public GitHub repository must not receive private source"
@@ -234,7 +234,7 @@
     "baseline": "Keep frozen V1 FIX10 R2 and published OTA 26.11.25.2 unchanged; verify exact archived source and release lineage before deriving a new stable candidate.",
     "stable_next": "Prioritize exact approved lineage for OTA Center and AI Config mismatching archived compile-only receipts, and compiler/reference/resource fingerprints. Three Go historical output receipt links now exact hash+size; no binary bytes recovered. Do not redo known comparisons, retrieve blocked content or build/execute while hold remains. Independent security assessment and isolated Office x86/x64 acceptance required.",
     "v2_next": "Pause standalone V2 development; retain latest consolidated review-only tree as reference for selective compatible feature integration into V1-derived source.",
-    "owner_interaction": "No intermediate approvals; group owner-dependent tests into one result archive after independent security clearance. Only ask when direct action required.",
+    "owner_interaction": "Owner-directed only; give direct in-chat steps and exact output filenames, no mandatory TXT reading. No duplicate input checks. Do not resume development or automation without explicit owner instruction.",
     "release": "One Universal installer, retain OTA/rollback and current published version until release gates pass.",
     "stable_review": {
       "drive_id": "14imqjiH4ipAXGW2h8hzYm4fV8Pctzmii",
@@ -821,9 +821,10 @@
       "owner_pause": {
         "date": "2026-12-03",
         "status": "PAUSED",
-        "reason": "Owner explicitly requests waiting for security verification before continuing V2 development, superseding prior parallel development authorization for now.",
-        "automation": "Existing hourly automation verified paused; do not enable automatically.",
-        "resume": "Review actual qualified security assessment covering both behavioral incidents and relevant exact candidate; resume only when assessment supports continuation and owner authorization is confirmed. Build/run requires authorized isolated Word environment and all existing gates. Preserve full latest approved V1 parity contract. No source changes during pause."
+        "reason": "Owner pause maintained; all prior autonomous authorization revoked on 04/12. No V2 development or runtime changes authorized by archival handover.",
+        "automation": "Previously verified paused on 03/12; not changed or re-enabled in this archival turn.",
+        "resume": "Explicit owner authorization and applicable independent assessment/isolation; preserve exact frozen Demo/main lineage and full V1 parity.",
+        "updated_date": "2026-12-04"
       }
     }
   },
@@ -902,5 +903,25 @@
       "review_boundary": "Do not reuse V1 binaries or run historical launchers. No build, registration, macro execution, installer, release or AV change. Gate G1 vendor/qualified independent assessment and G2 authorized isolated Word x64 remain blocked. Source and acceptance plan unchanged.",
       "next": "When qualified assessment and environment evidence arrive, review their exact scope and current source binding, then approved separated build/output verification followed by 27 SMOKE and 91 CORE. No additional patch or checklist absent a concrete blocker."
     }
+  },
+  "track": "V2_ONLY",
+  "separate_handover": "QUANGNV_V2_HANDOVER.md",
+  "owner_authority_history": "2026-12-03: owner explicitly delegates technical decisions and autonomous progression without intermediate confirmation; retain release/security gates; 2026-12-03: group work into one delivery, no small standalone patches; owner requests grouped execution of all feasible work and no intermediate confirmation; ask only for direct owner action",
+  "handover_20261204": {
+    "date": "2026-12-04",
+    "scope": "V2 handover metadata only; no source/test/OTA/automation changes",
+    "private_folder_id": "185eaYewZFSSbJKf_oDIZdpO1WdTS4Uc3",
+    "owner_machine": "Owner reports V2 successfully removed/unregistered on original machine after using R1 cleanup. Scope exact VSTO registration, not verified removal of all V2 files or other devices.",
+    "cleanup_record": {
+      "name": "LCI_Office_2.0_Go_DangKy_V2_R1.zip",
+      "drive_id": "1B-v5Yxb5tsOBdfUlJe8VoJM8XhMkGI9A",
+      "bytes": 6832,
+      "sha256": "b0a7d50fc6fba6bcc725c020845352269482b52d0ef799d196eaac1936934c5f",
+      "role": "Archive of previously supplied exact registration-removal tool; owner reported success, no returned KetQua.txt verified here.",
+      "private_access_verified": true
+    },
+    "source_metadata_verified": "Main 205-entry review archive, frozen Demo 197-entry review archive, 118-case acceptance-plan ZIP: exact existing Drive hashes and sizes match checkpoint; owner-only access confirmed. No archive contents changed or rerun.",
+    "v1_reference": "V1 FIX11 R1 is a separate TEST candidate, 38/38 package entries verified; not approved/accepted. Record for future parity review only if owner explicitly directs; do not silently merge or replace frozen V2 Demo or main source.",
+    "v1_checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   }
 }
