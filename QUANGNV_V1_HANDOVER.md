@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật 04/12/2026 — 1.0.1 FIX12 R1 Full Setup TEST (mốc mới nhất).** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật 04/12/2026 — FIX13 R1 đang chờ biên dịch Windows; FIX12 R1 là Full Setup TEST gần nhất.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -10,7 +10,20 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
-## 2. Mốc mới nhất — FIX12 R1
+## Mốc đang thực hiện — FIX13 R1 (04/12/2026)
+
+- Chủ dự án báo đã cài được FIX12 R1, nhưng phát sinh 7 nhóm lỗi. Đã sửa nguồn FIX13 R1, **chưa đóng gói Full Setup mới**; FIX12 R1 vẫn là bản TEST đóng gói gần nhất.
+- 01: manifest bộ cài theo phạm vi người dùng, mã thoát phản ánh kết quả thật; chưa xác minh PCA không xuất hiện trên Windows.
+- 02: file hồi quy chủ dự án gửi có 2 bảng, 2 đối tượng vẽ và 1 section; sửa chèn đoạn riêng, dựng đường kẻ mẫu độc lập, đối chiếu nội dung/cấu trúc/đường kẻ, mã bước lỗi. Chưa chạy Word. Không lưu nội dung tài liệu vào kho công khai.
+- 03–04: chỉ hỏi xác nhận khi văn bản đã có nội dung; mọi nút thông báo thêm mẫu căn theo chiều cao client và có khoảng đệm dưới.
+- 05: giao diện kết quả chuẩn hóa Home: loại văn bản/căn cứ 8 pt, tiêu đề 11 pt, nội dung 10 pt, giảm khoảng cách, giữ đủ nội dung.
+- 06: đường dẫn `ota-baseline-v1/latest.json` xác minh trả 404; feed cũ `ota-universal/latest.json` schema 1 khác schema 2 của BaselineV1. Đã sửa trạng thái thiếu kênh, không coi là cập nhật thành công, không tải bản không tương thích; cần chỉ đạo riêng nếu thiết lập feed tương thích.
+- 07: bỏ ô QNV và căn lại thanh bên AI Config. Go AI Config và OTA Center đã cross-build Windows x86; Go test/vet x86/x64 đạt cho ba dự án Go. Không chạy EXE.
+- VBA 615 thủ tục (611 cũ giữ nguyên, 3 sửa, 1 thêm); giữ toàn bộ 38 mẫu, 2 Ribbon; 477 ca Word (386 cũ +91 mới) NOT_RUN.
+- [Kho FIX13 R1](https://drive.google.com/drive/folders/1Bhth9CpH0MxnU7Xs9wC1Y9NXc-NkGz3h), [nguồn mốc](https://drive.google.com/file/d/1X4goIMxzeT4rnLAD4B8mrue1NCVaX4Qo/view), [bộ biên dịch Windows](https://drive.google.com/file/d/1sUxVgMarT3DpebGEZcECD78ME1dTZ7f4/view), [hồ sơ hai đầu ra Go](https://drive.google.com/file/d/14aOLoEZA_yzFYOWaeO5Hm3KJqrcF4Scv/view), [xác minh](https://drive.google.com/file/d/1nYSDSEencBn1nG6k8qChI_zmLmSoBG0h/view). 4/4 tệp đã đối chiếu SHA-256, kích thước, quyền riêng tư.
+- **Việc tiếp theo:** nhận `QuangNV_V1_FIX13_R1_KetQua.zip` chứa DOTM readback và DLL Home; xác minh, tích hợp vào nền FIX12, giữ nguyên 34/38 thành phần, thay đúng 4 thành phần, đóng Full Setup TEST. Không yêu cầu biên dịch lại Go. Chưa có kết quả nghiệm thu Word/Windows, chưa ký. Không đổi V2/OTA.
+
+## 2. Mốc Full Setup gần nhất — FIX12 R1
 
 Chủ dự án đã tổng hợp và yêu cầu sửa đồng loạt ba nhóm lỗi: (01) chuẩn hóa chữ đen, nền trắng, xóa màu đánh dấu soát lỗi; (02) thêm mẫu cả Hành chính/Đảng vào cuối trang thực tế đang có nội dung, tên mẫu/số trang trước và sau thao tác, nút Thêm mẫu xanh lá, bảo toàn nội dung cũ; (03) thông báo tiếng Việt có dấu, nút tiếng Việt. Đã sửa nguồn VBA (614 thủ tục; 575 cũ giữ nguyên, 30 sửa, 9 thêm); giữ 38 mẫu và 2 XML Ribbon. Vị trí chèn phức tạp có thể bị từ chối để tránh làm hỏng nội dung; nút hệ thống còn phụ thuộc locale. Chưa nghiệm thu thực tế.
 
