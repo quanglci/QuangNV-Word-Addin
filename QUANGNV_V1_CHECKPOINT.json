@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-03",
+  "updated_date": "2026-12-04",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -53,9 +53,21 @@
       "role": "Source-only provenance, 38 historical targets, 22 recovered source/data targets, 16 absent binary outputs, original 224-case regression ledger."
     }
   },
-  "latest_v1_working_source": null,
+  "latest_v1_working_source": {
+    "name": "QuangNV_V1_FIX11_R1_SOURCE_REVIEW_ONLY.zip",
+    "drive_id": "1bgaF0IdzZzRrXmXHK_ZY_sLuPA4njw18",
+    "sha256": "e95d65f9b17b27a1a10938919c9e1729313246ed304ff8ec31f4dc521427d0fe",
+    "bytes": 435343,
+    "role": "SOURCE_REVIEW_ONLY cumulative V1 overlay (28 selected editable source/data files; 14 changed and 14 unchanged), with exact parent provenance and manifests. Not a complete integrated build or installer.",
+    "parents": [
+      "editable_vba",
+      "original_handover_bundle",
+      "stable_review"
+    ],
+    "private_access_verified": true
+  },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "Latest V1 project-record development base is 1.0.1 RC2 FIX10 R2, distinct from the published OTA 26.11.25.2. No later local V1 was independently verified. On first V1-specific change, start with exact authenticated editable base or a verified newer owner-approved V1, create a separate private V1 working copy. Never overwrite the frozen baseline.",
+  "baseline_note": "FIX10 R2 is the immutable V1 development base; FIX11 R1 is the latest separate cumulative V1 source-review overlay. No later installed/local version independently verified. Continue from this overlay and authenticated parents, never overwrite the frozen baseline. Published OTA 26.11.25.2 is distinct.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -64,14 +76,15 @@
     "payload_sha256": "7972ae101b6408c9a12e275a1eaf2bd7663d50c9bc3991b9e70fe92bdc1a6eed",
     "status": "PRESERVE; re-read before any authorized release action. No publication or feed changes authorized by this handover."
   },
-  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test.",
+  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check.",
   "validation": {
     "baseline": "SOURCE_REFERENCE_ONLY",
     "word_x86": "NOT_RUN",
     "word_x64": "NOT_RUN",
     "inherited_regressions": "224 original cases across six matrices, NOT_RUN",
     "setup": "Historical review-only EXE exists in project records; no current approved installable output established; 16 historical binary targets absent from stable review.",
-    "security": "SECURITY_HOLD / RELEASE_HOLD; earlier V1 incidents and unresolved V2 incidents must not be conflated or assumed cleared. Require qualified assessment covering relevant exact source and affected artifacts and authorized isolated Windows/Word before any affected build/run. No blocked-sample recovery or antivirus bypass."
+    "security": "SECURITY_HOLD / RELEASE_HOLD; earlier V1 incidents and unresolved V2 incidents must not be conflated or assumed cleared. Require qualified assessment covering relevant exact source and affected artifacts and authorized isolated Windows/Word before any affected build/run. No blocked-sample recovery or antivirus bypass.",
+    "fix11_r1": "SOURCE_REVIEW_ONLY; 224 inherited + 65 new Word cases NOT_RUN; no affected compilation, execution, signing, deployment, performance measurement or security clearance."
   },
   "rules": {
     "preserve": [
@@ -85,6 +98,24 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "READY_FOR_OWNER_V1_REQUEST; no modification or deployment yet.",
-  "last_completed": "Separate V1-only handover and checkpoint established."
+  "next": "SECURITY_HOLD / RELEASE_HOLD: qualified independent assessment of relevant exact sources/artifacts and authorized isolated Windows/Word required before affected compilation or execution. Resolve 16 missing historical binary outputs through approved clean source provenance, complete integration and 289 Word regression cases, x86/x64 installer and rollback acceptance, signing, then approved Universal Full Setup release. Do not publish while hold remains.",
+  "last_completed": "FIX11 R1 source-review overlay integrated and privately archived with original and added regression ledger, exact provenance and SHA-256 manifest. No V2 or OTA changes.",
+  "fix11_r1_review": {
+    "scope": "V1-001 to V1-005 only",
+    "template_bodies_unchanged": 38,
+    "ribbon_xml_unchanged": 2,
+    "vba_procedures_before": 603,
+    "vba_procedures_after": 605,
+    "old_procedures_unchanged": 593,
+    "old_procedures_changed": 10,
+    "added_procedures": 2,
+    "changes": [
+      "Black text after template normalization; retain yellow placeholders.",
+      "Interactive template insertion into current empty editable document only; reject nonempty or unsafe documents; developer-only draft path retained.",
+      "Standard window z-order for reviewed dialogs and progress/results windows; installed callback behavior unverified.",
+      "Native Word custom undo record for both indicator families.",
+      "Whitespace skip-absent-pattern checks, bounded offline dictionary predicate cache and regex reuse, normalization debug-expression and screen-state changes."
+    ],
+    "limitations": "Source/static and independent reference-model evidence only. All 289 Word cases NOT_RUN. No verified installed callback identity; screenshot shows LCI 2.0 TEST, so V1 attribution is unconfirmed. No proven runtime speedup, complete integration or release readiness."
+  }
 }
