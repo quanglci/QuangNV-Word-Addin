@@ -1,51 +1,54 @@
-# QUANGNV V1 — HỒ SƠ TIẾP TỤC RIÊNG
+# QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Ngày lập: 03/12/2026.** Đây là điểm vào riêng của QuangNV Word Add-in V1, không phải LCI Office 2.0/V2. Không sửa V2 khi chủ dự án gọi lệnh V1.
+**Cập nhật 04/12/2026 — 1.0.1 FIX11 R1 Full Setup TEST.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
-## Lệnh gọi nhanh (dùng cả cuộc chat mới)
+## 1. Mở lại dự án
 
 ```text
-MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]
+MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu]
 ```
 
-Đọc tệp này và [QUANGNV_V1_CHECKPOINT.json](./QUANGNV_V1_CHECKPOINT.json) phiên bản mới nhất trước khi sửa. Dùng các connector được chủ dự án cấp quyền. Nếu không truy cập được nguồn chính xác, báo thiếu quyền hoặc thiếu tệp; không tự đoán, không dùng V2 hoặc snapshot cũ thay thế.
+Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
-## 1. Bản nền đúng và nguồn cần lấy
+## 2. Mốc đã chốt
 
-- **V1 phát triển:** QuangNV 1.0.1 RC2 FIX10 R2 (mốc mới nhất được ghi nhận trong hồ sơ), chưa có xác nhận bản V1 cục bộ mới hơn. **V1 OTA đã công bố:** 26.11.25.2; đây là mốc phát hành riêng, không đồng nhất với ứng viên FIX10 R2.
-- Mã VBA: 603 thủ tục trong Module1.bas; SHA-256 `6773322888c8b9ac9c0779bf115d17f07cb3cccb15c31511437e6c345fe0b83d`. Khi cần chỉnh VBA, dùng đúng nguồn editable, không chỉnh trực tiếp DLL/EXE hoặc bản đang cài. Nếu chủ dự án có bản V1 mới hơn, xác minh nguồn và dòng kế thừa trước khi đổi mốc.
-- Bản nguồn V1 riêng tiếp theo sẽ được lưu mới trong kho Drive riêng. Không ghi đè bản nền, không lấy bản V2 làm nguồn V1. Con trỏ bản tích lũy mới nhất là `latest_v1_working_source` trong checkpoint V1 (hiện chưa có bản sửa riêng).
-
-| Tài liệu | Tên chính xác / vai trò |
+| Mốc | Trạng thái |
 |---|---|
-| Frozen V1 reference, despite filename suffix ChotMoc_V2; not V2 source or runnable installer. | `QuangNV_V1_FIX10_R2_ChotMoc_V2.zip` |
-| Latest recorded editable V1 VBA base; 603 procedures and all original FIX10 R2 changes; not an authorization to run historical build scripts. | `QuangNV_1.0.1_RC2_TT_FIX10_R2_DEV_BUILD.zip` |
-| V1 source and component records; not a complete integrated build tree. | `QuangNV_V1_FIX10_R2_BoNguon_BanGiao.zip` |
-| Historical setup source/manifest/verification record, missing required binary payloads. | `QuangNV_FIX10_R2_FullSetup_Source_Record.zip` |
-| Source-only provenance, 38 historical targets, 22 recovered source/data targets, 16 absent binary outputs, original 224-case regression ledger. | `QuangNV_Stable_Consolidated_Source_Review_20261203.zip` |
+| 03/12 — FIX10 R2 | Nền V1 bất biến; các gói nguồn và lịch sử được lưu theo checkpoint. |
+| 04/12 — FIX11 R1 | Bản vá 5 nhóm lỗi: chữ trắng mẫu văn bản; chèn mẫu vào Word hiện tại nếu tài liệu trống phù hợp; hiển thị hộp thoại; Ctrl+Z chỉ dấu cả Hành chính/Đảng; tối ưu tạo mẫu, khoảng trắng, soát offline, chuẩn hóa. Mức sửa nguồn, chưa khẳng định nghiệm thu. |
+| 04/12 — Nguồn và nền | 605 thủ tục (593 cũ giữ nguyên, 10 sửa, 2 thêm), 38 mẫu và 2 Ribbon giữ nguyên. 11/11 tệp VBA/Ribbon kiểm tra đạt. DOTM nền của chủ dự án trùng SHA-256 FIX10 R2. |
+| 04/12 — Windows readback | 27/27 hash đầu vào, 11/11 hash/kích thước đầu ra đạt; 10 đầu ra C# có exit 0 theo log; lệnh Compile VBA được báo đã thực hiện, chưa kiểm chứng runtime độc lập. |
+| 04/12 — DOTM tích hợp | Thay đúng word/vbaProject.bin, 40/41 part giữ nguyên, 6/6 module/form đọc lại khớp sau chuẩn hóa, 12 luồng form không đổi. |
+| 04/12 — Full Setup TEST | Đã đóng gói 38/38 thành phần, kiểm lại byte nhúng và hash EXE, lưu riêng tư. Go test/vet/build ghi nhận PASS; chưa nghiệm thu Windows/Word. |
 
-ID Drive, SHA-256 và kích thước đã ghi đầy đủ trong checkpoint V1. Đã đối chiếu metadata riêng tư của cả năm tệp. Không công khai mã nguồn; không tải lại tệp bị chặn bằng đường vòng. Hồ sơ gốc tham chiếu bất biến tại [QUANGNV_PROJECT_STATE.md (mốc lập bàn giao)](https://github.com/quanglci/QuangNV-Word-Addin/blob/ce3f22b4518ef7fac51fb78bde4587273c2ff96c/QUANGNV_PROJECT_STATE.md), tìm các mục TT-FIX10-R2, V1 FREEZE / V2 FUNCTIONAL PARITY BASELINE, CLEANUP 0.4. Không lấy các yêu cầu riêng của V2 trong lịch sử làm thay đổi V1 mặc định.
+## 3. Tệp mốc chính — giữ nguyên các bản cũ
 
-## 2. Yêu cầu phải bảo toàn
+| Tệp | Định danh lưu trữ Drive |
+|---|---|
+| Nguồn FIX11 R1 overlay | 1bgaF0IdzZzRrXmXHK_ZY_sLuPA4njw18 |
+| [Hồ sơ nguồn Full Setup tích lũy](https://drive.google.com/file/d/1MWP--W1scIo2PvOhFzoxQT_3_5OBwr1U/view) | 1MWP--W1scIo2PvOhFzoxQT_3_5OBwr1U |
+| [ZIP Windows readback](https://drive.google.com/file/d/1iKuzUgj3xTaoNdkhFkhmmmiQH90kB9j4/view) | 1iKuzUgj3xTaoNdkhFkhmmmiQH90kB9j4 |
+| DOTM nền FIX10 R2 | 1XUd7szEuUJrXeRjsJ3AmS4wYyta8eG6E |
+| DOTM tích hợp FIX11 R1 | 1ygIAPszlKl7feY2rf_twsuUmIuk2Xqgl |
+| Full Setup Universal TEST | 1fBoRLlvK3Yz3jvJ7IB9NuwepeGBy5E_7 |
+| [Báo cáo Full Setup](https://drive.google.com/file/d/1B_TwTMdqUsmvaiOq0g7JiblmicqdE2ZH/view) | 1B_TwTMdqUsmvaiOq0g7JiblmicqdE2ZH |
+| [Báo cáo readback](https://drive.google.com/file/d/168RvBsFosdMGDQt-1t1eOZ-DXhx1ylLG/view) | 168RvBsFosdMGDQt-1t1eOZ-DXhx1ylLG |
 
-- 38 mẫu (20 hành chính, 18 Đảng), giao diện Home và Thể thức Văn bản đã duyệt; nguyên tắc A01–A21, Fix V7, KG/TITLE/PAGE/SECTION/UNICODE, FIX08–FIX10 R2 và các bản sửa tích lũy của V1. Không tự giảm cỡ chữ 14pt của tên cơ quan để vừa dòng; giữ quy tắc bố trí riêng từng loại.
-- Đường kẻ thể thức đúng vai trò, nét đơn đen 0,5pt, không bóng/hiệu ứng; tạo mới hoặc thay mới theo FIX10 R2; giữ dấu sao và năm gạch Đảng; không thêm đường dưới trích yếu công văn. Bảo toàn dữ liệu, trường, bảng, sơ đồ, đường viền có ý nghĩa. Chữ ký hành chính bảy đoạn trống Exactly 13pt theo hồ sơ V1; giữ quy tắc Đảng của V1. Không tự đưa yêu cầu bảy đoạn Single 13pt của V2 vào V1.
-- Giữ cụm tiêu đề/ghi chú và biểu kèm theo đúng phân trang, Nơi nhận và chữ ký; không tạo trang trắng thừa hoặc làm mất nội dung.
-- Đầy đủ quản lý đơn vị, tùy chọn và chuyển cấu hình; các tiện ích Word; AI, từ điển, cấu hình, chế độ soát/sửa, tiến độ và bảng kết quả. Không thay UI hay loại bỏ tính năng để tiết kiệm thời gian.
-- Universal Windows/Office x86/x64, cập nhật OTA tích lũy có đồng ý, xác minh chữ ký/SHA-256, sao lưu và phục hồi; không cưỡng bức đóng Word, không xóa dữ liệu hoặc add-in khác. Chỉ một bộ cài Universal sau nghiệm thu.
+EXE 35.102.720 byte; SHA-256 `034bb150a4a622677d4a3f6fdfa9aae5c29305bef43702acbc85a32c408cd226`. Chỉ là bản TEST chưa ký, chưa nghiệm thu x86/x64, không khẳng định cài được mọi máy. Hồ sơ nguồn ZIP 140 mục SHA-256, có đúng nguồn VBA/C#/Go, manifest và log, dữ liệu; đầu ra nhị phân lưu riêng. Dùng các tệp và bố mẹ chính xác tại checkpoint, không coi archive nguồn là bộ cài tự chạy. 7/7 tệp mới lưu đã đối chiếu hash/kích thước và quyền riêng tư. Không tải lại mẫu bị chặn qua đường vòng. Mọi chi tiết hash, ID và trạng thái ở checkpoint.
 
-## 3. Quy trình sửa riêng V1
+## 4. Quy tắc giữ chức năng
 
-1. Đọc checkpoint V1 mới nhất, chọn đúng bản nguồn tích lũy hoặc FIX10 R2 đã chốt; nếu có mốc V1 mới hơn, xác minh trước. Đọc đúng yêu cầu và các bản sửa liên quan, không dựng lại toàn bộ.
-2. Sửa theo yêu cầu trên bản sao nguồn V1 riêng, ưu tiên một nhóm thay đổi thực chất; không tự chuyển sang V2. Bảo toàn toàn bộ chức năng không liên quan. Ghi rõ diff, tệp thay đổi, kết quả và giới hạn.
-3. Chỉ thực hiện phân tích/kiểm tra an toàn phù hợp trong thời gian còn HOLD. Không chạy chuỗi bị cảnh báo, không phục hồi mẫu bị chặn, không tắt hoặc né antivirus. Thẩm định độc lập đúng phạm vi và môi trường Word cô lập được phép là điều kiện trước build/run liên quan. Không giả lập kết quả Windows.
-4. Giữ 224 ca hồi quy gốc, bổ sung ca lỗi cụ thể; chỉ đánh PASS khi có bằng chứng phù hợp. Đối chiếu Word x86/x64, dữ liệu, UI, cài đặt, nâng cấp và rollback trước phát hành. Hiện 224 ca chưa nghiệm thu Word; bộ nguồn đối chiếu thiếu 16 đầu ra binary và không phải bộ cài chạy được.
-5. Lưu nguồn tích lũy riêng tư và manifest SHA-256, kiểm tra upload, cập nhật **QUANGNV_V1_CHECKPOINT.json** và hồ sơ này. Kiểm tra xung đột trước khi ghi. Không đưa mã nguồn nghiệp vụ, tệp văn bản, API key, token hoặc khóa ký riêng lên GitHub công khai.
-6. Giữ OTA 26.11.25.2; không sửa feed, bộ cài đã phát hành, hay V2. Chỉ công bố V1 mới khi có đủ thẩm định, kiểm thử thực tế, ký và chủ dự án chấp thuận. Nếu thay đổi V1 cần chuyển sang V2, lập danh sách riêng và chỉ chuyển khi được yêu cầu.
+- 38 mẫu (20 hành chính, 18 Đảng), Home và Thể thức Văn bản, A01–A21, Fix V7, KG/TITLE/PAGE/SECTION/UNICODE, FIX08–FIX10 R2 và FIX11 R1. Không bỏ chức năng hoặc làm lại toàn bộ.
+- Đường kẻ nét đơn đen 0,5pt không bóng/hiệu ứng; giữ đúng vai trò, dấu sao và năm gạch Đảng; không thêm đường dưới trích yếu công văn. Không tự giảm cỡ tên cơ quan 14pt. Chữ ký hành chính bảy đoạn Exactly 13pt; không áp yêu cầu Single 13pt của V2. Giữ bố cục, biểu, Nơi nhận/chữ ký, nội dung, trường, bảng và dữ liệu.
+- Đầy đủ quản lý đơn vị, tùy chọn, chuyển cấu hình, tiện ích Word, AI và từ điển, chế độ soát/sửa, tiến độ/kết quả, Universal setup, OTA, rollback/gỡ; giữ UI đã duyệt.
+- V1 OTA đã công bố 26.11.25.2 là mốc riêng, không đồng nhất FIX11 R1. Không sửa feed hoặc V2 mặc định.
 
-## 4. Trạng thái bàn giao
+## 5. Tiếp tục theo chỉ đạo chủ dự án
 
-- Nền V1 FIX10 R2 và các gói tham chiếu đã kiểm tra metadata. Không phát sinh sửa mã, build, chạy Word hay phát hành ở mốc tạo hồ sơ này.
-- SECURITY_HOLD / RELEASE_HOLD còn hiệu lực với các thành phần liên quan; không suy luận V1 an toàn hoặc V2 đã được giải tỏa từ lịch sử.
-- V2/Demo và lịch tự động V2 không thay đổi. Lệnh MỞ V1 chỉ chuyển phạm vi cuộc làm việc sang V1; không tự bật tác vụ tự động hoặc giải tỏa HOLD.
-- Lần sau: thực hiện yêu cầu sửa V1 cụ thể từ đúng nguồn, lưu một phiên bản tích lũy riêng, không cập nhật checkpoint V2.
+Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiện nhiệm vụ được giao. Mỗi lần bàn giao: ghi rõ phiên bản, tệp/đường dẫn, thao tác trực tiếp trong chat, kết quả cần gửi; không bắt đọc TXT. Không lặp kiểm tra đầu vào/biên dịch đã đạt nếu không có lý do cụ thể. Sửa đúng bản tích lũy, lưu nguồn/diff/hash và sổ sau mỗi mốc được yêu cầu.
+
+**Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm của chủ dự án. Chưa có bằng chứng cài FIX11 R1 trên máy gốc; 289 ca Word (224 cũ + 65 mới) NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
+
+## 6. Lịch sử tham chiếu
+
+[Hồ sơ V1 gốc trước mốc FIX11 R1](https://github.com/quanglci/QuangNV-Word-Addin/blob/b2284e0e5db1c19495ffe8612f1738ac362f135d/QUANGNV_V1_HANDOVER.md), [lịch sử dự án đóng băng](https://github.com/quanglci/QuangNV-Word-Addin/blob/ce3f22b4518ef7fac51fb78bde4587273c2ff96c/QUANGNV_PROJECT_STATE.md). Các gói nền và hash cũ giữ tại checkpoint; không ghi đè.
