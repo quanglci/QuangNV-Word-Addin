@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật 04/12/2026 — FIX13 R1 Full Setup TEST (mốc mới nhất).** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật 04/12/2026 — FIX14 R1 đã sửa nguồn, chờ VBA readback; FIX13 R1 là Full Setup TEST gần nhất.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -10,7 +10,16 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
-## Mốc Full Setup mới nhất — FIX13 R1 (04/12/2026)
+## Mốc đang thực hiện — FIX14 R1 (04/12/2026)
+
+- Chủ dự án yêu cầu bỏ dòng “Vị trí yêu cầu” khỏi thông báo thành công, chèn mẫu đúng tại con trỏ thay vì cuối trang, Ctrl+Z hoàn tác toàn bộ mẫu và Ctrl+Y khôi phục; giữ xác nhận với văn bản có nội dung, không hỏi với văn bản trống.
+- Đã sửa mã nguồn: 615 → 616 thủ tục (611 cũ giữ nguyên, 4 sửa, 1 thêm); hai Ribbon, 38 mẫu, form và 11/12 đầu vào VBA giữ nguyên. Chèn theo con trỏ thu gọn ở nội dung chính, tạo đoạn độc lập, giữ nội dung trước/sau; hỗ trợ tách đoạn thông thường; từ chối vị trí không an toàn (trong bảng, danh sách, trường, liên kết, vùng khóa, vùng chọn), không tự đổi vị trí.
+- Chuẩn bị XML mẫu trong bộ nhớ, đóng bản nháp trước khi mở nhóm Undo của tài liệu chính; gom đoạn, mẫu và đường kẻ, kiểm tra sở hữu/kết thúc nhóm. Nhánh văn bản trống không ghi/xóa biến báo cáo trong nhóm Undo. MSXML 6.0 và InsertXML phải được kiểm chứng trong Word; không khẳng định đã nghiệm thu Undo/Redo hoặc định dạng.
+- [Kho FIX14 R1](https://drive.google.com/drive/folders/1ktWj3uPHtGexqg15_mFHmzMhrbopBltm), [mã nguồn và bộ biên dịch VBA](https://drive.google.com/file/d/1RqR36sU98UqOiWSZ6psjzclpojkt9grv/view), [hồ sơ xác minh](https://drive.google.com/file/d/1yE-1Sgi5vXxMJIr2svAbJBGuIWRLHljz/view). ZIP 216.717 byte, SHA-256 `86594dfbbf0e11d5438c3747d6337c805b9520980ca9c0a4e4a7453dcc5abe01`, 24/24 hash; 2/2 tệp lưu Drive đã đối chiếu hash, kích thước, riêng tư.
+- 342 ca mô hình nối chuỗi đạt, chỉ kiểm tra hợp đồng nội dung, không phải kiểm thử Word. 608 ca Word (477 cũ +131 mới) NOT_RUN. Nguồn FIX13 cha đúng 65/65 hash; 38 payload cha đã kiểm byte nhúng.
+- **Việc tiếp theo:** nhận `QuangNV_V1_FIX14_R1_KetQua.zip` (chỉ VBA), đối chiếu readback và đóng Full Setup thay đúng DOTM, giữ 37 thành phần FIX13 khác. Chưa biên dịch VBA, chưa đóng Full Setup FIX14, chưa nghiệm thu Word thực tế. V2 và OTA giữ nguyên.
+
+## Mốc Full Setup gần nhất — FIX13 R1 (04/12/2026)
 
 - Chủ dự án báo đã cài được FIX12 R1, nhưng phát sinh 7 nhóm lỗi. Đã sửa nguồn FIX13 R1, nhận kết quả biên dịch từ chủ dự án và **đóng gói Full Setup TEST FIX13 R1**; FIX12 R1 được giữ nguyên làm mốc trước.
 - 01: manifest bộ cài theo phạm vi người dùng, mã thoát phản ánh kết quả thật; chưa xác minh PCA không xuất hiện trên Windows.
