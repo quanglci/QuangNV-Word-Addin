@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật 04/12/2026 — FIX13 R1 đang chờ biên dịch Windows; FIX12 R1 là Full Setup TEST gần nhất.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật 04/12/2026 — FIX13 R1 Full Setup TEST (mốc mới nhất).** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -10,9 +10,9 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
-## Mốc đang thực hiện — FIX13 R1 (04/12/2026)
+## Mốc Full Setup mới nhất — FIX13 R1 (04/12/2026)
 
-- Chủ dự án báo đã cài được FIX12 R1, nhưng phát sinh 7 nhóm lỗi. Đã sửa nguồn FIX13 R1, **chưa đóng gói Full Setup mới**; FIX12 R1 vẫn là bản TEST đóng gói gần nhất.
+- Chủ dự án báo đã cài được FIX12 R1, nhưng phát sinh 7 nhóm lỗi. Đã sửa nguồn FIX13 R1, nhận kết quả biên dịch từ chủ dự án và **đóng gói Full Setup TEST FIX13 R1**; FIX12 R1 được giữ nguyên làm mốc trước.
 - 01: manifest bộ cài theo phạm vi người dùng, mã thoát phản ánh kết quả thật; chưa xác minh PCA không xuất hiện trên Windows.
 - 02: file hồi quy chủ dự án gửi có 2 bảng, 2 đối tượng vẽ và 1 section; sửa chèn đoạn riêng, dựng đường kẻ mẫu độc lập, đối chiếu nội dung/cấu trúc/đường kẻ, mã bước lỗi. Chưa chạy Word. Không lưu nội dung tài liệu vào kho công khai.
 - 03–04: chỉ hỏi xác nhận khi văn bản đã có nội dung; mọi nút thông báo thêm mẫu căn theo chiều cao client và có khoảng đệm dưới.
@@ -21,9 +21,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 - 07: bỏ ô QNV và căn lại thanh bên AI Config. Go AI Config và OTA Center đã cross-build Windows x86; Go test/vet x86/x64 đạt cho ba dự án Go. Không chạy EXE.
 - VBA 615 thủ tục (611 cũ giữ nguyên, 3 sửa, 1 thêm); giữ toàn bộ 38 mẫu, 2 Ribbon; 477 ca Word (386 cũ +91 mới) NOT_RUN.
 - [Kho FIX13 R1](https://drive.google.com/drive/folders/1Bhth9CpH0MxnU7Xs9wC1Y9NXc-NkGz3h), [nguồn mốc](https://drive.google.com/file/d/1X4goIMxzeT4rnLAD4B8mrue1NCVaX4Qo/view), [bộ biên dịch Windows](https://drive.google.com/file/d/1sUxVgMarT3DpebGEZcECD78ME1dTZ7f4/view), [hồ sơ hai đầu ra Go](https://drive.google.com/file/d/14aOLoEZA_yzFYOWaeO5Hm3KJqrcF4Scv/view), [xác minh](https://drive.google.com/file/d/1nYSDSEencBn1nG6k8qChI_zmLmSoBG0h/view). 4/4 tệp đã đối chiếu SHA-256, kích thước, quyền riêng tư.
-- **Việc tiếp theo:** nhận `QuangNV_V1_FIX13_R1_KetQua.zip` chứa DOTM readback và DLL Home; xác minh, tích hợp vào nền FIX12, giữ nguyên 34/38 thành phần, thay đúng 4 thành phần, đóng Full Setup TEST. Không yêu cầu biên dịch lại Go. Chưa có kết quả nghiệm thu Word/Windows, chưa ký. Không đổi V2/OTA.
+- **Kết quả Windows đã nhận:** [ZIP gốc từ chủ dự án](https://drive.google.com/file/d/1IFEoBbkMquGdgc3x4iR5VJAlxemyKNES/view), CRC đạt, 15/15 đầu vào, 2/2 đầu ra khớp hash/kích thước. C# và VBA exit 0 theo log; 6/6 module đọc lại khớp sau chuẩn hóa, 12/12 luồng form giữ nguyên; ThisDocument chỉ có Attribute. DLL Home CLR flags 0x1.
+- **DOTM tích hợp:** Drive ID 1nUXN7tLK7I-NYBF0FCRQEKXX6LvRYBj1, 1.223.506 byte, SHA-256 `9720f7ac3906a46b85592444754831dca285c0351bd9d23550f8a1bae1294b15`. 40/41 part nền FIX12 giữ nguyên, 51 quan hệ nội bộ, 0 external.
+- **Full Setup FIX13 R1 Universal TEST:** Drive ID 1ABqhCxVcpYCF146t4az1Isq3jABM83I4, 33.924.096 byte, SHA-256 `c05051a6d74920d7b9706e77a878b4204bec606ae20d83911d6a3e31f0f1d751`. 38/38 byte nhúng được đối chiếu, 34 giữ nguyên FIX12 và đúng 4 đích thay (DOTM, Home DLL, AI Config, OTA Center). Go test Linux, vet Windows x86/x64, build Windows x86 PASS. RT_MANIFEST ID 1 đúng byte (asInvoker, uiAccess=false), giữ icon. Chưa chạy trên Windows, chưa ký, chưa nghiệm thu PCA, cài mới/nâng cấp/rollback, 477 ca Word NOT_RUN.
+- **[Hồ sơ nguồn tích lũy cuối](https://drive.google.com/file/d/16LHkhpBMse1IXrz1hWxG3t8t6xfloR_8/view)**: 65/65 mục hash, CRC đạt; chứa mốc nguồn FIX13 chính xác, kit Windows bên trong, nguồn đóng gói cuối, manifest, log và các con trỏ cha FIX12/FIX11. [Báo cáo Full Setup](https://drive.google.com/file/d/1f6IbTiSR6cmm4IOGWZVKd0e9UmOxyTyX/view), [báo cáo readback](https://drive.google.com/file/d/1ftDY90cyoTxzBz1jCxcL79NVWHa8l--N/view). 6/6 tệp mốc bổ sung đã kiểm tra SHA-256/kích thước và quyền riêng tư.
+- **Việc tiếp theo:** chờ chỉ đạo và kết quả kiểm tra thực tế của chủ dự án, nhất là file mẫu 30. HC(1).docx, mẫu trên trang trống/đã có nội dung, bố cục hộp thoại, PCA và AI Config. Không cần biên dịch lại. OTA chưa có feed ký tương thích nền 1.0.x; chỉ xử lý thông báo thiếu kênh, không coi kiểm tra OTA đã thành công. Không đổi V2/OTA, không phát hành chính thức.
 
-## 2. Mốc Full Setup gần nhất — FIX12 R1
+## 2. Mốc Full Setup trước — FIX12 R1
 
 Chủ dự án đã tổng hợp và yêu cầu sửa đồng loạt ba nhóm lỗi: (01) chuẩn hóa chữ đen, nền trắng, xóa màu đánh dấu soát lỗi; (02) thêm mẫu cả Hành chính/Đảng vào cuối trang thực tế đang có nội dung, tên mẫu/số trang trước và sau thao tác, nút Thêm mẫu xanh lá, bảo toàn nội dung cũ; (03) thông báo tiếng Việt có dấu, nút tiếng Việt. Đã sửa nguồn VBA (614 thủ tục; 575 cũ giữ nguyên, 30 sửa, 9 thêm); giữ 38 mẫu và 2 XML Ribbon. Vị trí chèn phức tạp có thể bị từ chối để tránh làm hỏng nội dung; nút hệ thống còn phụ thuộc locale. Chưa nghiệm thu thực tế.
 
@@ -33,7 +37,7 @@ Chủ dự án đã tổng hợp và yêu cầu sửa đồng loạt ba nhóm l�
 - Full Setup Universal TEST Drive ID 1Jeqku4cgOp2P-aenlKnZxcqw6dJpjjz8, 33.912.832 byte; SHA-256 `9599c643774f9ba358c0dff1691fe6b2fb317d5ea27400d5dbf1a7843fb3ea04`. 38/38 đích kiểm byte nhúng, 37/38 trùng FIX11 R1. Go test Linux/vet x86+x64/build x86 PASS, không chạy EXE. Bản chưa ký, chưa nghiệm thu cài/rollback/Word x86/x64 hoặc AV cuối. [Báo cáo xác minh](https://drive.google.com/file/d/1e0_XBj7RCq6mFGhdJazrN2wGhgkEwPAt/view).
 - 5/5 tệp mốc mới trên Drive khớp SHA-256 và kích thước, chỉ chủ sở hữu. 386 ca Word (289 cũ +97 mới) NOT_RUN. Không đổi V2, OTA, bản đang cài.
 
-**Việc tiếp theo:** chờ chỉ đạo hoặc phản hồi thử FIX12 R1. Không yêu cầu build lại đầu vào đã đạt. Chỉ sửa theo yêu cầu cụ thể và lưu mốc mới; không phát hành khi chưa nghiệm thu.
+**Việc tiếp theo ở mốc lịch sử FIX12:** đã chuyển sang FIX13 R1; xem mốc mới nhất phía trên. Không yêu cầu build lại đầu vào đã đạt. Chỉ sửa theo yêu cầu cụ thể và lưu mốc mới; không phát hành khi chưa nghiệm thu.
 
 ## 3. Mốc lịch sử FIX11 R1 đã chốt
 
@@ -72,7 +76,7 @@ EXE 35.102.720 byte; SHA-256 `034bb150a4a622677d4a3f6fdfa9aae5c29305bef43702acbc
 
 Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiện nhiệm vụ được giao. Mỗi lần bàn giao: ghi rõ phiên bản, tệp/đường dẫn, thao tác trực tiếp trong chat, kết quả cần gửi; không bắt đọc TXT. Không lặp kiểm tra đầu vào/biên dịch đã đạt nếu không có lý do cụ thể. Sửa đúng bản tích lũy, lưu nguồn/diff/hash và sổ sau mỗi mốc được yêu cầu.
 
-**Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm FIX12 R1. Chưa có bằng chứng cài FIX12 R1 trên máy gốc; 386 ca Word (289 cũ + 97 mới) NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
+**Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm FIX13 R1. Chủ dự án báo đã cài FIX12 R1; chưa có bằng chứng cài FIX13 R1; 477 ca Word (386 cũ + 91 mới) NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
 
 ## 7. Lịch sử tham chiếu
 
