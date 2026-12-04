@@ -54,22 +54,20 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_FIX13_R1_FullSetup_Source_Record_20261204.zip",
-    "drive_id": "16LHkhpBMse1IXrz1hWxG3t8t6xfloR_8",
-    "bytes": 1443949,
-    "sha256": "05cf4f2145ba920498c00f679ea9732d976a919e8d3268dc832826ada820a1ae",
-    "role": "Latest FIX13 R1 cumulative source and final Full Setup evidence, 65/65 manifest entries and CRC verified; contains exact prior FIX13 source milestone and Windows VBA/Home build kit, updated installer manifest/source and logs. Use exact parent records for preserved component sources and payloads, not a standalone installer.",
-    "private_access_verified": true,
+    "name": "QuangNV_V1_FIX14_R1_BUILD_VBA.zip",
+    "drive_id": "1RqR36sU98UqOiWSZ6psjzclpojkt9grv",
+    "bytes": 216717,
+    "sha256": "86594dfbbf0e11d5438c3747d6337c805b9520980ca9c0a4e4a7453dcc5abe01",
+    "module1_sha256": "8d41c868c5f3ddc77006867ed6f28de626a3a3f95a73cef2cadb001584d50d5a",
+    "role": "FIX14 R1 cumulative VBA source milestone and native VBA-only compile kit; 24/24 archive hashes, 12 build inputs, 11 unchanged. Exact FIX13 full source parent required for unchanged components. Not a full installer.",
     "parents": [
-      "fix13_r1_source_milestone",
-      "fix13_r1_build_milestone.go_record",
-      "fix12_r1_working_source",
-      "fix11_r1_build_record.source_record"
+      "fix13_r1_working_source",
+      "latest_v1_build_record"
     ],
-    "module1_sha256": "88f063a260a2ba60f3ef796170e2091b9add3e0a63fa4535bd380f6032b49036"
+    "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX10 R2 immutable baseline; FIX11 and FIX12 TEST milestones preserved; FIX13 R1 latest cumulative working source and latest assembled TEST installer. Owner reports FIX12 installed; FIX13 installation not confirmed. Published OTA separate.",
+  "baseline_note": "FIX13 R1 latest assembled TEST installer remains unchanged. FIX14 R1 latest cumulative VBA working source pending native Word compilation. FIX11/FIX12 and FIX10 R2 frozen history retained.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -78,7 +76,7 @@
     "payload_sha256": "7972ae101b6408c9a12e275a1eaf2bd7663d50c9bc3991b9e70fe92bdc1a6eed",
     "status": "PRESERVE; re-read before any authorized release action. No publication or feed changes authorized by this handover."
   },
-  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check. 2026-12-04 handover: 7/7 V1 archived file sizes/hashes matched local bytes and owner-only Drive permissions; full setup manifest and each of 38 embedded payloads rechecked. No new build/run. 2026-12-04 FIX12: 5/5 newly archived Drive SHA-256/size matched local bytes and owner-only access; 47-entry source record hash verified. 2026-12-04 FIX13 source milestone: 4/4 Drive archived SHA-256/size match and owner-only access confirmed; source archives CRC/hash verified. 2026-12-04 final FIX13: 65-entry source record CRC/hash verified; all 38 payload bytes verified inside final EXE; 6/6 additional Drive archived files matched local SHA-256/size and owner-only permissions.",
+  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check. 2026-12-04 handover: 7/7 V1 archived file sizes/hashes matched local bytes and owner-only Drive permissions; full setup manifest and each of 38 embedded payloads rechecked. No new build/run. 2026-12-04 FIX12: 5/5 newly archived Drive SHA-256/size matched local bytes and owner-only access; 47-entry source record hash verified. 2026-12-04 FIX13 source milestone: 4/4 Drive archived SHA-256/size match and owner-only access confirmed; source archives CRC/hash verified. 2026-12-04 final FIX13: 65-entry source record CRC/hash verified; all 38 payload bytes verified inside final EXE; 6/6 additional Drive archived files matched local SHA-256/size and owner-only permissions. 2026-12-04 FIX14 source milestone: 24/24 kit hash entries verified; exact FIX13 source record 65/65 hashes, all 38 parent payload bytes checked; two new Drive files size/SHA-256 matched owner-only access.",
   "validation": {
     "baseline": "SOURCE_REFERENCE_ONLY",
     "word_x86": "NOT_RUN",
@@ -88,7 +86,8 @@
     "security": "Historical V1 and V2 incidents remain separate and unresolved; no independent security clearance or final EXE AV, no release approval. Record existing owner-directed build and preserve evidence; no blocked sample recovery or protection bypass.",
     "fix11_r1": "Owner Windows build readback verified, VBA static comparison 6/6 and 12 form streams; integrated DOTM and Full Setup TEST assembled. 289 Word cases NOT_RUN. No runtime speedup proven.",
     "fix12_r1": "6/6 normalized source matches, 12/12 form streams unchanged; 386 Word cases NOT_RUN. Final EXE unsigned; no independent security assessment or AV verdict.",
-    "fix13_r1": "Owner VBA and Home DLL compiler readback verified; 15/15 inputs, 2/2 outputs, 6/6 normalized source streams, 12/12 form streams. Full Setup 38/38 payload bytes verified, four replacements only. Word/Windows/PCA runtime not accepted."
+    "fix13_r1": "Owner VBA and Home DLL compiler readback verified; 15/15 inputs, 2/2 outputs, 6/6 normalized source streams, 12/12 form streams. Full Setup 38/38 payload bytes verified, four replacements only. Word/Windows/PCA runtime not accepted.",
+    "fix14_r1": "Source-only patch and compile kit verified; 342 independent reference text-splice cases, not Word. 608 Word scenarios NOT_RUN."
   },
   "rules": {
     "preserve": [
@@ -102,8 +101,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Wait for explicit owner instruction or FIX13 R1 trial feedback. No duplicate compilation without a concrete reason. Verify seven reported issues in Word/Windows, including original 30. HC(1).docx sample, blank/nonempty paths, actual page, dialog DPI, compact normalization results, and PCA. Missing compatible signed OTA feed remains a separate unresolved task requiring owner authorization; preserve existing Universal feed and V2. Complete applicable acceptance before release.",
-  "last_completed": "FIX13 R1 final Windows readback verified and Full Setup TEST assembled; six new private milestone files archived with size/hash and owner-only access verification. No V2/OTA changes.",
+  "next": "Receive owner FIX14 R1 VBA readback ZIP, verify exact input/output hashes and six VBA source streams, integrate only VBA project into FIX13 DOTM, replace only DOTM in 38-target Full Setup. Verify native Ctrl+Z/Redo and caret insertion on blank/nonempty docs, both ribbons and groups. Keep other payloads, V2 and OTA unchanged.",
+  "last_completed": "FIX14 R1 scoped template insertion/Undo/dialog source milestone and compile kit archived; 2/2 new private Drive files SHA-256 and size match. No new installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -455,5 +454,76 @@
     "windows_readback_needed": "COMPLETED (owner readback verified 15/15 inputs and 2/2 outputs)",
     "payload_plan": "34 prior payload targets unchanged; 4 target replacements only after verification (DOTM, Home DLL, AI Config, OTA Center). Installer source manifest/resource and exit codes changed. Preserve FIX12 TEST until new candidate verified.",
     "limits": "Windows compiler readback verified; actual Word/Windows runtime, PCA, installation and rollback NOT_RUN. OTA compatible feed absent; no publication."
+  },
+  "fix13_r1_working_source": {
+    "name": "QuangNV_V1_FIX13_R1_FullSetup_Source_Record_20261204.zip",
+    "drive_id": "16LHkhpBMse1IXrz1hWxG3t8t6xfloR_8",
+    "bytes": 1443949,
+    "sha256": "05cf4f2145ba920498c00f679ea9732d976a919e8d3268dc832826ada820a1ae",
+    "role": "Latest FIX13 R1 cumulative source and final Full Setup evidence, 65/65 manifest entries and CRC verified; contains exact prior FIX13 source milestone and Windows VBA/Home build kit, updated installer manifest/source and logs. Use exact parent records for preserved component sources and payloads, not a standalone installer.",
+    "private_access_verified": true,
+    "parents": [
+      "fix13_r1_source_milestone",
+      "fix13_r1_build_milestone.go_record",
+      "fix12_r1_working_source",
+      "fix11_r1_build_record.source_record"
+    ],
+    "module1_sha256": "88f063a260a2ba60f3ef796170e2091b9add3e0a63fa4535bd380f6032b49036"
+  },
+  "fix14_r1_pending_build": {
+    "date": "2026-12-04",
+    "status": "SOURCE_PATCHED_NOT_COMPILED_WAITING_VBA_READBACK",
+    "archive_folder_id": "1ktWj3uPHtGexqg15_mFHmzMhrbopBltm",
+    "source_and_build_kit": {
+      "name": "QuangNV_V1_FIX14_R1_BUILD_VBA.zip",
+      "drive_id": "1RqR36sU98UqOiWSZ6psjzclpojkt9grv",
+      "bytes": 216717,
+      "sha256": "86594dfbbf0e11d5438c3747d6337c805b9520980ca9c0a4e4a7453dcc5abe01",
+      "module1_sha256": "8d41c868c5f3ddc77006867ed6f28de626a3a3f95a73cef2cadb001584d50d5a",
+      "role": "FIX14 R1 cumulative VBA source milestone and native VBA-only compile kit; 24/24 archive hashes, 12 build inputs, 11 unchanged. Exact FIX13 full source parent required for unchanged components. Not a full installer.",
+      "parents": [
+        "fix13_r1_working_source",
+        "latest_v1_build_record"
+      ],
+      "private_access_verified": true
+    },
+    "verification": {
+      "name": "QuangNV_V1_FIX14_R1_Milestone_Verification.json",
+      "drive_id": "1yE-1Sgi5vXxMJIr2svAbJBGuIWRLHljz",
+      "bytes": 3128,
+      "sha256": "fc8b0f24c97e8c0a8558d2ba95ee59892c9f2fabf5569bd2595ac27efbf5f4c0",
+      "private_access_verified": true
+    },
+    "changes": [
+      "Remove requested-position line from success dialog; retain actual template start page; confirmation shows caret page.",
+      "Bind insertion to exact collapsed main-story caret rather than page end; support ordinary paragraph split and preserve text before/after; reject unsafe positions without relocating.",
+      "Prepare body XML in memory, close scratch before destination native UndoRecord; group isolated paragraph, inserted template, formatting and line shapes; validate record ownership and closure. Blank template path avoids report variable writes inside Undo."
+    ],
+    "vba_procedures": {
+      "before": 615,
+      "after": 616,
+      "unchanged": 611,
+      "changed": [
+        "TT12_PageAnchor",
+        "TT12_InsertDraft",
+        "TT_CreateFromTemplate",
+        "ChuanHoa_VanBanDang"
+      ],
+      "added": [
+        "TT14_BodyXML"
+      ]
+    },
+    "unchanged_ribbon_xml": 2,
+    "template_builders_unchanged": true,
+    "reference_splice_model_cases": 342,
+    "regressions": {
+      "inherited": 477,
+      "added": 131,
+      "total": 608,
+      "status": "NOT_RUN"
+    },
+    "windows_readback_needed": "QuangNV_V1_FIX14_R1_KetQua.zip; native VBA readback DOTM only",
+    "payload_plan": "Exact FIX13 parent manifest and all 38 embedded payloads checked. Replace DOTM only after validated compiler output; retain 37 other payloads and FIX13 setup source.",
+    "limits": "No native VBA compilation or actual Word test yet; single Undo/Redo, XML import, styles, page layout, original content/objects and all 608 Word cases NOT_RUN. MSXML 6.0 dependency and Flat OPC insertion require Word validation; unsafe table/list/field/hyperlink/control/selection positions refused. No full setup FIX14 generated. No OTA/V2 change."
   }
 }
