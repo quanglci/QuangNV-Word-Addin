@@ -67,7 +67,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX10 R2 is the immutable V1 development base; FIX11 R1 is the latest separate cumulative V1 source-review overlay. No later installed/local version independently verified. Continue from this overlay and authenticated parents, never overwrite the frozen baseline. Published OTA 26.11.25.2 is distinct.",
+  "baseline_note": "FIX10 R2 immutable base, owner supplied exact base DOTM verified. FIX11 R1 is the latest cumulative V1 source overlay and assembled TEST candidate, not proven installed or approved. Use latest_v1_working_source together with latest_v1_build_record and exact authenticated parents for further owner-directed V1 fixes. Published OTA 26.11.25.2 remains separate.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -76,15 +76,15 @@
     "payload_sha256": "7972ae101b6408c9a12e275a1eaf2bd7663d50c9bc3991b9e70fe92bdc1a6eed",
     "status": "PRESERVE; re-read before any authorized release action. No publication or feed changes authorized by this handover."
   },
-  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check.",
+  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check. 2026-12-04 handover: 7/7 V1 archived file sizes/hashes matched local bytes and owner-only Drive permissions; full setup manifest and each of 38 embedded payloads rechecked. No new build/run.",
   "validation": {
     "baseline": "SOURCE_REFERENCE_ONLY",
     "word_x86": "NOT_RUN",
     "word_x64": "NOT_RUN",
     "inherited_regressions": "224 original cases across six matrices, NOT_RUN",
-    "setup": "Historical review-only EXE exists in project records; no current approved installable output established; 16 historical binary targets absent from stable review.",
-    "security": "SECURITY_HOLD / RELEASE_HOLD; earlier V1 incidents and unresolved V2 incidents must not be conflated or assumed cleared. Require qualified assessment covering relevant exact source and affected artifacts and authorized isolated Windows/Word before any affected build/run. No blocked-sample recovery or antivirus bypass.",
-    "fix11_r1": "SOURCE_REVIEW_ONLY; 224 inherited + 65 new Word cases NOT_RUN; no affected compilation, execution, signing, deployment, performance measurement or security clearance."
+    "setup": "38/38 payload targets now assembled and hash/embedded-byte verified for FIX11 R1 TEST; earlier missing 16 historical binary inputs resolved for this candidate through verified readback and rebuild records. Actual Windows/Word/rollback/AV/signing not accepted.",
+    "security": "Historical V1 and V2 incidents remain separate and unresolved; no independent security clearance or final EXE AV, no release approval. Record existing owner-directed build and preserve evidence; no blocked sample recovery or protection bypass.",
+    "fix11_r1": "Owner Windows build readback verified, VBA static comparison 6/6 and 12 form streams; integrated DOTM and Full Setup TEST assembled. 289 Word cases NOT_RUN. No runtime speedup proven."
   },
   "rules": {
     "preserve": [
@@ -98,8 +98,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "SECURITY_HOLD / RELEASE_HOLD: qualified independent assessment of relevant exact sources/artifacts and authorized isolated Windows/Word required before affected compilation or execution. Resolve 16 missing historical binary outputs through approved clean source provenance, complete integration and 289 Word regression cases, x86/x64 installer and rollback acceptance, signing, then approved Universal Full Setup release. Do not publish while hold remains.",
-  "last_completed": "FIX11 R1 source-review overlay integrated and privately archived with original and added regression ledger, exact provenance and SHA-256 manifest. No V2 or OTA changes.",
+  "next": "Wait for explicit owner direction. Latest FIX11 R1 TEST is already assembled and archived; do not repeat compilation or input checks without a concrete reason. Record actual acceptance, investigate reported errors on the exact FIX11 R1 lineage, preserve all features, and complete applicable security assessment, Windows/Word x86/x64, rollback, performance and signing before official release; no OTA or V2 changes by default.",
+  "last_completed": "FIX11 R1 Full Setup TEST assembled; exact source and artifact milestones privately archived, 38/38 payload bytes and installer SHA-256 independently rechecked on 2026-12-04. No new compilation/execution in handover turn.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -116,6 +116,80 @@
       "Native Word custom undo record for both indicator families.",
       "Whitespace skip-absent-pattern checks, bounded offline dictionary predicate cache and regex reuse, normalization debug-expression and screen-state changes."
     ],
-    "limitations": "Source/static and independent reference-model evidence only. All 289 Word cases NOT_RUN. No verified installed callback identity; screenshot shows LCI 2.0 TEST, so V1 attribution is unconfirmed. No proven runtime speedup, complete integration or release readiness."
+    "limitations": "Source and static checks plus verified owner build readback and Full Setup assembly; no runtime Word, performance, callback identity, installer/rollback acceptance or security clearance. Original screenshot showed LCI 2.0 TEST; V1 attribution not independently confirmed. 289 Word cases NOT_RUN."
+  },
+  "latest_v1_build_record": {
+    "date": "2026-12-04",
+    "status": "FULL_SETUP_TEST_CANDIDATE_NOT_RUNTIME_ACCEPTED",
+    "archive_folder_id": "1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS",
+    "source_record": {
+      "name": "QuangNV_V1_FIX11_R1_FullSetup_Source_Record_20261204.zip",
+      "drive_id": "1MWP--W1scIo2PvOhFzoxQT_3_5OBwr1U",
+      "bytes": 4907363,
+      "sha256": "a613180fa3a2ac88455b67fa8589a810b7897f6a580d655afd7abc4b6b91fc1e",
+      "role": "Exact installer/Go source snapshot, source overlay and Windows build kit, manifest/data/logs, 140 verified SHA entries; binary outputs separately archived; not a new build or authorization to execute.",
+      "private_access_verified": true
+    },
+    "owner_base": {
+      "name": "QuangNV_FIX10_R2_Owner_Base.dotm",
+      "drive_id": "1XUd7szEuUJrXeRjsJ3AmS4wYyta8eG6E",
+      "bytes": 1160325,
+      "sha256": "1b0039180d1a2fa7537cdea78c5be8acdd83a43b9be8738372f9205d7cdcd434",
+      "role": "Owner-supplied exact FIX10 R2, original 41 parts, identity confirmed, no installed-state or safety inference.",
+      "private_access_verified": true
+    },
+    "windows_readback": {
+      "name": "QuangNV_V1_FIX11_R1_KetQua.zip",
+      "drive_id": "1iKuzUgj3xTaoNdkhFkhmmmiQH90kB9j4",
+      "bytes": 1386216,
+      "sha256": "ed90d3a619fd6464ce5d90765105685ab0b6671238eb991b22b85ffd18dd5a1b",
+      "role": "Original owner-provided Windows readback, 27/27 input hashes, 11/11 output size/hash matches; 10 C# exit 0, VBA compile command disabled after execute as reported.",
+      "private_access_verified": true
+    },
+    "dotm": {
+      "name": "QuangNV_V1_FIX11_R1_Integrated_REVIEW_ONLY.dotm",
+      "drive_id": "1ygIAPszlKl7feY2rf_twsuUmIuk2Xqgl",
+      "bytes": 1168584,
+      "sha256": "f8de926835e95532100ead124c69bdc6cbb6eed9a2c278896eb09bfca5e8e435",
+      "role": "40/41 OPC parts unchanged; replaced word/vbaProject.bin only, 6/6 normalized VBA source streams match, 12 unchanged form streams, 51 internal relationships; no runtime/p-code validation.",
+      "private_access_verified": true
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX11_R1_Universal_TEST.exe",
+      "drive_id": "1fBoRLlvK3Yz3jvJ7IB9NuwepeGBy5E_7",
+      "bytes": 35102720,
+      "sha256": "034bb150a4a622677d4a3f6fdfa9aae5c29305bef43702acbc85a32c408cd226",
+      "role": "Exact unsigned TEST candidate; PE32 GUI i386; intended Windows/Office x86/x64, actual installation not accepted. Private archive only.",
+      "private_access_verified": true
+    },
+    "setup_verification": {
+      "name": "QuangNV_FIX11_R1_FullSetup_Verification.json",
+      "drive_id": "1B_TwTMdqUsmvaiOq0g7JiblmicqdE2ZH",
+      "bytes": 12469,
+      "sha256": "5927bc87850ba12ce7cfee2cccc55a3f86078ea96c89336686f676fc5c005c54",
+      "role": "38-target embedded payload manifest and recorded build tests.",
+      "private_access_verified": true
+    },
+    "readback_verification": {
+      "name": "QuangNV_V1_FIX11_R1_Readback_Verification.json",
+      "drive_id": "168RvBsFosdMGDQt-1t1eOZ-DXhx1ylLG",
+      "bytes": 1388,
+      "sha256": "fa518d85e8c6564a7c70b8d11d8285471fcb3e0c83413c7d3db6584a334405c5",
+      "role": "Source and readback comparison.",
+      "private_access_verified": true
+    },
+    "manifest_sha256": "fa84434e3a44d2c8c66b699ea92dd65106eaef8083a41dbfa70288667fdfb9e9",
+    "targets": 38,
+    "embedded_bytes_rechecked": 38,
+    "payload_total_bytes": 31185188,
+    "historical_hash_matches": 22,
+    "go_builds": "Recorded Linux platform-neutral Go test, vet Windows 386/amd64 and cross-build Windows 386 PASS; no Windows execution.",
+    "limits": "All 289 Word regressions NOT_RUN, actual install/upgrade/rollback/Office x86/x64 NOT_RUN, AV final EXE NOT_RUN, NOT_SIGNED. Historical incidents not adjudicated, security/release hold not cleared by build. No OTA release. Prior internal approval-file gate was omitted in the owner-directed build kit; this is recorded as history, not security clearance or permission to bypass protection."
+  },
+  "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions.",
+  "owner_reports": {
+    "v1_prior_installation": "Owner reports previous V1 used on multiple machines without observed security alerts; not independently verified, not evidence for new candidate.",
+    "v2_on_original_machine": "Owner reports successful V2 unregister/removal; tool scope was exact VSTO registration, full deletion of residual files not established.",
+    "fix11_installed": "NOT_CONFIRMED"
   }
 }
