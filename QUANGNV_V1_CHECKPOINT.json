@@ -76,7 +76,7 @@
     "payload_sha256": "7972ae101b6408c9a12e275a1eaf2bd7663d50c9bc3991b9e70fe92bdc1a6eed",
     "status": "PRESERVE; re-read before any authorized release action. No publication or feed changes authorized by this handover."
   },
-  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check. 2026-12-04 handover: 7/7 V1 archived file sizes/hashes matched local bytes and owner-only Drive permissions; full setup manifest and each of 38 embedded payloads rechecked. No new build/run. 2026-12-04 FIX12: 5/5 newly archived Drive SHA-256/size matched local bytes and owner-only access; 47-entry source record hash verified. 2026-12-04 FIX13 source milestone: 4/4 Drive archived SHA-256/size match and owner-only access confirmed; source archives CRC/hash verified. 2026-12-04 final FIX13: 65-entry source record CRC/hash verified; all 38 payload bytes verified inside final EXE; 6/6 additional Drive archived files matched local SHA-256/size and owner-only permissions. 2026-12-04 FIX14 source milestone: 24/24 kit hash entries verified; exact FIX13 source record 65/65 hashes, all 38 parent payload bytes checked; two new Drive files size/SHA-256 matched owner-only access. 2026-12-04 FIX14 readback reconciliation: owner ZIP CRC passed and output SHA-256/size match the result manifest; TEST installer digest verified offline; embedded DOTM matches private archive digest and its VBA project matches owner readback bytes.",
+  "metadata_verification": "2026-12-03: all five Drive file names, byte sizes, SHA-256 metadata and private access checked; existing OTA feed read at pinned main commit. Not a new download, byte-level validation, compilation or runtime test. 2026-12-04: three exact V1 source archives checked by SHA-256/CRC and manifests; new overlay ZIP and 53 manifest entries verified, private Drive upload metadata size/SHA-256 match; owner-only access. OTA blob unchanged at pre-update check. 2026-12-04 handover: 7/7 V1 archived file sizes/hashes matched local bytes and owner-only Drive permissions; full setup manifest and each of 38 embedded payloads rechecked. No new build/run. 2026-12-04 FIX12: 5/5 newly archived Drive SHA-256/size matched local bytes and owner-only access; 47-entry source record hash verified. 2026-12-04 FIX13 source milestone: 4/4 Drive archived SHA-256/size match and owner-only access confirmed; source archives CRC/hash verified. 2026-12-04 final FIX13: 65-entry source record CRC/hash verified; all 38 payload bytes verified inside final EXE; 6/6 additional Drive archived files matched local SHA-256/size and owner-only permissions. 2026-12-04 FIX14 source milestone: 24/24 kit hash entries verified; exact FIX13 source record 65/65 hashes, all 38 parent payload bytes checked; two new Drive files size/SHA-256 matched owner-only access. 2026-12-04 FIX14 readback reconciliation: owner ZIP CRC passed and output SHA-256/size match the result manifest; TEST installer digest verified offline; embedded DOTM matches private archive digest and its VBA project matches owner readback bytes. 2026-12-04 cumulative handover and user manual: ZIP CRC PASS; both private Drive archive metadata SHA-256 and size match local originals (2/2); owner-only permissions confirmed. No runtime/build acceptance.",
   "validation": {
     "baseline": "SOURCE_REFERENCE_ONLY",
     "word_x86": "NOT_RUN",
@@ -101,8 +101,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Do not request the FIX14 results ZIP again or repeat compilation. Before any authorized test or release, verify 38 FIX14 payloads including the planned 37 retained FIX13 payloads, then verify Word caret insertion without overwrites and whole-template Undo/Redo, installer and rollback under applicable security gates. Keep V2 and OTA unchanged.",
-  "last_completed": "FIX14 R1 source/kit archived; owner VBA result ZIP retained and checked, and assembled Full Setup TEST verified to contain the exact integrated DOTM with VBA bytes matching the owner readback. Word and release acceptance pending.",
+  "next": "Wait for owner instructions or test feedback. Resume V1 from latest_v1_source_handover and exact FIX14 source/build records, not V2. Do not request FIX14 result ZIP again or repeat compilation. Before any authorized test/release, verify all 38 FIX14 payloads (including 37 retained FIX13 payloads), then validate Word caret insertion, whole-template Undo/Redo, installer/rollback and security gates. All 608 Word cases NOT_RUN. Keep V2 and OTA unchanged.",
+  "last_completed": "FIX14 R1 Full Setup TEST and source history retained; cumulative source handover ZIP (192 entries, 151 current source/resource files, eight original archives) and Vietnamese 12-page user manual archived privately and hash/size verified. Previous owner VBA readback and embedded DOTM verification remain valid; Word and release acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -561,5 +561,35 @@
     },
     "payload_plan": "The exact FIX13 parent had 38 payloads verified. The FIX14 embedded DOTM matches the retained integrated DOTM and its VBA project matches the owner readback. Full FIX14 payload manifest comparison, including the planned 37 retained FIX13 payloads, remains unverified.",
     "limits": "Single Undo/Redo, XML import, styles, page layout, original content/objects and all 608 Word cases NOT_RUN. MSXML 6.0 and Flat OPC insertion require Word validation; unsupported positions should be refused without mutation. No installer runtime, AV clearance, signing, OTA or V2 change."
+  },
+  "latest_v1_source_handover": {
+    "date": "2026-12-04",
+    "version": "1.0.1 FIX14 R1",
+    "status": "CUMULATIVE_SOURCE_HANDOVER_AND_USER_MANUAL_ARCHIVED",
+    "folder_drive_id": "1ktWj3uPHtGexqg15_mFHmzMhrbopBltm",
+    "archive": {
+      "name": "QuangNV_V1_FIX14_R1_Full_MaNguon_BanGiao.zip",
+      "drive_id": "1DjwgAUj_FCapMDnPvWvbe5NaZuk0cSI3",
+      "bytes": 13466544,
+      "sha256": "ea4575f2a8ab5e0762490612a243fcd30c32d0e5961ea4169a292e71600fd39a",
+      "entries": 192,
+      "current_source_entries": 151,
+      "original_source_archives": 8,
+      "crc": "PASS",
+      "source_data_targets_verified": 22,
+      "binary_targets_not_included": 16,
+      "role": "Cumulative V1 source and evidence for handover/review; 616 VBA procedures, 38 templates, two ribbons, inherited C#/Go and dictionary assets, provenance and 608-case regression record. Not an independent fully verified build tree or installer."
+    },
+    "manual": {
+      "name": "Huong_dan_su_dung_QuangNV_Addin_V1_FIX14_R1.docx",
+      "drive_id": "1lCDK-P15NeK9wBUfa4SN3RSkRKu2Qs3J",
+      "bytes": 51171,
+      "sha256": "0d5e694b3c0ed45fb83f12707d58edba80a239e42a33dfdfa62c0563d8961f96",
+      "pages": 12,
+      "language": "vi",
+      "role": "User guide based on source and ribbon/dialog labels; no real Word screenshots or runtime acceptance."
+    },
+    "drive_verification": "2/2 SHA-256 and size match local original bytes; both private owner-only, in exact FIX14 R1 folder.",
+    "limits": "No source edits, new compilation, installer change, Word runtime acceptance, 38-payload parity acceptance, AV/security clearance, signing, release, V2 or OTA changes."
   }
 }
