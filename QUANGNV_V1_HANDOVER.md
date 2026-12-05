@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật 04/12/2026 — FIX14 R1 đã nhận kết quả VBA và có Full Setup TEST; chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 04/12/2026 — FIX14 R1 đã lưu full mã nguồn tích lũy và hướng dẫn sử dụng; đã có Full Setup TEST, chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Mốc bàn giao mã nguồn tích lũy và hướng dẫn sử dụng — FIX14 R1 (04/12/2026)
+
+- [Full mã nguồn tích lũy FIX14 R1](https://drive.google.com/file/d/1DjwgAUj_FCapMDnPvWvbe5NaZuk0cSI3/view): `QuangNV_V1_FIX14_R1_Full_MaNguon_BanGiao.zip`, 13.466.544 byte, SHA-256 `ea4575f2a8ab5e0762490612a243fcd30c32d0e5961ea4169a292e71600fd39a`, CRC PASS, 192 mục gồm 151 tệp nguồn/tài nguyên hiện hành và 8 ZIP nguồn gốc. Có VBA FIX14 (616 thủ tục, 38 mẫu, 2 Ribbon), C#/Go kế thừa, từ điển, hồ sơ nguồn/diff/hash và ma trận 608 ca Word NOT_RUN. Cây `01_CURRENT/` là nguồn hiện hành, không áp đè nguồn lịch sử. 22/38 đích manifest là nguồn/dữ liệu khớp; 16 đích nhị phân không đóng kèm. Không khẳng định cây build độc lập đầy đủ hoặc nghiệm thu.
+- [Hướng dẫn sử dụng QuangNV Add-in V1 FIX14 R1](https://drive.google.com/file/d/1lCDK-P15NeK9wBUfa4SN3RSkRKu2Qs3J/view): `Huong_dan_su_dung_QuangNV_Addin_V1_FIX14_R1.docx`, 51.171 byte, SHA-256 `0d5e694b3c0ed45fb83f12707d58edba80a239e42a33dfdfa62c0563d8961f96`. 12 trang tiếng Việt, đối chiếu nguồn và tên nút; chưa có ảnh chụp Word thực tế, không thay thế nghiệm thu.
+- Hai tệp lưu tại [kho FIX14 R1](https://drive.google.com/drive/folders/1ktWj3uPHtGexqg15_mFHmzMhrbopBltm); 2/2 SHA-256 và kích thước khớp bản gốc, quyền owner-only. Mốc tiếp tục nằm tại `latest_v1_source_handover` trong checkpoint.
+- Chỉ lưu hồ sơ; không sửa mã nguồn, không biên dịch/cài đặt/chạy, không thay đổi bộ cài, V2 hay OTA. Chờ chỉ đạo hoặc phản hồi kiểm thử của chủ dự án. Không yêu cầu lại ZIP kết quả FIX14. Giữ nguyên điều kiện kiểm thử, bảo mật và phát hành.
 
 ## Mốc Full Setup TEST mới nhất — FIX14 R1 (04/12/2026)
 
@@ -87,7 +94,7 @@ EXE 35.102.720 byte; SHA-256 `034bb150a4a622677d4a3f6fdfa9aae5c29305bef43702acbc
 
 Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiện nhiệm vụ được giao. Mỗi lần bàn giao: ghi rõ phiên bản, tệp/đường dẫn, thao tác trực tiếp trong chat, kết quả cần gửi; không bắt đọc TXT. Không lặp kiểm tra đầu vào/biên dịch đã đạt nếu không có lý do cụ thể. Sửa đúng bản tích lũy, lưu nguồn/diff/hash và sổ sau mỗi mốc được yêu cầu.
 
-**Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm FIX13 R1. Chủ dự án báo đã cài FIX12 R1; chưa có bằng chứng cài FIX13 R1; 477 ca Word (386 cũ + 91 mới) NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
+**Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm FIX14 R1. Chủ dự án báo đã cài FIX12 R1; chưa xác nhận nghiệm thu FIX14 R1; cần kiểm đủ 38 payload, 608 ca Word NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
 
 ## 7. Lịch sử tham chiếu
 
