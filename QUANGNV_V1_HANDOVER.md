@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Báo cáo R2 đã kết nối Word — 06/12/2026
+
+- [Báo cáo R2 ASSERT_IDLE](https://drive.google.com/file/d/1gXz6zddq_gFIpdi5Ld-mAUXUFi2hm2ou/view), 1.937 byte, SHA-256 `3d1888e4abf555bbc1482d4944843107f01efad70236b689cdf913136d89dedc`, Drive hash/kích thước khớp, chỉ chủ sở hữu. CONNECTED lần 1, một tiến trình Word, STOPPED tại ASSERT_IDLE, RuntimeException 0x80131501. Đọc trực tiếp Assert-Idle dòng 48–50: dừng nếu Documents.Count hoặc ProtectedViewWindows.Count khác 0; chưa biết cửa sổ nào. Chưa xác minh DOTM, hai đối chứng null, chưa thử Undo. Lỗi kết nối đã qua, chưa xác định nguyên nhân lỗi Undo Add-in.
+- Tiếp theo: lưu/đóng toàn bộ tài liệu kể cả tài liệu trắng và Protected View, giữ Word màn hình bắt đầu không tạo tài liệu, chạy lại CMD R2 nguyên bản một lần và gửi JSON. Nếu vẫn dừng, gửi ảnh hoặc chẩn đoán số lượng cửa sổ; không vượt kiểm tra. Không sửa nguồn/bộ cài, không biên dịch lại, không đổi V2/AI/Analytics/OTA.
+
 ## Báo cáo chẩn đoán Undo R15 và sửa kết nối R2 — 06/12/2026
 
 - [Báo cáo chủ dự án](https://drive.google.com/file/d/1ZyZQdLIxO5ByouL9GiDxMkHXUqwNlxoz/view) 1.194 byte, SHA-256 `b9d38742dd3afcdef7993f5b9bd1ef668d332f20f897c166c50c6d4f7c1057cc`: STOPPED, Word=null, addins rỗng, exact_r15_loaded=false (chưa xác minh, không phải kết luận sai bản), hai đối chứng null, cases rỗng. MethodInvocationException HRESULT -2146233087 là lỗi bao ngoài, chưa có mã lỗi trong; dừng trước khi ghi thông tin Word. Chưa thử Undo trong báo cáo; không phủ nhận phản hồi FAIL của chủ dự án. Microsoft ghi nhận ROT đăng ký khi Office mất tiêu điểm, chỉ là giả thuyết cho lần này.
