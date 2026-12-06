@@ -54,16 +54,16 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_FIX15_R1_BUILD_VBA.zip",
-    "drive_id": "127Vi2tKfyUFILZF15b6CKSDoSba7_Ixx",
-    "bytes": 234167,
-    "sha256": "0bd9c94e771bcd0eb6a82bb0c999ab8826a382e08ec0b5ff0474d7cfcd028370",
-    "module1_sha256": "850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e",
-    "role": "FIX15 R1 verified native VBA compile inputs; exact parent FIX14 source retained",
+    "name": "QuangNV_V1_FIX15_R2_BUILD_VBA.zip",
+    "drive_id": "1sKsydZju-YSgyW1Hp-lNCtkaj8d5SmJf",
+    "bytes": 247269,
+    "sha256": "f96287f1a871646d8fb6a0c8295009d8f2234b498c7380bdc3fcb8e31892d8e7",
+    "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+    "role": "FIX15 R2 verified native VBA compile inputs; exact parent FIX15 R1 retained",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R1 is latest cumulative source and assembled Full Setup TEST; exact readback/38 payloads verified; FIX14 historical parent. No runtime or production acceptance.",
+  "baseline_note": "FIX15 R2 is latest cumulative source and assembled Full Setup TEST; exact readback and 38 payloads verified. FIX15 R1 is historical parent, owner-reported template Undo FAIL; no R2 runtime acceptance.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -78,7 +78,7 @@
     "word_x86": "NOT_RUN",
     "word_x64": "NOT_RUN",
     "inherited_regressions": "224 original cases across six matrices, NOT_RUN",
-    "setup": "FIX15 R1 Full Setup TEST built from standard exact R14 source with only manifest changed, 38/38 embedded payload bytes verified, 37 unchanged. Installer and Word runtime NOT_RUN.",
+    "setup": "FIX15 R2 Full Setup TEST built from exact retained R1 standard setup source; only manifest changed; 38/38 embedded payload bytes verified, 37 unchanged. Windows install/runtime NOT_RUN.",
     "security": "Historical V1 and V2 incidents remain separate and unresolved; no independent security clearance or final EXE AV, no release approval. Record existing owner-directed build and preserve evidence; no blocked sample recovery or protection bypass.",
     "fix11_r1": "Owner Windows build readback verified, VBA static comparison 6/6 and 12 form streams; integrated DOTM and Full Setup TEST assembled. 289 Word cases NOT_RUN. No runtime speedup proven.",
     "fix12_r1": "6/6 normalized source matches, 12/12 form streams unchanged; 386 Word cases NOT_RUN. Final EXE unsigned; no independent security assessment or AV verdict.",
@@ -87,7 +87,7 @@
     "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance.",
     "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
     "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved.",
-    "fix15_r2": "27 static source checks PASS; 648 Word scenarios NOT_RUN, VBA not compiled. R15 R1 remains latest assembled TEST with owner-reported Undo failure."
+    "fix15_r2": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 648 Word scenarios NOT_RUN. No independent final EXE assessment/signing."
   },
   "rules": {
     "preserve": [
@@ -101,8 +101,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use standard native R15 R2 compile-only kit in authorized development environment under existing policies, return QuangNV_V1_FIX15_R2_KetQua.zip. Verify readback before integration; retain 37 setup targets and test actual one-step native Undo/Redo for both template families in blank and existing docs. Do not repeat R3 native diagnostics. No claim of repair before Word acceptance. No production/OTA release.",
-  "last_completed": "FIX15 R2 candidate changes and standard compile-only kit prepared, 27 static checks, exact R1 parent and 150/151 other current entries preserved, two new private archives hash/size verified. No compiled R2 or Word test.",
+  "next": "Await R2 actual Word test in approved test environment; do not repeat successful compile or R3 controls. Verify native Ctrl+Z/Undo one-step and Ctrl+Y/Redo on both administrative and Party templates, blank and existing docs, old text/format/layout/history. Report exact observed failure or success. No production release or OTA update; stop on security warnings.",
+  "last_completed": "FIX15 R2 native compile readback verified, standard Universal TEST installer assembled and 38/38 payloads confirmed. EXE, owner readback and cumulative source archive privately saved, 3/3 metadata verified.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -123,32 +123,32 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-06",
-    "version": "1.0.1 FIX15 R1",
+    "version": "1.0.1 FIX15 R2",
     "status": "FULL_SETUP_TEST_CANDIDATE / COMPILE_AND_EMBEDDED_PAYLOAD_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "fix14_r1_build_record",
+    "parent": "fix15_r1_build_record",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX15_R1_KetQua.zip",
-      "drive_id": "1DrosuILKsaUZEX2wV5nY0DrZV5-06onC",
-      "bytes": 1190931,
-      "sha256": "7f5bd1867e09cbbeb0f54365bc32b8f845d31653edb08e80202352042e7342d4",
+      "name": "QuangNV_V1_FIX15_R2_KetQua.zip",
+      "drive_id": "1WV0aaXyyn0KqLMU8yhGIYF6mHtjxdNMl",
+      "bytes": 1202108,
+      "sha256": "e341a253e8b73c6e17581c93b1a358d27b2ebba25ea753ea51d01464f415c60b",
       "crc": "PASS",
       "zip_entries": 5,
       "input_hash_matches": 12,
       "output_hash_matches": 1,
       "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
       "readback_dotm": {
-        "bytes": 1197784,
-        "sha256": "8fe4f3901f770cbc7eb9d5b7ace9a6d8d9c61a0a55edc9999b0309521ef7c023"
+        "bytes": 1208610,
+        "sha256": "c3c34c8dcc29fae0fd403baaa3789362df8a9fcc0d4193af26363d2b6bc441c2"
       },
       "source_matches": 6,
       "form_stream_matches": 12,
       "only_changed_normalized_module": "Module1"
     },
     "dotm": {
-      "name": "QuangNV_V1_FIX15_R1_Integrated_TEST.dotm",
-      "bytes": 1235387,
-      "sha256": "fc1e97091321a04175824e5a7e2bb7a17cca8e6ac13c1d999bda073523f62252",
-      "vba_project_sha256": "fb07e425a0544af5e0626e002df9192c97822eed1a6e2e6f13a7f57cbec8f007",
+      "name": "QuangNV_V1_FIX15_R2_Integrated_TEST.dotm",
+      "bytes": 1245986,
+      "sha256": "efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957",
+      "vba_project_sha256": "955b02a4a89ebde949cb1afe67cab28da6fc13e5d05b9d7e54b4ec5770c21f2e",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "external_relationships": 0,
@@ -156,16 +156,16 @@
       "ribbon_xml_unchanged": 2
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX15_R1_Universal_TEST.exe",
-      "drive_id": "1c4uYLwsKWJQZW_BwMyeW55SMev25ojZ7",
-      "bytes": 33935872,
-      "sha256": "c9c052f256bc84891b2e3cb3407619a73e6bb298c08727d9edac9f36b74b2dd9",
-      "manifest_sha256": "2fda91c88a62255cd181d5caa0390591b0de008d8b96df9ec6b4879cc8439621",
+      "name": "QuangNV_Setup_1.0.1_FIX15_R2_Universal_TEST.exe",
+      "drive_id": "114hQWnpAa3IB_joLOaSwuMoRolInEXR-",
+      "bytes": 33946624,
+      "sha256": "8484805cf078033289dd27218dfaa4a6b1006481ef036242e3ca94d4f95e27da",
+      "manifest_sha256": "5eec44bbc107721fdb2fe67e285f2b52e189becc1ecb29cb074fc9f68d3ecf87",
       "embedded_payloads_verified": 38,
       "unchanged_payloads": 37,
       "changed_payload": "word_startup/QuangNV.dotm",
       "resource_count": 9,
-      "resources_identical_to_fix14": true,
+      "resources_identical_to_fix15_r1": true,
       "authenticode_present": false,
       "pe_machine": "i386",
       "gui": true
@@ -175,11 +175,11 @@
       "go_vet_windows_386": "PASS",
       "go_vet_windows_amd64": "PASS",
       "go_crossbuild_windows_386": "PASS",
-      "word_624": "NOT_RUN",
+      "word_648": "NOT_RUN",
       "install_upgrade_rollback": "NOT_RUN",
       "av_final_exe": "NOT_RUN"
     },
-    "limits": "Owner-directed standard bugfix TEST build. No real Word/Windows acceptance or confirmation of Undo/speed improvement. No independent AV/security clearance, no signing, no official release. Stop on any warning; do not bypass security. No OTA/V2/AI/Analytics change."
+    "limits": "Owner-directed standard V1 bugfix TEST build. No actual Word/Windows acceptance, no proven Undo fix or speed measurement. Unsigned, no independent security clearance or official release. Preserve protections; stop on warning. No OTA/V2/AI/Analytics change."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -589,22 +589,22 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-06",
-    "version": "1.0.1 FIX15 R1",
+    "version": "1.0.1 FIX15 R2",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
     "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
     "archive": {
-      "name": "QuangNV_V1_FIX15_R1_FullSetup_Source_Handover.zip",
-      "drive_id": "10rSx4y23Wz6Yz4IdFf8-ibyyGAWoSHe3",
-      "bytes": 13733023,
-      "sha256": "9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23",
-      "entries": 212,
-      "manifest_verified": 211,
+      "name": "QuangNV_V1_FIX15_R2_FullSetup_Source_Handover.zip",
+      "drive_id": "1j0G-tgVDaqn-FSv9eg7VHmLMRiLCDkNn",
+      "bytes": 14035196,
+      "sha256": "93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603",
+      "entries": 236,
+      "manifest_verified": 235,
       "crc": "PASS",
-      "role": "Cumulative source and actual build evidence; retains original source-review archive history. Not independent all-binary build tree; use exact parent and retained payloads."
+      "candidate_entries_unchanged": 215,
+      "role": "Cumulative source and actual build evidence; preserves parent manifests as historical snapshots, latest manifest 02_EVIDENCE/FIX15_R2_BUILD/CUMULATIVE_SHA256_R2_BUILD.json. Not independently complete binary build tree."
     },
-    "drive_verification": "3/3 new files match local byte lengths and SHA-256; owner-only permissions verified.",
-    "previous_manual": "Retain FIX14 guide in fix14_r1_source_handover.manual; no revised manual generated.",
-    "limits": "Owner-directed standard bugfix TEST build. No real Word/Windows acceptance or confirmation of Undo/speed improvement. No independent AV/security clearance, no signing, no official release. Stop on any warning; do not bypass security. No OTA/V2/AI/Analytics change."
+    "drive_verification": "3/3 new files byte lengths and SHA-256 verified; owner-only.",
+    "limits": "Owner-directed standard V1 bugfix TEST build. No actual Word/Windows acceptance, no proven Undo fix or speed measurement. Unsigned, no independent security clearance or official release. Preserve protections; stop on warning. No OTA/V2/AI/Analytics change."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -653,7 +653,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix15_r2_source_candidate",
+  "latest_v1_pending_source_review": null,
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -1144,5 +1144,93 @@
     },
     "drive_verification": "2/2 size SHA-256 match, owner-only access.",
     "limits": "Source and static structural checks, not proof of actual compilation or fix. InsertXML/final CR/line anchors/page header/nonwhite background/old Undo history and modal dialog behavior unverified. 624 inherited +24 focused Word cases NOT_RUN. No new EXE or independent security clearance, release/OTA approval. Keep prior alerts and controls; stop on warning. No V2/AI/Analytics/OTA or active installation changes."
+  },
+  "fix15_r1_source_handover": {
+    "date": "2026-12-06",
+    "version": "1.0.1 FIX15 R1",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R1_FullSetup_Source_Handover.zip",
+      "drive_id": "10rSx4y23Wz6Yz4IdFf8-ibyyGAWoSHe3",
+      "bytes": 13733023,
+      "sha256": "9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23",
+      "entries": 212,
+      "manifest_verified": 211,
+      "crc": "PASS",
+      "role": "Cumulative source and actual build evidence; retains original source-review archive history. Not independent all-binary build tree; use exact parent and retained payloads."
+    },
+    "drive_verification": "3/3 new files match local byte lengths and SHA-256; owner-only permissions verified.",
+    "previous_manual": "Retain FIX14 guide in fix14_r1_source_handover.manual; no revised manual generated.",
+    "limits": "Owner-directed standard bugfix TEST build. No real Word/Windows acceptance or confirmation of Undo/speed improvement. No independent AV/security clearance, no signing, no official release. Stop on any warning; do not bypass security. No OTA/V2/AI/Analytics change."
+  },
+  "fix15_r1_working_source": {
+    "name": "QuangNV_V1_FIX15_R1_BUILD_VBA.zip",
+    "drive_id": "127Vi2tKfyUFILZF15b6CKSDoSba7_Ixx",
+    "bytes": 234167,
+    "sha256": "0bd9c94e771bcd0eb6a82bb0c999ab8826a382e08ec0b5ff0474d7cfcd028370",
+    "module1_sha256": "850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e",
+    "role": "FIX15 R1 verified native VBA compile inputs; exact parent FIX14 source retained",
+    "private_access_verified": true
+  },
+  "fix15_r2_build_record": {
+    "date": "2026-12-06",
+    "version": "1.0.1 FIX15 R2",
+    "status": "FULL_SETUP_TEST_CANDIDATE / COMPILE_AND_EMBEDDED_PAYLOAD_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix15_r1_build_record",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX15_R2_KetQua.zip",
+      "drive_id": "1WV0aaXyyn0KqLMU8yhGIYF6mHtjxdNMl",
+      "bytes": 1202108,
+      "sha256": "e341a253e8b73c6e17581c93b1a358d27b2ebba25ea753ea51d01464f415c60b",
+      "crc": "PASS",
+      "zip_entries": 5,
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "readback_dotm": {
+        "bytes": 1208610,
+        "sha256": "c3c34c8dcc29fae0fd403baaa3789362df8a9fcc0d4193af26363d2b6bc441c2"
+      },
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "only_changed_normalized_module": "Module1"
+    },
+    "dotm": {
+      "name": "QuangNV_V1_FIX15_R2_Integrated_TEST.dotm",
+      "bytes": 1245986,
+      "sha256": "efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957",
+      "vba_project_sha256": "955b02a4a89ebde949cb1afe67cab28da6fc13e5d05b9d7e54b4ec5770c21f2e",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "external_relationships": 0,
+      "internal_relationships": 51,
+      "ribbon_xml_unchanged": 2
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX15_R2_Universal_TEST.exe",
+      "drive_id": "114hQWnpAa3IB_joLOaSwuMoRolInEXR-",
+      "bytes": 33946624,
+      "sha256": "8484805cf078033289dd27218dfaa4a6b1006481ef036242e3ca94d4f95e27da",
+      "manifest_sha256": "5eec44bbc107721fdb2fe67e285f2b52e189becc1ecb29cb074fc9f68d3ecf87",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads": 37,
+      "changed_payload": "word_startup/QuangNV.dotm",
+      "resource_count": 9,
+      "resources_identical_to_fix15_r1": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_648": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "av_final_exe": "NOT_RUN"
+    },
+    "limits": "Owner-directed standard V1 bugfix TEST build. No actual Word/Windows acceptance, no proven Undo fix or speed measurement. Unsigned, no independent security clearance or official release. Preserve protections; stop on warning. No OTA/V2/AI/Analytics change."
   }
 }
