@@ -86,7 +86,7 @@
     "fix14_r1": "Source and 342 text-splice model cases plus owner VBA log and matching embedded VBA byte readback; not Word runtime. 608 Word scenarios NOT_RUN.",
     "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance.",
     "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
-    "fix15_r1_undo": "OWNER_REPORTED_FAIL; two template families. Formal regression matrix otherwise NOT_RUN; actual elapsed time improvement unknown."
+    "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved."
   },
   "rules": {
     "preserve": [
@@ -100,8 +100,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "R2 connected, passed idle, found installed QuangNV.dotm but SHA-256 unavailable. Use R3 diagnostic once, native control and version-labeled template behavior, preserve all scope guards. No recompile or installer yet.",
-  "last_completed": "R2 DOTM verification-stop report and R3 diagnostic archived with verified hashes, no Word Undo test executed yet. R15 owner-reported Undo failure remains unresolved.",
+  "next": "Obtain only visible result/message of the final R3 Party-template command; do not rerun the successful controls or recompile. Identify insertion vs Undo failure before targeted R15 R2 changes. No source/installer modification yet.",
+  "last_completed": "R3 diagnostic completed, exact disk DOTM verified, two native controls passed; template case remained blank and was not tested for Undo. Report archived privately and verified.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -188,7 +188,7 @@
     "fix12_installed": "OWNER_REPORTED_INSTALLED_SUCCESSFULLY, PCA dialog and further feature defects reported. Not independent acceptance.",
     "fix13_installed": "NOT_CONFIRMED",
     "fix14_installed": "NOT_CONFIRMED",
-    "fix15_installed": "OWNER_REPORTED_TESTED; native Undo for Party and administrative template insertion FAIL; exact loaded DOTM not independently verified."
+    "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -1007,5 +1007,79 @@
     },
     "drive_verification": "2/2 byte lengths and SHA-256 verified; owner-only permissions.",
     "next": "Run R3 in same test environment once, return JSON. Interpret native controls and observed template Undo separately from on-disk version evidence. No new Add-in build or installer."
+  },
+  "fix15_r1_undo_diagnostic_r3_result": {
+    "date": "2026-12-06",
+    "status": "COMPLETE / DISK_IDENTITY_MATCH / TWO_NATIVE_CONTROLS_PASS / TEMPLATE_NO_BODY_CHANGE",
+    "archive": {
+      "name": "QuangNV_R15_UNDO_Report_R3_COMPLETE_20261206.json",
+      "drive_id": "1h9WP6VS1tkE5-5ys05858aiNRuvg9LoC",
+      "bytes": 86490,
+      "sha256": "26b3c312bfc5fdf5fe640e891b256e1d9cffcbdede8562658379ec9aae334a1a",
+      "drive_size_sha256_verified": true,
+      "owner_only": true
+    },
+    "word": {
+      "version": "16.0",
+      "build": "16.0.20625",
+      "process_count": 1,
+      "idle_documents": 0,
+      "idle_protected_view": 0
+    },
+    "identity": {
+      "status": "ON_DISK_R15_MATCH",
+      "sha256": "fc1e97091321a04175824e5a7e2bb7a17cca8e6ac13c1d999bda073523f62252",
+      "bytes": 1235387,
+      "installed": true,
+      "scope": "on-disk file, not proof of in-memory VBA identity"
+    },
+    "native_text": {
+      "status": "UNDO_REDO_MATCH_RECORDED_FIELDS",
+      "utf16_lengths": [
+        1,
+        24,
+        1,
+        24
+      ],
+      "undo_return": true,
+      "redo_return": true,
+      "recorded_fields_match": 4
+    },
+    "native_group": {
+      "status": "UNDO_REDO_MATCH_RECORDED_FIELDS",
+      "utf16_lengths": [
+        1,
+        45,
+        1,
+        45
+      ],
+      "tables": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "top_margin_points": [
+        56.7,
+        59.7,
+        56.7,
+        59.7
+      ],
+      "undo_return": true,
+      "redo_return": true,
+      "recorded_fields_match": 4
+    },
+    "template_case": {
+      "id": "R15_DISK_MATCH_PARTY_BLANK_NATIVE_UNDO",
+      "status": "NO_BODY_CHANGE",
+      "before_length": 1,
+      "after_length": 1,
+      "undo_enabled_after": false,
+      "undo_return": null,
+      "redo_return": null,
+      "conclusion": "No inserted content observed on monitored disposable document. Diagnostic asserts sole active document, not a demonstrated failure of Undo itself. Cause could be no completed insertion or refused/canceled command; no exact cause established. Earlier owner report of both template families Undo failure remains valid."
+    },
+    "source_review": "Rechecked R3 Assert-Owned and Measure-UndoRedo guards: NO_BODY_CHANGE returns before invoking Document.Undo. R15 blank path performs build/normalization on destination; no proven stack-clearing instruction. No new patch, binary, diagnostic revision or runtime claim.",
+    "next": "Do not repeat successful identity and native controls. Request only visible state of last disposable Word document after template command (or screenshot/message). If insertion was rejected/not invoked, distinguish from Undo failure before targeted fix. No unnecessary CMD rebuild."
   }
 }
