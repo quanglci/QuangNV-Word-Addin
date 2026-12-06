@@ -102,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Native insert probe report received while RUNNING at CREATE_SYNTHETIC_FIXTURE; exact R2 disk file verified, no cases. Retrieve final report from same run or screenshot if blocked; do not repeat completed identity checks or start another run unnecessarily.",
-  "last_completed": "Archived and verified intermediate native insertion report; R2 disk identity matches, comparison cases not yet recorded.",
+  "next": "21:27 retry stopped because one document open. Retrieve original 21:24 run final JSON or screenshot of original CMD and Word. Do not rerun while earlier probe may still own its test document. No comparison results yet.",
+  "last_completed": "Archived verified second native insert report; connection passed but one open document caused idle guard stop. R2 disk match in earlier run remains recorded; Undo comparison unresolved.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1302,5 +1302,32 @@
     },
     "limits": "Intermediate file saved before New-Fixture completes, no proof script still running or hung at specific operation. No observed Undo comparison. On-disk identity is not proof of in-memory VBA.",
     "next": "Ask owner for latest JSON after CMD prints final report path or screenshot of current CMD/Word if blocked. Do not restart, recompile, or create another diagnostic or installer on this evidence."
+  },
+  "fix15_r2_native_insert_idle_stop": {
+    "date": "2026-12-06",
+    "status": "SECOND_RUN_STOPPED_AT_ASSERT_IDLE / NO_INSERT_CASES",
+    "report": {
+      "name": "QuangNV_R15_R2_NativeInsert_Report_ASSERT_IDLE_20261206.json",
+      "drive_id": "1797L0Wv18zE9RNMhkMA6H78VjMdp2nmK",
+      "bytes": 2216,
+      "sha256": "2e2ff9abbcde9529b922627847911fef54752ef429b0f989d044defa5619cf5d",
+      "drive_metadata_verified": true,
+      "owner_only": true
+    },
+    "observed": {
+      "started": "2026-12-06T21:27:42.2894404+07:00",
+      "connection": "CONNECTED_FIRST_ATTEMPT",
+      "word_process_count": 1,
+      "idle_documents": 1,
+      "idle_protected_view": 0,
+      "stage": "ASSERT_IDLE",
+      "version_evidence": "NOT_CHECKED",
+      "fixture": null,
+      "cases": 0,
+      "status": "STOPPED",
+      "error": "RuntimeException 0x80131501"
+    },
+    "limits": "New run, not terminal result of 21:24 run. Could be its leftover synthetic document or another document; no proof of origin. No insertion or Undo comparison occurred.",
+    "next": "Inspect original 21:24 run's final report/CMD first. Do not start a parallel run or close documents owned by a running probe. If original ended and no final report, obtain screenshot of CMD/Word; close remaining documents safely only before any further run. No new patch/build based on this evidence."
   }
 }
