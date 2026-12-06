@@ -100,8 +100,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use R15 native Undo diagnostic report to distinguish wrong loaded version, ordinary Word Undo failure, grouped record failure, or add-in-specific failure. No repeated manual Undo or recompile required now. Only then implement narrow R15 R2 on exact retained R15 source. Existing R15 is TEST and Undo acceptance failed. No V2/AI/Analytics/OTA changes.",
-  "last_completed": "R15 test installer and sources archived; owner confirms Undo still fails. Read-only code review and one-click diagnostic prepared and archived; no new source patch or installer, diagnostic Windows NOT_RUN.",
+  "next": "R1 diagnostic stopped before Word/Undo evidence. Use revised connection diagnostic R2 (fix15_r1_undo_diagnostic_r2) once; stage and nested HRESULT distinguish attachment/idle/version/test failure. R15 R1 remains TEST with owner-reported template Undo FAIL; no new Add-in candidate or installer. No redundant manual Undo or compile.",
+  "last_completed": "Owner diagnostic JSON received and archived; no Undo test executed. R2 diagnostic connection and error logging improved, archive verified and saved privately. Windows runtime not tested.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -918,5 +918,40 @@
       "windows_execution": "NOT_RUN",
       "limitations": "Static guard/manifest/CRC checks only. Script has not run on Windows. Word command label/availability may be null; tracked snapshots are not complete formatting fidelity. Stop on policy block, error or wrong loaded DOTM; send report or screen error, no bypass."
     }
+  },
+  "fix15_r1_undo_diagnostic_r2": {
+    "date": "2026-12-06",
+    "status": "R1_DIAGNOSTIC_STOPPED_BEFORE_TEST / R2_CONNECTION_DIAGNOSTIC_PREPARED",
+    "report": {
+      "name": "QuangNV_R15_UNDO_Report_STOPPED_20261206.json",
+      "drive_id": "1ZyZQdLIxO5ByouL9GiDxMkHXUqwNlxoz",
+      "bytes": 1194,
+      "sha256": "b9d38742dd3afcdef7993f5b9bd1ef668d332f20f897c166c50c6d4f7c1057cc",
+      "status": "STOPPED",
+      "word": null,
+      "exact_r15_loaded": false,
+      "addins_count": 0,
+      "native_control": null,
+      "custom_record_control": null,
+      "cases_count": 0,
+      "exception_type": "System.Management.Automation.MethodInvocationException",
+      "wrapper_hresult": -2146233087,
+      "stage_code": "See CMD screen. No document text or paths included.",
+      "conclusion": "Pre-test failure at connection or immediate idle/Word metadata stage; exact inner exception unknown. No evidence of wrong loaded version or actual Undo behavior from this report. Owner's earlier Undo failure remains valid."
+    },
+    "diagnostic_revision": {
+      "name": "QuangNV_V1_R15_ChanDoan_Undo_R2.zip",
+      "drive_id": "1p0p4RQdF_IzCXnRHlPoLRTptyZi2D1Mc",
+      "bytes": 8298,
+      "sha256": "2464c6a1328bb37d8c0723161b13ce37eb5277a94c3c4fa134d44a35a9bdcb41",
+      "crc": "PASS",
+      "manifest_hashes": 4,
+      "entries": 5,
+      "changes": "Explicit Word focus switch and one-process current-session guard, maximum three interactive standard ROT attachment attempts; STA PowerShell, stage and nested exception HRESULT telemetry. No Word launch, policy change, installer or macro invocation from script. Existing disposable-document and exact DOTM checks retained.",
+      "status": "STATIC_PACKAGE_VERIFIED / WINDOWS_NOT_RUN"
+    },
+    "drive_verification": "2/2 size and SHA-256 match local bytes; owner-only permissions verified.",
+    "reference": "https://learn.microsoft.com/en-us/previous-versions/office/troubleshoot/office-developer/use-visual-c-automate-run-program-instance",
+    "next": "Use revised diagnostic once, return QuangNV_R15_UNDO_Report.json. No repeat manual Undo or recompilation. If blocked or connection still fails, record nested exception; no policy bypass. No Add-in source, V2/AI/Analytics/OTA change."
   }
 }
