@@ -10,6 +10,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Mốc chuẩn bị đóng gói FIX15 R1 (06/12/2026)
+
+- Chủ dự án yêu cầu đóng gói bản fix để cài máy gốc. Chỉ chuẩn bị đầu vào và kiểm tra tĩnh theo điều kiện bảo mật hiện hành; chưa có EXE FIX15.
+- [Gói đầu vào biên dịch REVIEW ONLY](https://drive.google.com/file/d/1CKDc9tS0AEoH6pi3DOGwc8XLERqqaEZh/view): 208.182 byte, SHA-256 `e4d4586a9c675c5164885935cf36d9a02e2468307fbfc7c6dc321e8b1338471a`, CRC đạt, 22 mục, 21/21 hash manifest, kích thước và hash Drive khớp, quyền chủ sở hữu. 12 đầu vào logic, 11 giữ nguyên FIX14, chỉ Module1.bas thay đúng ứng viên FIX15. Trình biên dịch lưu tham chiếu dạng văn bản .txt, không có launcher hoặc tệp cài thực thi.
+- Kiểm trực tiếp EXE FIX14 đúng SHA-256 `2ba3aefe84b096c50fea4ca46036bb4da286cc1fe4dccffa88309401fd332525` bằng đọc tĩnh cấu trúc PE32/Go embed.FS: 38/38 thành phần nhúng khớp SHA-256 và kích thước manifest, 37 mục trùng manifest FIX13, chỉ DOTM khác. Bằng chứng chi tiết trong evidence/FIX14_Embedded_Payload_Verification.json. Không chạy EXE; tính toàn vẹn không phải chứng nhận an toàn.
+- Chỉ sau thẩm định bảo mật và môi trường được phép mới biên dịch VBA Word, nhận `QuangNV_V1_FIX15_R1_KetQua.zip`, xác minh readback, tích hợp đúng DOTM và giữ 37 thành phần còn lại, tạo ứng viên `QuangNV_Setup_1.0.1_FIX15_R1_Universal_TEST.exe`. Chưa biên dịch, chưa tạo EXE, chưa kiểm thử Word (624 ca NOT_RUN), không đổi bộ cài đang dùng/OTA/V2/AI/Analytics. Không cài gói REVIEW ONLY trên máy gốc.
+
 ## Mốc ứng viên sửa thêm mẫu — FIX15 R1 (06/12/2026)
 
 - Chủ dự án phản hồi thêm mẫu được nhưng chậm, Ctrl+Z và nút Undo của Word không xóa mẫu. Đọc đúng nguồn tích lũy FIX14 R1 (SHA-256 `ea4575f2a8ab5e0762490612a243fcd30c32d0e5961ea4169a292e71600fd39a`, CRC đạt); hai nhóm mẫu đi chung luồng VBA. Chưa chứng minh nguyên nhân runtime.
