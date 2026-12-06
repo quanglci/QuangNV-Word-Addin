@@ -100,8 +100,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "R2 diagnostic connected on first attempt; stopped at Assert-Idle because a document or Protected View was open. Retry unchanged R2 with zero documents, then analyze Undo. No new code/installer. R15 template Undo remains owner-reported FAIL.",
-  "last_completed": "R2 diagnostic report archived and hash verified; connection successful, idle guard stopped before any Undo tests. Exact cause of template Undo failure still unknown.",
+  "next": "R2 connected, passed idle, found installed QuangNV.dotm but SHA-256 unavailable. Use R3 diagnostic once, native control and version-labeled template behavior, preserve all scope guards. No recompile or installer yet.",
+  "last_completed": "R2 DOTM verification-stop report and R3 diagnostic archived with verified hashes, no Word Undo test executed yet. R15 owner-reported Undo failure remains unresolved.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -975,5 +975,37 @@
     },
     "source_check": "R2 diagnostic ZIP SHA256 matches recorded package; Assert-Idle lines 48–50 throws CLOSE_OTHER_DOCUMENTS_FIRST when Documents.Count or ProtectedViewWindows.Count is nonzero. Report does not distinguish which count. Connection now successful; no evidence wrong loaded DOTM or specific root cause of Undo.",
     "next": "Save/close every open document including blank documents and Protected View, keep Word at Start screen without creating a new document, retry unchanged R2 CMD once; return JSON. If guard persists, send screenshot or diagnose count-only; no bypass or repeat build."
+  },
+  "fix15_r1_undo_diagnostic_r3": {
+    "date": "2026-12-06",
+    "status": "R2_CONNECTED_IDLE_PASSED_HASH_UNREADABLE / R3_PREPARED / UNDO_NOT_RUN",
+    "report": {
+      "name": "QuangNV_R15_UNDO_Report_R2_VERIFY_DOTM_20261206.json",
+      "drive_id": "1iQH_xtncrK06B3LIibEjSXaTLdntVABt",
+      "bytes": 2276,
+      "sha256": "5185cbab5aa37afe76ef8f3714ee2fb93ec7d8ccfbf5e70811db0baf3f3beb94",
+      "word_version": "16.0",
+      "word_build": "16.0.20625",
+      "connection": "CONNECTED_FIRST_ATTEMPT",
+      "stage": "VERIFY_INSTALLED_DOTM",
+      "installed_named_dotm_count": 1,
+      "sha256_value": null,
+      "exact_r15_loaded": false,
+      "undo_cases": 0,
+      "conclusion": "Hash read failed; prior script suppressed underlying exception. No evidence of mismatched installed version, and no Undo test ran."
+    },
+    "diagnostic": {
+      "name": "QuangNV_V1_R15_ChanDoan_Undo_R3.zip",
+      "drive_id": "11RSkscHEkIkMlgIR4p08E78lb9dRsBnW",
+      "bytes": 10005,
+      "sha256": "c5ed4c9e79a8dd2e5c491e4b8c0eb39bddbeb28e69c7a0ed241ffae07487228a",
+      "entries": 5,
+      "manifest_hashes": 4,
+      "crc": "PASS",
+      "changes": "Word-reported AddIn.Path/Name, optional FullName, unique matching Template.FullName; local fixed-drive named regular file only, ordinary read access with shared read/write/delete compatibility, file size/write-time stability check; record per-method HRESULT and path conflicts, not paths. Record idle counts. Keep all disposable-document and one-process guards. Native controls independent of hash; actual user-driven insertion only with one installed named add-in, mark observations unverified or mismatched when hash cannot establish R15 disk identity. No installer, policy edits or macro invocation by script.",
+      "validation": "Archive CRC/manifest and targeted static source assertions PASS; PowerShell parser and Windows runtime NOT_RUN."
+    },
+    "drive_verification": "2/2 byte lengths and SHA-256 verified; owner-only permissions.",
+    "next": "Run R3 in same test environment once, return JSON. Interpret native controls and observed template Undo separately from on-disk version evidence. No new Add-in build or installer."
   }
 }
