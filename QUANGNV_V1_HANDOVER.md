@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 06/12/2026 — FIX15 R1 Full Setup TEST kiểm 38/38 payload; chủ dự án xác nhận Undo thêm mẫu Đảng/Hành chính vẫn lỗi, chưa nghiệm thu; chuẩn bị chẩn đoán.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R2 ứng viên sửa luồng thêm mẫu/Undo đã kiểm tĩnh và chuẩn bị bộ biên dịch; chưa biên dịch/nghiệm thu. FIX15 R1 vẫn là Full Setup TEST gần nhất và chưa đạt Undo.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Ứng viên sửa Undo FIX15 R2 — 06/12/2026
+
+- Chủ dự án tiếp tục yêu cầu sửa lỗi thật, không lặp các phép chẩn đoán đã đạt. Dùng đúng nguồn tích lũy FIX15 R1, SHA-256 `9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23`. R3 xác nhận hash DOTM trên đĩa và hai đối chứng Undo/Redo đạt; ca mẫu không chèn nội dung, chưa xác định nguyên nhân chính xác. Không khẳng định lỗi đã hết.
+- R2 đổi chung hai luồng trống/có nội dung: dựng/chuẩn hóa trên tài liệu tạm hoạt động, lấy XML thân mẫu đã kiểm cấu trúc và kế hoạch đường kẻ, đóng tài liệu tạm trước nhóm Undo của đích; chèn native XML, kiểm tra nội dung, bảng/đường kẻ, căn lề, PAGE header ở nhánh trống; bảo vệ văn bản cũ và layout nhánh có nội dung. Không đổi thiết lập kiểm lỗi chính tả/ngữ pháp chung trong chuẩn hóa mẫu; chuẩn hóa thường giữ nguyên. Kiểm khả dụng Undo chỉ đọc, không tự Undo thành công trên tài liệu người dùng; phục hồi lỗi chỉ khi còn nhóm native do chính thao tác sở hữu. Không có thay đổi UI, mẫu dữ liệu, AI, Analytics, V2, OTA. Cần nghiệm thu XML, dấu đoạn cuối, khổ/lề, màu nền, đường kẻ, PAGE, lịch sử Undo trước và hộp thoại trên Word thực tế.
+- Module1 SHA-256 `2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122`; 619→626 thủ tục: 616 giữ nguyên, 3 sửa (ChuanHoa_VanBanDang, TT12_InsertDraft, TT_CreateFromTemplate), 7 helper mới, không bỏ; 150/151 mục nguồn/tài nguyên hiện hành giữ nguyên. 27/27 kiểm tĩnh đạt; 624 ca cũ +24 tập trung =648 Word NOT_RUN. [Nguồn tích lũy R2](https://drive.google.com/file/d/18YEM6CaM4qK36amWYTOx301Z22tRQ5Qj/view), 13.998.677 byte SHA-256 `3113322521400d3988cb9bda2c7aa888faa5d6f624a63c0389f5a3423bdea39d`, CRC đạt 218 mục, 217 hash, 209 mục cha nguyên byte; diff và kiểm chứng tại 02_EVIDENCE/FIX15_R2_SOURCE_REVIEW.
+- [Bộ biên dịch VBA R2](https://drive.google.com/file/d/1sKsydZju-YSgyW1Hp-lNCtkaj8d5SmJf/view) 247.269 byte SHA-256 `f96287f1a871646d8fb6a0c8295009d8f2234b498c7380bdc3fcb8e31892d8e7`, CRC đạt 34 mục, 33/33 hash, 12 đầu vào 11 nguyên byte R1, helper VBA nguyên byte; chỉ Module1 thay. CMD biên dịch chuẩn `BUILD_FIX15_R2.cmd`, trong môi trường phát triển được phép, theo chính sách bảo vệ hiện tại; đóng Word, chạy CMD, gõ BUILD, đóng Word biên dịch theo thông báo, gửi `QuangNV_V1_FIX15_R2_KetQua.zip`. Dừng nếu cảnh báo/chặn; không vượt bảo vệ. Hai ZIP Drive hash/kích thước khớp, riêng tư. Không yêu cầu chạy lại chẩn đoán R3. Chưa biên dịch VBA, chưa có DOTM/EXE R2, chưa đo tốc độ và Undo thực tế. Sau readback xác minh mới xét tích hợp giữ 37 mục; chưa phát hành hay đổi OTA/bản đang cài.
 
 ## R3 hoàn tất: Undo gốc đạt, ca mẫu chưa có nội dung — 06/12/2026
 
