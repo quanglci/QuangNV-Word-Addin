@@ -102,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Obtain one focused synthetic method comparison JSON; no repeat of R3 text/table baseline or manual Add-in Undo. Compare detached XML vs native file insertion with/without line/header/layout and previous text. Only then choose narrow source repair; no speculative installer. Existing R2 TEST failed owner Undo acceptance.",
-  "last_completed": "R2 owner Undo failure recorded, exact source inspected and focused automatic synthetic InsertXML/InsertFile comparison prepared and archived. No Add-in patch or new EXE.",
+  "next": "Native insert probe report received while RUNNING at CREATE_SYNTHETIC_FIXTURE; exact R2 disk file verified, no cases. Retrieve final report from same run or screenshot if blocked; do not repeat completed identity checks or start another run unnecessarily.",
+  "last_completed": "Archived and verified intermediate native insertion report; R2 disk identity matches, comparison cases not yet recorded.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -191,7 +191,7 @@
     "fix13_installed": "NOT_CONFIRMED",
     "fix14_installed": "NOT_CONFIRMED",
     "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion.",
-    "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, native Undo fails. Exact R2 installed file hash not independently observed."
+    "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, Undo fails. Native probe now verifies exact R2 file hash on disk; in-memory identity not independently established."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -1273,5 +1273,34 @@
       "limits": "Not a production path reproduction or fix, no Windows/PowerShell parser/runtime verification. Identity is on-disk only, snapshots limited to recorded fields; do not infer actual template fidelity or full Undo history from passing synthetic controls."
     },
     "drive_verification": "Size SHA-256 and owner-only permissions verified."
+  },
+  "fix15_r2_native_insert_intermediate": {
+    "date": "2026-12-06",
+    "status": "RUNNING_SNAPSHOT / R2_DISK_IDENTITY_MATCH / NO_INSERT_CASES_YET",
+    "report": {
+      "name": "QuangNV_R15_R2_NativeInsert_Report_RUNNING_20261206.json",
+      "drive_id": "1xy5iwyV_e0EdvtwZBuW-zG9oknHTdRbu",
+      "bytes": 3199,
+      "sha256": "18b23354a331e67722e581bed95367cadc178f1300c8e1707f20228b383013a2",
+      "drive_metadata_verified": true,
+      "owner_only": true
+    },
+    "observed": {
+      "connection": "CONNECTED_FIRST_ATTEMPT",
+      "word_version": "16.0",
+      "word_build": "16.0.20625",
+      "idle_documents": 0,
+      "idle_protected_view": 0,
+      "version_evidence": "ON_DISK_R15_R2_MATCH",
+      "dotm_sha256": "efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957",
+      "dotm_bytes": 1245986,
+      "stage": "CREATE_SYNTHETIC_FIXTURE",
+      "fixture": null,
+      "cases": 0,
+      "error": null,
+      "status": "RUNNING"
+    },
+    "limits": "Intermediate file saved before New-Fixture completes, no proof script still running or hung at specific operation. No observed Undo comparison. On-disk identity is not proof of in-memory VBA.",
+    "next": "Ask owner for latest JSON after CMD prints final report path or screenshot of current CMD/Word if blocked. Do not restart, recompile, or create another diagnostic or installer on this evidence."
   }
 }
