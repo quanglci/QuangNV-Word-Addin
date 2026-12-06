@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 06/12/2026 — FIX15 R2 ứng viên sửa luồng thêm mẫu/Undo đã kiểm tĩnh và chuẩn bị bộ biên dịch; chưa biên dịch/nghiệm thu. FIX15 R1 vẫn là Full Setup TEST gần nhất và chưa đạt Undo.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R2 đã nhận kết quả biên dịch, tích hợp và đóng gói Full Setup TEST, kiểm 38/38 payload. Chưa nghiệm thu Undo thực tế; FIX15 R1 là mốc nền lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Full Setup TEST FIX15 R2 — 06/12/2026
+
+- [ZIP kết quả biên dịch chủ dự án](https://drive.google.com/file/d/1WV0aaXyyn0KqLMU8yhGIYF6mHtjxdNMl/view): 1.202.108 byte, SHA-256 `e341a253e8b73c6e17581c93b1a358d27b2ebba25ea753ea51d01464f415c60b`, CRC 5 mục đạt. Log VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 12/12 hash đầu vào, 1/1 đầu ra, 6/6 VBA nguồn chuẩn hóa, 12/12 luồng form, ThisDocument chỉ thuộc tính. Không yêu cầu biên dịch lại.
+- DOTM 1.245.986 byte SHA-256 `efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957`; vbaProject.bin khớp readback SHA-256 `955b02a4a89ebde949cb1afe67cab28da6fc13e5d05b9d7e54b4ec5770c21f2e`; 40/40 phần OPC khác và 2 Ribbon nguyên byte, 51 quan hệ nội bộ, không External. Đúng nguồn setup 51 mục, 50/51 không đổi, manifest mới. Go 1.23.2 test Linux, vet Windows 386/amd64, build Windows 386 GUI exit 0. Không chạy EXE.
+- [Full Setup Universal TEST R2](https://drive.google.com/file/d/114hQWnpAa3IB_joLOaSwuMoRolInEXR-/view): `QuangNV_Setup_1.0.1_FIX15_R2_Universal_TEST.exe`, 33.946.624 byte, SHA-256 `8484805cf078033289dd27218dfaa4a6b1006481ef036242e3ca94d4f95e27da`. 38/38 payload đọc trực tiếp từ PE khớp hash/kích thước; 37 nguyên byte R1, chỉ word_startup/QuangNV.dotm thay. 9 tài nguyên PE nguyên byte, asInvoker, chưa ký. Không suy ra đã sửa lỗi Undo hoặc nhanh hơn.
+- [Nguồn tích lũy/hồ sơ build R2](https://drive.google.com/file/d/1j0G-tgVDaqn-FSv9eg7VHmLMRiLCDkNn/view) 14.035.196 byte SHA-256 `93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603`, 236 mục, 235/235 hash, CRC đạt; 215/218 mục ứng viên giữ nguyên, chỉ manifest hiện hành/README/SOURCE_ORIGINS đổi; bằng chứng 02_EVIDENCE/FIX15_R2_BUILD, giữ manifest lịch sử. 3/3 tệp Drive khớp hash/kích thước, riêng tư chủ sở hữu. Chưa phải bộ nguồn độc lập tái tạo toàn bộ binary.
+- Bước tiếp: kiểm thử R2 trên môi trường được phép; thử một mẫu Đảng và một mẫu Hành chính trên tài liệu trắng, Ctrl+Z hoặc Undo một lần, Ctrl+Y/Redo, thử chèn vào tài liệu có nội dung và bảo toàn phần cũ. Không lặp chẩn đoán R3 hay compile đã đạt. 648 ca Word, Windows install/upgrade/rollback và AV cuối NOT_RUN; chưa ký số, không có kết luận bảo mật độc lập. Dừng nếu cảnh báo/chặn, không vượt bảo vệ; chưa phát hành chính thức, không đổi OTA/V2/AI/Analytics hoặc máy đang cài.
 
 ## Ứng viên sửa Undo FIX15 R2 — 06/12/2026
 
