@@ -36,7 +36,7 @@
   },
   "resume": "V2 remains paused. Explicit owner direction required. Keep current frozen Demo and main sources; follow existing security assessment and isolated Word acceptance plan. Owner reports V2 unregister succeeded on original machine; not evidence of full deletion or clearance. No automatic V1 FIX11 port, no development or OTA release.",
   "working_checkpoint": "M003E_INTEGRATED_VALIDATION",
-  "owner_authority": "2026-12-04: owner revoked prior autonomous authority for both V1 and V2; all decisions, scope and order are owner-directed. No autonomous development or new changes without explicit instruction. Historical delegated authority below is superseded.",
+  "owner_authority": "2026-12-04: owner revoked prior autonomous authority for both V1 and V2; all decisions, scope and order are owner-directed. No autonomous development or new changes without explicit instruction. Historical delegated authority below is superseded. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "blockers": [
     "No local C# compiler; dot.net DNS unavailable",
     "No Microsoft Word runtime here; public GitHub repository must not receive private source"
@@ -923,5 +923,16 @@
     "source_metadata_verified": "Main 205-entry review archive, frozen Demo 197-entry review archive, 118-case acceptance-plan ZIP: exact existing Drive hashes and sizes match checkpoint; owner-only access confirmed. No archive contents changed or rerun.",
     "v1_reference": "V1 FIX11 R1 is a separate TEST candidate, 38/38 package entries verified; not approved/accepted. Record for future parity review only if owner explicitly directs; do not silently merge or replace frozen V2 Demo or main source.",
     "v1_checkpoint": "QUANGNV_V1_CHECKPOINT.json"
-  }
+  },
+  "handover_autosave": {
+    "authorized_date": "2026-12-06",
+    "enabled": true,
+    "scope": "V2_ONLY",
+    "trigger": "Each substantive completed or incomplete milestone of owner-assigned work; before ending the active work turn; no separate reminder or confirmation.",
+    "policy": "Chỉ đạo bổ sung 06/12/2026: tự động lưu hồ sơ bàn giao trong quá trình thực hiện công việc được giao, ngay sau mỗi mốc có kết quả hoặc thay đổi đáng kể và trước khi kết thúc lượt làm việc, kể cả công việc chưa hoàn tất. Không chờ chủ dự án nhắc hoặc xác nhận riêng việc lưu. Lưu đúng kho riêng của dự án: mã nguồn tích lũy mới nhất nếu thay đổi, bản vá/diff, SHA-256, phiên bản, tệp/đường dẫn, bằng chứng kiểm thử thực tế, trạng thái đã làm/chưa làm, lỗi/vướng mắc, bước tiếp theo và đầu vào cần thiết. Giữ các mốc cũ, cập nhật đồng bộ sổ bàn giao và checkpoint đúng dự án, kiểm tra xung đột và xác minh lại kết quả lưu; chỉ lưu metadata/con trỏ không nhạy cảm trên GitHub, mã nguồn nghiệp vụ và bằng chứng riêng tư trong kho Drive riêng. Không báo đã lưu nếu chưa xác minh; nếu thiếu quyền hoặc công cụ, nêu rõ phần chưa lưu. Không tạo mốc giả hoặc sao lưu lặp khi không có tiến triển. Quyền tự động này chỉ dành cho lưu hồ sơ công việc được giao trong phiên đang thực hiện, không phải quyền tự động phát triển, chạy nền, bật lịch tự động, chuyển bản vá giữa V1/V2, vượt kiểm soát bảo mật, thay đổi OTA, phát hành hay sửa ngoài phạm vi chủ dự án giao. Giữ mọi trạng thái tạm dừng và điều kiện bảo mật/phát hành hiện hữu.",
+    "background_execution": false,
+    "autonomous_development": false,
+    "release_authority": false
+  },
+  "handover_policy_updated_date": "2026-12-06"
 }
