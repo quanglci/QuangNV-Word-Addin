@@ -92,6 +92,11 @@ EXE 35.102.720 byte; SHA-256 `034bb150a4a622677d4a3f6fdfa9aae5c29305bef43702acbc
 
 ## 6. Tiếp tục theo chỉ đạo chủ dự án
 
+**QUY ĐỊNH BẮT BUỘC: TỰ ĐỘNG LƯU HỒ SƠ BÀN GIAO (06/12/2026)**
+
+Chỉ đạo bổ sung 06/12/2026: tự động lưu hồ sơ bàn giao trong quá trình thực hiện công việc được giao, ngay sau mỗi mốc có kết quả hoặc thay đổi đáng kể và trước khi kết thúc lượt làm việc, kể cả công việc chưa hoàn tất. Không chờ chủ dự án nhắc hoặc xác nhận riêng việc lưu. Lưu đúng kho riêng của dự án: mã nguồn tích lũy mới nhất nếu thay đổi, bản vá/diff, SHA-256, phiên bản, tệp/đường dẫn, bằng chứng kiểm thử thực tế, trạng thái đã làm/chưa làm, lỗi/vướng mắc, bước tiếp theo và đầu vào cần thiết. Giữ các mốc cũ, cập nhật đồng bộ sổ bàn giao và checkpoint đúng dự án, kiểm tra xung đột và xác minh lại kết quả lưu; chỉ lưu metadata/con trỏ không nhạy cảm trên GitHub, mã nguồn nghiệp vụ và bằng chứng riêng tư trong kho Drive riêng. Không báo đã lưu nếu chưa xác minh; nếu thiếu quyền hoặc công cụ, nêu rõ phần chưa lưu. Không tạo mốc giả hoặc sao lưu lặp khi không có tiến triển. Quyền tự động này chỉ dành cho lưu hồ sơ công việc được giao trong phiên đang thực hiện, không phải quyền tự động phát triển, chạy nền, bật lịch tự động, chuyển bản vá giữa V1/V2, vượt kiểm soát bảo mật, thay đổi OTA, phát hành hay sửa ngoài phạm vi chủ dự án giao. Giữ mọi trạng thái tạm dừng và điều kiện bảo mật/phát hành hiện hữu.
+
+
 Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiện nhiệm vụ được giao. Mỗi lần bàn giao: ghi rõ phiên bản, tệp/đường dẫn, thao tác trực tiếp trong chat, kết quả cần gửi; không bắt đọc TXT. Không lặp kiểm tra đầu vào/biên dịch đã đạt nếu không có lý do cụ thể. Sửa đúng bản tích lũy, lưu nguồn/diff/hash và sổ sau mỗi mốc được yêu cầu.
 
 **Việc còn lại:** Chờ chỉ đạo hoặc phản hồi thử nghiệm FIX14 R1. Chủ dự án báo đã cài FIX12 R1; chưa xác nhận nghiệm thu FIX14 R1; cần kiểm đủ 38 payload, 608 ca Word NOT_RUN, cài/upgrade/rollback x86/x64, hiệu năng, AV EXE cuối và ký số chưa nghiệm thu. Lịch sử cảnh báo V1/V2 được tách riêng, chưa có kết luận độc lập. Build đã thực hiện, không đồng nghĩa giải tỏa các điều kiện bảo mật/phát hành. Giữ bản TEST và chứng cứ; không chạy chuỗi bị cảnh báo, không vượt bảo vệ, không phát hành OTA. Không tự động phát triển.
