@@ -85,7 +85,8 @@
     "fix13_r1": "Owner VBA and Home DLL compiler readback verified; 15/15 inputs, 2/2 outputs, 6/6 normalized source streams, 12/12 form streams. Full Setup 38/38 payload bytes verified, four replacements only. Word/Windows/PCA runtime not accepted.",
     "fix14_r1": "Source and 342 text-splice model cases plus owner VBA log and matching embedded VBA byte readback; not Word runtime. 608 Word scenarios NOT_RUN.",
     "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance.",
-    "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing."
+    "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
+    "fix15_r1_undo": "OWNER_REPORTED_FAIL; two template families. Formal regression matrix otherwise NOT_RUN; actual elapsed time improvement unknown."
   },
   "rules": {
     "preserve": [
@@ -99,8 +100,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await owner FIX15 R1 test results; no repeat of successful compile. Prioritize actual Word blank/existing document templates (administrative and Party), Ctrl+Z/Undo, Ctrl+Y/Redo, exact caret/old content, timing and previous functionality, installer/upgrade/rollback x86/x64. No production release/OTA update without acceptance; no security bypass.",
-  "last_completed": "FIX15 R1 owner compile readback verified, standard Universal TEST installer assembled and 38/38 payloads confirmed. Source, EXE and owner readback archived privately, hash/size verified.",
+  "next": "Use R15 native Undo diagnostic report to distinguish wrong loaded version, ordinary Word Undo failure, grouped record failure, or add-in-specific failure. No repeated manual Undo or recompile required now. Only then implement narrow R15 R2 on exact retained R15 source. Existing R15 is TEST and Undo acceptance failed. No V2/AI/Analytics/OTA changes.",
+  "last_completed": "R15 test installer and sources archived; owner confirms Undo still fails. Read-only code review and one-click diagnostic prepared and archived; no new source patch or installer, diagnostic Windows NOT_RUN.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -186,7 +187,8 @@
     "fix11_installed": "NOT_CONFIRMED",
     "fix12_installed": "OWNER_REPORTED_INSTALLED_SUCCESSFULLY, PCA dialog and further feature defects reported. Not independent acceptance.",
     "fix13_installed": "NOT_CONFIRMED",
-    "fix14_installed": "NOT_CONFIRMED"
+    "fix14_installed": "NOT_CONFIRMED",
+    "fix15_installed": "OWNER_REPORTED_TESTED; native Undo for Party and administrative template insertion FAIL; exact loaded DOTM not independently verified."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -885,5 +887,36 @@
       "av_final_exe": "NOT_RUN"
     },
     "limits": "Owner-directed standard bugfix TEST build. No real Word/Windows acceptance or confirmation of Undo/speed improvement. No independent AV/security clearance, no signing, no official release. Stop on any warning; do not bypass security. No OTA/V2/AI/Analytics change."
+  },
+  "fix15_r1_owner_undo_failure": {
+    "date": "2026-12-06",
+    "status": "OWNER_REPORTED_UNDO_FAIL / DIAGNOSTIC_PREPARED / ROOT_CAUSE_NOT_ESTABLISHED",
+    "owner_observation": "Owner reconfirms native Undo after adding a Party or administrative document template does not remove the inserted template in FIX15 R1. No request to repeat the same manual Undo test. No timing acceptance reported.",
+    "source_review": {
+      "archive_sha256": "9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23",
+      "module1_sha256": "850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e",
+      "files_scanned_for_explicit_undo_clear": 95,
+      "explicit_undo_clear_found": false,
+      "blank_path": "Build and normalize destination directly inside custom record; restore proofing and repaginate after closure.",
+      "existing_path": "FormattedText from live scratch, reapply old paragraph formatting, rebuild rules, close scratch after EndCustomRecord.",
+      "ribbon": "Home COM and VBA Ribbon both call TT_TaoMauTheoTag -> TT_CreateFromTemplate; refresh callbacks after.",
+      "conclusion": "Record ownership checks are not proof that undo history contains whole inserted template. Runtime cause unknown. Avoid another speculative installer."
+    },
+    "diagnostic": {
+      "name": "QuangNV_V1_R15_ChanDoan_Undo.zip",
+      "drive_id": "1x3SD73ct4Cg4maztw_GK1sUVnKezfCVf",
+      "bytes": 7186,
+      "sha256": "cf3fbf60dd9d1d093c8d833781b9d7b252a06adf1ab514bce6693fb569266cfb",
+      "crc": "PASS",
+      "manifest_matches": 4,
+      "archive_entries": 5,
+      "drive_metadata_verified": true,
+      "owner_only": true,
+      "launcher": "KIEM_TRA_UNDO_R15.cmd",
+      "workflow": "Save/close all documents; Word open at Start screen; run on approved development/test machine as normal user, enter TEST. Verify installed DOTM hash. Two automatic native text and grouped text/table/layout control cases on disposable docs; one actual Party report template insertion via existing Ribbon, then automatic Document.Undo(1) and conditional Redo(1). No manual Ctrl+Z repeat. All output report fields are technical state, counts, text hashes only. No add-in change, policy change or user document mutation. Leave last disposable doc open.",
+      "expected_result": "runs/<run>/QuangNV_R15_UNDO_Report.json",
+      "windows_execution": "NOT_RUN",
+      "limitations": "Static guard/manifest/CRC checks only. Script has not run on Windows. Word command label/availability may be null; tracked snapshots are not complete formatting fidelity. Stop on policy block, error or wrong loaded DOTM; send report or screen error, no bypass."
+    }
   }
 }
