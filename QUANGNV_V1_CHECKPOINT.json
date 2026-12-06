@@ -102,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "21:27 retry stopped because one document open. Retrieve original 21:24 run final JSON or screenshot of original CMD and Word. Do not rerun while earlier probe may still own its test document. No comparison results yet.",
-  "last_completed": "Archived verified second native insert report; connection passed but one open document caused idle guard stop. R2 disk match in earlier run remains recorded; Undo comparison unresolved.",
+  "next": "Stop the hung probe safely; do not rerun. R2 remains owner-reported template Undo FAIL, both groups; native controls previously passed. No comparison evidence or R3 repair claim. Prefer direct source analysis and narrowly scoped, non-repetitive evidence.",
+  "last_completed": "Recorded user-reported hang of the native insertion probe before comparative cases. Retired this probe; no new code or installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1329,5 +1329,12 @@
     },
     "limits": "New run, not terminal result of 21:24 run. Could be its leftover synthetic document or another document; no proof of origin. No insertion or Undo comparison occurred.",
     "next": "Inspect original 21:24 run's final report/CMD first. Do not start a parallel run or close documents owned by a running probe. If original ended and no final report, obtain screenshot of CMD/Word; close remaining documents safely only before any further run. No new patch/build based on this evidence."
+  },
+  "fix15_r2_native_insert_probe_hang": {
+    "date": "2026-12-06",
+    "status": "OWNER_REPORTED_HANG / SCREENSHOT_SHOWS_PARTIAL_FIXTURE / PROBE_RETIRED",
+    "evidence": "Owner screenshot: CMD displays ON_DISK_R15_R2_MATCH, no case outputs. Word shows QNV SYNTHETIC TEMPLATE, QNV TEST BODY and QNV A. Exact probe source creates these before XML export, SaveAs2 and comparison cases. Screenshot cannot identify exact blocked COM call; no comparison result. No evidence of an InsertFile or InsertXML failure from this run.",
+    "action": "Stop CMD safely via Ctrl+C or close the console if unresponsive; only close the known disposable document after the script has stopped. Preserve user documents. Do not repeat this probe or run parallel copies. No source or installer changes.",
+    "next": "Use existing R2 source and observed behavior; if additional runtime evidence is necessary, prefer a single visible native Undo history observation rather than another synthetic fixture generator. Exact root cause not proven."
   }
 }
