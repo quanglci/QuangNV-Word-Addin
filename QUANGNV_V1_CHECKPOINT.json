@@ -86,7 +86,8 @@
     "fix14_r1": "Source and 342 text-splice model cases plus owner VBA log and matching embedded VBA byte readback; not Word runtime. 608 Word scenarios NOT_RUN.",
     "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance.",
     "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
-    "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved."
+    "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved.",
+    "fix15_r2": "27 static source checks PASS; 648 Word scenarios NOT_RUN, VBA not compiled. R15 R1 remains latest assembled TEST with owner-reported Undo failure."
   },
   "rules": {
     "preserve": [
@@ -100,8 +101,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Obtain only visible result/message of the final R3 Party-template command; do not rerun the successful controls or recompile. Identify insertion vs Undo failure before targeted R15 R2 changes. No source/installer modification yet.",
-  "last_completed": "R3 diagnostic completed, exact disk DOTM verified, two native controls passed; template case remained blank and was not tested for Undo. Report archived privately and verified.",
+  "next": "Use standard native R15 R2 compile-only kit in authorized development environment under existing policies, return QuangNV_V1_FIX15_R2_KetQua.zip. Verify readback before integration; retain 37 setup targets and test actual one-step native Undo/Redo for both template families in blank and existing docs. Do not repeat R3 native diagnostics. No claim of repair before Word acceptance. No production/OTA release.",
+  "last_completed": "FIX15 R2 candidate changes and standard compile-only kit prepared, 27 static checks, exact R1 parent and 150/151 other current entries preserved, two new private archives hash/size verified. No compiled R2 or Word test.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -652,7 +653,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": null,
+  "latest_v1_pending_source_review": "fix15_r2_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -1081,5 +1082,67 @@
     },
     "source_review": "Rechecked R3 Assert-Owned and Measure-UndoRedo guards: NO_BODY_CHANGE returns before invoking Document.Undo. R15 blank path performs build/normalization on destination; no proven stack-clearing instruction. No new patch, binary, diagnostic revision or runtime claim.",
     "next": "Do not repeat successful identity and native controls. Request only visible state of last disposable Word document after template command (or screenshot/message). If insertion was rejected/not invoked, distinguish from Undo failure before targeted fix. No unnecessary CMD rebuild."
+  },
+  "fix15_r2_source_candidate": {
+    "date": "2026-12-06",
+    "status": "SOURCE_CANDIDATE_STATIC_CHECKS_PASS / NATIVE_VBA_COMPILE_KIT_PREPARED / NOT_COMPILED / NOT_RUNTIME_ACCEPTED",
+    "scope": "Owner-reported Undo failure in both Party and administrative templates, continuation of assigned V1 bugfix only; no new feature or repeat diagnostic.",
+    "parent": {
+      "source_archive_sha256": "9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23",
+      "module1_sha256": "850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e",
+      "build_kit_sha256": "0bd9c94e771bcd0eb6a82bb0c999ab8826a382e08ec0b5ff0474d7cfcd028370",
+      "setup_sha256": "c9c052f256bc84891b2e3cb3407619a73e6bb298c08727d9edac9f36b74b2dd9"
+    },
+    "evidence": "R3 exact installed disk hash, two native Undo/Redo controls pass, actual Party template case NO_BODY_CHANGE; no template Undo invoked. Exact root cause not established. Owner failure report stands. No more repetition of those successful diagnostics.",
+    "implementation": "Both interactive blank/existing branches prepare and normalize an active disposable draft, serialize validated body XML and capture rule plan, close draft before single destination custom UndoRecord. Blank branch applies staged page layout, PAGE header, line shapes, final paragraph mark and generated body black checks within record. Existing branch retains caret/text/style/section/layout/shape guards. Template normalization no longer toggles global proofing settings; ordinary normalization unchanged. Native Undo availability check is read-only, not proof full group is reversible. No automatic Undo on success; failure recovery only within owned active record.",
+    "source": {
+      "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+      "procedures_parent": 619,
+      "procedures_candidate": 626,
+      "unchanged_procedures": 616,
+      "changed_procedures": [
+        "ChuanHoa_VanBanDang",
+        "TT12_InsertDraft",
+        "TT_CreateFromTemplate"
+      ],
+      "added_procedures": 7,
+      "removed_procedures": 0,
+      "static_checks_passed": 27,
+      "unchanged_current_entries": 150,
+      "total_current_entries": 151,
+      "templates_preserved": 38,
+      "ribbons_preserved": 2,
+      "word_not_run": 648
+    },
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R2_Full_Source_Candidate.zip",
+      "drive_id": "18YEM6CaM4qK36amWYTOx301Z22tRQ5Qj",
+      "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+      "bytes": 13998677,
+      "sha256": "3113322521400d3988cb9bda2c7aa888faa5d6f624a63c0389f5a3423bdea39d",
+      "entries": 218,
+      "manifest_verified": 217,
+      "crc": "PASS",
+      "historical_entries_unchanged": 209,
+      "evidence": "02_EVIDENCE/FIX15_R2_SOURCE_REVIEW"
+    },
+    "compile_kit": {
+      "name": "QuangNV_V1_FIX15_R2_BUILD_VBA.zip",
+      "drive_id": "1sKsydZju-YSgyW1Hp-lNCtkaj8d5SmJf",
+      "bytes": 247269,
+      "sha256": "f96287f1a871646d8fb6a0c8295009d8f2234b498c7380bdc3fcb8e31892d8e7",
+      "entries": 34,
+      "manifest_verified": 33,
+      "crc": "PASS",
+      "input_manifest_sha256": "50dd6b4393f8d17ce0a13bf310734470bc2b7613fb6882aecb69844efb51013b",
+      "inputs": 12,
+      "unchanged_inputs": 11,
+      "compiler_helper_identical": true,
+      "launcher": "BUILD_FIX15_R2.cmd",
+      "expected_readback": "QuangNV_V1_FIX15_R2_KetQua.zip",
+      "status": "Prepared standard native Word compile-only workflow; no build/run in assistant environment, no policy bypass, no installer/registration."
+    },
+    "drive_verification": "2/2 size SHA-256 match, owner-only access.",
+    "limits": "Source and static structural checks, not proof of actual compilation or fix. InsertXML/final CR/line anchors/page header/nonwhite background/old Undo history and modal dialog behavior unverified. 624 inherited +24 focused Word cases NOT_RUN. No new EXE or independent security clearance, release/OTA approval. Keep prior alerts and controls; stop on warning. No V2/AI/Analytics/OTA or active installation changes."
   }
 }
