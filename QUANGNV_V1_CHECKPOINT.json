@@ -100,8 +100,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "R1 diagnostic stopped before Word/Undo evidence. Use revised connection diagnostic R2 (fix15_r1_undo_diagnostic_r2) once; stage and nested HRESULT distinguish attachment/idle/version/test failure. R15 R1 remains TEST with owner-reported template Undo FAIL; no new Add-in candidate or installer. No redundant manual Undo or compile.",
-  "last_completed": "Owner diagnostic JSON received and archived; no Undo test executed. R2 diagnostic connection and error logging improved, archive verified and saved privately. Windows runtime not tested.",
+  "next": "R2 diagnostic connected on first attempt; stopped at Assert-Idle because a document or Protected View was open. Retry unchanged R2 with zero documents, then analyze Undo. No new code/installer. R15 template Undo remains owner-reported FAIL.",
+  "last_completed": "R2 diagnostic report archived and hash verified; connection successful, idle guard stopped before any Undo tests. Exact cause of template Undo failure still unknown.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -953,5 +953,27 @@
     "drive_verification": "2/2 size and SHA-256 match local bytes; owner-only permissions verified.",
     "reference": "https://learn.microsoft.com/en-us/previous-versions/office/troubleshoot/office-developer/use-visual-c-automate-run-program-instance",
     "next": "Use revised diagnostic once, return QuangNV_R15_UNDO_Report.json. No repeat manual Undo or recompilation. If blocked or connection still fails, record nested exception; no policy bypass. No Add-in source, V2/AI/Analytics/OTA change."
+  },
+  "fix15_r1_undo_diagnostic_r2_result": {
+    "date": "2026-12-06",
+    "status": "CONNECTED / STOPPED_AT_ASSERT_IDLE / UNDO_NOT_RUN",
+    "report": {
+      "drive_id": "1gXz6zddq_gFIpdi5Ld-mAUXUFi2hm2ou",
+      "name": "QuangNV_R15_UNDO_Report_R2_ASSERT_IDLE_20261206.json",
+      "bytes": 1937,
+      "sha256": "3d1888e4abf555bbc1482d4944843107f01efad70236b689cdf913136d89dedc",
+      "drive_size_hash_verified": true,
+      "owner_only": true,
+      "connection_attempts": 1,
+      "word_process_count": 1,
+      "stage": "ASSERT_IDLE",
+      "error": "System.Management.Automation.RuntimeException, 0x80131501",
+      "version_verified": false,
+      "native_control": null,
+      "custom_record_control": null,
+      "cases_count": 0
+    },
+    "source_check": "R2 diagnostic ZIP SHA256 matches recorded package; Assert-Idle lines 48–50 throws CLOSE_OTHER_DOCUMENTS_FIRST when Documents.Count or ProtectedViewWindows.Count is nonzero. Report does not distinguish which count. Connection now successful; no evidence wrong loaded DOTM or specific root cause of Undo.",
+    "next": "Save/close every open document including blank documents and Protected View, keep Word at Start screen without creating a new document, retry unchanged R2 CMD once; return JSON. If guard persists, send screenshot or diagnose count-only; no bypass or repeat build."
   }
 }
