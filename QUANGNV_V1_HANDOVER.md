@@ -10,6 +10,10 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Báo cáo đang chạy phép thử chèn gốc R2 — 06/12/2026
+
+- [Báo cáo trung gian](https://drive.google.com/file/d/1xy5iwyV_e0EdvtwZBuW-zG9oknHTdRbu/view) 3.199 byte, SHA-256 `18b23354a331e67722e581bed95367cadc178f1300c8e1707f20228b383013a2`, Drive kích thước/hash khớp, chỉ chủ sở hữu. Kết nối lần đầu, Word 16.0 build 16.0.20625, không tài liệu/Protected View lúc đầu, DOTM trên đĩa đúng R2 1.245.986 byte/hash `efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957`. Không chứng minh VBA trong bộ nhớ. RUNNING, CREATE_SYNTHETIC_FIXTURE, fixture=null, cases=[], error=null. Mã New-Fixture chỉ lưu kết quả sau tạo nội dung/bảng, đọc XML, hai SaveAs2 và đóng tài liệu giả lập. Chưa biết đã kết thúc, chờ hộp thoại hay dừng; không xác định lệnh nào gây vướng. Không có kết quả Undo. Cần báo cáo cuối cùng của chính lượt chạy này hoặc ảnh CMD/Word nếu vướng. Không chạy lại, không sửa nguồn hay đóng gói mới theo báo cáo trung gian.
+
 ## Phản hồi FIX15 R2 và phép thử chèn gốc Word — 06/12/2026
 
 - Chủ dự án xác nhận cả mẫu Hành chính và Đảng thêm thành công nhưng Undo không xóa được mẫu. Ghi nhận OWNER_REPORTED_FAIL, chưa xác minh lại hash R2 trên máy. Không coi biên dịch/38 payload đạt là nghiệm thu.
