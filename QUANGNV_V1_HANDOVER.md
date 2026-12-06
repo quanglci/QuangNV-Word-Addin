@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 06/12/2026 — FIX15 R1 ứng viên sửa tốc độ thêm mẫu và Undo/Redo, đã lưu nguồn tích lũy, chưa biên dịch/nghiệm thu. FIX14 R1 vẫn là Full Setup TEST gần nhất.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R1 đã biên dịch, tích hợp và đóng gói Full Setup TEST; kiểm 38/38 thành phần, chưa nghiệm thu Word thực tế. FIX14 R1 là mốc nền lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Mốc Full Setup TEST FIX15 R1 (06/12/2026)
+
+- Chủ dự án gửi `QuangNV_V1_FIX15_R1_KetQua.zip`; [lưu riêng kết quả](https://drive.google.com/file/d/1DrosuILKsaUZEX2wV5nY0DrZV5-06onC/view), 1.190.931 byte, SHA-256 `7f5bd1867e09cbbeb0f54365bc32b8f845d31653edb08e80202352042e7342d4`, CRC đạt 5 mục. Log VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 12/12 hash đầu vào, 1/1 đầu ra, 6/6 mã nguồn chuẩn hóa, 12/12 luồng tài nguyên form; ThisDocument chỉ có thuộc tính. Không yêu cầu biên dịch lại.
+- Tích hợp đúng vbaProject.bin SHA-256 `fb07e425a0544af5e0626e002df9192c97822eed1a6e2e6f13a7f57cbec8f007` vào DOTM nền FIX14; 40/40 phần OPC khác giữ nguyên, hai Ribbon nguyên byte, 51 quan hệ nội bộ, 0 quan hệ ngoài. DOTM 1.235.387 byte SHA-256 `fc1e97091321a04175824e5a7e2bb7a17cca8e6ac13c1d999bda073523f62252`. Nguồn setup 50/51 mục giữ nguyên, chỉ manifest đổi thông tin DOTM và mô tả. Go 1.23.2 test Linux, vet Windows 386/amd64 và build Windows 386 GUI đều exit 0. Không chạy EXE.
+- [Bộ cài Universal TEST R15](https://drive.google.com/file/d/1c4uYLwsKWJQZW_BwMyeW55SMev25ojZ7/view), `QuangNV_Setup_1.0.1_FIX15_R1_Universal_TEST.exe` 33.935.872 byte SHA-256 `c9c052f256bc84891b2e3cb3407619a73e6bb298c08727d9edac9f36b74b2dd9`; đọc tĩnh 38/38 payload nhúng đúng kích thước/hash; 37 mục giữ nguyên FIX14, chỉ word_startup/QuangNV.dotm thay; 9 tài nguyên PE giữ nguyên, asInvoker, chưa ký. Không phải chứng nhận an toàn/hoạt động thực tế.
+- [Mã nguồn tích lũy và hồ sơ build](https://drive.google.com/file/d/10rSx4y23Wz6Yz4IdFf8-ibyyGAWoSHe3/view), 13.733.023 byte SHA-256 `9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23`, 212 mục, 211/211 manifest/CRC đạt. Bằng chứng ở 02_EVIDENCE/FIX15_BUILD. 3/3 tệp Drive khớp kích thước/hash, riêng tư chỉ chủ sở hữu. Các mốc FIX14, nguồn review và bộ CMD giữ nguyên lịch sử.
+- Bước tiếp: chủ dự án kiểm thử R15 trong môi trường thử nghiệm, giữ bản R14 để hoàn nguyên; thử cả 2 nhóm mẫu trên tài liệu trống/có nội dung, Ctrl+Z/nút Undo và Ctrl+Y/Redo, tốc độ, nội dung trước/sau con trỏ, chức năng cũ. Dừng khi có cảnh báo bảo vệ; không vô hiệu hóa bảo mật. 624 ca Word, cài/nâng cấp/rollback chưa chạy ở môi trường này; chưa đo tốc độ hoặc xác nhận đã hết lỗi Undo, chưa có AV EXE cuối/ký số. Không đổi OTA, V2, AI hoặc Analytics; không phát hành chính thức.
 
 ## Mốc bộ biên dịch VBA FIX15 R1 theo chỉ đạo chủ dự án (06/12/2026)
 
