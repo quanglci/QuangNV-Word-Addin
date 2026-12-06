@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 04/12/2026 — FIX14 R1 đã lưu full mã nguồn tích lũy và hướng dẫn sử dụng; đã có Full Setup TEST, chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R1 ứng viên sửa tốc độ thêm mẫu và Undo/Redo, đã lưu nguồn tích lũy, chưa biên dịch/nghiệm thu. FIX14 R1 vẫn là Full Setup TEST gần nhất.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Mốc ứng viên sửa thêm mẫu — FIX15 R1 (06/12/2026)
+
+- Chủ dự án phản hồi thêm mẫu được nhưng chậm, Ctrl+Z và nút Undo của Word không xóa mẫu. Đọc đúng nguồn tích lũy FIX14 R1 (SHA-256 `ea4575f2a8ab5e0762490612a243fcd30c32d0e5961ea4169a292e71600fd39a`, CRC đạt); hai nhóm mẫu đi chung luồng VBA. Chưa chứng minh nguyên nhân runtime.
+- Ứng viên nguồn dùng Range.FormattedText thay nhập XML vào tài liệu chính, giữ kiểm tra cấu trúc/quan hệ ngoài FIX14, chuẩn bị tài liệu tạm trước nhóm Undo và đóng sau khi kết thúc nhóm; kiểm tra quyền sở hữu nhóm, vị trí con trỏ, văn bản và bố cục cũ. Giảm số lần Repaginate bắt buộc trên nhánh có nội dung từ 5 xuống 3 theo luồng mã, không phải tốc độ đo thực tế. Nhánh trống giảm 2 xuống 1 lần phân trang ở tầng ngoài, chuyển cài đặt kiểm lỗi ra ngoài nhóm Undo và tránh ghi lại nền trắng mặc định. Khi lỗi chỉ thử Undo trong nhóm còn thuộc đúng tài liệu; không tự Undo lịch sử thường sau khi đóng nhóm. Các thay đổi chỉ là ứng viên, cần kiểm chứng Word.
+- [Kho riêng FIX15 R1](https://drive.google.com/drive/folders/1bozjcG8WikylLqmHaVEASnQDAaIYWCLE), [nguồn tích lũy SOURCE REVIEW ONLY](https://drive.google.com/file/d/1oGgprPgiT2Ccl6FR38I639V4AHpqMjGA/view) — 13.477.151 byte, SHA-256 `43737981e9b40a3d16559f3fcf1780558591c097f884d80f974b6efd068d7be1`, CRC đạt, 195 mục, 194/194 hash manifest; kích thước/SHA-256 Drive khớp, chỉ chủ sở hữu. Module1 SHA-256 `850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e`. Diff, kiểm tĩnh 21/21 và ma trận hồi quy trong thư mục 02_EVIDENCE/FIX15_SOURCE_REVIEW. 619 thủ tục (610 giữ nguyên, 6 sửa, 3 thêm, không bỏ); 150/151 mục nguồn/tài nguyên giữ nguyên, cả 38 mẫu và 2 Ribbon giữ nguyên. Giữ hồ sơ nguồn/mã nhị phân FIX14, 608 ca cũ + 16 ca tập trung = 624 ca Word NOT_RUN.
+- Bước tiếp: xem xét ứng viên, khi đủ điều kiện bảo mật mới biên dịch/kiểm thử Word x86/x64; ưu tiên cả Ctrl+Z/nút Undo và Ctrl+Y/Redo, hai loại mẫu trên tài liệu trống/có nội dung, bảo toàn lịch sử thao tác trước, định dạng/bố cục, thử nghiệm tốc độ đối chứng. Không khẳng định đã sửa được lỗi thực tế hoặc nhanh hơn; chưa tạo bộ cài, không chạy chuỗi bị giữ, không thay V2/AI/Analytics/OTA. Checkpoint `fix15_r1_source_review` là ứng viên chờ nghiệm thu; `latest_v1_build_record` vẫn FIX14.
 
 ## Mốc bàn giao mã nguồn tích lũy và hướng dẫn sử dụng — FIX14 R1 (04/12/2026)
 
