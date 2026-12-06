@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-04",
+  "updated_date": "2026-12-06",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -101,7 +101,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Wait for owner instructions or test feedback. Resume V1 from latest_v1_source_handover and exact FIX14 source/build records, not V2. Do not request FIX14 result ZIP again or repeat compilation. Before any authorized test/release, verify all 38 FIX14 payloads (including 37 retained FIX13 payloads), then validate Word caret insertion, whole-template Undo/Redo, installer/rollback and security gates. All 608 Word cases NOT_RUN. Keep V2 and OTA unchanged.",
+  "next": "Owner reports FIX14 insertion slow and native Undo ineffective. Resume pending FIX15 R1 source review from fix15_r1_source_review; preserve latest FIX14 build and full historical handover. Review and validate under existing security/release holds; no build/run until permitted. In authorized Word x86/x64 tests, prioritize single Ctrl+Z and native Undo, Ctrl+Y/Redo, prior undo history, blank/existing documents for both template families, exact caret and layout, matched FIX14 vs FIX15 timing. All 624 Word cases NOT_RUN. No OTA or V2 changes.",
   "last_completed": "FIX14 R1 Full Setup TEST and source history retained; cumulative source handover ZIP (192 entries, 151 current source/resource files, eight original archives) and Vietnamese 12-page user manual archived privately and hash/size verified. Previous owner VBA readback and embedded DOTM verification remain valid; Word and release acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -602,5 +602,42 @@
     "autonomous_development": false,
     "release_authority": false
   },
-  "handover_policy_updated_date": "2026-12-06"
+  "handover_policy_updated_date": "2026-12-06",
+  "fix15_r1_source_review": {
+    "date": "2026-12-06",
+    "version": "1.0.1 FIX15 R1",
+    "status": "SOURCE_REVIEW_ONLY / STATIC_PASS / NOT_COMPILED / NOT_RUNTIME_ACCEPTED",
+    "owner_report": "Template insertion succeeds but is slow; Ctrl+Z and Word Undo button do not remove the inserted template. Both template families share the insertion path.",
+    "parent": "latest_v1_source_handover (FIX14 R1)",
+    "parent_archive_sha256": "ea4575f2a8ab5e0762490612a243fcd30c32d0e5961ea4169a292e71600fd39a",
+    "parent_module_sha256": "8d41c868c5f3ddc77006867ed6f28de626a3a3f95a73cef2cadb001584d50d5a",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R1_Full_Source_REVIEW_ONLY.zip",
+      "drive_id": "1oGgprPgiT2Ccl6FR38I639V4AHpqMjGA",
+      "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+      "bytes": 13477151,
+      "sha256": "43737981e9b40a3d16559f3fcf1780558591c097f884d80f974b6efd068d7be1",
+      "entries": 195,
+      "manifest_entries": 194,
+      "crc": "PASS",
+      "private_access_verified": true,
+      "drive_size_sha256_verified": true
+    },
+    "candidate_module_sha256": "850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e",
+    "static_checks": "21/21 PASS; 610/616 old procedures identical, six changed, three added, none removed; 150/151 current source/resource entries unchanged. All 38 templates and both Ribbon XML files unchanged. All prior source archives and evidence retained.",
+    "scope": [
+      "Replace append insertion XML import with native Word Range.FormattedText, preserving FIX14 XML structure/external-relation validation. Complete scratch mutations before owned UndoRecord; keep scratch read-only until record ends.",
+      "Reduce forced destination pagination on append path from five to three at source level; blank outer path from two to one. Preserve position, original text/table/shape and page layout guards.",
+      "Blank path: move proofing option changes outside native record, avoid redundant white/default background mutation only in template mode. Failure recovery only while own active custom record still exists; no blind Undo after close."
+    ],
+    "word_regression": {
+      "inherited": 608,
+      "additional": 16,
+      "total": 624,
+      "status": "NOT_RUN"
+    },
+    "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
+    "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
+  },
+  "latest_v1_pending_source_review": "fix15_r1_source_review"
 }
