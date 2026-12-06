@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 06/12/2026 — FIX15 R1 đã biên dịch, tích hợp và đóng gói Full Setup TEST; kiểm 38/38 thành phần, chưa nghiệm thu Word thực tế. FIX14 R1 là mốc nền lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R1 Full Setup TEST kiểm 38/38 payload; chủ dự án xác nhận Undo thêm mẫu Đảng/Hành chính vẫn lỗi, chưa nghiệm thu; chuẩn bị chẩn đoán.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Phản hồi thử nghiệm Undo R15 — 06/12/2026
+
+- Chủ dự án xác nhận lại: thêm được mẫu Đảng và Chính quyền/Hành chính nhưng Undo không xóa mẫu vừa thêm. Ghi nhận FAIL đối với yêu cầu Undo, không coi R15 đã nghiệm thu; chưa có số đo tốc độ. Không yêu cầu lặp thử Ctrl+Z hoặc compile/cài mới theo phỏng đoán.
+- Đọc đúng full nguồn R15 SHA-256 `9655050c994b62876c6ed40cb22f762d182e7d9f477ddf0a1d405ece05a41d23`, Module1 `850f9b313e946c7bb9a402f797f818ceea3f291f000e22ba505d14acc646da7e`. Rà 95 tệp nguồn XML/VBA/C#/Go/form, không tìm thấy từ khóa UndoClear/ClearUndo. Hai Ribbon cùng gọi TT_CreateFromTemplate; nhánh trống xây và chuẩn hóa ngay trong nhóm Undo, phục hồi thiết lập kiểm lỗi/phân trang sau nhóm; nhánh có nội dung lấy FormattedText từ draft sống, sửa định dạng đoạn và đường kẻ, đóng draft sau EndCustomRecord. Chưa chứng minh thao tác nào phá lịch sử Undo thực tế.
+- [Gói chẩn đoán R15](https://drive.google.com/file/d/1x3SD73ct4Cg4maztw_GK1sUVnKezfCVf/view), `QuangNV_V1_R15_ChanDoan_Undo.zip`, 7.186 byte SHA-256 `cf3fbf60dd9d1d093c8d833781b9d7b252a06adf1ab514bce6693fb569266cfb`, CRC đạt, 4/4 hash, 5 mục; Drive hash/kích thước khớp, chỉ chủ sở hữu. Không thay mã Add-in/installer. CMD kiểm đúng hash DOTM R15, đối chứng native text và custom record text/table/layout, chỉ một lần người dùng thêm mẫu Báo cáo Đảng vào tài liệu thử, tự gọi Document.Undo(1), chỉ thử Redo nếu khớp trước đó. Không gửi nguyên văn, chỉ hash/đếm/trạng thái; không sửa dữ liệu cũ, không thay bảo mật, không mạng. Windows chưa chạy. Cần gửi `runs/<run>/QuangNV_R15_UNDO_Report.json`, nếu lỗi gửi ảnh/log; không bypass. Không phải bản sửa hoàn chỉnh. R15 R2 sẽ chỉ chuẩn bị sau khi đủ căn cứ xác định nguyên nhân. V2/AI/Analytics/OTA không đổi.
 
 ## Mốc Full Setup TEST FIX15 R1 (06/12/2026)
 
