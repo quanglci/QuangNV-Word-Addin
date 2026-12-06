@@ -98,7 +98,7 @@
       "Approved Universal setup, Windows/Office architecture detection, OTA consent/signature/SHA-256/rollback/uninstall"
     ],
     "separation": "Use only V1-specific checkpoint/handover for V1 tasks. Do not change QUANGNV_CHECKPOINT.json, QUANGNV_TASK_QUEUE.md, V2 main or Demo sources, V2 automation or frozen V1 baseline. V2-only changes (including the Party seven Single 13pt signature paragraphs) are not automatic V1 requirements. Explicitly record approved V1 improvements; propose separate reviewed port to V2 only on owner instruction.",
-    "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents.",
+    "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Wait for owner instructions or test feedback. Resume V1 from latest_v1_source_handover and exact FIX14 source/build records, not V2. Do not request FIX14 result ZIP again or repeat compilation. Before any authorized test/release, verify all 38 FIX14 payloads (including 37 retained FIX13 payloads), then validate Word caret insertion, whole-template Undo/Redo, installer/rollback and security gates. All 608 Word cases NOT_RUN. Keep V2 and OTA unchanged.",
@@ -157,7 +157,7 @@
     },
     "limits": "Full 38-payload FIX14 parity, Word x86/x64, 608 Word cases, installer/upgrade/rollback, final AV/security clearance and signing unverified. No release or OTA/V2 change. Artifacts are in the existing private archives; do not request the ZIP again."
   },
-  "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions.",
+  "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
     "v1_prior_installation": "Owner reports previous V1 used on multiple machines without observed security alerts; not independently verified, not evidence for new candidate.",
     "v2_on_original_machine": "Owner reports successful V2 unregister/removal; tool scope was exact VSTO registration, full deletion of residual files not established.",
@@ -591,5 +591,16 @@
     },
     "drive_verification": "2/2 SHA-256 and size match local original bytes; both private owner-only, in exact FIX14 R1 folder.",
     "limits": "No source edits, new compilation, installer change, Word runtime acceptance, 38-payload parity acceptance, AV/security clearance, signing, release, V2 or OTA changes."
-  }
+  },
+  "handover_autosave": {
+    "authorized_date": "2026-12-06",
+    "enabled": true,
+    "scope": "V1_ONLY",
+    "trigger": "Each substantive completed or incomplete milestone of owner-assigned work; before ending the active work turn; no separate reminder or confirmation.",
+    "policy": "Chỉ đạo bổ sung 06/12/2026: tự động lưu hồ sơ bàn giao trong quá trình thực hiện công việc được giao, ngay sau mỗi mốc có kết quả hoặc thay đổi đáng kể và trước khi kết thúc lượt làm việc, kể cả công việc chưa hoàn tất. Không chờ chủ dự án nhắc hoặc xác nhận riêng việc lưu. Lưu đúng kho riêng của dự án: mã nguồn tích lũy mới nhất nếu thay đổi, bản vá/diff, SHA-256, phiên bản, tệp/đường dẫn, bằng chứng kiểm thử thực tế, trạng thái đã làm/chưa làm, lỗi/vướng mắc, bước tiếp theo và đầu vào cần thiết. Giữ các mốc cũ, cập nhật đồng bộ sổ bàn giao và checkpoint đúng dự án, kiểm tra xung đột và xác minh lại kết quả lưu; chỉ lưu metadata/con trỏ không nhạy cảm trên GitHub, mã nguồn nghiệp vụ và bằng chứng riêng tư trong kho Drive riêng. Không báo đã lưu nếu chưa xác minh; nếu thiếu quyền hoặc công cụ, nêu rõ phần chưa lưu. Không tạo mốc giả hoặc sao lưu lặp khi không có tiến triển. Quyền tự động này chỉ dành cho lưu hồ sơ công việc được giao trong phiên đang thực hiện, không phải quyền tự động phát triển, chạy nền, bật lịch tự động, chuyển bản vá giữa V1/V2, vượt kiểm soát bảo mật, thay đổi OTA, phát hành hay sửa ngoài phạm vi chủ dự án giao. Giữ mọi trạng thái tạm dừng và điều kiện bảo mật/phát hành hiện hữu.",
+    "background_execution": false,
+    "autonomous_development": false,
+    "release_authority": false
+  },
+  "handover_policy_updated_date": "2026-12-06"
 }
