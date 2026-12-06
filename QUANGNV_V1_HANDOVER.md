@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 06/12/2026 — FIX15 R2 đã nhận kết quả biên dịch, tích hợp và đóng gói Full Setup TEST, kiểm 38/38 payload. Chưa nghiệm thu Undo thực tế; FIX15 R1 là mốc nền lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 06/12/2026 — FIX15 R2 Full Setup TEST kiểm 38/38 payload, chủ dự án báo cả hai nhóm mẫu thêm được nhưng Undo vẫn lỗi; chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Phản hồi FIX15 R2 và phép thử chèn gốc Word — 06/12/2026
+
+- Chủ dự án xác nhận cả mẫu Hành chính và Đảng thêm thành công nhưng Undo không xóa được mẫu. Ghi nhận OWNER_REPORTED_FAIL, chưa xác minh lại hash R2 trên máy. Không coi biên dịch/38 payload đạt là nghiệm thu.
+- Đọc trực tiếp nguồn R2 SHA-256 `93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603`, Module1 `2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122`. TT12_InsertDraft đóng draft trước UndoRecord, dùng InsertXML rồi dựng đường kẻ, PAGE header, định dạng và phân trang. WordOpenXML được đọc trước nhóm đích. Không thấy lệnh UndoClear/EditUndo trực tiếp trong phần nguồn hiện hành rà soát. Không chứng minh lệnh nào làm mất Undo; kiểm CustomRecordLevel/tên/GetEnabledMso không đủ. Hai đối chứng gốc R3 đã đạt, không lặp.
+- [Gói so sánh chèn gốc](https://drive.google.com/file/d/1NwUG1m5mEMhCmmRj5dx6DoeXAGdtbd2L/view) `QuangNV_R15_R2_KiemTraChenGocWord.zip`, 10.788 byte SHA-256 `18630876e62191ca296dc132f8305b89da0e3bdb6d47598458d22fa9203126ff`, 5 mục, 4/4 hash, CRC đạt, 12 kiểm tra tĩnh. Kế thừa guard/đối chiếu snapshot R3 đã chạy thành công. Sáu ca giả lập tự động: XML_ONLY, XML_LAYOUT_LINE_HEADER, FILE_ONLY, FILE_LAYOUT_LINE_HEADER, FILE_WITH_PRIOR_TEXT, FILE_PREPARED_LINE; tách chèn dữ liệu khỏi việc dựng đường kẻ và PAGE. Hai DOCX giả lập do Word tạo trong runs; không gọi macro Add-in từ script, không sửa dữ liệu người dùng, cài đặt, quyền hay bảo mật. Không phải tái hiện hoàn chỉnh luồng R2; PowerShell parser và Windows/Word chưa chạy. Drive hash/kích thước khớp, chỉ chủ sở hữu.
+- Trong môi trường thử nghiệm được phép, chạy `KIEM_TRA_CHEN_GOC_WORD.cmd`, TEST, chuyển tiêu điểm Word và quay lại CMD; tự chạy sáu ca, không yêu cầu chọn mẫu hay bấm Undo. Gửi `QuangNV_R15_R2_NativeInsert_Report.json`. Dừng nếu bị chặn/cảnh báo; không bypass. Chỉ chọn sửa tiếp sau khi có căn cứ; chưa sửa nguồn Add-in hay tạo R3 EXE, giữ OTA/V2/AI/Analytics và bản cài hiện hành. Tham khảo Microsoft UndoRecord và báo cáo kỹ thuật WordOpenXML có thể ảnh hưởng nhóm Undo, không coi là nguyên nhân đã xác nhận.
 
 ## Full Setup TEST FIX15 R2 — 06/12/2026
 
