@@ -39,6 +39,11 @@ Trạng thái tạm dừng vì sự cố Kaspersky PDM:Trojan.Win32.Generic chư
 
 ## 5. Quyền điều hành và lưu mốc
 
+**QUY ĐỊNH BẮT BUỘC: TỰ ĐỘNG LƯU HỒ SƠ BÀN GIAO (06/12/2026)**
+
+Chỉ đạo bổ sung 06/12/2026: tự động lưu hồ sơ bàn giao trong quá trình thực hiện công việc được giao, ngay sau mỗi mốc có kết quả hoặc thay đổi đáng kể và trước khi kết thúc lượt làm việc, kể cả công việc chưa hoàn tất. Không chờ chủ dự án nhắc hoặc xác nhận riêng việc lưu. Lưu đúng kho riêng của dự án: mã nguồn tích lũy mới nhất nếu thay đổi, bản vá/diff, SHA-256, phiên bản, tệp/đường dẫn, bằng chứng kiểm thử thực tế, trạng thái đã làm/chưa làm, lỗi/vướng mắc, bước tiếp theo và đầu vào cần thiết. Giữ các mốc cũ, cập nhật đồng bộ sổ bàn giao và checkpoint đúng dự án, kiểm tra xung đột và xác minh lại kết quả lưu; chỉ lưu metadata/con trỏ không nhạy cảm trên GitHub, mã nguồn nghiệp vụ và bằng chứng riêng tư trong kho Drive riêng. Không báo đã lưu nếu chưa xác minh; nếu thiếu quyền hoặc công cụ, nêu rõ phần chưa lưu. Không tạo mốc giả hoặc sao lưu lặp khi không có tiến triển. Quyền tự động này chỉ dành cho lưu hồ sơ công việc được giao trong phiên đang thực hiện, không phải quyền tự động phát triển, chạy nền, bật lịch tự động, chuyển bản vá giữa V1/V2, vượt kiểm soát bảo mật, thay đổi OTA, phát hành hay sửa ngoài phạm vi chủ dự án giao. Giữ mọi trạng thái tạm dừng và điều kiện bảo mật/phát hành hiện hữu.
+
+
 Ngày 04/12 chủ dự án thu hồi quyền tự chủ của cả V1/V2; các quyền tự động trước đó chỉ là lịch sử, không còn hiệu lực. V2 giữ nguyên tạm dừng, lịch tự động trước đây đã tạm dừng ngày 03/12; không bật lại. Không tự ý chỉnh nguồn/queue/OTA hoặc phát hành, chỉ theo chỉ đạo cụ thể. Khi giao công cụ, hướng dẫn trực tiếp trong chat từng thao tác và file kết quả, không bắt đọc TXT. Lưu mốc tích lũy đúng dự án, kèm hash, diff, bằng chứng thật và trạng thái còn thiếu; không làm lại các phần đạt nếu không có lý do.
 
 OTA V1 26.11.25.2 vẫn giữ nguyên, không thay đổi trong bàn giao. Lịch sử đầy đủ lưu [QUANGNV_PROJECT_STATE.md](./QUANGNV_PROJECT_STATE.md), checkpoint chính và hàng đợi. Không công khai mã nguồn nghiệp vụ, khóa, tài liệu người dùng. Chỉ lưu con trỏ và metadata ở GitHub.
