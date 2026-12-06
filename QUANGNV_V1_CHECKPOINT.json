@@ -87,7 +87,8 @@
     "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance.",
     "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
     "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved.",
-    "fix15_r2": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 648 Word scenarios NOT_RUN. No independent final EXE assessment/signing."
+    "fix15_r2": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 648 Word scenarios NOT_RUN. No independent final EXE assessment/signing.",
+    "fix15_r2_undo": "OWNER_REPORTED_FAIL for both administrative and Party template insertion. Actual R2 version disk verification not received. No formal 648-case regression acceptance."
   },
   "rules": {
     "preserve": [
@@ -101,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await R2 actual Word test in approved test environment; do not repeat successful compile or R3 controls. Verify native Ctrl+Z/Undo one-step and Ctrl+Y/Redo on both administrative and Party templates, blank and existing docs, old text/format/layout/history. Report exact observed failure or success. No production release or OTA update; stop on security warnings.",
-  "last_completed": "FIX15 R2 native compile readback verified, standard Universal TEST installer assembled and 38/38 payloads confirmed. EXE, owner readback and cumulative source archive privately saved, 3/3 metadata verified.",
+  "next": "Obtain one focused synthetic method comparison JSON; no repeat of R3 text/table baseline or manual Add-in Undo. Compare detached XML vs native file insertion with/without line/header/layout and previous text. Only then choose narrow source repair; no speculative installer. Existing R2 TEST failed owner Undo acceptance.",
+  "last_completed": "R2 owner Undo failure recorded, exact source inspected and focused automatic synthetic InsertXML/InsertFile comparison prepared and archived. No Add-in patch or new EXE.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -189,7 +190,8 @@
     "fix12_installed": "OWNER_REPORTED_INSTALLED_SUCCESSFULLY, PCA dialog and further feature defects reported. Not independent acceptance.",
     "fix13_installed": "NOT_CONFIRMED",
     "fix14_installed": "NOT_CONFIRMED",
-    "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion."
+    "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion.",
+    "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, native Undo fails. Exact R2 installed file hash not independently observed."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -1232,5 +1234,44 @@
       "av_final_exe": "NOT_RUN"
     },
     "limits": "Owner-directed standard V1 bugfix TEST build. No actual Word/Windows acceptance, no proven Undo fix or speed measurement. Unsigned, no independent security clearance or official release. Preserve protections; stop on warning. No OTA/V2/AI/Analytics change."
+  },
+  "fix15_r2_owner_undo_failure": {
+    "date": "2026-12-06",
+    "status": "OWNER_REPORTED_UNDO_FAIL / NATIVE_INSERT_PROBE_PREPARED / ROOT_CAUSE_NOT_ESTABLISHED",
+    "observation": "Both template groups insert, Undo cannot remove the inserted template. No request for repeat manual template insertion/Undo test.",
+    "source_review": {
+      "archive_sha256": "93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603",
+      "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+      "findings": [
+        "TT12_InsertDraft closes staged draft before native record, uses detached InsertXML and then multiple line/header/layout/color/pagination changes.",
+        "WordOpenXML is read in TT14_BodyXML before destination record. No direct evidence that this causes current failure.",
+        "UndoRecord level/name and GetEnabledMso are insufficient to establish all changes are reversible.",
+        "Both Ribbon paths delegate to same template code. No explicit UndoClear/EditUndo handler identified in scanned current source.",
+        "R3 prior controls proved native text/table/layout undo on recorded fields; no actual template Undo was invoked in R3 due NO_BODY_CHANGE."
+      ],
+      "conclusion": "No exact root cause established. Do not ship another speculative R3 installer."
+    },
+    "probe": {
+      "name": "QuangNV_R15_R2_KiemTraChenGocWord.zip",
+      "drive_id": "1NwUG1m5mEMhCmmRj5dx6DoeXAGdtbd2L",
+      "bytes": 10788,
+      "sha256": "18630876e62191ca296dc132f8305b89da0e3bdb6d47598458d22fa9203126ff",
+      "entries": 5,
+      "manifest_matches": 4,
+      "crc": "PASS",
+      "static_checks": 12,
+      "windows": "NOT_RUN",
+      "cases": [
+        "XML_ONLY",
+        "XML_LAYOUT_LINE_HEADER",
+        "FILE_ONLY",
+        "FILE_LAYOUT_LINE_HEADER",
+        "FILE_WITH_PRIOR_TEXT",
+        "FILE_PREPARED_LINE"
+      ],
+      "workflow": "Existing Word idle, one authorized session, run KIEM_TRA_CHEN_GOC_WORD.cmd, TEST, focus switch to Word and back. Six independent synthetic native method comparisons automatically, no manual template insertion or Undo. Return QuangNV_R15_R2_NativeInsert_Report.json. No affected Add-in macro invocation by script, no install or policy change; stop on warnings.",
+      "limits": "Not a production path reproduction or fix, no Windows/PowerShell parser/runtime verification. Identity is on-disk only, snapshots limited to recorded fields; do not infer actual template fidelity or full Undo history from passing synthetic controls."
+    },
+    "drive_verification": "Size SHA-256 and owner-only permissions verified."
   }
 }
