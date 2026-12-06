@@ -87,7 +87,8 @@
     "fix11_r1": "Owner Windows build readback verified, VBA static comparison 6/6 and 12 form streams; integrated DOTM and Full Setup TEST assembled. 289 Word cases NOT_RUN. No runtime speedup proven.",
     "fix12_r1": "6/6 normalized source matches, 12/12 form streams unchanged; 386 Word cases NOT_RUN. Final EXE unsigned; no independent security assessment or AV verdict.",
     "fix13_r1": "Owner VBA and Home DLL compiler readback verified; 15/15 inputs, 2/2 outputs, 6/6 normalized source streams, 12/12 form streams. Full Setup 38/38 payload bytes verified, four replacements only. Word/Windows/PCA runtime not accepted.",
-    "fix14_r1": "Source and 342 text-splice model cases plus owner VBA log and matching embedded VBA byte readback; not Word runtime. 608 Word scenarios NOT_RUN."
+    "fix14_r1": "Source and 342 text-splice model cases plus owner VBA log and matching embedded VBA byte readback; not Word runtime. 608 Word scenarios NOT_RUN.",
+    "fix14_r1_payloads": "Independent read-only recheck on 2026-12-06: 38/38 actual embedded payload bytes match manifest SHA-256 and length; 37 entries match FIX13 manifest, only DOTM differs. No runtime or security acceptance."
   },
   "rules": {
     "preserve": [
@@ -101,7 +102,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner reports FIX14 insertion slow and native Undo ineffective. Resume pending FIX15 R1 source review from fix15_r1_source_review; preserve latest FIX14 build and full historical handover. Review and validate under existing security/release holds; no build/run until permitted. In authorized Word x86/x64 tests, prioritize single Ctrl+Z and native Undo, Ctrl+Y/Redo, prior undo history, blank/existing documents for both template families, exact caret and layout, matched FIX14 vs FIX15 timing. All 624 Word cases NOT_RUN. No OTA or V2 changes.",
+  "next": "FIX15 R1 source and build input review package saved; existing FIX14 installer payload integrity rechecked 38/38. Await qualified assessment and explicitly authorized isolated build environment under existing holds, then native Word VBA compile/readback, exact integration retaining 37 components, and Word/installer acceptance. All 624 Word cases NOT_RUN. Latest installable TEST remains FIX14, no OTA or V2 change.",
   "last_completed": "FIX14 R1 Full Setup TEST and source history retained; cumulative source handover ZIP (192 entries, 151 current source/resource files, eight original archives) and Vietnamese 12-page user manual archived privately and hash/size verified. Previous owner VBA readback and embedded DOTM verification remain valid; Word and release acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -639,5 +640,46 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix15_r1_source_review"
+  "latest_v1_pending_source_review": "fix15_r1_source_review",
+  "fix15_r1_packaging_preparation": {
+    "date": "2026-12-06",
+    "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
+    "owner_request": "Package FIX15 for original machine.",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R1_Build_Input_REVIEW_ONLY.zip",
+      "drive_id": "1CKDc9tS0AEoH6pi3DOGwc8XLERqqaEZh",
+      "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+      "bytes": 208182,
+      "sha256": "e4d4586a9c675c5164885935cf36d9a02e2468307fbfc7c6dc321e8b1338471a",
+      "entries": 22,
+      "manifest_verified": 21,
+      "crc": "PASS",
+      "drive_size_sha256_verified": true,
+      "owner_only": true
+    },
+    "source_inputs": {
+      "count": 12,
+      "unchanged_from_fix14": 11,
+      "changed": [
+        "VBA/source/Module1.bas"
+      ],
+      "compiler_reference": "Inert .txt; no runnable build launcher or compiler execution."
+    },
+    "parent_setup_static_verification": {
+      "sha256": "2ba3aefe84b096c50fea4ca46036bb4da286cc1fe4dccffa88309401fd332525",
+      "verified_payload_count": 38,
+      "method": "Read-only PE32 Go embed.FS name/data pointer-length and SHA-256 validation against exact embedded manifest; no executable execution.",
+      "matches_fix13_manifest": 37,
+      "changed": [
+        "word_startup/QuangNV.dotm"
+      ],
+      "evidence": "evidence/FIX14_Embedded_Payload_Verification.json inside private archive"
+    },
+    "planned_replacement": "word_startup/QuangNV.dotm only, after authorized native VBA build and verified readback; retain 37 other targets",
+    "expected_future_outputs": [
+      "QuangNV_V1_FIX15_R1_KetQua.zip",
+      "QuangNV_Setup_1.0.1_FIX15_R1_Universal_TEST.exe"
+    ],
+    "limits": "No new VBA build, DOTM, installer or runtime tests; all 624 Word regressions NOT_RUN. Hash integrity does not establish security or installation acceptance. No security hold lift, no OTA, V2, AI, Analytics or active V1 changes."
+  }
 }
