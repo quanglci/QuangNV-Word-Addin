@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Công cụ so sánh bị treo lúc tạo mẫu giả lập — 06/12/2026
+
+- Chủ dự án gửi ảnh CMD đứng tại ON_DISK_R15_R2_MATCH; Word đã hiện QNV SYNTHETIC TEMPLATE, QNV TEST BODY, QNV A. Đối chiếu mã New-Fixture: nội dung này được tạo trước xuất XML, SaveAs2 và sáu ca so sánh. Không xác định chính xác lời gọi COM đang treo từ ảnh; không có kết quả InsertFile/InsertXML hoặc Undo của phép thử.
+- Dừng CMD bằng Ctrl+C hoặc đóng cửa sổ nếu không phản hồi, chỉ đóng tài liệu giả lập sau khi script đã dừng. Không chạy lại công cụ này, không chạy song song. Không thay mã Add-in hay bộ cài. R2 vẫn chưa đạt Undo; chưa có căn cứ chọn thuật toán R3.
+
 ## Lượt chạy chèn gốc thứ hai dừng ASSERT_IDLE — 06/12/2026
 
 - [Báo cáo lượt 21:27:42](https://drive.google.com/file/d/1797L0Wv18zE9RNMhkMA6H78VjMdp2nmK/view), 2.216 byte, SHA-256 `2e2ff9abbcde9529b922627847911fef54752ef429b0f989d044defa5619cf5d`, Drive hash/kích thước khớp, riêng tư chủ sở hữu. Kết nối lần đầu, một tiến trình Word, Documents=1, ProtectedView=0, STOPPED tại ASSERT_IDLE, NOT_CHECKED, fixture=null, cases=[]. Đây là lượt mới, không phải báo cáo cuối lượt 21:24. Chưa biết tài liệu còn mở thuộc lượt trước hay tài liệu khác. Không có kết quả so sánh Undo. Kiểm tra báo cáo cuối/CMD của lượt đầu, nếu vướng gửi ảnh CMD và Word. Không chạy song song hoặc đóng tài liệu thử khi lượt trước còn chạy. Không sửa nguồn/đóng gói theo báo cáo này.
