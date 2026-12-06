@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Báo cáo chẩn đoán Undo R15 và sửa kết nối R2 — 06/12/2026
+
+- [Báo cáo chủ dự án](https://drive.google.com/file/d/1ZyZQdLIxO5ByouL9GiDxMkHXUqwNlxoz/view) 1.194 byte, SHA-256 `b9d38742dd3afcdef7993f5b9bd1ef668d332f20f897c166c50c6d4f7c1057cc`: STOPPED, Word=null, addins rỗng, exact_r15_loaded=false (chưa xác minh, không phải kết luận sai bản), hai đối chứng null, cases rỗng. MethodInvocationException HRESULT -2146233087 là lỗi bao ngoài, chưa có mã lỗi trong; dừng trước khi ghi thông tin Word. Chưa thử Undo trong báo cáo; không phủ nhận phản hồi FAIL của chủ dự án. Microsoft ghi nhận ROT đăng ký khi Office mất tiêu điểm, chỉ là giả thuyết cho lần này.
+- [Gói chẩn đoán R2](https://drive.google.com/file/d/1p0p4RQdF_IzCXnRHlPoLRTptyZi2D1Mc/view) 8.298 byte, SHA-256 `2464c6a1328bb37d8c0723161b13ce37eb5277a94c3c4fa134d44a35a9bdcb41`, 5 mục, 4/4 hash và CRC đạt. Thêm kiểm một tiến trình Word cùng phiên, hướng dẫn chuyển tiêu điểm, tối đa ba lần kết nối có tương tác, stage và mã HRESULT trong; PowerShell STA với chính sách hiện tại. Giữ các kiểm tra tài liệu thử, hash DOTM, đối chứng và một lần thêm mẫu. Không tự mở/đóng Word, sửa chính sách, cài đặt hay chạy macro từ script. Windows chưa chạy. Hai tệp đã xác minh hash, kích thước, chỉ chủ sở hữu. Chạy CMD mới và gửi cùng tên báo cáo JSON; không yêu cầu lặp Ctrl+Z thủ công. Không có bản sửa Add-in R15 R2, không đổi V1 hiện cài, V2, AI, Analytics hoặc OTA.
+
 ## Phản hồi thử nghiệm Undo R15 — 06/12/2026
 
 - Chủ dự án xác nhận lại: thêm được mẫu Đảng và Chính quyền/Hành chính nhưng Undo không xóa mẫu vừa thêm. Ghi nhận FAIL đối với yêu cầu Undo, không coi R15 đã nghiệm thu; chưa có số đo tốc độ. Không yêu cầu lặp thử Ctrl+Z hoặc compile/cài mới theo phỏng đoán.
