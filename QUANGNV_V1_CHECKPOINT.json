@@ -102,7 +102,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "FIX15 R1 source and build input review package saved; existing FIX14 installer payload integrity rechecked 38/38. Await qualified assessment and explicitly authorized isolated build environment under existing holds, then native Word VBA compile/readback, exact integration retaining 37 components, and Word/installer acceptance. All 624 Word cases NOT_RUN. Latest installable TEST remains FIX14, no OTA or V2 change.",
+  "next": "FIX15 R1 CMD preflight and inert build draft preserved. Await qualified assessment and authorized isolated build environment; then produce verified runnable one-click compile kit, native VBA compile/readback and integrate DOTM into existing 38-target package retaining 37 other targets. Latest installable TEST remains FIX14. No redundant preflight owner test required.",
   "last_completed": "FIX14 R1 Full Setup TEST and source history retained; cumulative source handover ZIP (192 entries, 151 current source/resource files, eight original archives) and Vietnamese 12-page user manual archived privately and hash/size verified. Previous owner VBA readback and embedded DOTM verification remain valid; Word and release acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -681,5 +681,27 @@
       "QuangNV_Setup_1.0.1_FIX15_R1_Universal_TEST.exe"
     ],
     "limits": "No new VBA build, DOTM, installer or runtime tests; all 624 Word regressions NOT_RUN. Hash integrity does not establish security or installation acceptance. No security hold lift, no OTA, V2, AI, Analytics or active V1 changes."
+  },
+  "fix15_r1_cmd_review": {
+    "date": "2026-12-06",
+    "status": "CMD_PREFLIGHT_AND_INERT_BUILD_DRAFT / SECURITY_HOLD / NOT_COMPILED",
+    "owner_request": "One-click CMD like earlier versions.",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R1_CMD_REVIEW_ONLY.zip",
+      "drive_id": "1pfEC7vhDDXG4SOWaQLx__hstjKnqejXU",
+      "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+      "bytes": 215745,
+      "sha256": "503700aa95ec508d0d934fb1893ddd49398114f7e1bf85db8bd9f30d3836befb",
+      "entries": 28,
+      "manifest_verified": 27,
+      "crc": "PASS",
+      "original_entries_unchanged": 22,
+      "drive_size_sha256_verified": true,
+      "owner_only": true
+    },
+    "cmd": "KIEM_TRA_FIX15_R1.cmd: read-only checks exact 22 inherited files, returns 20 when hashes match but build held; no Word launch, compiler, install, network or security policy change. Optional integrity check only, not required repeated owner test.",
+    "draft": "review/BUILD_FIX15_R1.cmd.txt and review/Build-FIX15.ps1.txt are inert review drafts, with unconditional hold stop and no approved manifest/runnable VBS. Adapted exact FIX14 workflow; do not rename/run to bypass.",
+    "expected_future_readback": "QuangNV_V1_FIX15_R1_KetQua.zip",
+    "limits": "Windows CMD/PowerShell runtime not tested. No compiled DOTM, setup, hold clearance, runtime tests, V1 source changes, V2/AI/Analytics/OTA changes. 624 Word cases NOT_RUN. Independent assessment and authorized isolated Windows build still required."
   }
 }
