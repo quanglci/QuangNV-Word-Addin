@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R3 hoàn tất: Undo gốc đạt, ca mẫu chưa có nội dung — 06/12/2026
+
+- [Báo cáo R3](https://drive.google.com/file/d/1h9WP6VS1tkE5-5ys05858aiNRuvg9LoC/view), 86.490 byte, SHA-256 `26b3c312bfc5fdf5fe640e891b256e1d9cffcbdede8562658379ec9aae334a1a`, Drive kích thước/hash khớp, chỉ chủ sở hữu. COMPLETED, Word 16.0 build 16.0.20625, một tiến trình, 0 tài liệu và Protected View lúc đầu. QuangNV.dotm nạp, tệp trên đĩa 1.235.387 byte đúng SHA-256 `fc1e97091321a04175824e5a7e2bb7a17cca8e6ac13c1d999bda073523f62252`; chưa chứng minh VBA trong bộ nhớ.
+- Hai đối chứng Word gốc đều UNDO_REDO_MATCH_RECORDED_FIELDS: văn bản độ dài UTF16 1→24→1→24; nhóm văn bản/bảng/lề 1→45→1→45, bảng 0→1→0→1, lề trên 56,7→59,7→56,7→59,7 pt. Undo và Redo đều true, 4 trường so sánh đạt mỗi lần. Không lặp kiểm tra này.
+- Ca mẫu Đảng trên tài liệu thử: NO_BODY_CHANGE, trước/sau độ dài 1 và 0 bảng, nút Undo không bật, undo_return=null. Rà lại R3: Assert-Owned kiểm duy nhất tài liệu hoạt động, Measure-UndoRedo dừng trước Document.Undo khi hash nội dung không đổi. Chưa quan sát được mẫu chèn, chưa đo Undo Add-in; không suy ra lỗi đã hết hoặc nguyên nhân đã rõ. Phản hồi FAIL hai nhóm mẫu trước vẫn giữ. Chỉ cần chủ dự án xác nhận tài liệu thử cuối có mẫu hiện lên hay thông báo gì; không yêu cầu chạy lại CMD/biên dịch ở bước này. Chưa sửa Add-in, không có bộ cài mới; V2/AI/Analytics/OTA giữ nguyên.
+
 ## R2 dừng xác minh DOTM; chuẩn bị chẩn đoán R3 — 06/12/2026
 
 - [Báo cáo mới](https://drive.google.com/file/d/1iQH_xtncrK06B3LIibEjSXaTLdntVABt/view), 2.276 byte, SHA-256 `5185cbab5aa37afe76ef8f3714ee2fb93ec7d8ccfbf5e70811db0baf3f3beb94`: Word 16.0 build 16.0.20625, kết nối lần đầu, qua ASSERT_IDLE, QuangNV.dotm Installed=true, SHA-256 null, STOPPED tại VERIFY_INSTALLED_DOTM. Script R2 bỏ qua ngoại lệ đọc hash; chưa biết nguyên nhân chính xác và không có bằng chứng sai phiên bản. Chưa thực hiện Undo.
