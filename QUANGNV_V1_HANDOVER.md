@@ -10,6 +10,10 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Lượt chạy chèn gốc thứ hai dừng ASSERT_IDLE — 06/12/2026
+
+- [Báo cáo lượt 21:27:42](https://drive.google.com/file/d/1797L0Wv18zE9RNMhkMA6H78VjMdp2nmK/view), 2.216 byte, SHA-256 `2e2ff9abbcde9529b922627847911fef54752ef429b0f989d044defa5619cf5d`, Drive hash/kích thước khớp, riêng tư chủ sở hữu. Kết nối lần đầu, một tiến trình Word, Documents=1, ProtectedView=0, STOPPED tại ASSERT_IDLE, NOT_CHECKED, fixture=null, cases=[]. Đây là lượt mới, không phải báo cáo cuối lượt 21:24. Chưa biết tài liệu còn mở thuộc lượt trước hay tài liệu khác. Không có kết quả so sánh Undo. Kiểm tra báo cáo cuối/CMD của lượt đầu, nếu vướng gửi ảnh CMD và Word. Không chạy song song hoặc đóng tài liệu thử khi lượt trước còn chạy. Không sửa nguồn/đóng gói theo báo cáo này.
+
 ## Báo cáo đang chạy phép thử chèn gốc R2 — 06/12/2026
 
 - [Báo cáo trung gian](https://drive.google.com/file/d/1xy5iwyV_e0EdvtwZBuW-zG9oknHTdRbu/view) 3.199 byte, SHA-256 `18b23354a331e67722e581bed95367cadc178f1300c8e1707f20228b383013a2`, Drive kích thước/hash khớp, chỉ chủ sở hữu. Kết nối lần đầu, Word 16.0 build 16.0.20625, không tài liệu/Protected View lúc đầu, DOTM trên đĩa đúng R2 1.245.986 byte/hash `efe4f5a8693034c1b28b7a86bad9404370a6e7d8195635299176fa5a5be18957`. Không chứng minh VBA trong bộ nhớ. RUNNING, CREATE_SYNTHETIC_FIXTURE, fixture=null, cases=[], error=null. Mã New-Fixture chỉ lưu kết quả sau tạo nội dung/bảng, đọc XML, hai SaveAs2 và đóng tài liệu giả lập. Chưa biết đã kết thúc, chờ hộp thoại hay dừng; không xác định lệnh nào gây vướng. Không có kết quả Undo. Cần báo cáo cuối cùng của chính lượt chạy này hoặc ảnh CMD/Word nếu vướng. Không chạy lại, không sửa nguồn hay đóng gói mới theo báo cáo trung gian.
