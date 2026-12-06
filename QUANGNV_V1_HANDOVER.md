@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Mốc chuẩn bị CMD FIX15 R1 (06/12/2026)
+
+- Chủ dự án yêu cầu bộ biên dịch một lần bấm dạng CMD như trước. Đối chiếu đúng Build.cmd/Build-FIX14.ps1 và VBS tham chiếu của FIX14; giữ nguyên 22/22 mục từ Build_Input_REVIEW_ONLY. Tạo CMD kiểm tra đầu vào chỉ đọc, không mở Word, chạy compiler, cài đặt, gửi mạng hoặc đổi bảo mật. `KIEM_TRA_FIX15_R1.cmd` kiểm 22 hash, mã 20 nghĩa là hash khớp nhưng chưa được build. Không yêu cầu chủ dự án lặp kiểm tra này nếu không cần xác nhận bản tải.
+- [Gói CMD REVIEW ONLY](https://drive.google.com/file/d/1pfEC7vhDDXG4SOWaQLx__hstjKnqejXU/view) 215.745 byte, SHA-256 `503700aa95ec508d0d934fb1893ddd49398114f7e1bf85db8bd9f30d3836befb`, 28 mục, 27/27 hash, CRC đạt; Drive xác minh kích thước/hash và quyền chủ sở hữu. Thêm bản dự thảo điều phối `review/Build-FIX15.ps1.txt` và `review/BUILD_FIX15_R1.cmd.txt` có chốt dừng vô điều kiện, chưa có manifest được phê duyệt và VBS thực thi. Không đổi đuôi/chạy để vượt bảo mật. CMD/PowerShell chưa chạy thử Windows; kiểm tra tĩnh thôi. Chưa cung cấp CMD biên dịch chạy được.
+- Khi có kết luận thẩm định độc lập và môi trường Word cách ly được phép, hoàn thiện gói CMD biên dịch một lần bấm, thu `QuangNV_V1_FIX15_R1_KetQua.zip`, xác minh readback và tích hợp DOTM vào 38 thành phần, giữ 37 mục còn lại. Không thay V1 đang sử dụng, V2, AI, Analytics, OTA; 624 ca Word NOT_RUN, chưa EXE FIX15, giữ mọi điều kiện bảo mật và phát hành.
+
 ## Mốc chuẩn bị đóng gói FIX15 R1 (06/12/2026)
 
 - Chủ dự án yêu cầu đóng gói bản fix để cài máy gốc. Chỉ chuẩn bị đầu vào và kiểm tra tĩnh theo điều kiện bảo mật hiện hành; chưa có EXE FIX15.
