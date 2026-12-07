@@ -295,6 +295,15 @@
       "source_review": "Verified R6 archive and Module1 hashes equal checkpoint. QNV16R6_KGFinalize 17956–18023 conditionally shifts widths, but lacks final horizontal center residual check after adjustment/rollback; exact runtime cause unverified.",
       "acceptance": "Restore TT-FIX08-KG-CENTER-01 from K to longest rendered line end, center between section margins. Keep approved one/multiple recipients, 14pt/6pt/punctuation, continuation indent, Party rules and unrelated paths. Final horizontal postcheck and bounded local correction if safe, first-pass and repeat/Undo validation; no whole-document double run or hidden errors.",
       "next": "Collect further cases and new R6 log. No source/build/release change; retain R6 TEST. No user document content stored."
+    },
+    "fix16_r6_extra_paragraph_border_20261207": {
+      "date": "2026-12-07",
+      "status": "OWNER_REPORTED_LAYOUT_ERROR / EXTRA_PARAGRAPH_BORDER_CONFIRMED / RUNTIME_CAUSE_PENDING",
+      "build": "fix16_r4cancel_r6_adaptivetable_build_record",
+      "observed": "DOCX CRC passes; two-column header and three-cell signature table, separate type and summary. Independent LibreOffice one-page render shows a full-text-width fourth horizontal rule between summary and body. Three DrawingML line objects with matching VML fallbacks, plus direct paragraph bottom border on empty centered paragraph immediately after summary; single black sz=4 (0.5pt), space=0. No before/after pair or runtime trace; cannot determine whether border was inherited or newly created. SHA256 of submitted file ed71bd7ca303726bc937a016e97aa69fc185760d62d1a1f35f70074d57491c42.",
+      "source_review": "R6 source archive SHA256 and Module1 SHA256 matched checkpoint. TT10_ResetAndDraw lines 20060-20066 already calls TT10_ClearParaRule for bounded verified header paragraphs; final lines 20071-20086 verify shape roles/count, not paragraph-border residuals. TT10_ClearParaRule 19562-19571 swallows native failure into warning; TT10_HeadEnd 19895-19929 computes range. Exact execution cause not proven.",
+      "acceptance": "Honor LINE-RESET-01: no decorative extra rule in confirmed administrative heading, one each under issuer, motto, summary where required. Include safe post-summary empty paragraphs and direct/inherited paragraph border in verified header cleanup/postcheck, preserving content and table/body borders, meaningful shapes, page setup, existing Party path. Verify first click, repeat, no extra blank paragraph/page and Ctrl+Z/Y; no broad border removal or silent warning suppression.",
+      "next": "Collect further cases; compare original/after and same-run trace if available. Record only; no source/build/release change. No user file/content archived."
     }
   },
   "fix11_r1_build_record": {
