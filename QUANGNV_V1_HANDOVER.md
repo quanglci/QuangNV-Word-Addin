@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 sửa thêm nhánh dừng/trả kết quả trên nền FIX15 R4; chờ biên dịch và nghiệm thu Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 đã biên dịch và đóng gói Full Setup Universal TEST trên nền FIX15 R4, chưa nghiệm thu Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R2 — Full Setup TEST, nhận kết quả biên dịch — 07/12/2026
+
+- Nhận [ZIP kết quả từ chủ dự án](https://drive.google.com/file/d/1fVxonoun9jahq9nqCtwvh-Lzhqq6o6yE/view), 1315283 byte SHA-256 `7e36e103f4c44f6ddbf793305d13535a0c9337940d1297e0575310a19c05a2e5`, CRC 6 mục PASS. 14/14 đầu vào đúng kit, 2/2 hash/kích thước đầu ra đúng; log HOME CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE. Không yêu cầu biên dịch lại. Đã đối chiếu manifest nguồn R4 280/280, R2 292/292, kit 20/20; 149/151 tệp nguồn hiện hành nguyên R4.
+- 6/6 mô-đun VBA đọc lại khớp sau chuẩn hóa case/metadata VBE; 12/12 stream form nguyên, chỉ Module1 đổi. DOTM tích hợp 1264734 byte SHA-256 `1f177723fb50e0b96ae17162a16ede6397c387a956785ba5bc914cf407284b5e`, đúng VBA project đã nhận, 40/41 phần OPC giữ nguyên, 2 Ribbon nguyên, 51 quan hệ nội bộ, 0 external. DLL Home 222208 byte SHA-256 `dc3d8254f993ef2ebe5f48a316aed5713496c6f770131cab8933ffe737c0382d`, định danh Unified30_TT_Test version 0.0.0.0, metadata đã kiểm (CLR, CLI flags, target class/interface, GUID/ProgID, thuộc tính assembly/class, 6 assembly refs) bằng R4; không đổi đăng ký COM. Chưa kiểm chứng C# source/IL độc lập hay Word COM thực tế.
+- [Full Setup Universal TEST](https://drive.google.com/file/d/13Q--BPmnyabQVmmORAvWvfI2P63SsS80/view), 33968640 byte SHA-256 `c50a844cb8546981f4ea2b6af9d118978dab871a1d99b599eeaa2132704dc89f`. Go test Linux/vet Windows 386+amd64/cross-build GUI 386 PASS. 38/38 payload đọc lại từ PE đúng byte/hash, 36 nguyên R4, chỉ DOTM và Home.dll đổi. 50/51 tệp nguồn bộ cài nguyên, chỉ manifest đổi; 9 tài nguyên PE giữ nguyên, asInvoker, uiAccess=false, chưa ký. Không chạy EXE tại đây.
+- [Nguồn tích lũy và hồ sơ](https://drive.google.com/file/d/1wHht2_hHn6RjGmz-HVLzUCkQnXfS9fHB/view), 14238789 byte SHA-256 `c8d8770049570e402ded4a609f92767acafbcb51a686145fa0522a0c902b4634`, CRC 315 mục, 314/314 manifest, 291/293 mục ứng viên R2 nguyên. [Báo cáo xác minh](https://drive.google.com/file/d/14A5x933UiMOIlIsFo66-UZp3J7RBPvDV/view), 23278 byte SHA-256 `8aeb97b75a0e659de3905f4e4f16fc50b72cb28e29c01af26a8b36ba39c0decc`. Bằng chứng tại `02_EVIDENCE/FIX16_R4CANCEL_R2_BUILD/`. 4/4 tệp Drive kiểm lại kích thước, SHA-256 và quyền chỉ chủ sở hữu. Không phải cây nguồn độc lập đầy đủ mọi binary.
+- FIX15 R4 vẫn là nền được chủ dự án chấp nhận. TEST mới chờ thử trên Windows/Word được phép: chuẩn hóa Hành chính/Đảng, báo cáo kết quả, dừng, Ctrl+Z, đáp ứng, hồi quy toàn bộ chức năng R4, cài/nâng cấp/rollback 32/64. Chưa có kiểm thử thực tế hay AV cuối, chưa ký. Dừng khi có cảnh báo/chặn; không thay đổi bảo vệ. Dừng hợp tác không ngắt được COM nội bộ đang kẹt, có thể còn định dạng một phần. Không thay V2/AI riêng/Analytics/OTA, không phát hành chính thức.
 
 ## FIX16 R4Cancel R2 — giảm xử lý thừa sau dừng — 07/12/2026
 
