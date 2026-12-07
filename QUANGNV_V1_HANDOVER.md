@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Ảnh Word sau chèn mẫu Hành chính — 07/12/2026
+
+- Ảnh người dùng cho thấy mẫu Kế hoạch đã chèn vào Document1; Undo và mũi tên danh sách mờ, nhưng các nút thanh tiêu đề khác cũng mờ. Không có danh sách Undo mở trong ảnh; chưa đủ kết luận lịch sử trống. Không đưa ảnh hay nội dung đơn vị lên GitHub.
+- Kiểm đúng nguồn R2: TT12_InsertDraft khởi tạo undoAvailable=Null, bỏ qua lỗi GetEnabledMso("Undo") rồi bỏ kiểm tra nếu Null; vì vậy thông báo thành công không đảm bảo Undo thực tế. Chưa chứng minh đây là nguyên nhân mất lịch sử. Chỉ cần xác nhận mũi tên Undo có mở danh sách hay không, không chạy lại CMD hoặc Undo. Chưa sửa nguồn, chưa có bộ cài R3.
+
 ## Rà lại Undo FIX15 R2 — 07/12/2026
 
 - Chủ dự án xác nhận lỗi vẫn còn. Mở lại đúng nguồn R2 SHA-256 `93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603`, CRC đạt; Module1 `2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122`. TT12_InsertDraft chèn XML, dựng shape, chỉnh format/PAGE và phân trang; kiểm tên/cấp nhóm Undo trước EndCustomRecord, sau đó chỉ GetEnabledMso("Undo"), chấp nhận Null. Không chứng minh nội dung nhóm Undo. TT_CreateFromTemplate khôi phục ScreenUpdating và hiện form thành công sau nhóm; TT_TaoMauTheoTag lưu nhóm gần nhất và làm mới Ribbon, Home bridge làm mới selector trong finally. Rà callback được gọi: lựa chọn profile trong bộ nhớ và truy xuất/di trú registry, chưa tìm được lệnh sửa tài liệu sau nhóm. Chưa xác định nguyên nhân chính xác.
