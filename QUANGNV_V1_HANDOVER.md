@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9 SafeNormalize đã sửa mã nguồn, kiểm tra tĩnh và lưu BUILD kit; chờ biên dịch Word. R8 là bộ cài TEST mới nhất, giữ R7 dự phòng; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9 SafeNormalize đã biên dịch theo nhật ký, đọc ngược và đóng gói Full Setup Universal TEST; chờ kiểm thử thực tế. Giữ R8/R7 dự phòng, chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 SafeNormalize — Full Setup Universal TEST, 07/12/2026
+
+- Chủ dự án gửi ZIP kết quả biên dịch. CRC đạt, 12/12 đầu vào và 1/1 đầu ra khớp, nhật ký VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE. 6/6 module đọc ngược khớp sau chuẩn hóa, ThisDocument chỉ thuộc tính, 12/12 luồng biểu mẫu nguyên byte. Chưa nghiệm thu thực thi Word.
+- Kiểm đúng nguồn R8 cuối (436 mục manifest), nguồn R9 ứng viên (441 mục) và BUILD (18 mục). 150/151 tệp nguồn hiện hành nguyên byte so với R8, chỉ Module1 thay. Tích hợp riêng vbaProject.bin, giữ 40/41 OPC part và hai Ribbon. 38/38 payload EXE kiểm byte, 37/38 nguyên byte từ R8, Home.dll giữ nguyên, manifest khớp, 9 tài nguyên PE giữ nguyên. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt.
+- [Bộ cài R9 TEST](https://drive.google.com/file/d/1e7SIX_3sIeDMRV-YbAmlTP4YvRNburkb/view), 34.119.680 byte, SHA-256 `fc72e6857173c59f5265af54afaa80f072db06a76d8e487e7f0bd2d810db6e57`. [Nguồn tích lũy](https://drive.google.com/file/d/1p5TC6B5bPiCgF0m6kE3IxcfdaFyPIukJ/view), 14.730.595 byte, 456 mục, manifest 455/455, SHA-256 `028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5`; [báo cáo xác minh](https://drive.google.com/file/d/1xrLC7e5lg84UmwGAEk8QkMbVkul8ozXf/view), [ZIP kết quả](https://drive.google.com/file/d/11fxxU2xKZ09qXS5jHooZNWsNTJwZ_MM-/view). Cả 4 tệp kiểm hash/kích thước/đúng kho V1/quyền chỉ chủ sở hữu.
+- Tiếp theo: kiểm tra bảo mật và thử trong Word Windows được phép trên bản sao gốc, mẫu đặc biệt ô gộp/Kính gửi, Demo ABC, mẫu dài trước/sau 2222, bảng 2/3 cột, độ rộng, khoảng cách Số/ngày, đường kẻ, một lần bấm đạt và lần sau ổn định, không mất chữ, Ctrl+Z/Y/Dừng, Đảng và tính năng cũ. Nếu lỗi, ghi bản trước/sau lần 1/2 và progress.log tương ứng. Giữ R8/R7. Chưa nghiệm thu Word, cài/nâng cấp/rollback, AV cuối, ký số; không tắt bảo vệ, không phát hành chính thức/OTA, không đổi V2/AI. Không cam kết đã hết mọi lỗi.
 
 ## R9 SafeNormalize — đã sửa nguồn, chờ biên dịch Word, 07/12/2026
 
