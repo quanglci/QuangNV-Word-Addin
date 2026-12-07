@@ -2971,5 +2971,37 @@
     ],
     "scope": "Hold current R5 TEST installer/source unchanged; keep FIX15 R4 baseline and prior versions. No V2, AI, Analytics, OTA or official release changes. Continue only when owner reports further issues or requests release.",
     "limits": "Owner-confirmed mark insertion only for reported case. Other features not fully accepted. Native Word/Windows end-to-end verification, install/rollback, signing and final AV/security gates remain pending."
+  },
+  "legacy26_cleanup_rebuild_20261207": {
+    "date": "2026-12-07",
+    "status": "HISTORICAL_LEGACY26_REPRODUCIBLE_TEST_BINARY / NO_SOURCE_CHANGE",
+    "request": "Owner asked for separate removal utility for old 26 series, not all V1 versions.",
+    "source": {
+      "name": "QuangNV_Cleanup_Legacy_Source.zip",
+      "drive_id": "1eRb31UR3HE09oDImk3hOYAeoi7UpIcde",
+      "bytes": 12433,
+      "sha256": "d47a7a43026c11b092c4148a52c77180d89efc0c37d0d73d0c8bc906997df46d",
+      "crc": "PASS",
+      "unchanged_entries": 6
+    },
+    "exe": {
+      "name": "QuangNV_Cleanup_Legacy26_Universal_TEST.exe",
+      "drive_id": "1RVvzzTxs1Bc8URoA5xTJgA22ZuLnP-cG",
+      "bytes": 3721728,
+      "sha256": "dbff6af501bfcd5fd358f4c61f184ea8386756df2ac9df88f245d73a7335f47f",
+      "matches_historical_binary": true,
+      "pe": "PE32 GUI i386",
+      "signed": false
+    },
+    "verification": {
+      "name": "QuangNV_Cleanup_Legacy26_Verification.json",
+      "drive_id": "12hnNb0yjPP21dg9yGRxFN3oleIzTNOSb",
+      "bytes": 1820,
+      "sha256": "8a01ec5472634c023b8f7d21640c5784ecc7723a4d7ccf5a91ec8b7c375c12e2"
+    },
+    "evidence": "Historical source pinned QUANGNV_PROJECT_STATE.md at ce3f22b4518ef7fac51fb78bde4587273c2ff96c. Owner previously reported no AV detection and zero verified items on a rescan of one test machine; no current runtime or security validation.",
+    "checks": "Go 1.23.2 offline, 3 test groups PASS, Windows vet 386/amd64 PASS, crossbuild GUI 386 PASS. Identical SHA-256 to historical binary. 2/2 private Drive uploads verified size/hash/owner-only.",
+    "scope": "50 exact catalog paths and 59 SHA-256 values plus legacy receipts and validated HKCU COM/Run. Up to 26.11.25.2, current account, default Word STARTUP. 19 exact shared path/hash matches with R5 manifest; stop if BaselineV1, QuangNV.Home.dll or QuangNV.dotm found. Do not use AllVersions 0.4 for this purpose. Backup before removal; no bulk unknown removal, no forced shutdown, no security changes.",
+    "limits": "Unknown/mixed/custom startup/HKLM/unverified components may remain or block. No all-versions claim. Unsigned TEST, no fresh AV/runtime; use only on legacy test machines with normal protections; stop on security warning. Preserve R5 trial, no V1 code, V2, OTA or release edits."
   }
 }
