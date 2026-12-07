@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 latest cumulative source and assembled Full Setup TEST. R3 preserved as rollback milestone with owner-reported Undo pass for both families. R4 performance, flicker and runtime acceptance pending.",
+  "baseline_note": "R4 is the latest owner-confirmed working V1 baseline; preserve R3 rollback and cumulative history. Owner's confirmation is general, not a measured regression suite or official release.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -92,7 +92,8 @@
     "fix15_r3": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 664 Word scenarios NOT_RUN. No independent final EXE assessment/signing.",
     "fix15_r3_compile": "COMPILE_KIT_PREPARED; 12/12 input hashes; helper identical to R2. No native compile run or actual Word test.",
     "fix15_r3_undo": "OWNER_REPORTED_PASS_BOTH_FAMILIES; formal full regression suite otherwise not run; speed and flicker issues remain.",
-    "fix15_r4": "Owner compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads. Five core R3 procedures exact. 718 Word scenarios NOT_RUN; timing/flicker and layout not measured. No final independent AV assessment or signing."
+    "fix15_r4": "Owner compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads. Five core R3 procedures exact. 718 Word scenarios NOT_RUN; timing/flicker and layout not measured. No final independent AV assessment or signing.",
+    "fix15_r4_owner": "OWNER_REPORTED_GENERAL_PASS; no independent timing, per-item results or 718-case suite."
   },
   "rules": {
     "preserve": [
@@ -106,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await R4 actual Word tests in authorized test environment: speed vs R3, no visible temporary window, no flicker, both template families and one-step native Undo, geometry/layout and existing content. Keep R3 as rollback if any regression. No repeat compile, diagnostic CMD, official release or OTA.",
-  "last_completed": "FIX15 R4 native VBA readback verified, exact R3 core procedures preserved, standard Universal TEST assembled and 38/38 payloads verified. EXE, owner readback and cumulative source archive privately saved and metadata verified.",
+  "next": "Await next explicit owner-directed V1 task. Reuse exact R4 cumulative source. No automatic release, OTA or further development; retain R3 rollback and existing safety gates.",
+  "last_completed": "Recorded owner confirmation R4 correction is OK; designated exact archived R4 working baseline; no new code/build.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -129,7 +130,7 @@
   "latest_v1_build_record": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX15 R4",
-    "status": "FULL_SETUP_TEST_CANDIDATE / COMPILE_AND_EMBEDDED_PAYLOAD_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "status": "FULL_SETUP_TEST / OWNER_REPORTED_FIX_OK / WORKING_BASELINE / NOT_OFFICIAL_RELEASE",
     "parent": "fix15_r3_build_record",
     "owner_readback": {
       "name": "QuangNV_V1_FIX15_R4_KetQua.zip",
@@ -194,7 +195,8 @@
       ],
       "parent_undo_status": "OWNER_REPORTED_PASS_BOTH_FAMILIES"
     },
-    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes."
+    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes.",
+    "owner_acceptance_ref": "fix15_r4_owner_acceptance"
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -206,7 +208,8 @@
     "fix14_installed": "NOT_CONFIRMED",
     "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion.",
     "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, Undo fails. Native probe now verifies exact R2 file hash on disk; in-memory identity not independently established.",
-    "fix15_r3_installed": "OWNER_REPORTED_TESTED: Undo now works for both administrative and Party template groups. Insertion still slow; Word flickers and temporarily shows a second document window. No measured duration, exact installed hash or full regression acceptance reported."
+    "fix15_r3_installed": "OWNER_REPORTED_TESTED: Undo now works for both administrative and Party template groups. Insertion still slow; Word flickers and temporarily shows a second document window. No measured duration, exact installed hash or full regression acceptance reported.",
+    "fix15_r4_installed": "Owner confirms generally that R4 correction works: 'ok, đã sửa ok'. No separately measured or itemized results."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -1698,7 +1701,7 @@
   "fix15_r4_build_record": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX15 R4",
-    "status": "FULL_SETUP_TEST_CANDIDATE / COMPILE_AND_EMBEDDED_PAYLOAD_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "status": "FULL_SETUP_TEST / OWNER_REPORTED_FIX_OK / WORKING_BASELINE / NOT_OFFICIAL_RELEASE",
     "parent": "fix15_r3_build_record",
     "owner_readback": {
       "name": "QuangNV_V1_FIX15_R4_KetQua.zip",
@@ -1763,6 +1766,23 @@
       ],
       "parent_undo_status": "OWNER_REPORTED_PASS_BOTH_FAMILIES"
     },
-    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes."
+    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes.",
+    "owner_acceptance_ref": "fix15_r4_owner_acceptance"
+  },
+  "fix15_r4_owner_acceptance": {
+    "date": "2026-12-07",
+    "status": "OWNER_REPORTED_R4_FIX_OK / WORKING_BASELINE / NOT_OFFICIAL_RELEASE",
+    "owner_confirmation": "ok, đã sửa ok",
+    "context": "Following the R4 installer and its five acceptance items: no temporary Word window, no flicker, faster template insertion, Undo in both families, preserved layout. Owner gave general positive confirmation, not separate measured results.",
+    "scope": "Record general owner acceptance of the requested R4 correction. R3 Undo pass for both families was explicitly reported earlier. No separate R4 timing, independent installed hash, comprehensive layout comparison, Redo or full 718-case regression results supplied.",
+    "baseline": {
+      "version": "1.0.1 FIX15 R4",
+      "setup_drive_id": "14T_acYrYeyuZUy2oH2xlQy0v0c23LhSx",
+      "setup_sha256": "f061742a8786966c60205bac00156ce3b35722ca6a70f5a1f670c97d644fa5b8",
+      "source_drive_id": "1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF",
+      "source_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b"
+    },
+    "preserve": "Use exact cumulative R4 as working V1 baseline for future owner-directed changes; keep R3 rollback. Do not reopen completed correction unnecessarily.",
+    "limits": "Owner-reported functional acceptance only; no official release or OTA, signing or independent security clearance. No new source or binary changes. No V2, AI or Analytics changes."
   }
 }
