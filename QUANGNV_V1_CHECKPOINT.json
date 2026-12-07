@@ -107,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await owner-directed AI-A02 versioned contract and synthetic mock integration tests; preserve R4, existing online/dictionary modes and all release/security gates. No deployment or real model redistribution.",
-  "last_completed": "V1 AI-A01 feasibility and architecture study on exact R4 and M193Y archives, private report saved and verified; no implementation.",
+  "next": "Prioritize FIX16-CANCEL A02 design/implementation of cancellable worker and adapter, then A03 bounded normalization and A04 actual Word validation; pending AI-A02 shares cancellation contract. Preserve R4 and security/release gates.",
+  "last_completed": "FIX16-CANCEL A01: verified R4 source, audited cancellation gaps, designed shared safe-stop contract, 15 isolated model tests, archived private evidence. No Word implementation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1838,5 +1838,38 @@
       "owner_only": true
     },
     "limits": "Study only. No source, model, installer, release, security, V2, AI project or Analytics change. No Word/runtime/accuracy/time validation. BamiBERT intended research/education with BSD Clear plus Qualcomm Responsible AI License; pinned licenses, distribution and security gates unresolved. Authorized synthetic mock work independent; no affected-chain build/run or redistribution before gates."
+  },
+  "fix16_cancel_a01": {
+    "date": "2026-12-07",
+    "status": "SOURCE_AUDIT_AND_ISOLATED_CONTRACT_MODEL_COMPLETE / WORD_IMPLEMENTATION_PENDING",
+    "owner_request": "Word hangs during work and stop request; allow user to request stop at any time, keep Word responsive. Extend review to normalize, scan, repair, online and offline.",
+    "evidence": "Screenshot actually shows AI spelling repair, Word Not Responding, 4/6 (66%), elapsed 04:34, stop requested. Exact blocked call unknown.",
+    "parent": {
+      "version": "1.0.1 FIX15 R4",
+      "source_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+      "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
+      "manifest_matches": 280,
+      "crc": "PASS"
+    },
+    "findings": [
+      "ProgressUI writes .stop marker, VBA must poll it; WinHTTP WaitForResponse(1) on Word thread, partial cancellation guards and error cleanup. No exact cause proven.",
+      "Online repair and auto scan start progress after offline; standalone offline lacks QNV31 progress. Some branches apply marks before propagating stop. Undo remains open across HTTP; progress done may precede Undo closure, snapshot, mark refresh and result dialog.",
+      "ChuanHoa_VanBanDang 1820 lines including End Sub, 56 Resume Next, 3 direct Repaginate and 0 direct DoEvents. Must preserve template path and repair structured cleanup, not indiscriminate Err.Raise/DoEvents."
+    ],
+    "design": "Shared per-operation stop latch, early progress, isolated cancellable non-COM work, short scheduled Word UI-thread batches and snapshot validation. No new commit after stop accepted; finish only already-started consistent batch. Close owned Undo and restore state before final ACK; report partial accurately. No forced termination of Word, no automatic resume, no new outbound transfer after stop, no auto-save. No guarantee interrupting one blocked native COM call. Proposed 250 ms UI acknowledgement, 2 s local cancellation when waiting on worker; unmeasured.",
+    "artifact": {
+      "name": "QuangNV_V1_FIX16_CANCEL_A01.zip",
+      "drive_id": "10aOvDkgm4atVEnomchDiQh9g8twW17o3",
+      "bytes": 9017,
+      "sha256": "ce4417d4ca982117ee639b9b2d857150ac8c7180eb893d35cdc3581bd80d09fc",
+      "crc": "PASS",
+      "entries": 6,
+      "manifest_verified": 5,
+      "drive_metadata_verified": true,
+      "owner_only": true
+    },
+    "validation": "14 structural checks PASS; 15/15 pure sequential Python contract-model tests PASS. Not IPC/concurrency/Office/runtime/latency tests. No actual Word source change, no compile, no installer.",
+    "next": "Design and review cancellable worker/adapter and per-operation state integration, then bounded normalize stages, actual Word acceptance for cancellation and R4 regression. Keep existing gates; no affected-chain build/run or official release/OTA without applicable approval. No user diagnostic required.",
+    "preserve": "R4 remains owner-confirmed working baseline; R3 rollback. Keep V1 AI-A01 study; AI-A02 pending and should share this contract. Do not modify V2, standalone AI, Analytics or OTA."
   }
 }
