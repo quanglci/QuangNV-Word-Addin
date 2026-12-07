@@ -307,11 +307,20 @@
     },
     "fix16_r7_mixed_kg_status4_20261207": {
       "date": "2026-12-07",
-      "status": "OWNER_REPORTED_STATUS4_NOTICE / RUNTIME_PATH_PENDING",
+      "status": "FOLLOWUP_TRACE_LOCALIZES_SUMMARY_GAP_BORDER_HELPER / SEE_R7_5941_RECORD",
       "build": "fix16_r4cancel_r7_stablenormalize_build_record",
       "observed": "Screenshot shows exact Home notice 'Chuẩn hóa chưa trả về kết quả.' and mixed title/recipient document. Saved DOCX SHA256 13f6a3dc3a6d55ac99044fc1d159c9608469f5d600f3c576e4147bd2460a6f16, CRC pass; comparison to original special fixture: 3 main standalone nonempty paragraphs identical after whitespace normalization; document.xml w:t concatenated normalized text differences only recipient terminal punctuation. Three anchors and three tables remain; merged title row kept; recipient grid changed 4248/4984 to 4123/5109 twips, correct leading blank for two recipients. No proof all stories/format/Undo or exact installed build.",
       "source_review": "R7 full archive SHA256 9433bada3050b611102f2bfc27d64b092ebe3201c9b86e89e6991b6d13bb35c9, Module1 SHA256 93a179e5948948c88b215baef14fea2a7b83233c5e84d6539785947576eb7725, Home Progress source SHA256 5a29391f229e736029f51256ff0aa7f8ed19efcec337576a15517d44cd441036 verified. QuangNV.Progress.cs 865-918 defaults unrecognized/empty result to normStatus 4 and displays screenshot message; VBA TT_QNV_RunPreparedNormalizeResult 6464 converts unresolved status 1 to 4; QNV16R6_LayoutFailure 17449-17459 sets 4 if continuous else 11. R7 final Kinh gui measurement 9147/18019-18043 can stop on unmeasurable or residual >1pt, and stage5 centre 18045-18073 also can fail. Other status4 paths exist; no same-run log, cannot attribute exact branch.",
-      "next": "Collect current progress.log containing R7 NORMALIZE UNDO and NORMALIZE STATUS; do not rerun on original or conceal result. Verify exact guard, status, Undo close and content; do not mark success only because layout looks right. Keep R7 TEST and previous R6. Record only; no source/build/release changes. No raw user file or contents archived."
+      "next": "Collect current progress.log containing R7 NORMALIZE UNDO and NORMALIZE STATUS; do not rerun on original or conceal result. Verify exact guard, status, Undo close and content; do not mark success only because layout looks right. Keep R7 TEST and previous R6. Record only; no source/build/release changes. No raw user file or contents archived.",
+      "followup_trace_record": "fix16_r7_summary_gap_5941_trace_20261207"
+    },
+    "fix16_r7_summary_gap_5941_trace_20261207": {
+      "date": "2026-12-07",
+      "status": "R7_FAILURE_LOCALIZED_TO_SUMMARY_GAP_BORDER_HELPER / WORD_ERROR_5941 / EXACT_NATIVE_STATEMENT_PENDING",
+      "build": "fix16_r4cancel_r7_stablenormalize_build_record",
+      "evidence": "Read full owner progress(2).log, 225070 bytes, 2464 physical lines, SHA256 359146cfe3023df489bc77ffe12837ceac4960e6ed47988c1b125e24dab7a418. 14 traces with r7_ markers 17:48:36–17:53:09; 13 STATUS 4, 1 STATUS 2 (17:52:48). All 14 close1:0:CLOSED;end:CLOSED;undo_available:1. All 13 failures stage6:OWNED;text6:OK;stage6:OWNED;r7_summary_gap_border:1735;r7_summary_gap_border_state:OWNED;text8:OK;before_close:OWNED;close1:0:CLOSED;end:CLOSED;undo_available:1; no text7:OK. First 4 failed traces also contain r7_kg_verified:OWNED. No explicit mapping of each trace to filename or proof of installed binary SHA, Undo restoration, complete text or geometry.",
+      "source_review": "Verified R7 archive SHA256 9433bada3050b611102f2bfc27d64b092ebe3201c9b86e89e6991b6d13bb35c9 and Module1 SHA256 93a179e5948948c88b215baef14fea2a7b83233c5e84d6539785947576eb7725. QNV16R7_SummaryGap 20237–20293 Failed handler captures Err.Number and calls LayoutFailure with r7_summary_gap_border. QNV16R6_LayoutFailure 17449–17460 logs Hex$(errorCode); 1735 hex = 5941 decimal, missing collection member; status4 when continuous. Helper 20267–20280 unconditionally indexes p.Borders for wdBorderTop, wdBorderBottom, wdBorderBetween on a single paragraph, including reads and rechecks. MS Word Borders docs state paragraph collection has four elements (https://learn.microsoft.com/en-us/office/vba/api/word.borders); wdBorderBetween is most likely unsupported member on this single paragraph. Trace localizes helper, not exact statement or pre/post call (20304/20406); other collection accesses exist. Do not claim exact failing call as proven or suppress all 5941 errors.",
+      "next": "When owner authorizes next fix, patch only verified summary-gap paragraph border helper, use supported single-paragraph border members (top/bottom), inspect actual collection and safely handle absent unsupported types without treating valid absence as native failure; still verify actual target border cleared; distinguish missing expected member or unexpected error, retain strict Undo ownership/Stop, text checks, scoped header safety. Add per-operation diagnostic and phase pre/post if useful. Keep header geometry, KG/merged title logic, Party and unrelated code unchanged; preserve R7 one-pass/centering changes, validate all previous samples and no-border case; do not hide status4 or declare success from appearance alone. No patch/build/release yet; R7 trial failed, no OTA. Store technical metadata only, no raw log/document."
     }
   },
   "fix11_r1_build_record": {
@@ -3329,7 +3338,7 @@
   },
   "fix16_r4cancel_r7_stablenormalize_owner_field_trial": {
     "date": "2026-12-07",
-    "stage": "OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_FIELD_TRIAL / STATUS4_REGRESSION_CONFIRMED / NOT_RELEASED",
     "build": "fix16_r4cancel_r7_stablenormalize_build_record",
     "acceptance_pending": [
       "one-click 3-cell header convergence",
@@ -3340,6 +3349,6 @@
       "administrative and Party regression, all existing functions",
       "installation/upgrade/rollback, AV/security clearance"
     ],
-    "next": "Owner tests copies after security checks. Retain R6 and report exact case, progress.log and before/after files on any failure. No official release or OTA until acceptance."
+    "next": "Await owner authorization for narrowly scoped 5941 summary-gap border repair; retain R7 and R6. No official release/OTA."
   }
 }
