@@ -88,7 +88,8 @@
     "fix15_r1": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 624 Word cases NOT_RUN. No independent final EXE security assessment/signing.",
     "fix15_r1_undo": "Two native Word controls PASS recorded fields; actual Party template test NO_BODY_CHANGE, native Undo not invoked for that case; earlier owner-reported FAIL remains unresolved.",
     "fix15_r2": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 648 Word scenarios NOT_RUN. No independent final EXE assessment/signing.",
-    "fix15_r2_undo": "OWNER_REPORTED_FAIL for both administrative and Party template insertion. Actual R2 version disk verification not received. No formal 648-case regression acceptance."
+    "fix15_r2_undo": "OWNER_REPORTED_FAIL for both administrative and Party template insertion. Actual R2 version disk verification not received. No formal 648-case regression acceptance.",
+    "fix15_r3": "22 static checks PASS; 664 Word scenarios NOT_RUN; no compiled output. R2 remains latest assembled TEST with owner-reported Undo FAIL."
   },
   "rules": {
     "preserve": [
@@ -102,8 +103,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "On same disposable document, dismiss dropdown, press Esc to leave shape selection, place caret in body without editing, reopen native Undo dropdown and choose QuangNV - Them van ban mau directly once. Distinguish complete removal, partial removal, or no change. No CMD, new diagnostic, compilation, or new installer. Only patch on adequate evidence; preserve R2 source and historical records.",
-  "last_completed": "Observed actual named Undo entry in owner photo, verified exact R2 source and identified unchecked final selection path. No confirmed cause or new source/installer.",
+  "next": "Preserve this R3 candidate for review; do not repeat hung diagnostic or issue a speculative installer. Require an authorized native Word development validation path and actual template acceptance before treating as fixed.",
+  "last_completed": "Owner observed Undo selecting line. Prepared narrow R3 source-only candidate preserving prebuilt rule markup and separating selection from custom record; 22 static checks pass, source archive private and verified. No compile or runtime acceptance.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -655,7 +656,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": null,
+  "latest_v1_pending_source_review": "fix15_r3_shape_source_review",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -1375,5 +1376,51 @@
       ]
     },
     "next": "On same disposable document, dismiss dropdown, press Esc to leave shape selection, place caret in body without editing, reopen native Undo dropdown and choose QuangNV - Them van ban mau directly once. Distinguish complete removal, partial removal, or no change. No CMD, new diagnostic, compilation, or new installer. Only patch on adequate evidence; preserve R2 source and historical records."
+  },
+  "fix15_r3_shape_source_review": {
+    "date": "2026-12-07",
+    "status": "STATIC_SOURCE_CANDIDATE_ONLY / NOT_COMPILED / NOT_RUNTIME_TESTED / NO_INSTALLER",
+    "owner_observation": "Owner confirms invoking native Undo makes Word jump to the line instead of removing the template. Named native action observed previously. Exact root cause unproven; do not require repetition of successful controls or hung probe.",
+    "parent": {
+      "archive_sha256": "93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603",
+      "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+      "manifest_verified": 235
+    },
+    "candidate": {
+      "archive_name": "QuangNV_V1_FIX15_R3_Source_Review_Only.zip",
+      "drive_id": "1zYvwl9qQ4REQjA2KvfMJsiru8m2_FdEi",
+      "bytes": 14057631,
+      "sha256": "183684166fb532a0eb1063babf9eb6978708ae80e647c09fee8843867cce141d",
+      "entries": 240,
+      "manifest_verified": 239,
+      "crc": "PASS",
+      "parent_entries_unchanged": 233,
+      "current_entries_unchanged": 150,
+      "current_entries_total": 151,
+      "module1_sha256": "3bedade4eb6f67d629193f6f2f2b9afd17389abdb0fcb30cd5bc444d62da0241",
+      "procedures": {
+        "parent": 626,
+        "candidate": 629,
+        "unchanged": 624,
+        "changed": [
+          "TT12_InsertDraft",
+          "TT16_SelectFirstPlaceholder"
+        ],
+        "added": [
+          "TT17_RuleRole",
+          "TT17_ImportedRuleMatches",
+          "TT17_VerifyImportedRules"
+        ],
+        "removed": 0
+      },
+      "static_checks_passed": 22,
+      "word_cases_not_run": 664,
+      "evidence": "02_EVIDENCE/FIX15_R3_SHAPE_SOURCE_REVIEW",
+      "drive_size_sha256_verified": true,
+      "owner_only": true
+    },
+    "implementation": "Keep fully formatted drawing lines and anchor paragraphs in draft body XML. Remove both calls to recreate target shapes; perform read-only matching of original and imported shape IDs/roles, anchor positions, geometry, layout and basic style. Retain XML and old content guards, owned-record recovery. Move text navigation after closing UndoRecord, validate placeholder selection with fallback. No native Undo interception or automatic Undo on success.",
+    "limitations": "No exact cause proven. Floating line markup may be dropped, renamed or moved by Word InsertXML; candidate rejects mismatched imports rather than silently losing or recreating lines. Actual Word import, formatting, headers/page numbers, old undo history, native Undo/Redo and compiler/runtime remain untested. No new compile kit, DOTM, installer, release, V2/OTA/AI/Analytics or settings changes.",
+    "next": "Preserve this R3 candidate for review; do not repeat hung diagnostic or issue a speculative installer. Require an authorized native Word development validation path and actual template acceptance before treating as fixed."
   }
 }
