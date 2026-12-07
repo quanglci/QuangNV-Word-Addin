@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9 SafeNormalize đã biên dịch theo nhật ký, đọc ngược và đóng gói Full Setup Universal TEST; chờ kiểm thử thực tế. Giữ R8/R7 dự phòng, chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R10 StableResult đã sửa nguồn và đóng gói BUILD, chờ biên dịch. R9 còn cảnh báo phổ biến, chưa nghiệm thu; vẫn là bộ cài TEST mới nhất, giữ R8/R7.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R10 StableResult — ứng viên sửa cảnh báo hoàn tất, 07/12/2026
+
+- Chủ dự án báo đa số văn bản R9 vẫn hiện “Chuẩn hóa chưa trả về kết quả”, các bản cũ không bị; yêu cầu fix sạch. Ảnh là kế hoạch hành chính có trích yếu dài. Chưa có log R9 đúng lượt lỗi, chưa xác định nhánh cụ thể. Đối chiếu chuỗi patch đảo ngược R9→R5 cho thấy R6 thêm chốt dừng status4 với lỗi bố cục; R9 có điều kiện tìm độ rộng mâu thuẫn, đo hình học lặp và xóa đoạn neo cũ có thể gây lỗi. Không kết luận tất cả cảnh báo do cùng nguyên nhân.
+- Trên đúng nguồn R9, chỉ sửa Module1.bas, giữ 150/151 tệp nguồn hiện hành, 688/702 thủ tục cũ nguyên nội dung, sửa 14 và thêm 5, không xóa. R10 xác minh kích thước thực bảng trong lề và tách đánh giá số dòng; giữ cỡ chữ, thông báo cần xem lại nếu xuống dòng hoặc không đo được trong hàng tự giãn. Hàng cố định không xác minh được và lỗi thực vẫn báo lỗi. Thu gọn đoạn trắng tại chỗ, giữ dấu đoạn, chữ và neo; xử lý Range viền không gồm dấu cuối ô. Đo đường kẻ một mục tiêu nhất quán, xác minh ID, vai trò, kiểu nét, tọa độ, đầu vào không đổi sau phân trang, hiệu chỉnh tối đa 3 lượt cục bộ. Không đo hình học lặp ở nhánh AdaptiveTitle nếu proof tương ứng đã đạt, giữ kiểm tra nội dung. Thu thập cảnh báo cuối và trace r10:START, r10_core_stop, pha lỗi. Giữ các chốt Undo/nội dung/Dừng, helper Kính gửi và Đảng; không ép status2.
+- Kiểm tra tĩnh 29/29, mô hình độc lập 62/62, đối chiếu cấu trúc 4 nhóm mẫu; chưa biên dịch/chạy Word, chưa chứng minh fix sạch mọi lỗi hoặc đúng hình học native. Mốc đo cũ có thể là ước lượng, review rõ các ca không đo được, không che lỗi. R9 vẫn là bộ cài TEST mới nhất nhưng chưa nghiệm thu, R8/R7 giữ lại.
+- [BUILD R10](https://drive.google.com/file/d/1XNsajicOAWeMaRf4_nIHT5mhaqVMnN4q/view) 230456 byte, SHA-256 `1104fe6b2a3dc26c80f1effb5fcf74a8f520bd7fb905a83854e463a54476e0b0`; [nguồn tích lũy ứng viên](https://drive.google.com/file/d/1Z0l7-2mhbJKpEoTZKwcWUZb8Qzplnf6l/view) 14769133 byte, SHA-256 `da4aaa54d9d61a924e425e5c8e249e7e21ac206048e72ac1216fc592860981ba`; [xác minh](https://drive.google.com/file/d/1r9jQZMW-i9C895wod2jp45K6k-waX__I/view). 460/460 manifest nguồn, 18/18 manifest kit, 12 đầu vào (11 giữ nguyên); 3/3 Drive hash/kích thước/quyền riêng đã kiểm.
+- Tiếp theo: môi trường Windows Word phát triển được phép, giữ bảo vệ, lưu/đóng Word bình thường, giải nén BUILD và chạy BUILD_FIX16_R4Cancel_R10_StableResult.cmd, nhập BUILD, dừng nếu lỗi/cảnh báo, gửi QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Sau xác minh readback tích hợp duy nhất DOTM vào R9, giữ 37 payload khác. Kiểm thử trên bản sao gốc, một lần bấm/lặp, nội dung, đường kẻ, độ rộng, số/ngày, Ctrl+Z/Y/Dừng, các tính năng cũ và lỗi thật. Nếu còn cảnh báo cần log cùng lượt có r10:START và pha lỗi. Chưa EXE, chưa nghiệm thu, không phát hành/OTA, V2/AI giữ nguyên.
 
 ## R9 SafeNormalize — Full Setup Universal TEST, 07/12/2026
 
