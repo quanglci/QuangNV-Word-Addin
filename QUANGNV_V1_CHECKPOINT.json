@@ -1870,6 +1870,21 @@
     },
     "validation": "14 structural checks PASS; 15/15 pure sequential Python contract-model tests PASS. Not IPC/concurrency/Office/runtime/latency tests. No actual Word source change, no compile, no installer.",
     "next": "Design and review cancellable worker/adapter and per-operation state integration, then bounded normalize stages, actual Word acceptance for cancellation and R4 regression. Keep existing gates; no affected-chain build/run or official release/OTA without applicable approval. No user diagnostic required.",
-    "preserve": "R4 remains owner-confirmed working baseline; R3 rollback. Keep V1 AI-A01 study; AI-A02 pending and should share this contract. Do not modify V2, standalone AI, Analytics or OTA."
+    "preserve": "R4 remains owner-confirmed working baseline; R3 rollback. Keep V1 AI-A01 study; AI-A02 pending and should share this contract. Do not modify V2, standalone AI, Analytics or OTA.",
+    "ui_requirement": {
+      "date": "2026-12-07",
+      "status": "OWNER_REQUEST_RECORDED / IMPLEMENTATION_PENDING",
+      "wording": "All user-facing progress and cancellation messages use neutral Vietnamese or Bạn; no address as anh. Title and stage labels reflect actual selected operation. No misleading completion or cancellation acknowledgment.",
+      "scope": [
+        "Hành chính normalization",
+        "Đảng normalization",
+        "dictionary offline scan",
+        "AI online scan",
+        "combined online/offline scan",
+        "AI repair",
+        "future QuangNV AI offline integration"
+      ],
+      "behavior": "One shared progress/cancellation design with responsive stop request from start of work, operation-specific labels, actual acknowledgement only after safe cleanup. Preserve valid work and Undo. No claim of immediate interruption of blocked native COM calls."
+    }
   }
 }
