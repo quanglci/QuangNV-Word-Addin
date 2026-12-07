@@ -106,7 +106,7 @@
       "Approved Universal setup, Windows/Office architecture detection, OTA consent/signature/SHA-256/rollback/uninstall"
     ],
     "separation": "Use only V1-specific checkpoint/handover for V1 tasks. Do not change QUANGNV_CHECKPOINT.json, QUANGNV_TASK_QUEUE.md, V2 main or Demo sources, V2 automation or frozen V1 baseline. V2-only changes (including the Party seven Single 13pt signature paragraphs) are not automatic V1 requirements. Explicitly record approved V1 improvements; propose separate reviewed port to V2 only on owner instruction.",
-    "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
+    "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Original R9 only; evaluate owner's reset-and-redraw simplification. TT10_ResetAndDraw currently creates and validates fresh rules before deleting old identified header rules, then runs HeaderCompact, removes verified paragraph rules and repaginates; QNV16R9_FinalRules later remeasures/adjusts up to three passes. Plan preflight of header and old anchors before changes; complete required formatting, width and spacing first; remove only verified official-format rules, not body/table borders, diagram lines, signatures or unrelated objects; draw fresh role rules after final pagination, using established R9 profile widths, 0.5pt, anchors and no dispatch-summary rule; retain transactional rollback or old-rule recovery on drawing failure and native one-step Undo/Stop/content checks. Avoid repeated remeasurement of the same target, retain meaningful final verification, never force success or conceal real failure. Separately address confirmed r9_header_plan failure rather than presume redrawing alone fixes it. Test existing 1111 and Sở Y tế, Demo ABC, merged/title/Kính gửi, long summaries, Party and old features. R9.1/R10 rejected history; no new source or build in this proposal review.",
@@ -4221,5 +4221,144 @@
     "proposal": "Original R9 only; evaluate owner's reset-and-redraw simplification. TT10_ResetAndDraw currently creates and validates fresh rules before deleting old identified header rules, then runs HeaderCompact, removes verified paragraph rules and repaginates; QNV16R9_FinalRules later remeasures/adjusts up to three passes. Plan preflight of header and old anchors before changes; complete required formatting, width and spacing first; remove only verified official-format rules, not body/table borders, diagram lines, signatures or unrelated objects; draw fresh role rules after final pagination, using established R9 profile widths, 0.5pt, anchors and no dispatch-summary rule; retain transactional rollback or old-rule recovery on drawing failure and native one-step Undo/Stop/content checks. Avoid repeated remeasurement of the same target, retain meaningful final verification, never force success or conceal real failure. Separately address confirmed r9_header_plan failure rather than presume redrawing alone fixes it. Test existing 1111 and Sở Y tế, Demo ABC, merged/title/Kính gửi, long summaries, Party and old features. R9.1/R10 rejected history; no new source or build in this proposal review.",
     "limits": "User asks whether proposed method is more effective; assessed and saved plan, no implementation or native acceptance. Preserve all unrelated content and failure gates.",
     "next": "Original R9 only; evaluate owner's reset-and-redraw simplification. TT10_ResetAndDraw currently creates and validates fresh rules before deleting old identified header rules, then runs HeaderCompact, removes verified paragraph rules and repaginates; QNV16R9_FinalRules later remeasures/adjusts up to three passes. Plan preflight of header and old anchors before changes; complete required formatting, width and spacing first; remove only verified official-format rules, not body/table borders, diagram lines, signatures or unrelated objects; draw fresh role rules after final pagination, using established R9 profile widths, 0.5pt, anchors and no dispatch-summary rule; retain transactional rollback or old-rule recovery on drawing failure and native one-step Undo/Stop/content checks. Avoid repeated remeasurement of the same target, retain meaningful final verification, never force success or conceal real failure. Separately address confirmed r9_header_plan failure rather than presume redrawing alone fixes it. Test existing 1111 and Sở Y tế, Demo ABC, merged/title/Kính gửi, long summaries, Party and old features. R9.1/R10 rejected history; no new source or build in this proposal review."
-  }
+  },
+  "v1_owner_requirements_register_20261207": {
+    "date": "2026-12-07",
+    "status": "OWNER_REQUIREMENTS_REGISTER_RECORDED / NO_SOURCE_CHANGE",
+    "basis": {
+      "current_conversation": "Owner asks to record previous correction requests accurately and stop self-directed changes.",
+      "historical": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c",
+      "previous_handover_sha": "0701dfa306bdfeea0dc40bedd1d57e2ae3df013c",
+      "previous_checkpoint_sha": "576821e86ec4bd18fdc38b3125fd684d4c024d4f"
+    },
+    "active_base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "base_archive_sha256": "028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5",
+    "excluded_bases": [
+      "fix16_r4cancel_r9_1_resultrepair_build_record",
+      "fix16_r4cancel_r10_stableresult_build_record"
+    ],
+    "requirements": [
+      {
+        "id": "V1-YC01",
+        "when": "Trước 02/12/2026; TT-01–03, Fix V7, TT-08",
+        "requirement": "Tên cơ quan 14pt, ưu tiên một dòng; cân cột theo chữ thực và đệm ô trong vùng in; không giảm font/nén chữ/AutoFit toàn văn bản. Giữ đúng vai trò, độ dài/vị trí đường kẻ theo profile đã duyệt.",
+        "source": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c lines 31,1730–1740,1770,2236,3317",
+        "qualification": "Lịch sử có TT-03 đo theo tên loại và ghi chú tỷ lệ 1/3–1/2; không tự chọn công thức khác. Khôi phục thông số profile V1 được xác nhận; nếu có mâu thuẫn ghi rõ và xin chỉ đạo trước khi đổi."
+      },
+      {
+        "id": "V1-YC02",
+        "when": "01/12 và các lần nhắc lại; TT-FIX08/TT-FIX08-KG-CENTER-01",
+        "requirement": "Kính gửi hành chính: Times New Roman 14pt, khoảng cách ngoài 6pt, toàn khối giữa hai lề section; một cơ quan vừa dòng cùng nhãn, không ;/. cuối; nhiều cơ quan bắt đầu dưới nhãn, mục trước cuối ;, cuối ., dòng tiếp nối thẳng tên, không đếm dòng nối thành cơ quan; giữ Đảng riêng.",
+        "source": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c lines 3310–3311,3351–3352; V1 handover R5 mẫu Báo cáo, R6 Kính gửi"
+      },
+      {
+        "id": "V1-YC03",
+        "when": "02/12/2026; LINE-RESET-01/02/03",
+        "requirement": "Mỗi lần chuẩn hóa hành chính/Đảng, xóa mọi đường kẻ thể thức rời cũ trong vùng đầu trước nội dung chính (kể cả đúng chuẩn, ngang/dọc/chéo/nghiêng/trùng, Shape/Connector, viền đoạn và chuỗi ký tự trang trí đã xác minh), rồi tạo mới theo profile. Không xóa ngoài vùng hoặc đường bảng/sơ đồ/hình/dữ liệu/dấu sao Đảng/placeholder/field/bookmark/control; nếu vai trò mơ hồ giữ an toàn và báo rõ.",
+        "source": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c lines 3405–3411,3438–3444,3473",
+        "qualification": "Thay thế quy tắc LINE-01 cũ cho phép giữ đường đã đúng; không giới hạn chỉ đường ngang hay tên Shape QuangNV."
+      },
+      {
+        "id": "V1-YC04",
+        "when": "02/12/2026 và trước đó; LINE-EFFECT, DANG-STAR",
+        "requirement": "Nét đơn đen 0,5pt, không bóng/hiệu ứng; đúng một đường theo từng vai trò, không trùng/thừa/nhảy; công văn không có đường dưới V/v; Đảng giữ dấu sao và năm dấu gạch ASCII theo profile riêng. Bảo toàn khả năng Undo khi dựng lại.",
+        "source": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c lines 1735,3428,3440,3473; V1 handover §5"
+      },
+      {
+        "id": "V1-YC05",
+        "when": "20/11, 02/12 và V1 đã chốt; SIGN-GAP/PAGE",
+        "requirement": "Nơi nhận hành chính 12pt đậm nghiêng, mục 11pt, chức danh 13pt đậm, họ tên 14pt đậm căn giữa; bảy đoạn khoảng ký Exactly 13pt theo V1, không áp Single của V2; giữ ảnh chữ ký/dấu và dữ liệu. Biểu kèm và tiêu đề/ghi chú sang đầu trang mới nếu cùng trang Nơi nhận, không tạo trang trắng thừa.",
+        "source": "QUANGNV_PROJECT_STATE.md@ce3f22b4518ef7fac51fb78bde4587273c2ff96c lines 3415–3416,3473; V1 handover §5"
+      },
+      {
+        "id": "V1-YC06",
+        "when": "04/12/2026; FIX11 R1",
+        "requirement": "Mẫu Hành chính/Đảng mở chữ đen, không trắng trên nền trắng; dùng Word hiện tại phù hợp, không tự mở Word khác; hộp thoại hiển thị theo mặc định có thể trên ứng dụng khác; Ctrl+Z xóa chỉ dấu cả hai hệ; cải thiện tốc độ thêm mẫu, xóa khoảng trắng, soát offline, chuẩn hóa.",
+        "source": "V1 handover FIX11 R1; explicit 04/12 owner requests summarized there"
+      },
+      {
+        "id": "V1-YC07",
+        "when": "04/12/2026; FIX12–FIX14",
+        "requirement": "Chuẩn hóa chữ đen nền trắng, làm sạch màu đánh dấu theo quy tắc bảo vệ; thông báo/nút tiếng Việt; thêm mẫu Hành chính/Đảng đúng con trỏ (yêu cầu FIX14 thay yêu cầu cuối trang FIX12), bảo toàn nội dung, xác nhận khi có nội dung, không hỏi nếu trống, bỏ dòng Vị trí yêu cầu, Ctrl+Z/Y toàn mẫu.",
+        "source": "V1 handover FIX12 R1/FIX13 R1/FIX14 R1",
+        "qualification": "Giữ giao diện thông báo đã duyệt, không đổi OTA/AI ngoài chỉ đạo."
+      },
+      {
+        "id": "V1-YC08",
+        "when": "06–07/12/2026; FIX15 R2/R3/R4",
+        "requirement": "Undo chèn mẫu hai hệ; cải thiện tốc độ, không nhấp nháy, không hiện cửa sổ tài liệu tạm. Chủ dự án xác nhận chung FIX15 R4 đã sửa OK; không sửa lại phần đạt ngoài phạm vi.",
+        "source": "V1 handover R3 đạt Undo; Chủ dự án xác nhận FIX15 R4"
+      },
+      {
+        "id": "V1-YC09",
+        "when": "07/12/2026; FIX16 R4Cancel",
+        "requirement": "Giữ chức năng FIX15 R4, bổ sung Dừng/chống treo chuẩn hóa; giao diện dùng Bạn/câu trung tính, đúng tên tác vụ. Dừng ở điểm an toàn, không kill Word/tự lưu/tự Undo, bảo toàn nhóm Undo riêng; Ctrl+Z một lần về trước và Ctrl+Y khôi phục; không phá Undo của người dùng.",
+        "source": "V1 handover FIX16 R4Cancel; Yêu cầu chung giao diện tiến độ và dừng; R3 Undo/R4 Repair",
+        "qualification": "Yêu cầu dùng chung tiến độ/dừng cho AI/offline/online/kết hợp là thiết kế đã ghi, không tự triển khai sang AI trong bản vá chuẩn hóa."
+      },
+      {
+        "id": "V1-YC10",
+        "when": "07/12/2026; R5–R7",
+        "requirement": "Xử lý bảng đầu 2/3 cột, giữ ô giữa hợp lệ có sẵn; không ép 1,5mm lên mọi bảng; tiêu đề ngoài bảng, ô riêng, ô gộp và chung bảng Kính gửi đều đúng vai trò; không tự tách/gộp ô hoặc thay nội dung. Kính gửi cân giữa cả khối; bỏ đường viền đoạn thừa dưới trích yếu.",
+        "source": "V1 handover R5 middle-cell, R6 mixed-table/width/KG/border, R7 repair"
+      },
+      {
+        "id": "V1-YC11",
+        "when": "07/12/2026; R7→R8",
+        "requirement": "Sửa VBA 5941, không cắt chữ; giữ nhận diện ngắn 1–2 dòng, bổ sung AdaptiveTitle cho 3–5 hoặc nhiều dòng hơn, Enter/Shift+Enter/tự ngắt dòng, tên loại chung dòng/riêng; giữ đoạn và ô; không nuốt thân bài/Kính gửi/chữ ký; đúng đường kẻ dưới dòng cuối.",
+        "source": "V1 handover R7 5941; R8 AdaptiveTitle; current owner R8 request",
+        "qualification": "Không đặt trần số dòng; không tự sửa nội dung khi mơ hồ."
+      },
+      {
+        "id": "V1-YC12",
+        "when": "07/12/2026; R8 phản hồi→R9",
+        "requirement": "Chuẩn hóa đúng ngay một lần bấm, chạy lại không đổi đáng kể; không chạy toàn bộ hai lần máy móc; không mất chữ, thừa đường, trang trắng mới, giữ Ctrl+Z/Y/Dừng.",
+        "source": "V1 handover R6/R8 two-click; current owner 'vẫn chỉnh đc, nhưng phải 2 lần'"
+      },
+      {
+        "id": "V1-YC13",
+        "when": "07/12/2026; trước R9",
+        "requirement": "Sửa toàn bộ lỗi độ rộng/khoảng cách của các mẫu đã gửi, không chỉ một mẫu: cân cụm cơ quan/quốc hiệu, khoảng ngang, bảng 2–3 cột, khoảng dọc cơ quan–Số và tiêu ngữ–ngày, Số/ngày đồng hàng, đường kẻ đúng độ dài/neo/vị trí, khoảng dưới trích yếu, Kính gửi.",
+        "source": "Current owner 'hãy sửa tất cả các lỗi liên quan tới động rộng này; hai file trước tôi gửi cũng vậy, lỗi cả độ rộng'; V1 handover R8 header gap/R9 scope",
+        "qualification": "Không có trị số khoảng dọc chính xác từ ảnh; lấy đúng chuẩn đã duyệt, không tự đặt mới."
+      },
+      {
+        "id": "V1-YC14",
+        "when": "07/12/2026; R9/R10/R9.1 phản hồi",
+        "requirement": "Fix sạch cảnh báo đã định dạng nhưng chưa trả kết quả; không chỉ đổi lời cảnh báo; kiểm cả mẫu không chuẩn hóa được. Log xác nhận r9_rule_LineTrichYeu1:0 và r9_header_plan:0, Home nhận STATUS4 thật. Không che lỗi, không ép thành công; chỉ sửa nguyên nhân có căn cứ.",
+        "source": "V1 handover R9 two failure paths; current owner 1111/So Y Te reports"
+      },
+      {
+        "id": "V1-YC15",
+        "when": "07/12/2026; chọn lại nền",
+        "requirement": "Chỉ dùng R9 gốc chính xác, không kế thừa R9.1/R10, không đổi V2/OTA/AI, không sửa lan. Đánh giá lại reset-and-redraw theo LINE-RESET-01/02/03, hoàn tất bố cục rồi tạo đường mới; sửa riêng header_plan, giữ chốt nội dung/Undo/Dừng.",
+        "source": "Current owner 'lấy bản V9 để sửa lỗi'; 'hãy sửa lại từ bản v9 gốc'; đề xuất xóa hết dòng kẻ gốc và kẻ mới; V1 checkpoint",
+        "qualification": "Draw-after-layout là phương án kỹ thuật được đánh giá, chưa là mã đã sửa/kiểm chứng."
+      },
+      {
+        "id": "V1-YC16",
+        "when": "04/12, 06/12 và 07/12/2026; quản lý phạm vi",
+        "requirement": "Mọi quyết định do chủ dự án; ghi yêu cầu gốc, không tự sửa theo ý mình. Chỉ sửa hạng mục được giao, giữ toàn bộ chức năng, lưu riêng nguồn/diff/hash/kết quả/mốc dở dang đúng V1, không tự phát triển/phát hành. Không đổi tham số hay tiêu chuẩn chưa được duyệt; phân biệt yêu cầu chủ dự án với đề xuất trợ lý.",
+        "source": "V1 checkpoint owner_authority/rules; V1 handover §6; current owner request"
+      }
+    ],
+    "controls": [
+      "Read register, original source/hash, current acceptance evidence before code changes.",
+      "Map every planned change to requirement ID or current explicit owner request. List expected changed functions/files and protected items; proposals must be labeled, not represented as owner approval.",
+      "Use most recent explicit owner instruction for same issue; preserve superseded requirement/history rather than silently replacing. If prior records conflict or measurement is missing, do not choose a new numeric target or override a profile; record ambiguity and ask for direction if needed.",
+      "After each assigned change: record actual diff and requirement IDs, static checks separately from Word native tests, observed limitations, regression status by fixture; no claim of fixed or accepted without evidence.",
+      "If work uncovers unrelated faults, record separately; no opportunistic repairs, no unauthorized broad changes, no forced success, no hiding real errors, no relaxation of security, Undo or content guards.",
+      "Retain 38 templates (20 admin/18 Party), two Ribbon tabs, existing utility/AI/dictionary/configuration/progress functionality, A01–A21 and all approved fixes. V1 release/OTA and V2 remain separate; no release without explicit acceptance/security gates."
+    ],
+    "regression": [
+      "1111.docx and So Y Te Tinh Lao Cai.docx with existing progress.log",
+      "Demo ABC combined title outside table",
+      "special merged title/Kinh gui",
+      "2222 long summary pair",
+      "2/3-column headers; short/long/multi-paragraph/soft breaks; old lines every direction, character decoration and paragraph borders; dispatch and Party",
+      "one click/repeat stability, exact text, meaningful geometry, one-step Undo/Redo/Stop, prior functions and 38 templates"
+    ],
+    "limits": "Consolidated from actual owner messages and retrieved historical records, not a complete verbatim transcript of every past conversation. Historical profile dimensions sometimes conflict (see YC01) and exact vertical spacing not established (YC13); preserve prior approved profile and do not invent values. No code/build changed. Static/source comparison is not native acceptance."
+  },
+  "owner_requirements_register": "v1_owner_requirements_register_20261207"
 }
