@@ -17,6 +17,9 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 ## R5 SafeNormalize — mẫu Báo cáo có ba bảng — 07/12/2026
 
+- Chủ dự án nhắc lại đúng quy tắc đã duyệt, không thiết kế bố cục mới: Kính gửi hành chính một cơ quan vừa dòng thì cùng dòng với nhãn, không dấu ;/. cuối tên; từ hai cơ quan trở lên, danh sách bắt đầu dòng dưới nhãn, mỗi cơ quan một mục, các mục trước cuối chấm phẩy, mục cuối chấm. Tên dài không vừa thì xuống dòng theo mẫu cũ, không coi dòng tiếp nối là cơ quan mới. Căn giữa toàn khối giữa hai lề section, Times New Roman 14pt, khoảng cách ngoài 6pt đã duyệt, căn thẳng dòng tiếp nối; không giảm font hoặc đổi tên/thứ tự/dấu câu nội bộ. Đối chiếu TT-FIX08-KG-CENTER-01 và TT-FIX08 Kính gửi hành chính trong [hồ sơ lịch sử](https://github.com/quanglci/QuangNV-Word-Addin/blob/ce3f22b4518ef7fac51fb78bde4587273c2ff96c/QUANGNV_PROJECT_STATE.md). Văn bản Đảng giữ quy tắc riêng, không áp xuống dòng đầu hành chính. Thay thế mô tả chung về bố cục ở dưới bằng đặc tả này khi nghiệm thu R6. Chỉ ghi nhận, chưa sửa nguồn hoặc bộ cài.
+
+
 - Chủ dự án xác định rõ lỗi của mẫu này: phần Kính gửi không trình bày được. Bổ sung ca kiểm thử riêng bảng Kính gửi hai cột, giữ nhãn và đầy đủ danh sách người nhận, thứ tự, dấu câu; căn chỉnh đúng vị trí, xuống dòng và các dòng tiếp theo; không ảnh hưởng bảng đầu, Nơi nhận/chữ ký hoặc tính năng khác. Rà TT_QNV_AdminKinhGuiFinalize; chưa có log cùng lượt hoặc ảnh kết quả để xác định chính xác lệnh lỗi. Chỉ ghi nhận, chưa sửa mã.
 
 
