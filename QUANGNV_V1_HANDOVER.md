@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R3 Undo đã biên dịch và đóng gói Full Setup Universal TEST, chờ nghiệm thu Ctrl+Z/Ctrl+Y trên Word; giữ R2 và FIX15 R4.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R4Cancel R3 Undo được báo 3 lỗi chuẩn hóa; R4 Repair đã sửa mã nguồn, chờ biên dịch và nghiệm thu Word.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R4 Repair — sửa đồng loạt 3 lỗi chuẩn hóa — 07/12/2026
+
+- Chủ dự án đã tổng hợp xong: cảnh báo kết thúc/Undo không phục hồi đầy đủ; kết quả thể thức chưa đúng; chuẩn hóa lần kế tiếp không mở được nhóm Undo. Đối chiếu tệp kiểm thử: chiều rộng bảng đầu sau chuẩn hóa khớp vùng chữ, nhưng hai đường kẻ có cùng ID trước/sau; nhánh nhận tiêu đề ghép ngắn bị loại bởi ngưỡng độ dài, có thể làm bước dựng lại đường kẻ không hoàn tất. Tệp sau Undo có nhiều đường kẻ. Không kết luận duy nhất nguyên nhân runtime; không đưa tài liệu cá nhân vào archive.
+- Tách transaction chuẩn hóa COM khỏi VBA trực tiếp và thêm mẫu; tên nhóm riêng theo operation ID, đọc typed UndoRecord, kiểm tra đúng tên, tài liệu, level 1; chỉ đóng/retry tối đa hai lần nhóm thuộc lượt chạy, lưu identity để thu hồi nhóm trước do chính QuangNV tạo. Không đóng nhóm lạ/lồng, không UndoClear, không tự Undo/Save. Thay đổi application flags trước/sau nhóm, giữ phục hồi mã hiệu trong nhóm. Không báo thành công khi chưa xác nhận đóng và báo cáo. Giữ các checkpoint dừng; nếu Word mất nhóm giữa chừng, ngừng chỉnh sửa. Bỏ ghi lại thiết lập trang dư thừa chỉ ở đường COM. Nhận diện tiêu đề ghép ngắn theo tập tên loại văn bản cũ, không thêm trích yếu cho công văn/tiêu đề đơn/phụ lục; không sửa các helper dựng đường kẻ mẫu. Không đổi các chức năng ngoài phạm vi.
+- 149/151 tệp hiện hành nguyên byte R3, VBA 644→648 (638 nguyên, 5 sửa, 5 thêm, 1 helper cũ thay thế), 32 kiểm tra tĩnh, 197 ca mô hình trừu tượng đạt; không phải chạy Word. [Nguồn tích lũy REVIEW](https://drive.google.com/file/d/1gIdKTHnQbAM7QHRyCnEAz38jtCckbYoi/view) 14344678 byte, SHA-256 `cdf400030a4a28e79d8334f11dda017d1d053d78e1299d988965b5c69fadcd93`, CRC PASS, 350/350 manifest. [Kit BUILD](https://drive.google.com/file/d/1AC-WUNi4_twzOHnTuMoPPDvEXuVlhbpk/view) 273558 byte, SHA-256 `e4bf59b5b6bcc9b28aae6b7ced909e80e39670c4b5192ab1ee96d68d2228a092`, CRC PASS, 20/20 manifest, 14 input, 12 giữ nguyên R3. Metadata Drive 2/2 khớp size/hash, owner-only. Bằng chứng/diff tại `02_EVIDENCE/FIX16_R4CANCEL_R4_REPAIR/`. Giữ manifest binary R3 làm lịch sử; chưa có EXE mới.
+- Tiếp theo: giải nén kit mới trong môi trường phát triển Word được phép, lưu và đóng Word bình thường; `BUILD_FIX16_R4Cancel_R4_Repair.cmd`, nhập BUILD, đóng Word phát triển bình thường, gửi `QuangNV_V1_FIX16_R4Cancel_R4_Repair_KetQua.zip`. Dừng khi cảnh báo/lỗi/chặn, không đổi bảo vệ. Kiểm readback trước đóng gói TEST. Nghiệm thu bản sao tài liệu gốc, cả Hành chính/Đảng, tiêu đề ghép/đơn/công văn, đường kẻ, bảng/section, Ctrl+Z một lần/Ctrl+Y, 3 lần chuẩn hóa liên tiếp, dừng, hồi quy tính năng. Nếu lỗi thu state-code NORMALIZE UNDO và NORMALIZE STATUS trong progress.log và menu Undo. Nhóm lạ không được đóng cưỡng bức; lưu bản sao an toàn và đóng mở Word bình thường. Native COM có thể làm mất nhóm; chưa xác nhận runtime. Không thay V2/AI/Analytics/OTA, không phát hành.
 
 ## FIX16 R4Cancel R3 Undo — Full Setup TEST, nhận kết quả biên dịch — 07/12/2026
 
