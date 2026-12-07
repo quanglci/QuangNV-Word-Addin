@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9 gốc là nền duy nhất; nhật ký mới xác nhận hai nhánh lỗi r9_rule_LineTrichYeu1 và r9_header_plan. Đã đối chiếu 1111 và mẫu SỞ Y TẾ, chưa vá mới; R9.1/R10 chỉ giữ lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9 CleanRedraw đã sửa nguồn hẹp từ R9 gốc theo sổ 16 yêu cầu, kiểm tĩnh và lưu BUILD; chờ biên dịch Word. R9 gốc là nền, R9.1/R10 chỉ giữ lịch sử; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,15 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 CleanRedraw — bản vá hẹp theo sổ yêu cầu, 07/12/2026
+
+- Chủ dự án giao làm bản fix mới, giữ R9 gốc, không tự đổi yêu cầu. Đối chiếu 16 mã V1-YC; bản vá tập trung YC03/04/09/10/11/12/13/14/15/16. Nền đúng R9 gốc SHA256 `028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5`, 455/455 manifest, không dùng R9.1 hoặc R10. Chỉ Module1.bas thay; 150/151 tệp nguồn nguyên byte, 698/702 thủ tục cũ nguyên, 4 sửa, 4 thêm, không xóa. Home, AI, Ribbon, 38 mẫu, helper nhận diện AdaptiveTitle, Kính gửi, Đảng, Undo/Dừng và công thức độ rộng/đường kẻ giữ nguyên.
+- Nhánh COM hành chính QUOC_HIEU: nhận diện và xóa đường thể thức rời cũ theo bộ phân loại R9, giữ đối tượng mơ hồ/ngoài phạm vi. Thu gọn đoạn trắng đã xác minh tại chỗ bằng profile đoạn neo cũ 1pt; bỏ dự kiến xóa CR theo offset Range/Text, không ghi lại font trường Số/ngày. Giữ 6/8 hoặc 10/10pt và logic căn Số/ngày của R9, cảnh báo ca không xác minh. Thực hiện trong nhóm Undo sẵn có; không tự Undo, khi lỗi có thể khôi phục bằng Ctrl+Z nếu nhóm đã đóng đúng. Đường VBA trực tiếp, mẫu, Đảng không đổi.
+- Chỉ dựng đường kẻ mới sau các bước footer/phụ biểu/màu/Kính gửi và chốt độ rộng. Dùng nguyên RuleTarget R9, nét 0,5pt đen phẳng; đọc ngược ID/role/neo/kiểu/tọa độ và đầu vào bố cục so cùng mục tiêu đã dùng khi vẽ; tối đa một hiệu chỉnh cục bộ cùng mục tiêu, không đo lại liên tục. Giữ hậu kiểm AdaptiveTitle về nội dung/neo/trang, không đo lại nếu proof thành công. Không ép status2, không sửa Home; thu cảnh báo sau chốt cuối, thêm trace pha cụ thể.
+- Kiểm tĩnh 28/28, đối chiếu cấu trúc hai mẫu SỞ Y TẾ và 1111 cùng 1251 ký tự/20 đoạn, kiểm SHA log; **chưa biên dịch hoặc thực thi Word**, không coi là đã hết lỗi. Proof không phải đo hình học Word độc lập; chưa xác định chính xác điều kiện thất bại trước đó, các ca mơ hồ giữ/cảnh báo. Chưa EXE/AV/ký số/cài hoặc rollback; không phát hành/OTA/V2.
+- [BUILD](https://drive.google.com/file/d/1lfehjC8As6SbLDzvHwaNw2vrYaHIzqUE/view) 229901 byte, SHA256 `a4e739d11b84a779d307c7aad231c8ebcac03ae54bc2d1b425bfcd1721a1d544`, [nguồn tích lũy REVIEW](https://drive.google.com/file/d/1Qeq4e6APl3FahlMvLq3LE485ls9GxMPg/view) 14769347 byte, SHA256 `9d4478d77848ed394e97ad76742792527c06b92a8e2dd8149ddba85bd469e45f`, [báo cáo](https://drive.google.com/file/d/1Tp_zCIwHk445EPkcety0bkkOrPft2cXZ/view). 460/460 manifest nguồn, 18/18 kit, 12 input (11 nguyên), 3/3 Drive hash/size/quyền owner-only đã kiểm. Diff và kiểm tra trong 02_EVIDENCE/FIX16_R4CANCEL_R9_CLEANREDRAW; không lưu tài liệu/log thô.
+- Tiếp theo: giải nén BUILD trong môi trường Windows Word phát triển được phép, lưu/đóng Word, chạy BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, nhập BUILD, dừng nếu lỗi/cảnh báo bảo mật, gửi QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Chỉ sau kiểm readback mới tích hợp DOTM vào R9 gốc, giữ 37 payload khác. Thử trên các mẫu đã có, một lần bấm và lặp, đường kẻ/độ rộng/khoảng cách, bảo toàn chữ, Ctrl+Z/Y/Dừng, Đảng và chức năng cũ. R9 gốc vẫn là nền, R9.1/R10 loại khỏi nền. Không yêu cầu gửi trùng mẫu.
 
 ## Sổ yêu cầu bắt buộc của chủ dự án V1 — 07/12/2026
 
