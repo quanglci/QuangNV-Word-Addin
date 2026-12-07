@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R1 Full Setup TEST đã biên dịch, kiểm 38/38 payload, chờ nghiệm thu chống treo/dừng thực tế. R4 vẫn là bản đã xác nhận hoạt động và mốc hoàn nguyên. Chưa phát hành chính thức.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R1 bị báo lỗi chuẩn hóa. Chủ dự án xác nhận phải giữ nền FIX15 R4; FIX16 R3 R4Base đã chuẩn bị nguồn và gói biên dịch, chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R3 — trở về đúng nền FIX15 R4, chỉ tối ưu dừng/chống treo — 07/12/2026
+
+- Chủ dự án báo FIX16 R1 hiện cảnh báo kết thúc/Undo kể cả khi chuẩn hóa xong. Chưa xác định được nhánh lỗi thực tế từ ảnh. Chủ dự án xác nhận “đúng rồi, bản R4” và yêu cầu không ảnh hưởng toàn bộ tính năng cũ. Giữ FIX15 R4 làm nền hoạt động. FIX16 R1 chỉ là TEST có lỗi; ứng viên R2 chưa biên dịch đã thay thế, không dùng tiếp ([nguồn lịch sử R2](https://drive.google.com/file/d/1MQyCqFHhDJgapc8_9UlpNcKd9JenZAW-/view), [kit lịch sử R2](https://drive.google.com/file/d/1yGCzgSu9sk2x7ZgxdYJ22x3klWVDnJua/view)).
+- Tạo ứng viên từ đúng nguồn R4 SHA-256 `0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b`, CRC và 280/280 hash đạt. So sánh thân ChuanHoa_VanBanDang sau khi bỏ đúng các khối tiến độ/kết quả và 25 checkpoint mới cho ra nguyên mã R4. Giữ thứ tự định dạng, một StartCustomRecord gốc, hàm thêm mẫu/Undo mẫu nguyên, khôi phục mã hiệu và hộp kết quả gốc. Không chia Undo R1/R2, không thêm DoEvents khi chuẩn hóa. Nhóm đã đóng (level 0, không recording) không phải lỗi dọn dẹp, nhưng không chứng minh Undo một bước; không bật hoàn tác đặc biệt nếu không xác nhận đóng nhóm tại đây. Không đóng nhóm ngoại lai/lồng. Vẫn báo lỗi dọn dẹp thật.
+- Giữ các chế độ AI gốc, thêm tiến độ trước offline, kiểm dừng và tối ưu chỉ mục/ghi trạng thái, WaitForResponse(0) với nhịp 50ms, giữ nhóm Undo gốc, không áp dụng sau dừng, không tạo snapshot tiếp tục khi người dùng yêu cầu dừng. Dùng lại tiến độ Go đã biên dịch ở R1 và guard chống callback lồng; không thêm tiến trình nền thường trực. 147/151 mục nguồn hiện hành nguyên byte; 634→645 thủ tục, 603 nguyên, 31 sửa, 11 thêm, 0 bỏ. 54 kiểm tĩnh và 576 tổ hợp mô hình trạng thái đóng nhóm đạt; chưa thử COM/Word, chưa đo thời gian thực.
+- [Nguồn R3 R4Base](https://drive.google.com/file/d/1W-rGbgnjvm5L39MRsNHFunN0NVPOs_9z/view), 14.178.334 byte SHA-256 `db549e3de16856038bd7e0aed8d143e16a266575251e85d56447f242552c172f`, CRC 288 mục, 287/287 hash. Module1 SHA-256 `a83d4689d36d0aa7b13e880699fe9bc3d24a34097c3c52b97478e55caa3ee073`. Bằng chứng tại 02_EVIDENCE/FIX16_R3_R4_REBASE. [Gói biên dịch R3](https://drive.google.com/file/d/1b1qsQOEVp6uBeIOATRQ4-GE-z06vEu2a/view), 1.798.343 byte SHA-256 `314c19cdc89e5a140b5757844e7fb6e85b2f6bb7eade7a2c8088f0e2801f77f5`, CRC 51 mục, 50/50 hash, 17 input, 15 nguyên FIX01 R1, chỉ Module1 và Progress.cs đổi. Manifest input SHA-256 `37da20d7c76b786a1dcf67140fe20349cf1ee945038b457fb8b605234f78e12c`. Hai tệp Drive size/hash khớp, riêng tư chủ sở hữu. Bộ compiler chuẩn FIX01 giữ nguyên ngoại trừ tên R3 và binding manifest.
+- Giải nén vào thư mục mới trong môi trường phát triển được phép; đóng Word, BUILD_FIX16_R3.cmd, BUILD, đóng Word biên dịch bình thường, gửi QuangNV_V1_FIX16_R3_KetQua.zip. Dừng nếu cảnh báo/chặn, không thay bảo vệ. Chưa có EXE R3. Phải nghiệm thu kết quả chuẩn hóa, tính năng cũ, dừng và Undo thực tế; không hứa ngắt ngay lời gọi Word nội bộ đang kẹt. Không đổi bộ R4, V2, AI riêng, Analytics, OTA/phát hành.
 
 ## FIX16 R1 Full Setup TEST — 07/12/2026
 
