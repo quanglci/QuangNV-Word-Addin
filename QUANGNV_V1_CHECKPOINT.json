@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner test on copies only after security checks; retain R5 and report progress.log, exact case/time and before/after if failures. No automatic official release or OTA.",
-  "last_completed": "R6 TEST full installer, compiler readback verification, cumulative source and private archival completed; owner runtime acceptance pending.",
+  "next": "Owner compiles VBA-only kit on authorized Windows/Word environment: run BUILD_FIX16_R4Cancel_R7_StableNormalize.cmd, type BUILD, retain existing security protections, stop if warning; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip. Verify native readback and integrate only DOTM into verified R6 setup, retaining 37 other targets. Test all reported cases and regression/Undo/Redo before release. R6 is latest compiled TEST.",
+  "last_completed": "R7 source candidate and VBA-only compiler kit archived and verified; native compile pending, R6 remains latest compiled TEST.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -767,7 +767,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r6_adaptivetable_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r7_stablenormalize_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3205,5 +3205,47 @@
       "installation/upgrade/rollback and AV/security clearance"
     ],
     "next": "Owner test on copies only after security checks; retain R5 and report progress.log, exact case/time and before/after if failures. No automatic official release or OTA."
+  },
+  "fix16_r4cancel_r7_stablenormalize_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R7 StableNormalize",
+    "status": "SOURCE_CANDIDATE_ARCHIVED_NATIVE_VBA_COMPILE_AND_WORD_RUNTIME_PENDING",
+    "parent": "fix16_r4cancel_r6_adaptivetable_build_record",
+    "parent_full_source_sha256": "5c8ffa220ed6392df6f3f425b80efab8f017221291ec5a6ad7c54347130be12a",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_Source_REVIEW.zip",
+      "drive_id": "1z7B6F41_NGB-TlSmgR1xkGPDHXNpWUvH",
+      "bytes": 14534921,
+      "sha256": "3484db0c4dfb99e0876e62840d6814558721ec6a2a37f47a0acb72e6e30c0b85",
+      "entries": 404,
+      "manifest_verified": 403
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_BUILD.zip",
+      "drive_id": "1GYl-oFHYjUvi8aRZA6UrqLyVDnxtQoh9",
+      "bytes": 216476,
+      "sha256": "c2935d5f4c59cdc4fc4d78adb9dabfdeebed47df88e526d5d51bad3b73939595",
+      "entries": 19,
+      "manifest_verified": 18,
+      "input_count": 12,
+      "unchanged_inputs": 11,
+      "input_manifest_sha256": "4c87e4428559084d12581ae102d30bcc12d40169b77b60b81dd695691a6c10e4",
+      "native_vbs_byte_identical": true
+    },
+    "module1_sha256": "93a179e5948948c88b215baef14fea2a7b83233c5e84d6539785947576eb7725",
+    "scope": "Only Module1.bas changed; 150/151 source files, 664/669 old procedures byte/text identical, 5 changed, 8 added, zero removed. R7 header gap: guarded local geometry convergence after pagination (max 3 per call), no direct spacer width write, post-check following border cleanup. R7 KG: read actual row grid and bounded local correction from whole-group extent, use measured glyph widths or explicitly warned short-line estimate where coordinates unavailable; reject inconsistent caret coordinate corrections and verify after later layout/color pass. R7 summary: clean and recheck only verified blank paragraphs adjacent to recognized summary, no deletion of content/table borders. Existing Party salutation and prior non-live template routes, R6 merged-title detection, R5 Undo ownership and cancellation functions remain unchanged. No full double-run, no hiding errors. No COM/Ribbon/AI changes.",
+    "tests": {
+      "static_checks_pass": 42,
+      "independent_model_cases_pass": 33,
+      "docx_structure_cases": 4,
+      "native_vba_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "install_rollback": "NOT_RUN",
+      "security_release": "NOT_RUN"
+    },
+    "drive_verification": "2/2 archives verified matching local size/SHA256, correct folder, owner-only permissions.",
+    "next": "Owner compiles VBA-only kit on authorized Windows/Word environment: run BUILD_FIX16_R4Cancel_R7_StableNormalize.cmd, type BUILD, retain existing security protections, stop if warning; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip. Verify native readback and integrate only DOTM into verified R6 setup, retaining 37 other targets. Test all reported cases and regression/Undo/Redo before release. R6 is latest compiled TEST.",
+    "limits": "No R7 EXE exists. Static checks/model arithmetic and saved OOXML do not prove native compilation or runtime behavior; exact first-run failure path without R6 log remains unproven. Estimated widths are warning-marked, wrapped/unmeasurable or unsafe cases may stop; actual rendered centering requires Word. No official release/OTA/V2/AI/Analytics changes. No raw user documents or contents archived."
   }
 }
