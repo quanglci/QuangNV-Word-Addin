@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R4Cancel R4 Repair TEST vẫn lỗi trên một số văn bản; nhật ký thực tế khoanh vùng chuyển trạng thái Undo cuối bước 5/đầu bước 6. Chưa có bản sửa mới.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R5 SafeNormalize đã sửa mã nguồn trên cơ sở nhật ký R4 Repair, bổ sung bảo toàn nội dung và kiểm soát bước 5; chờ biên dịch native và nghiệm thu Word.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R5 SafeNormalize — sửa nguồn theo nhật ký thực tế — 07/12/2026
+
+- Sửa hai tệp Module1.bas và QuangNV.Progress.cs trên R4 Repair FullSetup. Giảm ghi dư chiều rộng/AutoFit bước 5, kiểm tra trước/sau các lệnh layout, giữ cơ chế Dừng. Phân biệt tên hiển thị đổi với nhóm không xác định; chỉ ghi nhận một lần đổi tên ngay sau lệnh layout đồng bộ đã khoanh, cùng document, level=1, recording, trong cặp Start/End đang chạy. Đóng theo đối tượng đã giữ của lượt hiện tại; không thu hồi nhóm tên đổi qua lượt khác. Điều kiện này chỉ là bằng chứng liên tục, không phải định danh native chắc chắn. Không ép đóng nhóm không xác định, không UndoClear, không tự Undo/Save.
+- Kiểm tra các đoạn thân chính theo thứ tự, từ bước 5 so khóa nội dung main story; bỏ qua khoảng trắng, dấu trình bày, hoa thường và biến thể kính gửi đã biết; ngừng và trả status13 nếu nội dung không xác nhận. Không phải kiểm chứng toàn bộ story/đối tượng/định dạng, không tự phục hồi chữ đã mất. Model XML phát hiện mẫu trích yếu thiếu 189 ký tự; mẫu Demo qua kiểm tra thân văn bản. Chưa xác định chính xác lệnh native làm đổi tên hay mất chữ.
+- 149/151 tệp hiện hành giữ nguyên, VBA 636/648 thủ tục nguyên, 12 sửa và 7 thêm; 30 kiểm tra tĩnh, 13 ca mô hình nội dung, 1024 tổ hợp truth-table điều kiện đổi tên. Không phải biên dịch hoặc test Word. Không thay V2/AI/OTA, không phát hành.
+- [Nguồn tích lũy REVIEW](https://drive.google.com/file/d/1R_l6HXbHWZiT0vIT_JS5WvqAgdkGakM4/view), 14398462 byte, SHA-256 `b025759a36701f2e3c3c816c8f4dc90b661271c82a78ccf44ecc9553e2a2bf91`, 369/369 manifest. [Kit BUILD](https://drive.google.com/file/d/1L33g3_gCAaeL5_8mi9ZdmlYETmhdis8J/view), 274674 byte, SHA-256 `c3076e4edfe0476153af99973ad61a7131b822675d6fbcf56679b8bb57470d3d`, 20/20 manifest, 14 input (12 giữ nguyên). Drive 2/2 hash/kích thước khớp, quyền chỉ chủ sở hữu. Báo cáo và patch ở `02_EVIDENCE/FIX16_R4CANCEL_R5_SAFENORMALIZE/`. Không lưu nội dung tài liệu cá nhân/nhật ký gốc.
+- Tiếp: giải nén kit, đóng Word bình thường, chạy `BUILD_FIX16_R4Cancel_R5_SafeNormalize.cmd`, nhập BUILD, đóng Word phát triển bình thường; gửi `QuangNV_V1_FIX16_R4Cancel_R5_SafeNormalize_KetQua.zip`. Dừng khi lỗi/chặn/cảnh báo, không thay bảo vệ. Sau kiểm readback mới đóng gói TEST, đối chiếu toàn bộ nội dung và bố cục trên bản sao, Ctrl+Z/Ctrl+Y, ba lần chuẩn hóa, Dừng, hồi quy. Giữ R4 Repair là bản TEST gần nhất và FIX15 R4 làm nền/rollback.
 
 ## R4 Repair — phân tích nhật ký lỗi thực tế — 07/12/2026
 
