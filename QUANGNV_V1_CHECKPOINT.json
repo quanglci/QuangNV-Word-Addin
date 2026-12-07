@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner field trial in authorized Windows/Word environment after security checks. Use copies of original samples; test merged title and Kinh gui, Demo ABC combined title outside table, 2222 original long-summary pair, narrow/wide 2/3-column headers, vertical issuer-number/date spacing, rule widths/anchors, one-click and repeat stability, exact content, Ctrl+Z/Y/Stop, Party and all existing functions. If failure, capture first/second outputs and corresponding progress.log. Retain R8/R7 fallback; no official release or OTA before acceptance/security gates.",
+  "next": "In authorized Windows/Word development environment, preserve security protections, extract R10 BUILD, save and close Word normally, run BUILD_FIX16_R4Cancel_R10_StableResult.cmd, type BUILD, stop on error/warning and return QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Verify readback, integrate only DOTM into exact R9 setup preserving 37 other payloads. Native regression of original samples, one-click/repeat stability, actual geometry, exact content, Ctrl+Z/Y/Stop, existing features and real failures. If warning persists obtain matched progress.log with r10:START and failure phase. No release/OTA before runtime and security acceptance.",
   "last_completed": "R9 compiler readback verified; integrated only DOTM into R8 full setup, verified 38 embedded payloads; archived four new files.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -807,7 +807,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_safenormalize_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r10_stableresult_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3585,7 +3585,7 @@
   },
   "v1_resume_snapshot_20261207": {
     "date": "2026-12-07",
-    "status": "R9_FULL_SETUP_TEST_ARCHIVED / AWAITING_RUNTIME_TRIAL",
+    "status": "R10_SOURCE_CANDIDATE_SAVED / R9_WARNING_PERSISTS",
     "latest_build": "fix16_r4cancel_r9_safenormalize_build_record",
     "source_archive": "fix16_r4cancel_r9_safenormalize_source_handover",
     "open_issues": [
@@ -3598,9 +3598,9 @@
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
     "blocker": "Word runtime acceptance, final AV/signing and install/rollback testing pending; ZIP transfer works.",
-    "next": "Owner field trial in authorized Windows/Word environment after security checks. Use copies of original samples; test merged title and Kinh gui, Demo ABC combined title outside table, 2222 original long-summary pair, narrow/wide 2/3-column headers, vertical issuer-number/date spacing, rule widths/anchors, one-click and repeat stability, exact content, Ctrl+Z/Y/Stop, Party and all existing functions. If failure, capture first/second outputs and corresponding progress.log. Retain R8/R7 fallback; no official release or OTA before acceptance/security gates.",
-    "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes.",
-    "pending_source_candidate": "fix16_r4cancel_r9_safenormalize_source_candidate"
+    "next": "In authorized Windows/Word development environment, preserve security protections, extract R10 BUILD, save and close Word normally, run BUILD_FIX16_R4Cancel_R10_StableResult.cmd, type BUILD, stop on error/warning and return QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Verify readback, integrate only DOTM into exact R9 setup preserving 37 other payloads. Native regression of original samples, one-click/repeat stability, actual geometry, exact content, Ctrl+Z/Y/Stop, existing features and real failures. If warning persists obtain matched progress.log with r10:START and failure phase. No release/OTA before runtime and security acceptance.",
+    "limits": "R9 latest specific failure phase unconfirmed: screenshot and owner report, no corresponding trace. R6 stricter status4 checks identified via reverse patch history; R9 source weaknesses fixed but not proven cause of majority of failures. R10 static/model tests only; not Word native compile/runtime. Explicit review for wrapped/unmeasured auto-height fields; real errors, clipping uncertainty in fixed-height rows and content/ownership failures still fail. Final line proof uses consistent target and stable inputs, not independent native geometry. No forced success. R9 remains latest compiled TEST; no official release, V2/AI/OTA unchanged.",
+    "pending_source_candidate": "fix16_r4cancel_r10_stableresult_source_candidate"
   },
   "fix16_r4cancel_r8_formatted_but_status4_owner_report_20261207": {
     "date": "2026-12-07",
@@ -3789,9 +3789,82 @@
   },
   "fix16_r4cancel_r9_safenormalize_owner_field_trial": {
     "date": "2026-12-07",
-    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_FIELD_TRIAL / GENERIC_WARNING_PERSISTS / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "fix16_r4cancel_r9_safenormalize_build_record",
-    "next": "Owner field trial in authorized Windows/Word environment after security checks. Use copies of original samples; test merged title and Kinh gui, Demo ABC combined title outside table, 2222 original long-summary pair, narrow/wide 2/3-column headers, vertical issuer-number/date spacing, rule widths/anchors, one-click and repeat stability, exact content, Ctrl+Z/Y/Stop, Party and all existing functions. If failure, capture first/second outputs and corresponding progress.log. Retain R8/R7 fallback; no official release or OTA before acceptance/security gates.",
+    "next": "In authorized Windows/Word development environment, preserve security protections, extract R10 BUILD, save and close Word normally, run BUILD_FIX16_R4Cancel_R10_StableResult.cmd, type BUILD, stop on error/warning and return QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Verify readback, integrate only DOTM into exact R9 setup preserving 37 other payloads. Native regression of original samples, one-click/repeat stability, actual geometry, exact content, Ctrl+Z/Y/Stop, existing features and real failures. If warning persists obtain matched progress.log with r10:START and failure phase. No release/OTA before runtime and security acceptance.",
     "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes."
+  },
+  "fix16_r4cancel_r9_safenormalize_owner_report_20261207": {
+    "date": "2026-12-07",
+    "status": "OWNER_REPORT_MAJORITY_GENERIC_WARNING_PERSISTS / NOT_RUNTIME_ACCEPTED",
+    "build": "fix16_r4cancel_r9_safenormalize_build_record",
+    "observed": "Owner reports most documents still show Chuan hoa chua tra ve ket qua; earlier builds did not; requests comprehensive correction. Screenshot shows administrative plan, long summary and generic modal. No matching R9 progress.log or file.",
+    "source_investigation": "Reconstructed R9->R5 exact reverse patch chain: R8 a0f2fae781334629105882acf69f4b9299a771fd56e1fa49d70a8df51aa17fb3; R7 93a179e5948948c88b215baef14fea2a7b83233c5e84d6539785947576eb7725; R6 01375faeeeb5feed7d78ebf26043a9912496d64d39359c6e8f743e5081115afc; R5 af9ce2f8bca954d83db5db7fceeb82a2615e837a676e60feb2cb50d67137cfdd. R6 introduced strict status4 abort on layout failures. R9 contradictory width bounds, duplicate geometry measurement and deleting old anchor paragraphs identified in source. Latest run root cause not established.",
+    "next": "In authorized Windows/Word development environment, preserve security protections, extract R10 BUILD, save and close Word normally, run BUILD_FIX16_R4Cancel_R10_StableResult.cmd, type BUILD, stop on error/warning and return QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Verify readback, integrate only DOTM into exact R9 setup preserving 37 other payloads. Native regression of original samples, one-click/repeat stability, actual geometry, exact content, Ctrl+Z/Y/Stop, existing features and real failures. If warning persists obtain matched progress.log with r10:START and failure phase. No release/OTA before runtime and security acceptance.",
+    "privacy": "No screenshot, raw documents or raw logs archived."
+  },
+  "fix16_r4cancel_r10_stableresult_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R10 StableResult",
+    "status": "SOURCE_CANDIDATE_STATIC_CHECKED_NOT_COMPILED",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "owner_authorization": "Fix recurring majority generic warning and preserve old functions; explicit owner request.",
+    "parent_full_source_sha256": "028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5",
+    "module1_old_sha256": "ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f",
+    "module1_new_sha256": "ed8e17b65574df91ead24fcf86e1262dde0d67fbf97027d28bbdcb0f90ae33ba",
+    "patch_sha256": "2fed699df237b2ff86c26fe85e5564c1c233d8fbf051a1e489eaab2d62738e5d",
+    "source_archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R10_StableResult_Source_REVIEW.zip",
+      "drive_id": "1Z0l7-2mhbJKpEoTZKwcWUZb8Qzplnf6l",
+      "bytes": 14769133,
+      "sha256": "da4aaa54d9d61a924e425e5c8e249e7e21ac206048e72ac1216fc592860981ba",
+      "entries": 461,
+      "manifest_verified": 460
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R10_StableResult_BUILD.zip",
+      "drive_id": "1XNsajicOAWeMaRf4_nIHT5mhaqVMnN4q",
+      "bytes": 230456,
+      "sha256": "1104fe6b2a3dc26c80f1effb5fcf74a8f520bd7fb905a83854e463a54476e0b0",
+      "manifest_verified": 18,
+      "inputs": 12,
+      "unchanged_inputs": 11,
+      "input_manifest_sha256": "0af08317accd0caeba0ecd30ca2188973b8aca6d92fb4f517c6058d087687ce4"
+    },
+    "verification": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R10_StableResult_Verification.json",
+      "drive_id": "1r9jQZMW-i9C895wod2jp45K6k-waX__I",
+      "bytes": 8730,
+      "sha256": "3f8ba01f1aec31b40c1f9019bb6ea93528a679e4e2e734d017b5a7f6ca64310b"
+    },
+    "current_source_files": 151,
+    "unchanged_current_source_files": 150,
+    "procedures": {
+      "R9": 702,
+      "R10": 707,
+      "unchanged": 688,
+      "modified": 14,
+      "new": 5,
+      "removed": 0
+    },
+    "scope": [
+      "Verified header row bounds and safe line-wrap review, avoid contradictory width search bounds; number/date localized rollback on inconclusive alignment.",
+      "Compact verified blank paragraphs in place, retain marks and exact text. Exclude cell-end marker from summary border operations.",
+      "Rule identity, style, anchor, geometry and stable input proof against same target, bounded 3 passes; avoid duplicate geometry measurement in adaptive summary verification when same proof passed.",
+      "Collect warnings after final national live checks and trace version and actual phase. Existing Undo/content/Stop and Kinh gui/Party helpers unchanged; no forced success."
+    ],
+    "tests": {
+      "static_checks_passed": 29,
+      "independent_model_cases_passed": 62,
+      "fixture_structure_groups": 4,
+      "source_manifest": "460/460",
+      "kit_manifest": "18/18",
+      "drive_readback": "3/3 hash/size/owner-only verified",
+      "native_compile": "NOT_RUN",
+      "native_runtime": "NOT_RUN",
+      "installer": "NOT_BUILT"
+    },
+    "limits": "R9 latest specific failure phase unconfirmed: screenshot and owner report, no corresponding trace. R6 stricter status4 checks identified via reverse patch history; R9 source weaknesses fixed but not proven cause of majority of failures. R10 static/model tests only; not Word native compile/runtime. Explicit review for wrapped/unmeasured auto-height fields; real errors, clipping uncertainty in fixed-height rows and content/ownership failures still fail. Final line proof uses consistent target and stable inputs, not independent native geometry. No forced success. R9 remains latest compiled TEST; no official release, V2/AI/OTA unchanged.",
+    "next": "In authorized Windows/Word development environment, preserve security protections, extract R10 BUILD, save and close Word normally, run BUILD_FIX16_R4Cancel_R10_StableResult.cmd, type BUILD, stop on error/warning and return QuangNV_V1_FIX16_R4Cancel_R10_StableResult_KetQua.zip. Verify readback, integrate only DOTM into exact R9 setup preserving 37 other payloads. Native regression of original samples, one-click/repeat stability, actual geometry, exact content, Ctrl+Z/Y/Stop, existing features and real failures. If warning persists obtain matched progress.log with r10:START and failure phase. No release/OTA before runtime and security acceptance."
   }
 }
