@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Bộ gỡ riêng dòng 26 cũ — 07/12/2026
+
+- Chủ dự án yêu cầu gỡ dòng 26.11.x cũ. Khôi phục đúng nguồn Legacy Cleanup trước đây (không dùng AllVersions 0.4). [Nguồn Legacy](https://drive.google.com/file/d/1eRb31UR3HE09oDImk3hOYAeoi7UpIcde/view), SHA-256 `d47a7a43026c11b092c4148a52c77180d89efc0c37d0d73d0c8bc906997df46d`, CRC PASS, 6/6 tệp nguyên byte. Go 1.23.2 test 3 nhóm, vet Windows 386/amd64, crossbuild GUI 386 đều đạt. [EXE Legacy26 TEST](https://drive.google.com/file/d/1RVvzzTxs1Bc8URoA5xTJgA22ZuLnP-cG/view), 3721728 byte, SHA-256 `dbff6af501bfcd5fd358f4c61f184ea8386756df2ac9df88f245d73a7335f47f` trùng đúng EXE Legacy lịch sử. [Báo cáo](https://drive.google.com/file/d/12hnNb0yjPP21dg9yGRxFN3oleIzTNOSb/view); hai tệp mới được kiểm hash/kích thước và quyền chỉ chủ sở hữu.
+- Phạm vi: 50 đường dẫn/59 hash đã biết, receipt legacy, COM và Run HKCU xác minh; đến 26.11.25.2, tài khoản hiện tại và STARTUP mặc định. 19 mục hash/đường dẫn trùng R5; giữ chốt dừng khi phát hiện BaselineV1/Home.dll/QuangNV.dotm mới. Không tự gỡ nền 1.x, không xóa rộng thư mục dữ liệu, giữ cấu hình AI, sao lưu trước khi gỡ. Mục lạ/HKLM/STARTUP tùy chỉnh phải kiểm riêng; không cam kết tất cả biến thể. Chưa ký, chưa AV/runtime lần này; trước đây chủ dự án báo rà lại không còn mục đã xác minh trên một máy thử. Chỉ dùng trong môi trường thử được phép, dừng khi có cảnh báo. Không thay đổi mã nguồn hoặc bộ cài R5, V2, OTA; mốc dùng thử R5 vẫn giữ nguyên.
+
 ## Mốc bàn giao V1 — dùng thử R5 SafeNormalize — 07/12/2026
 
 - Chủ dự án tiếp tục sử dụng thử bản **1.0.1 FIX16 R4Cancel R5 SafeNormalize Universal TEST**; chưa nghiệm thu toàn bộ, chưa phát hành chính thức.
