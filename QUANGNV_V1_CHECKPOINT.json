@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await fresh R8 progress.log from owner, exact failed run. Check NORMALIZE UNDO/STATUS, installed marker and failure tag/code; do not repeat on original, suppress status, loosen Undo/content gates or modify code without owner instruction.",
+  "next": "On owner authorization, R9 narrowly fix QNV16R7_SummaryGap paragraph traversal using bounded verified main-story or same-cell Range, stop normally at end-of-cell, separate trace tags for Range.End, Next, range checks and Cells(1); verify actual border removal, preserve genuine failures, ownership/content/Undo/Stop and R8 AdaptiveTitle. Test previous short/merged cell, no blank, single/multiple blank, adjacent Kinh gui and long adaptive cases on copies. Do not change code or installer yet.",
   "last_completed": "R8 native compiler readback verified; integrated only DOTM into exact R7 full setup, verified 38 payloads and archived four new artifacts.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -3539,9 +3539,9 @@
   },
   "fix16_r4cancel_r8_adaptivetitle_owner_field_trial": {
     "date": "2026-12-07",
-    "stage": "OWNER_FIELD_TRIAL / STATUS4_REPORTED_PERSISTS / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_FIELD_TRIAL / TRACE_CONFIRMED_5941_NEXT_PRE / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "fix16_r4cancel_r8_adaptivetitle_build_record",
-    "next": "Await fresh R8 progress.log from owner, exact failed run. Check NORMALIZE UNDO/STATUS, installed marker and failure tag/code; do not repeat on original, suppress status, loosen Undo/content gates or modify code without owner instruction.",
+    "next": "On owner authorization, R9 narrowly fix QNV16R7_SummaryGap paragraph traversal using bounded verified main-story or same-cell Range, stop normally at end-of-cell, separate trace tags for Range.End, Next, range checks and Cells(1); verify actual border removal, preserve genuine failures, ownership/content/Undo/Stop and R8 AdaptiveTitle. Test previous short/merged cell, no blank, single/multiple blank, adjacent Kinh gui and long adaptive cases on copies. Do not change code or installer yet.",
     "limits": "Native compiler log and structural VBA readback/packaging verified only; no native Word runtime acceptance, compiled VBA p-code equivalence proof, install/upgrade/rollback on Windows, final AV or signing. Preserve security protections and stop on warnings. No official release, OTA, V2, AI or Analytics changes. No claim of complete regression-free behavior or all adaptive layouts."
   },
   "fix16_r4cancel_r8_adaptivetitle_owner_report_20261207": {
@@ -3554,5 +3554,14 @@
     "source_review": "R8 full source archive SHA-256 a1c1e17f0db8840bfa2a217e7af28425327e27c872eab65a2dbc791fcef51446; Module1 a0f2fae781334629105882acf69f4b9299a771fd56e1fa49d70a8df51aa17fb3. Home log path LocalAppData/QuangNV/ProgressPilot/progress.log (659-661), default normStatus=4 and generic notice 865-918. QNV16R6_LayoutFailure 17526-17539 emits status4 under continuity. Candidate branches include R8 SummaryGap 20529-20592 (Top/Bottom only, phase tags), R7 KG final 18106-18129 (measurement or residual >1 pt), title role/layout. Short merged title should use existing branch when recognized, not extended-cell AdaptiveTitle, but actual dispatch unknown. Need trace to select narrow fix; do not assume 5941 or geometry failure.",
     "next": "Await fresh R8 progress.log from owner, exact failed run. Check NORMALIZE UNDO/STATUS, installed marker and failure tag/code; do not repeat on original, suppress status, loosen Undo/content gates or modify code without owner instruction.",
     "privacy": "Only structural metadata, no raw user document, screenshot, document text or log uploaded."
+  },
+  "fix16_r4cancel_r8_summary_gap_next_diagnosis_20261207": {
+    "date": "2026-12-07",
+    "status": "TRACE_LOCALIZED_5941_NEXT_PRE / NO_NEW_PATCH",
+    "build": "fix16_r4cancel_r8_adaptivetitle_build_record",
+    "trace": "Read full uploaded log: 268563 bytes, 2733 physical lines. Latest block 18:30:47–18:35:10: 13 NORMALIZE UNDO/STATUS pairs, 11 status 2, 2 status 4 at 18:30:47 and 18:31:17; both r8_summary_gap_next_pre:1735 and r8_summary_gap_next_pre_state:OWNED after text6:OK, no text7:OK, then text8:OK and close1:0:CLOSED;end:CLOSED;undo_available:1. All 13 close record per trace; actual Ctrl+Z and full content not established. Three successful runs 18:31:58,18:32:12,18:32:25 include r8_title:PLAN, r8_title_text:after_format:OK, r8_title_text:final:OK, r8_title_rule:OK. No per-run filename or installed hash; R8 markers establish matching code instrumentation, not installed-file identity.",
+    "source_review": "Exact cumulative R8 archive SHA-256 a1c1e17f0db8840bfa2a217e7af28425327e27c872eab65a2dbc791fcef51446 and Module1 a0f2fae781334629105882acf69f4b9299a771fd56e1fa49d70a8df51aa17fb3. QNV16R6_LayoutFailure 17526–17537 logs Hex$, 1735 hex = 5941 decimal. QNV16R7_SummaryGap 20529–20592 phase next assigned 20583, then p.Range.End and p.Next 20584–20585, phase persists into next iteration checks 20548–20558 including p.Range.Cells(1). Therefore narrowed to next-phase paragraph traversal/collection access before border read; exact statement not distinguished. Prior R7 trace border:1735 cannot be assumed to be same statement. Sample DOCX second table merged row contains type paragraph, 15-character summary, trailing blank paragraph, then separate recipient cells; plausible end-of-cell boundary cause, no proof file linked to particular trace.",
+    "next": "On owner authorization, R9 narrowly fix QNV16R7_SummaryGap paragraph traversal using bounded verified main-story or same-cell Range, stop normally at end-of-cell, separate trace tags for Range.End, Next, range checks and Cells(1); verify actual border removal, preserve genuine failures, ownership/content/Undo/Stop and R8 AdaptiveTitle. Test previous short/merged cell, no blank, single/multiple blank, adjacent Kinh gui and long adaptive cases on copies. Do not change code or installer yet.",
+    "privacy": "Only non-sensitive structural metadata and trace status tags; no raw document or log stored."
   }
 }
