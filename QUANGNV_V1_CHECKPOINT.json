@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 remains accepted working baseline. R4Cancel R4 Repair remains latest compiled TEST, not accepted; user log localizes a recurring Undo ownership mismatch between stage 5 and first stage 6.",
+  "baseline_note": "FIX15 R4 accepted baseline; latest compiled TEST remains R4 Repair with runtime regression. R5 SafeNormalize is source candidate only.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Prioritize text integrity and narrow stage5 instrumentation (before/after table AutoFit/finalization, per-table branch, optional orphan-word compression, with non-content state markers for record level, recording, expected-name match and active document). Investigate and correct offending operation and native Undo lifecycle; do not force-close a foreign record, clear undo history, or claim success based solely on status. Introduce content-preservation validation and test on copies of supplied examples, compare full text, layout and single Ctrl+Z/Ctrl+Y, repeated normalization and stop. Do not ship another speculative installer. Keep FIX15 R4, all earlier builds and unrelated features unchanged. No native runtime available here.",
-  "last_completed": "Reviewed owner runtime log and actual R4 Repair VBA source; localized first failure before final rule redraw. No new source changes or build.",
+  "next": "In authorized Word development environment extract BUILD ZIP; save and close Word normally; run BUILD_FIX16_R4Cancel_R5_SafeNormalize.cmd, enter BUILD, review and close developer Word normally. Return QuangNV_V1_FIX16_R4Cancel_R5_SafeNormalize_KetQua.zip. Stop if security block or errors; do not change protections. Verify native inputs/outputs before TEST packaging, then test copies of long-summary and Demo documents, both families, all content and layout, Ctrl+Z/Ctrl+Y, 3 successive runs, cancellation and other feature regression. If failure collect state-only NORMALIZE UNDO/STATUS and actual Undo dropdown.",
+  "last_completed": "R5 SafeNormalize scoped source review and compile kit archived; parent manifest 364/364, 149/151 current files unchanged, 30 static checks, 13 content model cases, 1024 abstract rename-gate combinations. Verified 2/2 private Drive archives. Native compile/runtime pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -713,7 +713,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r4_repair_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r5_safenormalize_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -2822,5 +2822,56 @@
     "source_findings": "First stage6 checkpoint precedes doc.Repaginate and TT10_ResetAndDraw. Last stage5 checkpoint precedes table finalization (including TT_QNV_AdminFinalize, TT_QNV_AdminFit, and auxiliary table alignment) or optional TT_GomChuLeCuoiDoan. Therefore the first ownership failure occurs before final rule rebuild, not established to be caused by it. In QNV16N_RecordState, FOREIGN can mean exact CustomRecordName mismatch, not necessarily a different record. No depth:rec: warning or DOC_CHANGED logged in the four latest failure traces; consistent with level=1, recording=True and differing name. The precise changed name or causing statement is not logged. Two prior supplied copies also differ in non-whitespace title-summary text; origin of deletion not independently proven.",
     "next": "Prioritize text integrity and narrow stage5 instrumentation (before/after table AutoFit/finalization, per-table branch, optional orphan-word compression, with non-content state markers for record level, recording, expected-name match and active document). Investigate and correct offending operation and native Undo lifecycle; do not force-close a foreign record, clear undo history, or claim success based solely on status. Introduce content-preservation validation and test on copies of supplied examples, compare full text, layout and single Ctrl+Z/Ctrl+Y, repeated normalization and stop. Do not ship another speculative installer. Keep FIX15 R4, all earlier builds and unrelated features unchanged. No native runtime available here.",
     "privacy": "Only state-code summary; no raw log or user document contents uploaded to repository."
+  },
+  "fix16_r4cancel_r5_safenormalize_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R5 SafeNormalize",
+    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_PENDING / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r4_repair_source_handover",
+    "parent_sha256": "7f404b1a1c022fcfd94f6d2f699a1a33cc628d9886ad5baeb8e02920e8cb6216",
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R5_SafeNormalize_Source_REVIEW.zip",
+      "drive_id": "1R_l6HXbHWZiT0vIT_JS5WvqAgdkGakM4",
+      "bytes": 14398462,
+      "sha256": "b025759a36701f2e3c3c816c8f4dc90b661271c82a78ccf44ecc9553e2a2bf91",
+      "entries": 370,
+      "manifest_verified": 369,
+      "crc": "PASS",
+      "owner_only": true
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R5_SafeNormalize_BUILD.zip",
+      "drive_id": "1L33g3_gCAaeL5_8mi9ZdmlYETmhdis8J",
+      "bytes": 274674,
+      "sha256": "c3076e4edfe0476153af99973ad61a7131b822675d6fbcf56679b8bb57470d3d",
+      "entries": 21,
+      "manifest_verified": 20,
+      "inputs": 14,
+      "unchanged_inputs": 12,
+      "input_manifest_sha256": "0e5c2543fd14a4f8a20533ff4cb752990494b63a2fb9b8459af979d3a3759d3e",
+      "owner_only": true
+    },
+    "changes": {
+      "module1_sha256": "af9ce2f8bca954d83db5db7fceeb82a2615e837a676e60feb2cb50d67137cfdd",
+      "home_sha256": "5a29391f229e736029f51256ff0aa7f8ed19efcec337576a15517d44cd441036",
+      "current_files": 151,
+      "unchanged": 149,
+      "vba_before": 648,
+      "vba_after": 655,
+      "vba_unchanged": 636,
+      "summary": "Stage 5 brackets known native table/layout setters, reduces redundant AutoFit/width writes, adds stop checks and trace. Distinguishes display-name mismatch from foreign depth/document; only accepts one observed name change within current live transaction immediately after bracketed successful layout call under continuity conditions, paired close on originally captured object, no cross-invocation recovery by changed name. Original exact-name recovery unchanged. Same depth/name/document is evidence, not native identity proof. Protect ordered main-story body chunks (long prose fallback) then compare canonical full main-story content from stage 5 onward, guard unsafe paragraph rewrites, status13 on mismatch. Known layout whitespace/punctuation/case/decorative symbols and known salutation variant ignored. No automatic Undo/Save or UndoClear. No actual runtime guarantee. Only Module1 and Home C# changed; old setup manifest remains R4 Repair."
+    },
+    "verification": {
+      "parent_manifest": 364,
+      "static_checks": 30,
+      "content_model_cases": 13,
+      "abstract_rename_gate_truth_table_cases": 1024,
+      "samples": "XML model detects long summary loss (-189 raw text characters) and passes ordered protected body for Demo ABC layout pair. Not proof of Word execution, actual cause of text deletion, full document equality or formatting compliance.",
+      "native_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "drive": "2/2 size and SHA-256 matched, owner-only"
+    },
+    "limits": "No new installer. Content comparison is not exact all-story content/objects/format verification, cannot recover text already lost. Stop may leave partial edits; no forced close of unidentified stale records. Word single Ctrl+Z/Ctrl+Y and successive normalization require native acceptance. No security/signing/release/OTA/V2 changes. No raw owner documents or log included.",
+    "next": "In authorized Word development environment extract BUILD ZIP; save and close Word normally; run BUILD_FIX16_R4Cancel_R5_SafeNormalize.cmd, enter BUILD, review and close developer Word normally. Return QuangNV_V1_FIX16_R4Cancel_R5_SafeNormalize_KetQua.zip. Stop if security block or errors; do not change protections. Verify native inputs/outputs before TEST packaging, then test copies of long-summary and Demo documents, both families, all content and layout, Ctrl+Z/Ctrl+Y, 3 successive runs, cancellation and other feature regression. If failure collect state-only NORMALIZE UNDO/STATUS and actual Undo dropdown."
   }
 }
