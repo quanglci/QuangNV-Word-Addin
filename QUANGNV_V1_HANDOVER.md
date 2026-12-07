@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R9 gốc — chủ dự án đề xuất xóa đường kẻ cũ và kẻ lại, 07/12/2026
+
+- Đối chiếu đúng nguồn R9 gốc: TT10_ResetAndDraw 20677–20837 hiện tạo/kiểm tra đường kẻ mới trước khi xóa đường cũ đã nhận diện, sau đó lại thu gọn đoạn trắng và header, xóa viền đoạn đã xác minh, phân trang. QNV16R9_FinalRules 21359–21386 tiếp tục đo/căn tối đa ba lượt rồi còn hậu kiểm AdaptiveTitle nếu áp dụng. Việc thay đổi bố cục sau khi tạo đường kẻ là điểm cần đơn giản hóa, chưa xác định điều kiện cụ thể thất bại.
+- Phương án đánh giá: nhận diện trước các vùng và đường thể thức, preflight an toàn trước chỉnh sửa; xử lý độ rộng/khoảng cách và phân trang xong rồi tạo đường kẻ mới theo profile, đúng vai trò/chiều dài/neo/nét 0,5 pt, không tạo đường trích yếu công văn. Chỉ xóa đường thể thức cũ đã xác minh; giữ bảng, sơ đồ, đường kẻ nghiệp vụ và đối tượng khác. Bảo đảm khả năng phục hồi đường cũ nếu tạo mới thất bại, một nhóm Undo/Dừng và bảo toàn chữ. Hậu kiểm nhất quán, không bỏ lỗi thật, không ép status2.
+- Hai nhánh lỗi trong log vẫn cần giải quyết riêng: 1111 đã có đường mới mà vẫn báo r9_rule_LineTrichYeu1; mẫu chưa chỉnh có thể liên quan r9_header_plan (chưa gắn log từng file). Vẽ lại không tự động khắc phục lỗi header. Giữ toàn bộ yêu cầu R9, thử lại các mẫu đã có, không lấy R9.1/R10 làm nền. Mới đánh giá/lưu phương án; chưa sửa mã, chưa build, chưa nghiệm thu.
+
 ## R9 gốc — nhật ký và 2 mẫu xác nhận hai nhánh lỗi, 07/12/2026
 
 - Chủ dự án gửi Desktop(1).zip (CRC đạt), gồm 1111.docx, SỞ Y TẾ TỈNH LÀO CAI.docx và progress.log. Chủ dự án xác nhận 1111 đã chỉnh nhưng báo lỗi, mẫu SỞ Y TẾ chưa chỉnh được. Log 376883 byte, 3419 dòng; không có tên tệp gắn từng lượt nên không gán chắc từng mã cho từng tệp.
