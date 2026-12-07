@@ -10,6 +10,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## AI-A01 — nghiên cứu tích hợp QuangNV AI vào V1 — 07/12/2026
+
+- Theo yêu cầu chủ dự án, chỉ nghiên cứu. Đối chiếu nguồn R4 đang hoạt động, 280/280 hash và CRC đạt, với gói nghiên cứu AI M193Y (CRC đạt, manifest engine 47/47, M193V 7/7, M193X 5/5, M193Y 4/4). Không coi M193Y là phiên bản mới nhất tuyệt đối; tìm M194/M193Z/checkpoint không có kết quả, chưa kiểm trọng số hoặc máy Windows.
+- Đề xuất giữ hai nút AI hiện có, thêm chế độ AI Offline vào QNV25_ChooseMode; giữ Online+Offline và từ điển cũ. Cầu nối cục bộ phiên bản hóa, dữ liệu trong bộ nhớ, snapshot theo story/range, kiểm UTF-16 và nguyên văn trước đánh dấu; dùng mock và văn bản giả lập trước. Không tự sửa từ kết quả nghiên cứu auto_apply=False, không giữ Undo mở khi suy luận, sửa có xác nhận ở giai đoạn sau. Không tải mô hình tự động, không gửi tài liệu hoặc lưu nội dung vào log. Giữ nguyên thêm mẫu, chuẩn hóa và Undo R4.
+- [Hồ sơ nghiên cứu riêng](https://drive.google.com/file/d/10kR3j7KG-YBepaKcnwyUvja6iUyMPYrX/view) 8.778 byte, SHA-256 `a9bd1f5121d8d37fa72ecfe0ea8f11c57fb7fffce37e0ae62b8e44e754eb5f72`, metadata khớp, chỉ chủ sở hữu. Đề xuất AI-A02 hợp đồng/mock; AI-A03 Word preview/đánh dấu; AI-A04 benchmark mô hình được phép; AI-A05 sửa có xác nhận/Undo; AI-A06 đóng gói có phê duyệt riêng. Các mục tiêu precision 98%, recall 95%, báo sai mẫu sạch tối đa 1%, 20–30 giây cho bài thử tương đương 10 trang là mục tiêu, không phải số đo.
+- BamiBERT có điều khoản BSD Clear và Qualcomm Responsible AI License, định hướng nghiên cứu/giáo dục; phải rà soát quyền sử dụng/phân phối của phiên bản đã ghim và các giấy phép dữ liệu/phụ thuộc. Không bỏ hold, không phát hành/OTA, không sửa nguồn R4, dự án AI riêng, V2 hoặc Analytics. Chờ yêu cầu AI-A02.
+
 ## Chủ dự án xác nhận FIX15 R4 đã sửa OK — 07/12/2026
 
 - Sau khi nhận bộ cài R4 và danh sách kiểm tra tốc độ, cửa sổ tạm, nhấp nháy, Undo hai nhóm mẫu, thể thức, chủ dự án phản hồi: “ok, đã sửa ok”. Ghi nhận xác nhận chung đạt đợt sửa; chưa có số đo tốc độ, kết quả riêng từng mục, hash bản cài thực tế, Redo hoặc đủ 718 ca hồi quy.
