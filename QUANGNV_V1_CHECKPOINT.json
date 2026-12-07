@@ -107,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await next explicit owner-directed V1 task. Reuse exact R4 cumulative source. No automatic release, OTA or further development; retain R3 rollback and existing safety gates.",
-  "last_completed": "Recorded owner confirmation R4 correction is OK; designated exact archived R4 working baseline; no new code/build.",
+  "next": "Await owner-directed AI-A02 versioned contract and synthetic mock integration tests; preserve R4, existing online/dictionary modes and all release/security gates. No deployment or real model redistribution.",
+  "last_completed": "V1 AI-A01 feasibility and architecture study on exact R4 and M193Y archives, private report saved and verified; no implementation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1784,5 +1784,59 @@
     },
     "preserve": "Use exact cumulative R4 as working V1 baseline for future owner-directed changes; keep R3 rollback. Do not reopen completed correction unnecessarily.",
     "limits": "Owner-reported functional acceptance only; no official release or OTA, signing or independent security clearance. No new source or binary changes. No V2, AI or Analytics changes."
+  },
+  "v1_ai_a01_integration_study": {
+    "date": "2026-12-07",
+    "status": "FEASIBILITY_STUDY_COMPLETE / NO_IMPLEMENTATION / AWAIT_NEXT_OWNER_DIRECTION",
+    "scope": "Research integration of QuangNV AI into V1, not change currently working R4 or the standalone research engine.",
+    "sources": {
+      "v1": {
+        "drive_id": "1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF",
+        "sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+        "crc": "PASS",
+        "manifest": "280/280"
+      },
+      "ai": {
+        "version": "M193Y inspected research archive",
+        "drive_id": "1H7KrdmhiH8EUR65PFs0suw13P2PqcSTc",
+        "sha256": "00fa51c6937285f023f3ba7c3335cea682553fbcebaffa788a0522f18eacbdf8",
+        "crc": "PASS",
+        "manifests": [
+          "engine 47/47",
+          "M193V 7/7",
+          "M193X 5/5",
+          "M193Y 4/4"
+        ],
+        "limits": "No actual model weights or Windows runtime inspected; targeted searches M194/M193Z/AI checkpoint yielded no results; not a claim of universal latest."
+      }
+    },
+    "findings": [
+      "R4 AI scan and repair share QNV25_ChooseMode; dictionary branch QNV25_RunOffline, QNV27_Paint owned marks and QNV31 progress available. Current binary mode and fallback need extension, not replacement of whole add-in.",
+      "M193Y CombinedRuntime.scan returns original snapshot and UTF-16 offset-based review results with guards and partial status. All entries auto_apply=False. Adaptive loads both models and may miss Base-only alerts; deep more expensive. Existing GUI is research, not an integration service."
+    ],
+    "proposal": "Optional third mode QuangNV AI Offline, preserve online and legacy dictionary. Versioned private in-memory local adapter, mock first; immutable per-story snapshots and original-range validation, no document text in command line/logs/persistent cache. Preview then marking, separate confirmed edits after validation and short owned Word Undo group. No network, automatic download, silent fallback or automatic save. Benchmark Small/Base/adaptive/deep and measure cold and warm timings; candidate goals not results.",
+    "phases": [
+      "AI-A01 source study complete",
+      "AI-A02 contract + mock tests",
+      "AI-A03 isolated Word preview and marking",
+      "AI-A04 authorized model benchmarking",
+      "AI-A05 confirmed repair and native Undo regression",
+      "AI-A06 optional engine packaging and separate release approval"
+    ],
+    "proposed_targets": {
+      "precision": 0.98,
+      "recall": 0.95,
+      "clean_case_false_positive_max": 0.01,
+      "seconds": "20-30 for defined 10-page-equivalent benchmark; must define character/window count, machine, denominators, cold/warm timing. Not measured."
+    },
+    "report": {
+      "name": "QuangNV_V1_AI_A01_Integration_Study.md",
+      "drive_id": "10kR3j7KG-YBepaKcnwyUvja6iUyMPYrX",
+      "bytes": 8778,
+      "sha256": "a9bd1f5121d8d37fa72ecfe0ea8f11c57fb7fffce37e0ae62b8e44e754eb5f72",
+      "metadata_verified": true,
+      "owner_only": true
+    },
+    "limits": "Study only. No source, model, installer, release, security, V2, AI project or Analytics change. No Word/runtime/accuracy/time validation. BamiBERT intended research/education with BSD Clear plus Qualcomm Responsible AI License; pinned licenses, distribution and security gates unresolved. Authorized synthetic mock work independent; no affected-chain build/run or redistribution before gates."
   }
 }
