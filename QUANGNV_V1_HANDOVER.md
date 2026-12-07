@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — khoanh vùng lỗi 5941 tại bước duyệt đoạn sau trích yếu, 07/12/2026
+
+- Đọc đủ log mới 268563 byte, 2733 dòng vật lý. Khối 18:30:47–18:35:10 có 13 lượt, 11 STATUS 2, hai STATUS 4 lúc 18:30:47 và 18:31:17; cả hai ghi r8_summary_gap_next_pre:1735, r8_summary_gap_next_pre_state:OWNED sau text6:OK, không tới text7:OK. Cả 13 ghi close1:0:CLOSED;end:CLOSED;undo_available:1; không chứng minh Ctrl+Z thực tế. Ba lượt thành công 18:31:58, 18:32:12, 18:32:25 có r8_title:PLAN, hai hậu kiểm nội dung OK và r8_title_rule:OK. Không có tên tệp từng lượt hoặc hash bản cài trên máy.
+- Xác minh đúng SHA nguồn tích lũy R8 và Module1. QNV16R6_LayoutFailure 17526–17537 dùng Hex$, 1735 = 5941. QNV16R7_SummaryGap 20583–20585 đặt phase next rồi truy cập p.Range.End/p.Next; phase còn giữ trong kiểm tra đầu vòng sau 20548–20558, có Cells(1). Đã xác định pha lỗi trước đọc viền, chưa biết chính xác câu lệnh. Mẫu bảng gộp có đoạn trắng cuối ô tiêu đề trước hàng Kính gửi, phù hợp nghi vấn vượt biên ô. Không quy lỗi cho AdaptiveTitle hay thuật toán Kính gửi.
+- Khi chủ dự án yêu cầu R9: chỉ sửa helper duyệt đoạn theo Range giới hạn cùng story/ô đã xác minh, dừng hợp lệ tại biên ô, phân biệt lỗi truy cập thực sự, bổ sung trace cho từng phép gọi. Giữ hậu kiểm viền Top/Bottom, nội dung, Undo/Dừng, R8 AdaptiveTitle, Kính gửi, Đảng, các chức năng khác. Test mẫu ngắn/ô gộp, không đoạn trắng/có nhiều đoạn trắng, biên ô, trích yếu dài, lặp, Ctrl+Z/Y/Dừng. Chưa sửa mã hoặc bộ cài; giữ R8/R7, chưa nghiệm thu, không OTA/V2. Chỉ lưu metadata.
+
 ## R8 — mẫu bảng gộp vẫn báo chưa trả về kết quả, 07/12/2026
 
 - Chủ dự án báo R8 vẫn hiện cảnh báo chung. DOCX CRC đạt, 3 bảng, tiêu đề/trích yếu ngắn riêng đoạn trong ô gộp hàng đầu bảng Kính gửi, 3 đường kẻ neo, không có pBdr trực tiếp hoặc documentProtection. Toàn chữ w:t nối, đoạn thân bài trực tiếp, grid và tên 3 Shape trùng mẫu báo lỗi R7 trước đó; không phải bằng chứng đủ của trạng thái trước/sau, Undo hay lượt chạy R8.
