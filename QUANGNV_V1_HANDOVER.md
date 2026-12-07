@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 được báo chuẩn hóa và dừng hoạt động nhưng Undo chưa đạt; R3 Undo đã sửa nguồn, chờ biên dịch và nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R3 Undo đã biên dịch và đóng gói Full Setup Universal TEST, chờ nghiệm thu Ctrl+Z/Ctrl+Y trên Word; giữ R2 và FIX15 R4.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R3 Undo — Full Setup TEST, nhận kết quả biên dịch — 07/12/2026
+
+- Nhận [ZIP kết quả từ chủ dự án](https://drive.google.com/file/d/1YtiJOWoHoi9u1jDWFi6YhEMJZkvdraLF/view), 1329167 byte SHA-256 `c8b7980fd5f4f52bafcec5cc29e42d8eb002e8ca78bc9e792d8bb00da3ef5fc6`, CRC PASS 6 mục. 14/14 đầu vào, 2/2 đầu ra đúng hash/kích thước; log HOME CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE. Đối chiếu R4 manifest 280/280, R2 FullSetup 314/314, R3 source 320/320, kit 20/20; 149/151 tệp hiện hành nguyên byte R2. Không yêu cầu biên dịch lại.
+- 6/6 mô-đun VBA khớp sau chuẩn hóa case/metadata VBE, 12/12 stream form giữ nguyên, chỉ Module1 đổi; DOTM tích hợp 1277508 byte SHA-256 `bfc811d5da2f67958f341326f28282477472df7831aa838f5c23785e71cfa9e7`, đúng VBA project đã nhận, 40/41 OPC nguyên, hai Ribbon nguyên, 51 quan hệ nội bộ/0 external. DLL Home 223744 byte SHA-256 `cfb808ed97d9db8434f39c67f6cc89d517734c01e4d29fd35826cf03cfb4b545`, định danh Unified30_TT_Test 0.0.0.0, các metadata đã kiểm bằng R2/R4 (CLR, CLI flags, target class/interface, GUID/ProgID, custom attributes, 6 assembly refs). Không sửa đăng ký COM; chưa xác minh tương đương IL độc lập hoặc Word COM thực tế.
+- [Full Setup Universal TEST](https://drive.google.com/file/d/1F8-jPvBzQMNJieLjbrkjygTn99Wntd6b/view), 33982976 byte SHA-256 `ed01c73f0dcd10fc2dfd367f4b15b1b60190807e43ec14d1324c960c134ac9b4`, manifest SHA-256 `b6b0da9a43fc553ee93b930c1c783be5d6b819cd4d6e678769c326e85897097b`. Go test Linux/vet Windows 386+amd64/crossbuild GUI 386 PASS; 38/38 payload đọc lại đúng byte/hash, 36 nguyên cả R2/R4, chỉ DOTM và Home.dll đổi. 50/51 tệp nguồn setup nguyên, chỉ manifest đổi. 9 tài nguyên PE nguyên, asInvoker, uiAccess=false; chưa ký. Không chạy EXE tại đây.
+- [Nguồn tích lũy và hồ sơ](https://drive.google.com/file/d/13z3F2mQZuQsBt_l9C5X1woJXSft6IU2Z/view), 14315567 byte SHA-256 `ef9dc3d8ed0c611d5fbff66b2b30a3afb69f2ee4ba030a64f5e0e8dd822c4937`, CRC 345 mục PASS, 344/344 manifest; 319/321 mục ứng viên nguyên. [Báo cáo kiểm tra](https://drive.google.com/file/d/1GmWN9swtVbzvaLvtRZb_tiU1xWIZDLmW/view), SHA-256 `ff6b71265f634bc9f47faf0893d232525a0565fc181b95646ba6eec888a73a0d`. Bằng chứng tại `02_EVIDENCE/FIX16_R4CANCEL_R3_UNDO_BUILD/`. Kiểm lại 4/4 tệp Drive hash/kích thước, owner-only. Không phải cây nguồn độc lập đầy đủ mọi binary.
+- R2 được báo chuẩn hóa và dừng hoạt động nhưng Undo lỗi. R3 đã đóng gói sửa nguồn Undo, chưa nghiệm thu thực tế. Thử Ctrl+Z một lần, Ctrl+Y, Hành chính/Đảng, có/không mã hiệu, nền mặc định/trắng/màu, thao tác trước đó và dừng. Nếu lỗi thu dòng NORMALIZE UNDO và danh sách Undo của Word; không tự Undo/Save. Giữ R2 và R4. Chưa kiểm thử cài/nâng cấp/rollback x86/x64, AV cuối, chưa ký. Dừng nếu cảnh báo/chặn; không đổi bảo vệ, không phát hành chính thức/OTA, không đổi V2/AI/Analytics.
 
 ## FIX16 R4Cancel R3 Undo — sửa hoàn tác chuẩn hóa — 07/12/2026
 
