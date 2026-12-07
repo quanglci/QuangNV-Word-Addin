@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — chuẩn hóa vẫn cần hai lần bấm, 07/12/2026
+
+- Chủ dự án phản hồi sau đối chiếu cặp mẫu trích yếu dài: vẫn chỉnh được nhưng phải hai lần. Cặp trước/sau đã xác minh bảo toàn chữ và kết quả đường kẻ; không đủ chứng minh lần bấm đầu đúng. Chưa có bản lưu riêng từng lần và log gắn với từng lượt, chưa xác định nguyên nhân. Không đồng nhất với lỗi 5941 đã khoanh vùng.
+- Bổ sung tiêu chí nghiệm thu R9: một lần bấm đạt bố cục; lần thứ hai không còn thay đổi đáng kể chữ/bố cục, một nhóm Undo/Redo, Dừng hoạt động. Khi chủ dự án yêu cầu, điều tra thứ tự định dạng, cập nhật bố cục và hậu kiểm; nếu có căn cứ, chỉ hiệu chỉnh cục bộ hữu hạn trong cùng giao dịch Undo đã xác minh. Không chạy lại toàn bộ chuẩn hóa hai lần một cách vô điều kiện, không che cảnh báo. Giữ AdaptiveTitle, Kính gửi, Đảng và các chức năng đang ổn; giữ chốt bảo toàn chữ. Chưa sửa mã hay bộ cài, không phát hành/OTA/V2.
+
 ## R8 — đối chiếu mẫu trích yếu dài trước/sau, 07/12/2026
 
 - Chủ dự án xác nhận 2222.docx là kết quả chuẩn hóa mẫu gốc; đối chiếu đúng cặp tệp trong thư viện. Cả hai CRC đạt, 20 đoạn, 1251 ký tự w:t giống hệt theo thứ tự, một bảng, ba đường kẻ logic. Lề phải 1,5 → 1,7 cm; lề trái 3 cm, trên/dưới 2 cm giữ nguyên. Khoảng cách đoạn thân bài trước/sau 6 → 3 pt. Trích yếu vẫn nguyên một đoạn, hiển thị ba dòng khi dựng xem trước; đường kẻ được chuyển neo từ đoạn trắng vào đoạn trích yếu, hiện dưới dòng cuối. Hai đoạn trắng trước thân bài vẫn tồn tại, khoảng trắng còn lớn. Cả hai bản dựng LibreOffice một trang; chưa xác nhận bố cục Word-native hoặc gắn với status của lượt log cụ thể.
