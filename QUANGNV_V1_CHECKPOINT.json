@@ -259,8 +259,16 @@
       "source_review": "R5 cumulative archive SHA-256 verified. Stage 5 iterates all doc.Tables. TT_QNV_AdminHeader recognizes administrative heading, distinct from auxiliary IsKinhGuiTable/IsFooterSignatureTable; TT_QNV_AdminKinhGuiFinalize contains separate native SetWidth and Repaginate operations, plus auxiliary AutoFit in stage 5. The previously diagnosed header-middle-cell SetWidth failure cannot be attributed to this two-cell saved header from structure alone; earlier transformations may change layout. No new same-run log or screenshot supplied.",
       "next": "Retain this distinct sample class for R6 regression alongside earlier 3-cell header. Obtain latest same-run NORMALIZE UNDO/STATUS (or identify exact timestamp in new log) to localize before editing other branches. Apply scoped fixes only; preserve correct 2-cell header, recipient and signature alignment, text, Undo/Redo, cancellation and other functions. No code change, packaging or release; owner trial continues.",
       "privacy": "Store only structural findings, not user text or document bytes.",
-      "owner_clarification": "Owner clarifies that the Kính gửi section cannot be formatted correctly in this report sample. Exact output layout and same-run status/trace not yet provided.",
-      "regression_requirement": "Verify two-cell Kính gửi block: preserve label, recipients, order and punctuation; align label and recipient list, including wrapping and multiline list; do not alter header/signature or unrelated content. Review TT_QNV_AdminKinhGuiFinalize independently of the 3-cell header gap. Preserve supported Undo/Redo, stop, and content integrity. No change to current source or installer."
+      "owner_clarification": "Owner reconfirms existing administrative Kính gửi specification: one actual recipient on same line as label if it fits; two or more recipients: begin recipient list on next line after label, one entry per recipient. Do not redesign.",
+      "regression_requirement": "Restore existing TT-FIX08-KG-CENTER-01, TT-FIX08 Kính gửi administrative rules and TT-ADMIN-05 R2 subject to subsequent approved updates. One recipient same line if it fits, no terminal semicolon/period. Two or more recipients (or a long single recipient not fitting): list begins on next line after label; align recipient names and continuation lines; earlier entries semicolon, last period for multiple recipients; count actual recipients not physical lines. Center entire block between section left/right text margins; preserve Times New Roman 14pt, approved outer spacing 6pt, no forced font reduction or overflow; preserve names, order and internal punctuation. Keep separate Party rule (first recipient same line even for multiple, label italic) unchanged. Review TT_QNV_AdminKinhGuiFinalize against prior implementation and approved requirements, not new design. Same-run root cause pending. No source/build/release change.",
+      "requirement_reference": {
+        "commit": "ce3f22b4518ef7fac51fb78bde4587273c2ff96c",
+        "path": "QUANGNV_PROJECT_STATE.md",
+        "sections": [
+          "TT-FIX08 — YÊU CẦU KÍNH GỬI HÀNH CHÍNH (01/12/2026)",
+          "TT-FIX08 — BỔ SUNG QUY TẮC ĐƯỜNG KẺ VÀ CĂN GIỮA KÍNH GỬI (01/12/2026)"
+        ]
+      }
     }
   },
   "fix11_r1_build_record": {
