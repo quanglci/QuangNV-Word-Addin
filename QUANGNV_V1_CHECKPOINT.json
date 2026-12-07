@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-06",
+  "updated_date": "2026-12-07",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -107,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Connect cancellable operation coordinator to authorized Word host and transport with per-operation stop latch, bounded UI-thread steps, actual return to message loop, no open Undo during network waits. Correct Undo/cleanup acknowledgement. Split normalization according to stage map including COM01 TT08B restoration; preserve template path. Validate all modes, both families, cancellation/Undo and performance before integration build. No persistent service, no unnecessary diagnostics, no release/OTA.",
-  "last_completed": "Verified exact R4/A01/A02 archive inputs and packaged consolidated FIX16 source handover for review only; private Drive size/hash verified. Installer remains blocked by unresolved integration and normalization/cleanup work.",
+  "next": "Collect QuangNV_V1_FIX16_R1_KetQua.zip from the normal authorized Windows compiler environment, validate VBA source readback and Home.dll compiler evidence and matching progress UI; then assess coherent three-payload TEST installer, full actual Word cancellation/Undo and R4 regression acceptance. No official release or security bypass.",
+  "last_completed": "FIX16 R1 integration on exact R4; 32 static checks; Go progress component compiled and vetted; verified private cumulative source and native compiler-only kit archived. R4 remains accepted working installation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1981,5 +1981,62 @@
       "Native compile, Windows/Word acceptance and existing safety/release gates pending"
     ],
     "limits": "Packaging only, not a new fix. Preserve R4 and R3 rollback, no V2, AI, Analytics, OTA, install or security-policy change. No user diagnostic or compile requested."
+  },
+  "fix16_r1_integrated_candidate": {
+    "date": "2026-12-07",
+    "status": "INTEGRATED_SOURCE / GO_PROGRESS_UI_COMPILED / NATIVE_VBA_HOME_COMPILE_PENDING / NOT_INSTALLED",
+    "parent": {
+      "version": "1.0.1 FIX15 R4",
+      "archive_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b"
+    },
+    "source": {
+      "name": "QuangNV_V1_FIX16_R1_Integrated_Source_Candidate.zip",
+      "drive_id": "12Znf0SlW6fBN2EsuE2P0FQMqay210yoL",
+      "bytes": 15848282,
+      "sha256": "e68f15939b899b6cfa5ba98833e6669bad7589ec3470c8e8f3b9ea8390199128",
+      "entries": 294,
+      "manifest_verified": 293,
+      "owner_only": true,
+      "metadata_verified": true
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R1_BUILD.zip",
+      "drive_id": "1gVIUsWZ7aGP_9ON-g-ha4hmLkdaEfF4s",
+      "bytes": 1796817,
+      "sha256": "0237d65c23e6e1f9c7c44ce6a97c5f2cc23a032607f3a3f5c234a09288624fbd",
+      "entries": 50,
+      "manifest_verified": 49,
+      "inputs": 17,
+      "owner_only": true,
+      "metadata_verified": true,
+      "launcher": "BUILD_FIX16_R1.cmd",
+      "expected_output": "QuangNV_V1_FIX16_R1_KetQua.zip",
+      "native_compilers": "Existing exact Word VBA helper, installed standard .NET Framework C# compiler. No installation, registration, security-policy change or execution of output."
+    },
+    "integration": {
+      "approach": "Existing asynchronous WinHTTP with zero-duration polling, cooperative Word message pumping after Undo close, short undo groups, shared progress UI; not full host state machine. No new persistent service. A02 isolated coordinator kept as historical research, not deployed.",
+      "module1": {
+        "sha256": "8a4459384d88968daab5f26096cf5498eaca6c14bce4e62199499b8881f5d953",
+        "parent_procedures": 634,
+        "candidate_procedures": 648,
+        "unchanged": 583,
+        "changed": 51,
+        "added": 14
+      },
+      "home_progress_sha256": "376a92f5129b8b7e2351c94b82d02a995ea60a53b158e84e360e9113fd3f6793",
+      "home_bridge_sha256": "1452ed3c724e7bae7fd6d962f69e917ae26aa5a91bc3987ffffc0295b1a3adec",
+      "go_progress_source_sha256": "89dd21ff830935481244f494fe8b651b7b9485d367599039e729c3f414fdd28a",
+      "go_progress_binary_sha256": "ee1cc6ff8f8b9e0a137af39b31535c13f42827ae91ed11ecd56cbed02e158fe3",
+      "changes": "Early progress; latched Stop; async WinHTTP WaitForResponse(0) + 50ms sleep and message pump; offline index/IO improvements; 24 normalization boundary guards excluded from template path; host protected-label restoration before terminal acknowledgement; cleanup error terminal; prevent nested callbacks; neutral UI. Template insertion core procedures and ribbon XML exact R4.",
+      "static_checks": "32/32 PASS",
+      "go_checks": "Normal Windows 386 GUI compile; Windows 386/amd64 go vet PASS. No Windows runtime.",
+      "atomic_replacement": [
+        "word_startup/QuangNV.dotm",
+        "local/AI_UI_V535/COM/QuangNV.Home.dll",
+        "local/AI_DoublePass_Pilot_231/bin/QuangNV_AI_StabilityProgress.exe"
+      ],
+      "retained_parent_targets": 35
+    },
+    "limits": "VBA/C# native compile pending; cooperative polling cannot interrupt a blocked native COM call. Oversized snapshots limit yielding; format-only edits during message pump may not be detected. Normalize/AI Undo split into groups; template Undo retained. No measured latency, Word runtime, installer or independent safety clearance. No official release/OTA. Existing security policies and applicable gates remain. Do not install separately or bypass warning."
   }
 }
