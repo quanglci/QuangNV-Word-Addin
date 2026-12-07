@@ -107,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Prioritize FIX16-CANCEL A02 design/implementation of cancellable worker and adapter, then A03 bounded normalization and A04 actual Word validation; pending AI-A02 shares cancellation contract. Preserve R4 and security/release gates.",
-  "last_completed": "FIX16-CANCEL A01: verified R4 source, audited cancellation gaps, designed shared safe-stop contract, 15 isolated model tests, archived private evidence. No Word implementation.",
+  "next": "Connect cancellable operation coordinator to authorized Word host and transport with per-operation stop latch, bounded UI-thread steps, actual return to message loop, no open Undo during network waits. Correct Undo/cleanup acknowledgement. Split normalization according to stage map including COM01 TT08B restoration; preserve template path. Validate all modes, both families, cancellation/Undo and performance before integration build. No persistent service, no unnecessary diagnostics, no release/OTA.",
+  "last_completed": "FIX16-CANCEL A02 independent coordinator and race tests, source review of 22 changed VBA procedures and progress UI, static/model checks and normalization stage map archived. No Word integration or compilation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1886,5 +1886,55 @@
       ],
       "behavior": "One shared progress/cancellation design with responsive stop request from start of work, operation-specific labels, actual acknowledgement only after safe cleanup. Preserve valid work and Undo. No claim of immediate interruption of blocked native COM calls."
     }
+  },
+  "fix16_cancel_a02": {
+    "date": "2026-12-07",
+    "status": "ISOLATED_GO_COORDINATOR_IMPLEMENTED_AND_TESTED / AI_SOURCE_REVIEW_CANDIDATE / WORD_INTEGRATION_PENDING",
+    "owner_request": "Optimize lightest and most effective mechanism to address Word freezes across normalization, scan and repair; retain user-requested cancellation, neutral Vietnamese wording.",
+    "parent": {
+      "version": "1.0.1 FIX15 R4",
+      "archive_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+      "crc": "PASS",
+      "manifest_matches": 280
+    },
+    "worker": {
+      "implementation": "Go standard library in-memory single-worker/single-commit coordinator; context deadline/cancel; generation ID; mutex-protected claim and stop; discard late results; 2 MiB accepted-result limit (not Work allocation limit); final acknowledgment only after worker exit, commit closure and host cleanup confirmation. No COM, network, IPC, subprocess or persistent service. Host must implement operation-level multi-chunk scheduling and snapshot check.",
+      "tests": "12/12 go test -race -count=1 passed, including 200 concurrent Claim/Stop races; isolated go vet passed.",
+      "limits": "No actual Word or HTTP worker binding, no timing measurements, noncooperative work cannot be killed by context."
+    },
+    "source_review": {
+      "scope": "Two proposed replacement source files only, not integrated into R4.",
+      "module1_sha256": "aeed0796d269d75af20015ac9d655088004a1e899874f1c5a632c1953e2277cb",
+      "progress_source_sha256": "c5037757bd8c03778283cb337539028c8d43fc5512b91342abeec617f5006fd4",
+      "procedures": {
+        "parent": 634,
+        "candidate": 636,
+        "unchanged": 612,
+        "changed": 22,
+        "added": 2,
+        "removed": 0
+      },
+      "changes": "Earlier progress before offline after preflight; standalone offline progress; throttled stop polling in dictionary/scan and before apply; no extra DoEvents; remove temporary vocabulary union; read text once before edit matching; coalesce identical progress writes with 1s heartbeat; avoid resume snapshot/full result aggregation on explicit stop; progress UI prepare/offline labels, unknown denominator and neutral Bạn wording.",
+      "preserved": "Seven R4 core template/normalization procedures byte-for-byte (normalized line comparison), existing transport and Undo structure, original dictionary, layout and Ribbon assets. No actual R4 archive mutation.",
+      "checks": 20,
+      "models": {
+        "dictionary": "8213 unique union terms; both sets equal, 16495 deletion keys and 17895 substitution keys. Python model, not VBA runtime.",
+        "progress": "600 to 60 writes for a 60s synthetic pattern with 100ms poll and 1s counter changes; not actual Word I/O or speed measurement."
+      },
+      "limits": "WaitForResponse(1) still on Word thread; existing ignored Undo close errors remain. Cannot certify stop ACK or no freeze. Not compiled. Normalization implementation unchanged, source stage map only."
+    },
+    "archive": {
+      "name": "QuangNV_V1_FIX16_CANCEL_A02_SOURCE_REVIEW_ONLY.zip",
+      "drive_id": "1Z47p2pJ-OGz1NpE745QZzSUhj7bLyd2_",
+      "bytes": 203400,
+      "sha256": "9dafc1bbeec3b8254a0e193348d316aa753901cabf738a0a30067e77eeaab6b5",
+      "entries": 12,
+      "manifest_verified": 11,
+      "crc": "PASS",
+      "drive_metadata_verified": true,
+      "owner_only": true
+    },
+    "next": "Connect cancellable operation coordinator to authorized Word host and transport with per-operation stop latch, bounded UI-thread steps, actual return to message loop, no open Undo during network waits. Correct Undo/cleanup acknowledgement. Split normalization according to stage map including COM01 TT08B restoration; preserve template path. Validate all modes, both families, cancellation/Undo and performance before integration build. No persistent service, no unnecessary diagnostics, no release/OTA.",
+    "limits": "No native compile, Word runtime, network or IPC tests, no new installer or official release. No claim fixed. Preserve R4/R3, existing safety gates, V2 and standalone AI unchanged."
   }
 }
