@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates.",
-  "last_completed": "R9 compiler readback verified; integrated only DOTM into R8 full setup, verified 38 embedded payloads; archived four new files.",
+  "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates.",
+  "last_completed": "R9 CleanRedraw compiler readback and Full Setup TEST packaging verified; four artifacts saved privately; 37 payloads unchanged from original R9.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,15 +131,16 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R9 SafeNormalize",
+    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
     "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "fix16_r4cancel_r8_adaptivetitle_build_record",
-    "source_candidate": "fix16_r4cancel_r9_safenormalize_source_candidate",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate",
+    "requirements_register": "v1_owner_requirements_register_20261207",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_KetQua.zip",
-      "drive_id": "11fxxU2xKZ09qXS5jHooZNWsNTJwZ_MM-",
-      "bytes": 1371293,
-      "sha256": "9754f820bf3032dff47edc894918dce01c159eca7cfd0cdd38587bb0e29b5f3d",
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip",
+      "drive_id": "1FQynnTenF9qsEh7CwDkwc5-1N0-_RwSt",
+      "bytes": 1384273,
+      "sha256": "f200ec283784d7921dc91f2567e4970d4fd1a5d0b4771d381871602be8a3645e",
       "crc": "PASS",
       "input_hash_matches": 12,
       "output_hash_matches": 1,
@@ -147,11 +148,14 @@
       "source_matches": 6,
       "form_stream_matches": 12,
       "this_document": "attributes only",
-      "source_comparison": "Source compared after insignificant normalization; not compiled p-code equivalence proof."
+      "readback_dotm_bytes": 1391569,
+      "readback_dotm_sha256": "67e8e05399edd941bb690d3521e077d23d78f9d172f8ff4582e45e8cb8f77ef1",
+      "source_comparison": "Source after insignificant normalization, not p-code equivalence."
     },
     "dotm": {
-      "bytes": 1412493,
-      "sha256": "8bba8f0e7991b6d6291e70dbeef6e53a74dded51d18c4eba656a1b92c69ba596",
+      "bytes": 1426006,
+      "sha256": "daa15fd39af6b74c53fc600e403183cc60a66e9535fae84ef7072adfeed2b495",
+      "vba_project_sha256": "d2d2d7059ae2c47bd9f92d04eaff7a2f4694764c1c1353a9ff7246abbc75bae2",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "ribbon_xml_unchanged": 2
@@ -159,19 +163,19 @@
     "home": {
       "bytes": 225280,
       "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
-      "checks": "Exact bytes retained from R8"
+      "checks": "Exact bytes retained from R9 original"
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_SafeNormalize_Universal_TEST.exe",
-      "drive_id": "1e7SIX_3sIeDMRV-YbAmlTP4YvRNburkb",
-      "bytes": 34119680,
-      "sha256": "fc72e6857173c59f5265af54afaa80f072db06a76d8e487e7f0bd2d810db6e57",
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_CleanRedraw_Universal_TEST.exe",
+      "drive_id": "1xjnElRiwzWhIoDphyC6JgldAV16XuLl2",
+      "bytes": 34132992,
+      "sha256": "931056709097fd754dd00dc06e23320153b245a631401340ac0cd12b939786d0",
       "embedded_payloads_verified": 38,
-      "unchanged_payloads_r8": 37,
+      "unchanged_payloads_r9": 37,
       "changed_payloads": [
         "word_startup/QuangNV.dotm"
       ],
-      "manifest_verified": true,
+      "manifest_sha256": "d132b92722172f64675aa136fdbe477ec52a2d937abe3e1b544c3ffa488ca3c4",
       "resource_count": 9,
       "resources_identical_to_parent": true,
       "authenticode_present": false,
@@ -179,10 +183,10 @@
       "gui": true
     },
     "verification": {
-      "name": "QuangNV_FIX16_R4Cancel_R9_SafeNormalize_FullSetup_Verification.json",
-      "drive_id": "1xrLC7e5lg84UmwGAEk8QkMbVkul8ozXf",
-      "bytes": 16421,
-      "sha256": "5ac56a84a2a1b9ee34324a8ddcad9b9506563f60282c2f4447a0b08c73aa01ca"
+      "name": "QuangNV_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Verification.json",
+      "drive_id": "1bmTXJH5XwRw1IwBlWPk12W7rHRRpuOu0",
+      "bytes": 16411,
+      "sha256": "27877348f49dc5b0c3fd8d6ef6b709155ca920d15c926625b15d2a1d62ffa418"
     },
     "tests": {
       "go_linux": "PASS",
@@ -194,8 +198,8 @@
       "AV_final_EXE": "NOT_RUN",
       "signing": "NOT_SIGNED"
     },
-    "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes.",
-    "next": "Owner field trial in authorized Windows/Word environment after security checks. Use copies of original samples; test merged title and Kinh gui, Demo ABC combined title outside table, 2222 original long-summary pair, narrow/wide 2/3-column headers, vertical issuer-number/date spacing, rule widths/anchors, one-click and repeat stability, exact content, Ctrl+Z/Y/Stop, Party and all existing functions. If failure, capture first/second outputs and corresponding progress.log. Retain R8/R7 fallback; no official release or OTA before acceptance/security gates."
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes.",
+    "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -744,21 +748,21 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R9 SafeNormalize",
+    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
     "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
     "archive": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_FullSetup_Source_Handover.zip",
-      "drive_id": "1p5TC6B5bPiCgF0m6kE3IxcfdaFyPIukJ",
-      "bytes": 14730595,
-      "sha256": "028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5",
-      "entries": 456,
-      "manifest_verified": 455,
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Source_Handover.zip",
+      "drive_id": "1G2QSwQlwYFJbrCcz2myHhYTfjGtdcEMs",
+      "bytes": 14807190,
+      "sha256": "f7f4bd697e3074b057bb9cb3534c1b309e26eb0eea50c95cb699965f761050b1",
+      "entries": 475,
+      "manifest_verified": 474,
       "crc": "PASS",
-      "role": "Cumulative current source, final manifest, earlier R8 evidence, R9 patch, readback logs and packaging scripts; binaries archived separately."
+      "role": "Cumulative source, diff, final manifest, compilation/readback and packaging evidence; original binaries archived separately."
     },
-    "drive_verification": "4/4 uploads size/hash/parent/owner-only checked",
-    "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes."
+    "drive_verification": "4/4 new files verified SHA-256, bytes, parent and owner-only",
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -807,7 +811,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_cleanredraw_source_candidate",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r9_cleanredraw_build_record",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3585,9 +3589,9 @@
   },
   "v1_resume_snapshot_20261207": {
     "date": "2026-12-07",
-    "status": "R9_CLEANREDRAW_SOURCE_CANDIDATE_SAVED / NATIVE_COMPILE_PENDING",
-    "latest_build": "fix16_r4cancel_r9_safenormalize_build_record",
-    "source_archive": "fix16_r4cancel_r9_safenormalize_source_handover",
+    "status": "R9_CLEANREDRAW_FULL_SETUP_TEST_ARCHIVED / AWAITING_RUNTIME_TRIAL",
+    "latest_build": "fix16_r4cancel_r9_cleanredraw_build_record",
+    "source_archive": "fix16_r4cancel_r9_cleanredraw_source_handover",
     "open_issues": [
       "fix16_r4cancel_r8_summary_gap_next_diagnosis_20261207",
       "fix16_r4cancel_r8_two_pass_owner_report_20261207",
@@ -3602,10 +3606,11 @@
     ],
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
-    "blocker": "New log and docs localize both code paths; exact failed predicate and per-run file association not established. No duplicate file requests, no speculative patch.",
-    "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates.",
-    "limits": "Native VBA compile and Word runtime not run; no EXE, AV, signing or installation/rollback acceptance. Source/static checks and original fixture structures only. Exact previous failed predicate still unconfirmed. Final proof compares created shape against same recorded target and layout inputs, not independent physical geometry. Uncertain blank scope retains warning, real failures remain failures. Old-rule deletion is inside existing owned native Undo; recovery is via existing Ctrl+Z after successful closure, not automatic rollback. Party/template/direct paths unchanged. Existing line classifiers remain; ambiguous graphics are preserved/warned. Do not claim all errors fixed until native trial. No R9.1/R10 carryover; no V2/OTA/AI change.",
-    "pending_source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate"
+    "blocker": "Native Word acceptance and final security/installation verification pending.",
+    "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates.",
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes.",
+    "pending_source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate",
+    "active_base": "fix16_r4cancel_r9_safenormalize_build_record"
   },
   "fix16_r4cancel_r8_formatted_but_status4_owner_report_20261207": {
     "date": "2026-12-07",
@@ -4009,7 +4014,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "fix16_r4cancel_r9_1_resultrepair_build_record",
+  "latest_compiled_test_history": "fix16_r4cancel_r9_cleanredraw_build_record",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -4364,7 +4369,7 @@
   "fix16_r4cancel_r9_cleanredraw_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
-    "status": "SOURCE_CANDIDATE_STATIC_CHECKED_NOT_COMPILED",
+    "status": "SOURCE_COMPILED_READBACK_VERIFIED / SEE_CLEANREDRAW_BUILD_RECORD / NOT_RUNTIME_ACCEPTED",
     "parent": "fix16_r4cancel_r9_safenormalize_build_record",
     "owner_authorization": "Owner explicitly requests a new fix from R9 original, strictly retaining recorded requirements, avoiding unrequested changes and recent regressions; owner previously proposed removing old official-format rules and drawing fresh rules.",
     "requirements_register": "v1_owner_requirements_register_20261207",
@@ -4448,6 +4453,103 @@
       "installer": "NOT_BUILT"
     },
     "limits": "Native VBA compile and Word runtime not run; no EXE, AV, signing or installation/rollback acceptance. Source/static checks and original fixture structures only. Exact previous failed predicate still unconfirmed. Final proof compares created shape against same recorded target and layout inputs, not independent physical geometry. Uncertain blank scope retains warning, real failures remain failures. Old-rule deletion is inside existing owned native Undo; recovery is via existing Ctrl+Z after successful closure, not automatic rollback. Party/template/direct paths unchanged. Existing line classifiers remain; ambiguous graphics are preserved/warned. Do not claim all errors fixed until native trial. No R9.1/R10 carryover; no V2/OTA/AI change.",
-    "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates."
+    "next": "Native compiler readback verified for packaging. Do not request another compilation of identical source."
+  },
+  "fix16_r4cancel_r9_cleanredraw_build_record": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
+    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate",
+    "requirements_register": "v1_owner_requirements_register_20261207",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip",
+      "drive_id": "1FQynnTenF9qsEh7CwDkwc5-1N0-_RwSt",
+      "bytes": 1384273,
+      "sha256": "f200ec283784d7921dc91f2567e4970d4fd1a5d0b4771d381871602be8a3645e",
+      "crc": "PASS",
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "this_document": "attributes only",
+      "readback_dotm_bytes": 1391569,
+      "readback_dotm_sha256": "67e8e05399edd941bb690d3521e077d23d78f9d172f8ff4582e45e8cb8f77ef1",
+      "source_comparison": "Source after insignificant normalization, not p-code equivalence."
+    },
+    "dotm": {
+      "bytes": 1426006,
+      "sha256": "daa15fd39af6b74c53fc600e403183cc60a66e9535fae84ef7072adfeed2b495",
+      "vba_project_sha256": "d2d2d7059ae2c47bd9f92d04eaff7a2f4694764c1c1353a9ff7246abbc75bae2",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "bytes": 225280,
+      "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
+      "checks": "Exact bytes retained from R9 original"
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_CleanRedraw_Universal_TEST.exe",
+      "drive_id": "1xjnElRiwzWhIoDphyC6JgldAV16XuLl2",
+      "bytes": 34132992,
+      "sha256": "931056709097fd754dd00dc06e23320153b245a631401340ac0cd12b939786d0",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_r9": 37,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm"
+      ],
+      "manifest_sha256": "d132b92722172f64675aa136fdbe477ec52a2d937abe3e1b544c3ffa488ca3c4",
+      "resource_count": 9,
+      "resources_identical_to_parent": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true
+    },
+    "verification": {
+      "name": "QuangNV_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Verification.json",
+      "drive_id": "1bmTXJH5XwRw1IwBlWPk12W7rHRRpuOu0",
+      "bytes": 16411,
+      "sha256": "27877348f49dc5b0c3fd8d6ef6b709155ca920d15c926625b15d2a1d62ffa418"
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes.",
+    "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates."
+  },
+  "fix16_r4cancel_r9_cleanredraw_source_handover": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Source_Handover.zip",
+      "drive_id": "1G2QSwQlwYFJbrCcz2myHhYTfjGtdcEMs",
+      "bytes": 14807190,
+      "sha256": "f7f4bd697e3074b057bb9cb3534c1b309e26eb0eea50c95cb699965f761050b1",
+      "entries": 475,
+      "manifest_verified": 474,
+      "crc": "PASS",
+      "role": "Cumulative source, diff, final manifest, compilation/readback and packaging evidence; original binaries archived separately."
+    },
+    "drive_verification": "4/4 new files verified SHA-256, bytes, parent and owner-only",
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes."
+  },
+  "fix16_r4cancel_r9_cleanredraw_owner_field_trial": {
+    "date": "2026-12-07",
+    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "build": "fix16_r4cancel_r9_cleanredraw_build_record",
+    "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates.",
+    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes."
   }
 }
