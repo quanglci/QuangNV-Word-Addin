@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — chủ dự án xác nhận R3 Undo đạt ở hai nhóm mẫu; còn chậm và nhấp nháy. R4 đã sửa nguồn chuẩn bị mẫu ẩn, giữ nguyên nhóm Undo R3; bộ biên dịch đã chuẩn bị, chưa biên dịch/nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R4 đã biên dịch, đóng gói Full Setup TEST và kiểm 38/38 payload; giữ nguyên nhóm Undo R3 đã được chủ dự án xác nhận đạt. Chờ nghiệm thu tốc độ, nhấp nháy, bố cục và Undo trên R4.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Full Setup TEST FIX15 R4 — 07/12/2026
+
+- [ZIP kết quả biên dịch](https://drive.google.com/file/d/1vftwcmlKijyhMYuDWG5B4oZHEZtHq1bP/view), 1.216.110 byte, SHA-256 `cf25959666b54dedebbbe0374df1552912ca46d330479877698c2684b196738b`; CRC 5 mục đạt. Log VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 12/12 hash đầu vào, 1/1 đầu ra, 6/6 nguồn VBA chuẩn hóa, 12/12 luồng form, ThisDocument chỉ thuộc tính. Không cần biên dịch lại.
+- DOTM tích hợp 1.260.240 byte SHA-256 `2b4b739462c4b6e922e827e5935668cde0c843b49bee485a65faca7bcf14f760`; vbaProject.bin đúng readback SHA-256 `7b28fb14ea94c4be8540e4bd39abd29f3b2a2949ab7ebf07a05e6254ef1d600a`; 40/40 phần OPC khác và hai Ribbon nguyên byte, 51 quan hệ nội bộ, không External. Đối chiếu nguyên mã 5 hàm R3 TT12_InsertDraft, TT17_VerifyImportedRules, TT16_SelectFirstPlaceholder, TT14_BodyXML, ChuanHoa_VanBanDang. Không thay thuật toán Undo.
+- [Full Setup Universal TEST R4](https://drive.google.com/file/d/14T_acYrYeyuZUy2oH2xlQy0v0c23LhSx/view), `QuangNV_Setup_1.0.1_FIX15_R4_Universal_TEST.exe`, 33.960.960 byte SHA-256 `f061742a8786966c60205bac00156ce3b35722ca6a70f5a1f670c97d644fa5b8`. Go 1.23.2 test Linux, vet Windows 386/amd64, crossbuild Windows 386 GUI đều exit 0. Nguồn setup 50/51 mục nguyên, chỉ manifest đổi. 38/38 payload đọc trực tiếp trong PE khớp hash/kích thước, 37 nguyên R3, chỉ word_startup/QuangNV.dotm thay. 9 tài nguyên PE nguyên, asInvoker, chưa ký; không chạy EXE ở đây.
+- [Nguồn tích lũy/hồ sơ R4](https://drive.google.com/file/d/1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF/view), 14.144.479 byte SHA-256 `0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b`, 281 mục, 280/280 hash và CRC đạt; 260/263 mục ứng viên nguyên byte, chỉ manifest hiện hành/README/SOURCE_ORIGINS đổi. Bằng chứng 02_EVIDENCE/FIX15_R4_BUILD, giữ nguyên lịch sử. 3/3 tệp Drive kích thước/hash khớp, riêng tư chủ sở hữu. Chưa phải cây nguồn độc lập tái tạo mọi binary.
+- Bước tiếp: thử R4 trong môi trường được phép. So sánh thời gian chèn cùng mẫu R3/R4; kiểm không mở cửa sổ tạm, không nhấp nháy, hai nhóm mẫu và Undo một lần, vị trí/chiều dài đường kẻ, xuống dòng, căn lề, số trang, nội dung cũ. 718 ca Word formal, Windows install/upgrade/rollback, AV cuối NOT_RUN; chưa đo hiệu năng, chưa chứng minh bố cục ẩn và Undo R4; giữ R3 hoàn nguyên nếu lỗi. Chưa ký số, không có kết luận bảo mật độc lập; dừng nếu bị cảnh báo/chặn, không vượt bảo vệ. Không đổi V2/OTA/AI/Analytics hoặc phát hành chính thức.
 
 ## R3 đạt Undo; ứng viên FIX15 R4 tối ưu thêm mẫu — 07/12/2026
 
