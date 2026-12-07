@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner compiles VBA-only kit on authorized Windows/Word environment: run BUILD_FIX16_R4Cancel_R7_StableNormalize.cmd, type BUILD, retain existing security protections, stop if warning; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip. Verify native readback and integrate only DOTM into verified R6 setup, retaining 37 other targets. Test all reported cases and regression/Undo/Redo before release. R6 is latest compiled TEST.",
-  "last_completed": "R7 source candidate and VBA-only compiler kit archived and verified; native compile pending, R6 remains latest compiled TEST.",
+  "next": "Owner tests copies after security checks. Retain R6 and report exact case, progress.log and before/after files on any failure. No official release or OTA until acceptance.",
+  "last_completed": "R7 TEST full installer, compiler readback verification, cumulative source and private archival completed; owner runtime acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,31 +131,31 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R6 AdaptiveTable",
+    "version": "1.0.1 FIX16 R4Cancel R7 StableNormalize",
     "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "fix16_r4cancel_r5_safenormalize_build_record",
-    "source_candidate": "fix16_r4cancel_r6_adaptivetable_source_candidate",
+    "parent": "fix16_r4cancel_r6_adaptivetable_build_record",
+    "source_candidate": "fix16_r4cancel_r7_stablenormalize_source_candidate",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_KetQua.zip",
-      "drive_id": "15ZIUHwj_Kypgtd-HglLA1TvPRlkI7m89",
-      "bytes": 1296262,
-      "sha256": "8ce39926161f1ed17bfa6310cc85b1c39ce7592daaaefe3896ee51d494a50c31",
+      "name": "QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip",
+      "drive_id": "1v4wybWloWTLZ8UXtfUAUdKl-vQAof75l",
+      "bytes": 1316597,
+      "sha256": "c73b4f0b4ba42e94aee4b92cc3171321b3db809020f56de8427bfbdb69ab6bf2",
       "crc": "PASS",
       "zip_entries": 5,
       "input_hash_matches": 12,
       "output_hash_matches": 1,
       "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
       "readback_dotm": {
-        "bytes": 1303358,
-        "sha256": "fee86b72c3bebb0af36ab34ca4a85944123ad81876597d390beee8ed7a79c25f"
+        "bytes": 1323525,
+        "sha256": "a6227854ce025d1e8c65b3fc56158e52fd2700c28f20f733d340182f32328d34"
       },
       "source_matches": 6,
       "form_stream_matches": 12,
-      "source_comparison": "Decompressed VBA source compared ignoring VBE metadata and insignificant case/whitespace, preserving string literals. Not proof of compiled p-code equivalence."
+      "source_comparison": "Decompressed VBA source compared excluding attributes and insignificant case/whitespace, preserving string literals. Not proof of compiled p-code equivalence."
     },
     "dotm": {
-      "bytes": 1339757,
-      "sha256": "8f8c6ac46f0070d094d4380256413e13670c57fcb0edb358016b69c1fd880ef2",
+      "bytes": 1359649,
+      "sha256": "e0a1ebe1c36bc8ab7bae04f22615189d51111906420064a0424766c5d279b1eb",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "ribbon_xml_unchanged": 2
@@ -163,15 +163,15 @@
     "home": {
       "bytes": 225280,
       "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
-      "checks": "Exact bytes retained from R5"
+      "checks": "Exact bytes retained from R6"
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R6_AdaptiveTable_Universal_TEST.exe",
-      "drive_id": "1umWsm68cL4wKnenpU8mrfBNLZUvonzbz",
-      "bytes": 34046976,
-      "sha256": "17c147702c461a8e96af753a98c79b7ec1a65f0d9518b448422c14a68f4b82b2",
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R7_StableNormalize_Universal_TEST.exe",
+      "drive_id": "13KknZ14uCQ2yiD-4o1wiW0vTx6y5-Yo6",
+      "bytes": 34066944,
+      "sha256": "c8869039c1d92ae772b9a2c3657104e8f214130362f0c1bac543e14a378ba44b",
       "embedded_payloads_verified": 38,
-      "unchanged_payloads_r5": 37,
+      "unchanged_payloads_r6": 37,
       "changed_payloads": [
         "word_startup/QuangNV.dotm"
       ],
@@ -183,10 +183,10 @@
       "gui": true
     },
     "verification": {
-      "name": "QuangNV_FIX16_R4Cancel_R6_AdaptiveTable_FullSetup_Verification.json",
-      "drive_id": "1LUGtlLJ84IDN_Ksd3Tx6371XKm40wpM5",
-      "bytes": 16077,
-      "sha256": "8515ba9434c0bc4104507616e48ae64d4238165f02240a0510771bd067ae950f"
+      "name": "QuangNV_FIX16_R4Cancel_R7_StableNormalize_FullSetup_Verification.json",
+      "drive_id": "1S0uA3MRDl0lDT8BH674JlNmbGirWU_My",
+      "bytes": 16130,
+      "sha256": "dd7cb96fbdd5a1fa6967f8157b12d7704421694337d090498189b23fc09045ae"
     },
     "tests": {
       "go_linux": "PASS",
@@ -198,7 +198,7 @@
       "AV_final_EXE": "NOT_RUN",
       "signing": "NOT_SIGNED"
     },
-    "limits": "Compiler log and structural readback/packaging verified only; no runtime, no full compiled VBA equivalence proof. No guarantee of content, geometry, Ctrl+Z/Y, repeat normalize or cancellation until acceptance. Unsigned TEST; keep all security protections; do not bypass warnings. No official release/OTA/V2/AI/Analytics changes."
+    "limits": "Native compiler log and structural readback/packaging verified only. No native Word runtime, full compiled VBA equivalence proof, final AV or signing. No guarantee of repaired geometry, text, Undo/Redo, repeat stability or cancellation before owner acceptance. Keep security protections, stop on warnings. No official release/OTA/V2/AI/Analytics changes."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -704,21 +704,21 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R6 AdaptiveTable",
+    "version": "1.0.1 FIX16 R4Cancel R7 StableNormalize",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
     "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
     "archive": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_FullSetup_Source_Handover.zip",
-      "drive_id": "1XU8ktrkNLFCDbtyvKaf1mPdKXamoBZGY",
-      "bytes": 14511618,
-      "sha256": "5c8ffa220ed6392df6f3f425b80efab8f017221291ec5a6ad7c54347130be12a",
-      "entries": 400,
-      "manifest_verified": 399,
+      "name": "QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_FullSetup_Source_Handover.zip",
+      "drive_id": "1-LKBZhwUAKIzF41CseXJNt41OwRG2wU4",
+      "bytes": 14581578,
+      "sha256": "9433bada3050b611102f2bfc27d64b092ebe3201c9b86e89e6991b6d13bb35c9",
+      "entries": 418,
+      "manifest_verified": 417,
       "crc": "PASS",
-      "role": "Cumulative source, final setup manifest, readback logs and verification scripts; original binaries archived separately, not independent complete binary build tree."
+      "role": "Cumulative source, final manifest, scripts and readback logs. Original binaries separately archived; not independent complete binary build tree."
     },
-    "drive_verification": "4/4 new artifacts verified SHA-256, size and owner-only permissions, correct folder.",
-    "limits": "Compiler log and structural readback/packaging verified only; no runtime, no full compiled VBA equivalence proof. No guarantee of content, geometry, Ctrl+Z/Y, repeat normalize or cancellation until acceptance. Unsigned TEST; keep all security protections; do not bypass warnings. No official release/OTA/V2/AI/Analytics changes."
+    "drive_verification": "4/4 new artifacts verified SHA-256, size, owner-only permissions and correct parent.",
+    "limits": "Native compiler log and structural readback/packaging verified only. No native Word runtime, full compiled VBA equivalence proof, final AV or signing. No guarantee of repaired geometry, text, Undo/Redo, repeat stability or cancellation before owner acceptance. Keep security protections, stop on warnings. No official release/OTA/V2/AI/Analytics changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -767,7 +767,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r7_stablenormalize_source_candidate",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r7_stablenormalize_build_record",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3247,5 +3247,91 @@
     "drive_verification": "2/2 archives verified matching local size/SHA256, correct folder, owner-only permissions.",
     "next": "Owner compiles VBA-only kit on authorized Windows/Word environment: run BUILD_FIX16_R4Cancel_R7_StableNormalize.cmd, type BUILD, retain existing security protections, stop if warning; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip. Verify native readback and integrate only DOTM into verified R6 setup, retaining 37 other targets. Test all reported cases and regression/Undo/Redo before release. R6 is latest compiled TEST.",
     "limits": "No R7 EXE exists. Static checks/model arithmetic and saved OOXML do not prove native compilation or runtime behavior; exact first-run failure path without R6 log remains unproven. Estimated widths are warning-marked, wrapped/unmeasurable or unsafe cases may stop; actual rendered centering requires Word. No official release/OTA/V2/AI/Analytics changes. No raw user documents or contents archived."
+  },
+  "fix16_r4cancel_r7_stablenormalize_build_record": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R7 StableNormalize",
+    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r6_adaptivetable_build_record",
+    "source_candidate": "fix16_r4cancel_r7_stablenormalize_source_candidate",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R7_StableNormalize_KetQua.zip",
+      "drive_id": "1v4wybWloWTLZ8UXtfUAUdKl-vQAof75l",
+      "bytes": 1316597,
+      "sha256": "c73b4f0b4ba42e94aee4b92cc3171321b3db809020f56de8427bfbdb69ab6bf2",
+      "crc": "PASS",
+      "zip_entries": 5,
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "readback_dotm": {
+        "bytes": 1323525,
+        "sha256": "a6227854ce025d1e8c65b3fc56158e52fd2700c28f20f733d340182f32328d34"
+      },
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "source_comparison": "Decompressed VBA source compared excluding attributes and insignificant case/whitespace, preserving string literals. Not proof of compiled p-code equivalence."
+    },
+    "dotm": {
+      "bytes": 1359649,
+      "sha256": "e0a1ebe1c36bc8ab7bae04f22615189d51111906420064a0424766c5d279b1eb",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "bytes": 225280,
+      "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
+      "checks": "Exact bytes retained from R6"
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R7_StableNormalize_Universal_TEST.exe",
+      "drive_id": "13KknZ14uCQ2yiD-4o1wiW0vTx6y5-Yo6",
+      "bytes": 34066944,
+      "sha256": "c8869039c1d92ae772b9a2c3657104e8f214130362f0c1bac543e14a378ba44b",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_r6": 37,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm"
+      ],
+      "manifest_verified": true,
+      "resource_count": 9,
+      "resources_identical_to_parent": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true
+    },
+    "verification": {
+      "name": "QuangNV_FIX16_R4Cancel_R7_StableNormalize_FullSetup_Verification.json",
+      "drive_id": "1S0uA3MRDl0lDT8BH674JlNmbGirWU_My",
+      "bytes": 16130,
+      "sha256": "dd7cb96fbdd5a1fa6967f8157b12d7704421694337d090498189b23fc09045ae"
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Native compiler log and structural readback/packaging verified only. No native Word runtime, full compiled VBA equivalence proof, final AV or signing. No guarantee of repaired geometry, text, Undo/Redo, repeat stability or cancellation before owner acceptance. Keep security protections, stop on warnings. No official release/OTA/V2/AI/Analytics changes."
+  },
+  "fix16_r4cancel_r7_stablenormalize_owner_field_trial": {
+    "date": "2026-12-07",
+    "stage": "OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "build": "fix16_r4cancel_r7_stablenormalize_build_record",
+    "acceptance_pending": [
+      "one-click 3-cell header convergence",
+      "Kính gửi whole-group horizontal center between section margins, one/multiple recipients, separate/merged table",
+      "no extra paragraph border below summary; three required rules only",
+      "title and long summary preservation",
+      "repeat stability, Ctrl+Z/Y, Dừng",
+      "administrative and Party regression, all existing functions",
+      "installation/upgrade/rollback, AV/security clearance"
+    ],
+    "next": "Owner tests copies after security checks. Retain R6 and report exact case, progress.log and before/after files on any failure. No official release or OTA until acceptance."
   }
 }
