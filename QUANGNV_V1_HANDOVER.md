@@ -10,6 +10,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## FIX16-CANCEL A01 — cơ chế dừng an toàn cho V1 — 07/12/2026
+
+- Chủ dự án gửi ảnh Word Not Responding, sửa lỗi chính tả AI 4/6 (66%), 04:34, đã yêu cầu dừng; chưa biết lời gọi nào đang chặn. Yêu cầu mở rộng cho Chuẩn hóa thể thức, Soát lỗi AI, Sửa lỗi AI. Không công bố ảnh, tên tài liệu hoặc nội dung riêng tư.
+- Đúng nguồn R4, CRC và 280/280 hash đạt. Bảng tiến độ chỉ tạo marker .stop; VBA phải poll. WaitForResponse(1) vẫn chờ trên luồng Word; online mở progress sau offline; standalone offline không có QNV31. Có nhánh áp dụng đánh dấu trước khi ném lại lỗi dừng. Done có thể phát trước đóng Undo, snapshot và tổng hợp dấu. ChuanHoa_VanBanDang 1820 dòng kể End Sub, 56 Resume Next, 3 Repaginate trực tiếp, không DoEvents trực tiếp; không quy nguyên nhân duy nhất từ ảnh.
+- Đề xuất latch hủy dùng chung theo operation ID, worker ngoài Word cho tác vụ không COM, xử lý theo lô ngắn trên luồng Word, xác minh snapshot, dừng công việc mới, chỉ hoàn tất lô nhất quán đang chạy. Đóng Undo sở hữu và khôi phục trạng thái trước ACK dừng thật, giữ kết quả hợp lệ, không tự tiếp tục/lưu hay kill Word. Mục tiêu phản hồi nút 250ms và hủy cục bộ khi chờ worker trong 2s chưa đo; lời gọi COM đơn lẻ bị chặn không thể bảo đảm ngắt tức thời. Giữ nguyên đường chèn mẫu R4.
+- [Hồ sơ thiết kế/mô hình thử độc lập](https://drive.google.com/file/d/10aOvDkgm4atVEnomchDiQh9g8twW17o3/view), 9017 byte, SHA-256 `ce4417d4ca982117ee639b9b2d857150ac8c7180eb893d35cdc3581bd80d09fc`, CRC 6 mục, 5/5 hash, metadata khớp và riêng tư. 14 kiểm tra cấu trúc đạt; 15/15 unittest mô hình trạng thái tuần tự đạt, không kiểm IPC/race/COM thực tế. Chưa sửa VBA, Ribbon, bộ cài, chưa biên dịch, chưa chứng minh không treo. A02 worker/adapter, A03 chuẩn hóa theo bước, A04 tích hợp và kiểm thử Word; không phát hành/OTA hay thay chính sách. AI-A02 nghiên cứu trước vẫn chờ và dùng chung hợp đồng dừng. R4 vẫn mốc nền, R3 hoàn nguyên.
+
 ## AI-A01 — nghiên cứu tích hợp QuangNV AI vào V1 — 07/12/2026
 
 - Theo yêu cầu chủ dự án, chỉ nghiên cứu. Đối chiếu nguồn R4 đang hoạt động, 280/280 hash và CRC đạt, với gói nghiên cứu AI M193Y (CRC đạt, manifest engine 47/47, M193V 7/7, M193X 5/5, M193Y 4/4). Không coi M193Y là phiên bản mới nhất tuyệt đối; tìm M194/M193Z/checkpoint không có kết quả, chưa kiểm trọng số hoặc máy Windows.
