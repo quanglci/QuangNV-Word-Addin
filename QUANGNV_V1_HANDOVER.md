@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R5 SafeNormalize Full Setup Universal TEST đang được chủ dự án dùng thử; xác nhận thêm chỉ dấu hoạt động với tiêu đề hai dòng. Tạm dừng thay đổi mã nguồn, chờ phản hồi kiểm thử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — đã lưu mã nguồn ứng viên R8 AdaptiveTitle và bộ BUILD; chưa biên dịch Word. R7 vẫn là Full Setup TEST mới nhất. Chưa nghiệm thu hoặc phát hành R8.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R8 AdaptiveTitle — mã nguồn ứng viên, 07/12/2026
+
+- Chủ dự án giao sửa 5941 và nhận diện trích yếu nhiều dòng, ưu tiên giữ chức năng đã ổn. Dùng đúng R7 Source REVIEW và BUILD kit đã kiểm SHA-256; R7 FullSetup source xác nhận metadata, chưa giải nén lại. Chỉ đổi Module1.bas (150/151 tệp nguồn giữ nguyên; 670/677 thủ tục cũ giữ nguyên, 7 sửa, 11 thêm, không xóa).
+- Sửa helper viền đoạn chỉ truy cập Top/Bottom, cùng story/ô, giữ báo lỗi; bổ sung AdaptiveTitle có điều kiện với vùng tên loại/trích yếu hành chính xác định chắc chắn, giữ nhánh thường, so nội dung chính xác, kiểm neo/vị trí đường kẻ cuối; mở rộng ô tiêu đề xác nhận đủ bằng chứng. Không thay thuật toán riêng Kính gửi, Undo/Redo/Dừng, Ribbon, Home, AI, V2, OTA. Kiểm tra tĩnh 13/13, mô phỏng 35/35, cấu trúc 2 mẫu; chưa chạy Word. Trường hợp mơ hồ dùng nhánh cũ hoặc cảnh báo/dừng, không cam kết tất cả bố cục. Khi chưa có bảng thể thức ban đầu, chuyển soft-break cũ có thể chạy trước nhận diện; đoạn cuối qua trang hoặc hình học không phù hợp sẽ báo lỗi. Vị trí có thể dùng ước lượng cũ.
+- [Nguồn R8](https://drive.google.com/file/d/1pEiRi2W7LwtO2Y3yUw7CQIjXZn9upS8k/view), 14578522 byte, SHA-256 `7ace599fd33842f8bab0a2028d5018c8c7644f36b1dae1a710fc4a1ae3f296ca`, 408 mục manifest. [BUILD kit](https://drive.google.com/file/d/1kGnkcso_h0DEpPd_WtjWWfVqNrslt9Sy/view), 222338 byte, SHA-256 `9be24736267b06281ca5c5ff5e3d9a321d43b233c4be5353e02fab29dc1f1ef3`, 18 mục manifest, 11/12 input giữ nguyên. [Báo cáo](https://drive.google.com/file/d/1-Jteq9AETBc8sEcUsCfHE1-nns9Mou2z/view). Cả ba đã xác minh hash/kích thước, đúng kho V1, quyền chỉ chủ sở hữu.
+- Bước tiếp: giải nén BUILD ZIP trong môi trường Word Windows được phép, đóng Word, chạy `BUILD_FIX16_R4Cancel_R8_AdaptiveTitle.cmd`, nhập BUILD, giữ nguyên chính sách bảo mật; dừng nếu cảnh báo/lỗi. Gửi `QuangNV_V1_FIX16_R4Cancel_R8_AdaptiveTitle_KetQua.zip`. Sau xác minh native readback, mới tích hợp DOTM vào R7, giữ 37 payload còn lại. Kiểm thử trên bản sao, gồm mẫu thường, nhiều dòng, bảng, Kính gửi, Đảng, 38 mẫu, Undo/Redo/Dừng. R7 vẫn là Full Setup TEST gần nhất, R8 chưa biên dịch, chưa có EXE, chưa kiểm bảo mật/runtime, chưa phát hành.
 
 ## Bộ gỡ riêng dòng 26 cũ — 07/12/2026
 
