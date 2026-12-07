@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — đối chiếu mẫu trích yếu dài trước/sau, 07/12/2026
+
+- Chủ dự án xác nhận 2222.docx là kết quả chuẩn hóa mẫu gốc; đối chiếu đúng cặp tệp trong thư viện. Cả hai CRC đạt, 20 đoạn, 1251 ký tự w:t giống hệt theo thứ tự, một bảng, ba đường kẻ logic. Lề phải 1,5 → 1,7 cm; lề trái 3 cm, trên/dưới 2 cm giữ nguyên. Khoảng cách đoạn thân bài trước/sau 6 → 3 pt. Trích yếu vẫn nguyên một đoạn, hiển thị ba dòng khi dựng xem trước; đường kẻ được chuyển neo từ đoạn trắng vào đoạn trích yếu, hiện dưới dòng cuối. Hai đoạn trắng trước thân bài vẫn tồn tại, khoảng trắng còn lớn. Cả hai bản dựng LibreOffice một trang; chưa xác nhận bố cục Word-native hoặc gắn với status của lượt log cụ thể.
+- Dùng làm mẫu kiểm tra hồi quy R9, giữ kết quả xử lý trích yếu dài và chữ nguyên vẹn, không mở rộng phạm vi sửa lỗi 5941 next-phase. Không tự thay đổi khoảng cách hoặc thuật toán khác khi chưa có chỉ đạo. Chỉ lưu thông số cấu trúc, không lưu tệp văn bản/ảnh/nội dung/log thô lên GitHub; chưa sửa mã, chưa tạo bản cài mới.
+
 ## R8 — khoanh vùng lỗi 5941 tại bước duyệt đoạn sau trích yếu, 07/12/2026
 
 - Đọc đủ log mới 268563 byte, 2733 dòng vật lý. Khối 18:30:47–18:35:10 có 13 lượt, 11 STATUS 2, hai STATUS 4 lúc 18:30:47 và 18:31:17; cả hai ghi r8_summary_gap_next_pre:1735, r8_summary_gap_next_pre_state:OWNED sau text6:OK, không tới text7:OK. Cả 13 ghi close1:0:CLOSED;end:CLOSED;undo_available:1; không chứng minh Ctrl+Z thực tế. Ba lượt thành công 18:31:58, 18:32:12, 18:32:25 có r8_title:PLAN, hai hậu kiểm nội dung OK và r8_title_rule:OK. Không có tên tệp từng lượt hoặc hash bản cài trên máy.
