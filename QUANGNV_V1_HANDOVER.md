@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R5 SafeNormalize đã sửa mã nguồn trên cơ sở nhật ký R4 Repair, bổ sung bảo toàn nội dung và kiểm soát bước 5; chờ biên dịch native và nghiệm thu Word.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R5 SafeNormalize đã biên dịch và đóng gói Full Setup Universal TEST; chờ nghiệm thu bảo toàn nội dung và Undo trên Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R5 SafeNormalize — Full Setup TEST — 07/12/2026
+
+- Nhận [kết quả biên dịch](https://drive.google.com/file/d/1L5zpczQkHpb3-JbybJrOzu4adfAdB8GS/view), SHA-256 `f2d989b6c120ad807eaf66c8a00dddba703784fe3bbac14aaf7bcf04ab8adc60`, CRC PASS, 14/14 đầu vào và 2/2 đầu ra đúng hash/kích thước; log HOME CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE. Manifest kit 20/20, nguồn R5 369/369, nguồn R4 Repair 364/364. Không yêu cầu biên dịch lại.
+- Đối chiếu 6/6 mô-đun VBA sau chuẩn hóa case (literal chuỗi giữ nguyên), metadata, khoảng trắng cuối, dòng trống và form preamble; 12/12 luồng form nguyên. DOTM mới SHA-256 `da0cd58411364ac4339944c17a21587b2320b274ff3da6dcedf2b16de78cae3d`, chỉ vbaProject.bin đổi, 40/41 OPC và hai Ribbon giữ nguyên. DLL SHA-256 `05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb`; PE machine, CLR flags/runtime và marker assembly/type/interface/GUID/ProgID khớp bản trước; chưa kiểm đủ bảng metadata và IL tương đương độc lập.
+- [Full Setup Universal TEST](https://drive.google.com/file/d/1hdGelD_fK6uLn_JuKqDCCfICnbVJ5y97/view), 34011136 byte, SHA-256 `0d8b80ca6d3e3a23d81093786277507624e554a56d405ca77d71173628ffa43c`. Go test Linux, vet Windows 386/amd64 và crossbuild GUI 386 PASS. Đọc tên/pointer/dữ liệu Go embed: 38/38 payload và manifest khớp byte, 36 giữ nguyên R4 Repair; chỉ DOTM và Home.dll đổi. 9 tài nguyên PE giữ nguyên; chưa ký.
+- [Nguồn tích lũy và hồ sơ](https://drive.google.com/file/d/18TC_XuniHPtsYn6_C48rFVW5efwoBCZi/view), SHA-256 `5da09dddcf00a5e532c8f8169153706c04805fc67794f8992f2ee707d85e2c5a`, CRC PASS, 382/382 manifest. [Báo cáo kiểm tra](https://drive.google.com/file/d/1TzeM8GSeVOneeTEa0-LYLxvRHbBkIY_7/view), SHA-256 `f6d5b4034edf1199b06e3e53052ff4ec533f60b7128fe067e028da1fa047c76b`. 4/4 tệp Drive khớp hash/kích thước, quyền chỉ chủ sở hữu. Bằng chứng và script tại `02_EVIDENCE/FIX16_R4CANCEL_R5_SAFENORMALIZE_BUILD/`.
+- Chưa nghiệm thu Word/Windows, bảo toàn nội dung, Ctrl+Z/Ctrl+Y, chuẩn hóa liên tiếp, Dừng, hồi quy, cài/nâng cấp/rollback và AV cuối. Kiểm thử trên bản sao tài liệu, không thay đổi bảo vệ, dừng nếu có cảnh báo/chặn. Nếu lỗi gửi state-code NORMALIZE UNDO/STATUS và menu Undo. Giữ FIX15 R4 và các bản trước; không đổi V2/AI/Analytics/OTA, không phát hành chính thức.
 
 ## FIX16 R4Cancel R5 SafeNormalize — sửa nguồn theo nhật ký thực tế — 07/12/2026
 
