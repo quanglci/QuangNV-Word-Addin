@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R4 đã biên dịch, đóng gói Full Setup TEST và kiểm 38/38 payload; giữ nguyên nhóm Undo R3 đã được chủ dự án xác nhận đạt. Chờ nghiệm thu tốc độ, nhấp nháy, bố cục và Undo trên R4.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — chủ dự án xác nhận R4 đã sửa OK; lấy R4 làm mốc nguồn V1 đang hoạt động tốt, giữ R3 hoàn nguyên. Chưa phát hành chính thức.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Chủ dự án xác nhận FIX15 R4 đã sửa OK — 07/12/2026
+
+- Sau khi nhận bộ cài R4 và danh sách kiểm tra tốc độ, cửa sổ tạm, nhấp nháy, Undo hai nhóm mẫu, thể thức, chủ dự án phản hồi: “ok, đã sửa ok”. Ghi nhận xác nhận chung đạt đợt sửa; chưa có số đo tốc độ, kết quả riêng từng mục, hash bản cài thực tế, Redo hoặc đủ 718 ca hồi quy.
+- Dùng [nguồn tích lũy R4](https://drive.google.com/file/d/1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF/view) SHA-256 `0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b` và [bộ cài TEST R4](https://drive.google.com/file/d/14T_acYrYeyuZUy2oH2xlQy0v0c23LhSx/view) SHA-256 `f061742a8786966c60205bac00156ce3b35722ca6a70f5a1f670c97d644fa5b8` làm mốc đang hoạt động tốt cho yêu cầu V1 tiếp theo. Giữ nguyên mốc R3 để hoàn nguyên; không sửa lại những nội dung đã đạt nếu không có yêu cầu.
+- Chỉ lưu xác nhận và mốc bàn giao V1; không thay mã nguồn, bộ cài, bảo mật, V2, AI, Analytics hoặc OTA. Chưa ký số, chưa có nghiệm thu độc lập hoặc phê duyệt phát hành chính thức. Chờ nhiệm vụ tiếp theo do chủ dự án giao.
 
 ## Full Setup TEST FIX15 R4 — 07/12/2026
 
