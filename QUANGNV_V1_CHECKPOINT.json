@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 accepted baseline. Latest compiled TEST R4Cancel R3 Undo owner reported three regressions. Active source-only R4Cancel R4 Repair candidate; prior archives preserved.",
+  "baseline_note": "FIX15 R4 remains owner-accepted working baseline. R4Cancel R2 owner reported normalization and cancellation working but Undo failed; R3 Undo owner reported three normalization regressions. R4 Repair is latest compiled TEST, runtime acceptance pending. Keep historical builds and R4 rollback.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Authorized Word development environment; extract new kit, save and close Word normally, run BUILD_FIX16_R4Cancel_R4_Repair.cmd, enter BUILD, close developer Word normally and send QuangNV_V1_FIX16_R4Cancel_R4_Repair_KetQua.zip. Stop on warnings/errors or security block, do not change protections. Verify 14 inputs and native readback before packaging TEST. Test copies of supplied original demo and both document families, combined/title-only/cong van, lines/tables/sections, one Ctrl+Z and Ctrl+Y, three successive normalizations and cancellation, other features regression. If issue persists collect NORMALIZE UNDO and NORMALIZE STATUS state codes and actual Word Undo dropdown. No official release.",
-  "last_completed": "R4 Repair source patch and compiler kit, 32 static assertions, 197 abstract cases, 149/151 current files unchanged; private Drive archive metadata verified. Native compile and Word acceptance pending.",
+  "next": "No repeat compile. Test R4 Repair in authorized Word environment, normal protections intact; stop on security warning/block. On copies of supplied original Demo and Hành chính/Đảng samples, verify correct normalization/layout, header/summary lines, one Ctrl+Z restoring pre-normalization, Ctrl+Y, three consecutive normalizations, stop and full old-feature regression. If failed collect NORMALIZE UNDO and NORMALIZE STATUS state codes and Word Undo dropdown, exact installed version. Installation/upgrade/rollback 32/64-bit, signing and final security validation pending. No official release/OTA until acceptance and applicable gates.",
+  "last_completed": "Received R4 Repair compiler results; verified 14 inputs, 2 outputs, 6 normalized source modules, 12 form streams, exact checked COM metadata versus R3, 38 embedded payloads plus manifest, 36 unchanged exact R3 bytes and R4 manifest hashes. Go test/vet/crossbuild passed; 4/4 private Drive files verified. TEST only.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,34 +131,34 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R3 Undo",
+    "version": "1.0.1 FIX16 R4Cancel R4 Repair",
     "status": "FULL_SETUP_TEST / NATIVE_COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "fix16_r4cancel_r2_build_record",
-    "source_candidate": "fix16_r4cancel_r3_undo_source_candidate",
+    "parent": "fix16_r4cancel_r3_undo_build_record",
+    "source_candidate": "fix16_r4cancel_r4_repair_source_candidate",
     "r4_baseline": "fix15_r4_build_record",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R3_Undo_KetQua.zip",
-      "drive_id": "1YtiJOWoHoi9u1jDWFi6YhEMJZkvdraLF",
-      "bytes": 1329167,
-      "sha256": "c8b7980fd5f4f52bafcec5cc29e42d8eb002e8ca78bc9e792d8bb00da3ef5fc6",
+      "name": "QuangNV_V1_FIX16_R4Cancel_R4_Repair_KetQua.zip",
+      "drive_id": "1hPi8Vae8t4stSq8b6u8w8DmU4_lC3g8K",
+      "bytes": 1339180,
+      "sha256": "face31e39e977d2a96661787dda69cf58ff1b4df0763315181d70cb6d35703db",
       "crc": "PASS",
       "zip_entries": 6,
       "input_hash_matches": 14,
       "output_hash_matches": 2,
       "log": "HOME CSC EXIT 0; VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
       "readback_dotm": {
-        "bytes": 1241273,
-        "sha256": "785957e3577d2e12f2dad6c9bd9ce69c1e8d0cea4a6ba8ead446c291f72a0d1c"
+        "bytes": 1250511,
+        "sha256": "8ab286420cc68706bc41dfcdfa5718d0577b3f1f5a0e265d21931aa2d183f598"
       },
       "source_matches": 6,
       "form_stream_matches": 12,
+      "source_comparison": "Case-insensitive source lines after stripping metadata, blank lines, trailing whitespace and form preamble; quoted literals checked exact",
       "only_changed_normalized_module": "Module1"
     },
     "dotm": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R3_Undo_Integrated_TEST.dotm",
-      "bytes": 1277508,
-      "sha256": "bfc811d5da2f67958f341326f28282477472df7831aa838f5c23785e71cfa9e7",
-      "vba_project_sha256": "92bda86ef31c0a39df1d3427702786f508ee00812e9dda054dc0b5b1ee705b18",
+      "bytes": 1287266,
+      "sha256": "b7fa513b865707332edb515f2e9908a953f4919e36490eade674bc7ec7f533ae",
+      "vba_project_sha256": "6d06151ecd6f00620519a87397a3ac98e41b78dd28fec8bc78de7587ff93013d",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "internal_relationships": 51,
@@ -166,32 +166,32 @@
       "ribbon_xml_unchanged": 2
     },
     "home": {
-      "bytes": 223744,
-      "sha256": "cfb808ed97d9db8434f39c67f6cc89d517734c01e4d29fd35826cf03cfb4b545",
+      "bytes": 224768,
+      "sha256": "d7aa8eb45f69a79f107c8facad2dff00d5eb03fa50f477ce870264b626f3fa19",
       "assembly_name": "Unified30_TT_Test",
       "assembly_version": "0.0.0.0",
-      "metadata_checks": "Checked Assembly, CLI flags, CLR, target TypeDef, base, InterfaceImpl, assembly/target custom attribute blobs incl GUID/ProgID and six AssemblyRef identities. All checked fields equal R2 and R4. No independent IL equivalence or runtime COM validation."
+      "metadata_checks": "Compared PE/CLR flags, assembly identity, target class and interfaces, relevant assembly/type custom attribute blobs and 6 AssemblyRef identities to exact R3. Equal checked fields; not independent IL equivalence or runtime."
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R3_Undo_Universal_TEST.exe",
-      "drive_id": "1F8-jPvBzQMNJieLjbrkjygTn99Wntd6b",
-      "bytes": 33982976,
-      "sha256": "ed01c73f0dcd10fc2dfd367f4b15b1b60190807e43ec14d1324c960c134ac9b4",
-      "manifest_sha256": "b6b0da9a43fc553ee93b930c1c783be5d6b819cd4d6e678769c326e85897097b",
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R4_Repair_Universal_TEST.exe",
+      "drive_id": "1fXFPxw1Hk4Pd6EMyemZals2GZeKGNXe9",
+      "bytes": 33993728,
+      "sha256": "517d2cc64636019adefd4441b538b28ffd44e94635976226f985c9e32e87ef1c",
+      "manifest_sha256": "9e645565f841d9fe3a0878fc77b889b650dc062ae00d80b25bd94d9ffc44a3b4",
       "embedded_payloads_verified": 38,
-      "unchanged_payloads_r2": 36,
-      "unchanged_payloads_r4": 36,
+      "unchanged_payloads_r3_exact_bytes": 36,
+      "unchanged_payloads_r4_hashes": 36,
       "changed_payloads": [
         "word_startup/QuangNV.dotm",
         "local/AI_UI_V535/COM/QuangNV.Home.dll"
       ],
-      "setup_source_entries": 51,
-      "unchanged_setup_source_entries": 50,
-      "changed_setup_source_entries": [
+      "setup_archive_entries_including_payload_source_files": 82,
+      "setup_archive_entries_unchanged": 81,
+      "changed_setup_archive_entries": [
         "manifest.json"
       ],
       "resource_count": 9,
-      "resources_identical_to_r2_and_r4": true,
+      "resources_identical_to_r3": true,
       "authenticode_present": false,
       "pe_machine": "i386",
       "gui": true,
@@ -199,10 +199,10 @@
       "uiAccess": false
     },
     "verification": {
-      "name": "QuangNV_FIX16_R4Cancel_R3_Undo_FullSetup_Verification.json",
-      "drive_id": "1GmWN9swtVbzvaLvtRZb_tiU1xWIZDLmW",
-      "bytes": 27839,
-      "sha256": "ff6b71265f634bc9f47faf0893d232525a0565fc181b95646ba6eec888a73a0d"
+      "name": "QuangNV_FIX16_R4Cancel_R4_Repair_FullSetup_Verification.json",
+      "drive_id": "17Aoez8QgJRDpyuFnivrJsRT1l2mBJBw9",
+      "bytes": 25156,
+      "sha256": "d766ace55aee9537884b1a0e868f2b83ca1f9e463cbea2106c20442233b0d388"
     },
     "tests": {
       "go_linux": "PASS",
@@ -214,7 +214,7 @@
       "AV_final_EXE": "NOT_RUN",
       "signing": "NOT_SIGNED"
     },
-    "limits": "R2 normalization and cancellation reported working, Undo reported failing. R3 real Word/Windows installation, Undo/Redo, stop, background cases, latency and full regression not run. No proof of C# source/IL equivalence; cooperative stop cannot interrupt a blocked native COM call. Unsigned TEST; final AV/security clearance and actual x86/x64 runtime not established. Preserve security and release gates. No official release, OTA, V2, standalone AI or Analytics changes."
+    "limits": "Not independently executed on Windows/Word. No proof of C# source/IL equivalence, single-step Undo/Redo, repeat normalization, correct runtime layout, cancellation or full regression. No final AV/security clearance; unsigned TEST. Retain existing protections and release gates. No official release/OTA, V2, standalone AI or Analytics changes."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -644,22 +644,22 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R3 Undo",
+    "version": "1.0.1 FIX16 R4Cancel R4 Repair",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
     "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
     "archive": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R3_Undo_FullSetup_Source_Handover.zip",
-      "drive_id": "13z3F2mQZuQsBt_l9C5X1woJXSft6IU2Z",
-      "bytes": 14315567,
-      "sha256": "ef9dc3d8ed0c611d5fbff66b2b30a3afb69f2ee4ba030a64f5e0e8dd822c4937",
-      "entries": 345,
-      "manifest_verified": 344,
+      "name": "QuangNV_V1_FIX16_R4Cancel_R4_Repair_FullSetup_Source_Handover.zip",
+      "drive_id": "1NgerZjdeHx4guKRCqnHuTyBA_mGpQrSe",
+      "bytes": 14376766,
+      "sha256": "7f404b1a1c022fcfd94f6d2f699a1a33cc628d9886ad5baeb8e02920e8cb6216",
+      "entries": 365,
+      "manifest_verified": 364,
       "crc": "PASS",
-      "candidate_entries_unchanged": 319,
-      "role": "Cumulative source, current setup manifest and native readback/build verification. 319/321 candidate entries unchanged, changed only current setup manifest and README; new evidence 02_EVIDENCE/FIX16_R4CANCEL_R3_UNDO_BUILD/. Original readback and installer archived separately. Not independently complete binary build tree."
+      "candidate_entries_unchanged": 349,
+      "role": "Cumulative source, updated current setup manifest and exact native compile logs/build verification. 349/351 source candidate entries unchanged; changed only README and current setup manifest; evidence 02_EVIDENCE/FIX16_R4CANCEL_R4_REPAIR_BUILD/. Original readback and installer archived separately. Not independently complete binary build tree."
     },
-    "drive_verification": "4/4 new files verified SHA-256 and length, owner-only permissions.",
-    "limits": "R2 normalization and cancellation reported working, Undo reported failing. R3 real Word/Windows installation, Undo/Redo, stop, background cases, latency and full regression not run. No proof of C# source/IL equivalence; cooperative stop cannot interrupt a blocked native COM call. Unsigned TEST; final AV/security clearance and actual x86/x64 runtime not established. Preserve security and release gates. No official release, OTA, V2, standalone AI or Analytics changes."
+    "drive_verification": "4/4 new files verified size, SHA-256 and owner-only permissions.",
+    "limits": "Not independently executed on Windows/Word. No proof of C# source/IL equivalence, single-step Undo/Redo, repeat normalization, correct runtime layout, cancellation or full regression. No final AV/security clearance; unsigned TEST. Retain existing protections and release gates. No official release/OTA, V2, standalone AI or Analytics changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -708,7 +708,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r4_repair_source_candidate",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r4_repair_build_record",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -2656,7 +2656,7 @@
   "fix16_r4cancel_r4_repair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R4 Repair",
-    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_PENDING / NOT_RUNTIME_ACCEPTED",
+    "status": "SOURCE_COMPILED / TEST_PACKAGED / SEE_FIX16_R4CANCEL_R4_REPAIR_BUILD_RECORD / NOT_RUNTIME_ACCEPTED",
     "parent": "fix16_r4cancel_r3_undo_source_handover",
     "parent_sha256": "ef9dc3d8ed0c611d5fbff66b2b30a3afb69f2ee4ba030a64f5e0e8dd822c4937",
     "r4_parent_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
@@ -2702,5 +2702,111 @@
     },
     "limits": "Actual Word Undo/Redo, repeat, normalization layout and stop not verified. Native shape or layout operations can interrupt Undo. A leftover foreign/unidentified group is not closed by this patch; save a safe copy and close/reopen Word normally. No guarantees from source/model checks. No release/OTA/protection/V2/AI/Analytics changes.",
     "next": "Authorized Word development environment; extract new kit, save and close Word normally, run BUILD_FIX16_R4Cancel_R4_Repair.cmd, enter BUILD, close developer Word normally and send QuangNV_V1_FIX16_R4Cancel_R4_Repair_KetQua.zip. Stop on warnings/errors or security block, do not change protections. Verify 14 inputs and native readback before packaging TEST. Test copies of supplied original demo and both document families, combined/title-only/cong van, lines/tables/sections, one Ctrl+Z and Ctrl+Y, three successive normalizations and cancellation, other features regression. If issue persists collect NORMALIZE UNDO and NORMALIZE STATUS state codes and actual Word Undo dropdown. No official release."
+  },
+  "fix16_r4cancel_r4_repair_build_record": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R4 Repair",
+    "status": "FULL_SETUP_TEST / NATIVE_COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r3_undo_build_record",
+    "source_candidate": "fix16_r4cancel_r4_repair_source_candidate",
+    "r4_baseline": "fix15_r4_build_record",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R4_Repair_KetQua.zip",
+      "drive_id": "1hPi8Vae8t4stSq8b6u8w8DmU4_lC3g8K",
+      "bytes": 1339180,
+      "sha256": "face31e39e977d2a96661787dda69cf58ff1b4df0763315181d70cb6d35703db",
+      "crc": "PASS",
+      "zip_entries": 6,
+      "input_hash_matches": 14,
+      "output_hash_matches": 2,
+      "log": "HOME CSC EXIT 0; VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "readback_dotm": {
+        "bytes": 1250511,
+        "sha256": "8ab286420cc68706bc41dfcdfa5718d0577b3f1f5a0e265d21931aa2d183f598"
+      },
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "source_comparison": "Case-insensitive source lines after stripping metadata, blank lines, trailing whitespace and form preamble; quoted literals checked exact",
+      "only_changed_normalized_module": "Module1"
+    },
+    "dotm": {
+      "bytes": 1287266,
+      "sha256": "b7fa513b865707332edb515f2e9908a953f4919e36490eade674bc7ec7f533ae",
+      "vba_project_sha256": "6d06151ecd6f00620519a87397a3ac98e41b78dd28fec8bc78de7587ff93013d",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "internal_relationships": 51,
+      "external_relationships": 0,
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "bytes": 224768,
+      "sha256": "d7aa8eb45f69a79f107c8facad2dff00d5eb03fa50f477ce870264b626f3fa19",
+      "assembly_name": "Unified30_TT_Test",
+      "assembly_version": "0.0.0.0",
+      "metadata_checks": "Compared PE/CLR flags, assembly identity, target class and interfaces, relevant assembly/type custom attribute blobs and 6 AssemblyRef identities to exact R3. Equal checked fields; not independent IL equivalence or runtime."
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R4_Repair_Universal_TEST.exe",
+      "drive_id": "1fXFPxw1Hk4Pd6EMyemZals2GZeKGNXe9",
+      "bytes": 33993728,
+      "sha256": "517d2cc64636019adefd4441b538b28ffd44e94635976226f985c9e32e87ef1c",
+      "manifest_sha256": "9e645565f841d9fe3a0878fc77b889b650dc062ae00d80b25bd94d9ffc44a3b4",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_r3_exact_bytes": 36,
+      "unchanged_payloads_r4_hashes": 36,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm",
+        "local/AI_UI_V535/COM/QuangNV.Home.dll"
+      ],
+      "setup_archive_entries_including_payload_source_files": 82,
+      "setup_archive_entries_unchanged": 81,
+      "changed_setup_archive_entries": [
+        "manifest.json"
+      ],
+      "resource_count": 9,
+      "resources_identical_to_r3": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true,
+      "requested_execution_level": "asInvoker",
+      "uiAccess": false
+    },
+    "verification": {
+      "name": "QuangNV_FIX16_R4Cancel_R4_Repair_FullSetup_Verification.json",
+      "drive_id": "17Aoez8QgJRDpyuFnivrJsRT1l2mBJBw9",
+      "bytes": 25156,
+      "sha256": "d766ace55aee9537884b1a0e868f2b83ca1f9e463cbea2106c20442233b0d388"
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Not independently executed on Windows/Word. No proof of C# source/IL equivalence, single-step Undo/Redo, repeat normalization, correct runtime layout, cancellation or full regression. No final AV/security clearance; unsigned TEST. Retain existing protections and release gates. No official release/OTA, V2, standalone AI or Analytics changes."
+  },
+  "fix16_r4cancel_r4_repair_source_handover": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R4 Repair",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R4_Repair_FullSetup_Source_Handover.zip",
+      "drive_id": "1NgerZjdeHx4guKRCqnHuTyBA_mGpQrSe",
+      "bytes": 14376766,
+      "sha256": "7f404b1a1c022fcfd94f6d2f699a1a33cc628d9886ad5baeb8e02920e8cb6216",
+      "entries": 365,
+      "manifest_verified": 364,
+      "crc": "PASS",
+      "candidate_entries_unchanged": 349,
+      "role": "Cumulative source, updated current setup manifest and exact native compile logs/build verification. 349/351 source candidate entries unchanged; changed only README and current setup manifest; evidence 02_EVIDENCE/FIX16_R4CANCEL_R4_REPAIR_BUILD/. Original readback and installer archived separately. Not independently complete binary build tree."
+    },
+    "drive_verification": "4/4 new files verified size, SHA-256 and owner-only permissions.",
+    "limits": "Not independently executed on Windows/Word. No proof of C# source/IL equivalence, single-step Undo/Redo, repeat normalization, correct runtime layout, cancellation or full regression. No final AV/security clearance; unsigned TEST. Retain existing protections and release gates. No official release/OTA, V2, standalone AI or Analytics changes."
   }
 }
