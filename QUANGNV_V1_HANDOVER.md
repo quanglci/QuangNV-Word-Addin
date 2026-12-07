@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R8 AdaptiveTitle đã biên dịch theo nhật ký và đóng gói Full Setup Universal TEST; chờ kiểm thử thực tế. Giữ R7 làm mốc dự phòng; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — đã lưu đầy đủ mốc R8 TEST, lỗi 5941 và phản hồi phải chuẩn hóa hai lần; R9 chưa thực hiện. Giữ R7 dự phòng, chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Mốc tiếp tục dự án — lưu theo yêu cầu chủ dự án, 07/12/2026
+
+- Phiên bản mới nhất vẫn là R8 AdaptiveTitle Full Setup Universal TEST. [Bộ cài R8](https://drive.google.com/file/d/1GAnNzmyKRWUNBTQvJ6gtr5fNAXJia5rN/view), [mã nguồn tích lũy R8](https://drive.google.com/file/d/1ksryjO9qn2AjSshQ2H8UD73SZw5NTaQh/view), [báo cáo xác minh](https://drive.google.com/file/d/1AE0Nm_4ETf1Ez6nWZA4UwyhU4JxCKKWx/view). Giữ R7 dự phòng; chưa phát hành chính thức.
+- Hai việc chưa xong: lỗi VBA 5941 pha r8_summary_gap_next_pre ở duyệt đoạn sau trích yếu trong ô gộp (đã khoanh pha, chưa xác định chính xác câu lệnh); chuẩn hóa trích yếu dài vẫn cần hai lần bấm (chưa xác định nguyên nhân). Cặp mẫu trước/sau 2222.docx đã đối chiếu, giữ đủ 1251 ký tự và 20 đoạn; dùng làm ca hồi quy, không coi là nghiệm thu lần bấm đầu.
+- R9 chưa sửa mã, chưa biên dịch/đóng gói. Khi chủ dự án giao thực hiện: vá hẹp 5941, điều tra thứ tự định dạng/cập nhật bố cục, hiệu chỉnh cục bộ có giới hạn trong một nhóm Undo nếu đủ căn cứ. Yêu cầu một lần bấm đạt, lần sau không thay đổi đáng kể; không tự chạy lại toàn bộ hai lần, không che cảnh báo. Bảo toàn AdaptiveTitle, nội dung, Kính gửi, Đảng, Undo/Redo/Dừng, Ribbon, mẫu và toàn bộ tính năng đã chạy ổn; không đổi V2, AI, Analytics hoặc OTA.
+- Hiện chủ dự án báo nút gửi tệp bị mờ trên ChatGPT, chưa rõ nguyên nhân; chưa nhận thêm tệp sau phản hồi hai lần bấm. Có thể tiếp tục bằng lệnh MỞ V1 ở trên trong chat mới hoặc liên kết Drive riêng. Chỉ lưu mốc bàn giao; không thay đổi nguồn/bộ cài hoặc lưu tài liệu/log thô lên GitHub.
 
 ## R8 — chuẩn hóa vẫn cần hai lần bấm, 07/12/2026
 
