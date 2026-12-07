@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 remains owner-accepted working V1 baseline. Latest assembled TEST is FIX16 R4Cancel R2 (native compilation and embedded payload readback verified, runtime acceptance pending). FIX16 R1/R2/R3 and first R4Cancel are historical unaccepted candidates. Do not use them as active base.",
+  "baseline_note": "FIX15 R4 remains owner-accepted baseline. Latest compiled TEST R4Cancel R2 reported normalization and stop working but Undo fails to restore pre-normalization. R4Cancel R3 Undo source-only candidate is active; R2 build and all previous milestones retained.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "No repeat native compile. Keep FIX15 R4 rollback/working baseline. Test R4Cancel R2 only in authorized Windows/Word environment with normal protections intact; stop if security warning or block. Validate both normalization paths, success/stop reporting, Ctrl+Z, responsiveness, no unwanted partial changes, and R4 full regression, installation x86/x64/rollback. Do not publish/OTA until authorized acceptance and applicable security gates. Report actual installed version and failures; do not promise instant interruption of blocked COM.",
-  "last_completed": "Received R4Cancel R2 native results; 14 inputs, 2 outputs, 6 VBA normalized source modules, 12 form streams, checked Home metadata and 38 embedded payloads verified. Standard Go tests/vet/build passed, 4/4 private Drive artifacts verified. TEST only.",
+  "next": "Authorized Word development environment: extract new kit, close Word normally, BUILD_FIX16_R4Cancel_R3_Undo.cmd, enter BUILD; review outputs and close developer Word normally; return QuangNV_V1_FIX16_R4Cancel_R3_Undo_KetQua.zip. Stop if blocked/warnings/errors; do not alter protections. Verify readback, then package TEST with only DOTM and Home DLL changed. Test one Ctrl+Z and Ctrl+Y in both Hành chính/Đảng with/without labels, default/white/colored background, prior user edits, stop and legacy regression. If failure, collect NORMALIZE UNDO state-only line and actual Word Undo dropdown; do not auto undo/save. No official release.",
+  "last_completed": "Prepared R4Cancel R3 Undo source and compiler kit, verified 35 static checks, 1280 abstract model cases and private Drive archive metadata; Word/native compile pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -231,6 +231,11 @@
       "date": "2026-12-07",
       "report": "Chuẩn hóa xong cũng lỗi; sửa đúng yêu cầu trước, giữ nguyên toàn bộ FIX15 R4; thêm cơ chế dừng khi chuẩn hóa, tránh treo Word. Phiên bản đang cài và nguyên nhân lỗi lần báo mới chưa xác định độc lập.",
       "baseline": "FIX15 R4",
+      "installed_version_verified": false
+    },
+    "fix16_r4cancel_r2_undo_20261207": {
+      "report": "Chuẩn hóa và Dừng hoạt động theo phản hồi chủ dự án; Undo không trở về trước chuẩn hóa. Chưa xác định độc lập hash bản cài, tài liệu, nhóm thao tác hay nguyên nhân duy nhất.",
+      "date": "2026-12-07",
       "installed_version_verified": false
     }
   },
@@ -696,7 +701,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r2_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r3_undo_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -2483,5 +2488,56 @@
     },
     "drive_verification": "4/4 new files verified SHA-256 and length, owner-only permissions.",
     "limits": "Actual Word/Windows installation, runtime normalization, cancellation, Ctrl+Z, latency and full regression not run. Cooperative stop cannot interrupt a blocked native COM call, partial formatting possible; direct legacy VBA path is unchanged. No independent C# source/IL equivalence proof. Unsigned TEST; no final AV/security clearance. Preserve all existing protection and release gates, no official release/OTA, no V2/AI/Analytics changes."
+  },
+  "fix16_r4cancel_r3_undo_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R3 Undo",
+    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_PENDING / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r2_source_handover",
+    "parent_sha256": "c8d8770049570e402ded4a609f92767acafbcb51a686145fa0522a0c902b4634",
+    "r4_parent_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+    "owner_report": "Chuẩn hóa và Dừng hoạt động theo phản hồi chủ dự án; Undo không trở về trước chuẩn hóa. Chưa xác định độc lập hash bản cài, tài liệu, nhóm thao tác hay nguyên nhân duy nhất.",
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R3_Undo_Source_REVIEW.zip",
+      "drive_id": "1kGcu5Y6tzWUmhsBIDqsO0DGB2RMaarae",
+      "bytes": 14266986,
+      "sha256": "3df090f086349e1c9e623fc71d16fae310fed1521de8382578cc1bb4445ea0bb",
+      "entries": 321,
+      "manifest_verified": 320,
+      "crc": "PASS",
+      "owner_only": true
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R3_Undo_BUILD.zip",
+      "drive_id": "1MF1W1RV-vm803x5zemqs6iOxU-4QVGH5",
+      "bytes": 271619,
+      "sha256": "c31f68647e17ada612ef3a405e97f0b5feb229a7ede80bc134c79e75c851bdde",
+      "entries": 21,
+      "manifest_verified": 20,
+      "inputs": 14,
+      "unchanged_inputs_from_R2": 12,
+      "input_manifest_sha256": "699e266673947575c391f9042aeaadc3ac802596d6d155340ea77420acc05477",
+      "owner_only": true
+    },
+    "changes": {
+      "module1_sha256": "d1e2b7e212c8f116ee04e792a4164f79c46c773bb6162283876353fc91c661ca",
+      "home_sha256": "0c5eb9125bb764a55e7e6674d2760fc21639dc16722742fff41a015545b7b932",
+      "unchanged_R2_current_files": 149,
+      "total_current_files": 151,
+      "vba_procedures": "637 to 644; 633 unchanged, 4 changed, 7 added, none removed",
+      "summary": "C# original exact label recognition retained; pass bounded in-memory descriptors, snapshot paragraph/character format and restore only inside original VBA-owned native UndoRecord. No post-macro label formatting writes. Default/no-fill or already white document background skips redundant drawing fill assignment in COM normalization; genuinely nonwhite still set white, template/legacy direct paths unchanged. Trace ownership at forced checkpoints, background and closing; only state codes in existing progress.log. Check active document, do not close foreign record, no auto undo/save/key override. Normalizer core exact R2 and 31 checkpoints unchanged; stop channel and progress window unchanged. Setup manifest remains R2 historical binary manifest, not R3.",
+      "limits": "Source only; R2 reported normalization/stop work but Undo failure. Identified defects are plausible contributors, not proven sole cause. If Word closes group early, cannot guarantee single-step undo; do not restore labels outside record, report guard failure when labels exist. Colored background conversion remains, may affect Undo. No runtime or native compile test. No changes to R4 or R2 installers, V2, AI, Analytics, OTA or protections."
+    },
+    "verification": {
+      "r4_manifest": "280/280",
+      "r2_full_source_manifest": "314/314",
+      "r2_kit_manifest": "20/20",
+      "static_checks": 35,
+      "abstract_model_cases": 1280,
+      "word_runtime": "NOT_RUN",
+      "native_compile": "NOT_RUN",
+      "drive": "2/2 size/SHA-256 and owner-only metadata verified"
+    },
+    "next": "Authorized Word development environment: extract new kit, close Word normally, BUILD_FIX16_R4Cancel_R3_Undo.cmd, enter BUILD; review outputs and close developer Word normally; return QuangNV_V1_FIX16_R4Cancel_R3_Undo_KetQua.zip. Stop if blocked/warnings/errors; do not alter protections. Verify readback, then package TEST with only DOTM and Home DLL changed. Test one Ctrl+Z and Ctrl+Y in both Hành chính/Đảng with/without labels, default/white/colored background, prior user edits, stop and legacy regression. If failure, collect NORMALIZE UNDO state-only line and actual Word Undo dropdown; do not auto undo/save. No official release."
   }
 }
