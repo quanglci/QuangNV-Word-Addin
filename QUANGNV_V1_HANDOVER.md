@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R1 bị báo lỗi chuẩn hóa. Chủ dự án xác nhận phải giữ nền FIX15 R4; FIX16 R3 R4Base đã chuẩn bị nguồn và gói biên dịch, chưa nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel đã sửa ở mức mã nguồn trên nền FIX15 R4; chờ biên dịch và kiểm thử Word thực tế. FIX16 R1 bị báo lỗi chuẩn hóa; R2/R3 chưa nghiệm thu, không dùng làm nền.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,15 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel — khôi phục logic R4, dừng chuẩn hóa an toàn — 07/12/2026
+
+- Chủ dự án báo chuẩn hóa xong vẫn lỗi, yêu cầu giữ toàn bộ chức năng FIX15 R4 và bổ sung dừng/chống treo. Chưa xác minh phiên bản đang cài hoặc nguyên nhân chính xác của báo lỗi mới. Dùng đúng nguồn tích lũy R4 đã kiểm SHA-256 `0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b`, 280/280 manifest; không nối tiếp bản vá R1/R2/R3.
+- Chỉ thay 2/151 tệp hiện hành: Module1.bas và QuangNV.Progress.cs. 149 tệp còn lại byte-identical; 634→637 thủ tục VBA (631 giữ nguyên, 3 sửa, 3 thêm, không xóa). Giữ thân định dạng gốc R4 khi loại checkpoint/metadata mới, đường kết quả/mã hiệu và Undo chuẩn hóa bình thường của R4. Chỉ tác động hai callback COM chuẩn hóa Hành chính/Đảng; Ribbon, AI, mẫu, các chức năng khác và đường VBA trực tiếp cũ không đổi.
+- Tiến độ chuẩn hóa chạy UI trên STA riêng trong tiến trình Word, có Dừng xử lý/Esc/X, marker riêng cho mỗi lượt, latch, 31 checkpoint an toàn và giới hạn đọc tín hiệu 50ms (không phải cam kết thời gian phản hồi). Không gọi Word COM trên luồng UI, không thêm DoEvents. Dừng chỉ ở điểm an toàn, đóng nhóm Undo thuộc thao tác nếu xác minh được, không tự lưu, tự hoàn tác hoặc kill Word; có thể còn định dạng đã thực hiện. Không bật hoàn tác đặc biệt cho lượt bị dừng. Ctrl+Z thực tế chưa nghiệm thu.
+- Đạt 24/24 kiểm tra tĩnh, 384 trường hợp mô hình trạng thái tuần tự; không phải chạy VBA/C#/Word thực. Word STA vẫn xử lý đồng bộ, COM/Repaginate đang kẹt không thể bị ngắt cưỡng bức. Chưa chứng minh Word không treo hoặc dừng ngay mọi lúc; nếu cần phải thiết kế xử lý theo lô ngắn trả quyền điều khiển Word, sau khi xác minh hồi quy. Không khẳng định đã giải quyết lỗi thực tế.
+- [Nguồn tích lũy REVIEW](https://drive.google.com/file/d/1-TxtoYx-7FRo7qBQUUcub6H7TCrwKby3/view) — 14177808 byte, SHA-256 `f88a93557eba23577ff4a52028b12e0dbbd61680bed214e9b2d8d54bf2587a32`, CRC PASS, 286/286 manifest, bằng chứng/diff tại `02_EVIDENCE/FIX16_R4CANCEL/`. [Bộ biên dịch](https://drive.google.com/file/d/1RxtMYqNSBqcq6n8GuG2NMmw59SbKjvLI/view) — 268688 byte, SHA-256 `07f19c06b95e2e74534b1d42f41382926e92bf922b447643492cd52b9ea88640`, CRC PASS, 20/20 manifest, 14 đầu vào. Đã đối chiếu metadata Drive 2/2, kho riêng chỉ chủ sở hữu. Giữ nguyên bản cài R4; chưa có EXE mới.
+- Bước tiếp: trong môi trường phát triển Windows/Word được phép, giải nén bộ BUILD vào thư mục mới, đóng Word bình thường, chạy `BUILD_FIX16_R4Cancel.cmd`, nhập `BUILD`; đóng Word phát triển bình thường và gửi `QuangNV_V1_FIX16_R4Cancel_KetQua.zip`. Dừng nếu có cảnh báo/chặn, không thay đổi bảo vệ. Kiểm đầu ra C#/VBA, đúng định danh assembly R4, bảo toàn thành phần R4 trước khi đóng gói TEST. Nghiệm thu hai chuẩn hóa, thông báo, Undo, dừng nhiều giai đoạn, đáp ứng Word và hồi quy chức năng R4. Không đổi V2, AI riêng, analytics, OTA; không phát hành chính thức. Checkpoint trỏ ứng viên mới; FIX16 R1/R2/R3 chỉ là lịch sử chưa được chấp thuận.
 
 ## FIX16 R3 — trở về đúng nền FIX15 R4, chỉ tối ưu dừng/chống treo — 07/12/2026
 
