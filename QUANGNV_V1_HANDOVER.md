@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R5 SafeNormalize đã biên dịch và đóng gói Full Setup Universal TEST; chờ nghiệm thu bảo toàn nội dung và Undo trên Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R5 SafeNormalize Full Setup Universal TEST đang được chủ dự án dùng thử; xác nhận thêm chỉ dấu hoạt động với tiêu đề hai dòng. Tạm dừng thay đổi mã nguồn, chờ phản hồi kiểm thử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Mốc bàn giao V1 — dùng thử R5 SafeNormalize — 07/12/2026
+
+- Chủ dự án tiếp tục sử dụng thử bản **1.0.1 FIX16 R4Cancel R5 SafeNormalize Universal TEST**; chưa nghiệm thu toàn bộ, chưa phát hành chính thức.
+- Xác nhận của chủ dự án: chức năng Thêm chỉ dấu văn bản hoạt động khi tên loại văn bản và trích yếu tách thành hai dòng riêng. Trường hợp viết ghép tiêu đề không được tính là lỗi cần sửa; không thay đổi thuật toán chỉ dấu.
+- Giữ nguyên [bộ cài hiện tại](https://drive.google.com/file/d/1hdGelD_fK6uLn_JuKqDCCfICnbVJ5y97/view), [mã nguồn tích lũy](https://drive.google.com/file/d/18TC_XuniHPtsYn6_C48rFVW5efwoBCZi/view), [kết quả biên dịch](https://drive.google.com/file/d/1L5zpczQkHpb3-JbybJrOzu4adfAdB8GS/view) và [báo cáo kiểm tra](https://drive.google.com/file/d/1TzeM8GSeVOneeTEa0-LYLxvRHbBkIY_7/view). Các hash và bằng chứng tại checkpoint. Giữ FIX15 R4 làm nền đối chiếu và giữ toàn bộ lịch sử.
+- Tiếp tục nghiệm thu chuẩn hóa đúng thể thức và giữ nội dung, Ctrl+Z một lần/Ctrl+Y, chuẩn hóa liên tiếp, nút Dừng, hồi quy các chức năng cũ. Nếu phát sinh lỗi, chỉ sửa phạm vi đã xác nhận, bảo toàn chức năng không liên quan. Kiểm thử trên bản sao, giữ bảo vệ, dừng nếu cảnh báo/chặn.
+- Tạm dừng tại mốc này đến khi chủ dự án gửi phản hồi hoặc yêu cầu tiếp theo. Không tạo bản sửa, biên dịch lại, thay bộ cài, đổi V2/AI/Analytics/OTA hoặc phát hành. Chưa ký số, chưa nghiệm thu AV cuối và runtime đầy đủ.
 
 ## FIX16 R4Cancel R5 SafeNormalize — Full Setup TEST — 07/12/2026
 
