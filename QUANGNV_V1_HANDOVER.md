@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R10 StableResult đã sửa nguồn và đóng gói BUILD, chờ biên dịch. R9 còn cảnh báo phổ biến, chưa nghiệm thu; vẫn là bộ cài TEST mới nhất, giữ R8/R7.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — chủ dự án loại R10 khỏi nền phát triển, chọn lại R9 SafeNormalize. Đã rà soát yêu cầu và kiểm đúng kho R9; chưa vá tiếp. R10 đã biên dịch/đóng gói chỉ giữ lịch sử, không nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,18 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## Chủ dự án chọn lại R9 làm nền — rà soát yêu cầu sửa, 07/12/2026
+
+- Chủ dự án báo R10 vẫn hiện cảnh báo dù văn bản đã chỉnh, có nhiều lỗi và chỉ đạo lấy R9 sửa lại. **R9 SafeNormalize là nền phát triển tiếp; không lấy R10 làm nền.** R9 cũng chưa nghiệm thu. Đã kiểm lại SHA-256 kho nguồn tích lũy R9 `028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5`, Module1 `ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f`, EXE `fc72e6857173c59f5265af54afaa80f072db06a76d8e487e7f0bd2d810db6e57`, CRC nguồn đạt. [Nguồn R9](https://drive.google.com/file/d/1p5TC6B5bPiCgF0m6kE3IxcfdaFyPIukJ/view), [R9 TEST](https://drive.google.com/file/d/1e7SIX_3sIeDMRV-YbAmlTP4YvRNburkb/view).
+- Đối chiếu hai kho cuối: 151 tệp nguồn mỗi bản; R10 khác Module1 và manifest đóng gói; 14 thủ tục R9 đổi, 5 thêm, không xóa. Không chuyển các thay đổi R10 sang bản sửa mới. Không ghi đè hoặc xóa lịch sử R10.
+- Yêu cầu R9: sửa nguyên nhân cảnh báo “chưa trả về kết quả”, lỗi 5941, một lần bấm đạt/lặp ổn định; độ rộng ngang cụm cơ quan/quốc hiệu, bảng 2–3 cột và ô giữa, khoảng cách dọc tên cơ quan–Số và tiêu ngữ–ngày, Số/ngày đồng hàng; chiều dài/vị trí/neo/nét 0,5 pt và không thừa đường kẻ, không tạo đường dưới trích yếu công văn; bảo toàn AdaptiveTitle ngắn/dài/Enter/Shift+Enter/chung dòng/ô gộp và toàn bộ chữ; Kính gửi đúng profile; giữ Đảng, Undo/Redo/Dừng, 38 mẫu, AI/Ribbon và các chức năng đã ổn. Không đổi V2/OTA.
+- Rà soát nguồn R9 Home dòng 853–918 và Module1 6429–6472, 6990–7105, 9150–9265, 17554–17565: hộp thoại chung có thể do VBA status4 hoặc báo cáo COM thiếu/không hợp lệ; không khẳng định cùng lỗi 5941. Các nhánh HeaderFits, FinalRules, VerifyRule, SummaryGap cần trace để chọn đúng. Log cũ chỉ chứng minh lỗi R8; chưa có log R9/R10 đúng lượt mới. Không tiếp tục đoán, không ép status2, không ẩn lỗi thật, không hạ chốt nội dung/Undo/Dừng, không sửa hàng loạt bố cục.
+- Tiếp theo: lấy progress.log hiện có (gửi ZIP được) có các lượt lỗi R9 và R10, không chạy lại trên bản gốc hay gửi lại các mẫu đã có. Sửa đúng nguyên nhân trên bản sao R9, kiểm thử Demo ABC, ô gộp/Kính gửi, mẫu dài 2222, độ rộng/khoảng cách header và hồi quy các chức năng cũ. Chưa có bản vá mới hay EXE mới; chỉ khóa nền và rà soát hồ sơ. Không phát hành/OTA.
+
+## R10 — Full Setup TEST đã lưu lịch sử, bị chủ dự án loại khỏi nền, 07/12/2026
+
+- Biên dịch/readback R10 và bộ cài đã đóng gói ở lượt trước: 12/12 input, 1/1 output, 6/6 module, 12/12 form stream, 40/41 OPC part và hai Ribbon giữ nguyên, 38/38 payload kiểm byte, 37/38 nguyên byte R9; các Go check đạt. Đã lưu riêng 4 tệp, xác minh hash/kích thước/đúng kho/quyền chủ sở hữu. [EXE R10 lịch sử](https://drive.google.com/file/d/1B3EXlWZeQyOl9yjTTzawJQH9vVnOMeCW/view) SHA-256 `67f44302841ff6ee76801360042124b75660042ca749da3c1976adccf4e610d9`, [nguồn R10 lịch sử](https://drive.google.com/file/d/14RHFVxm5nP8R-QFsAutybDJzP16NIWwy/view) SHA-256 `386620c1dc11345b96f3d1290cf6b6d321e795204389eff65b074bd6cbb963b6`, 475 mục, manifest 474/474; [báo cáo](https://drive.google.com/file/d/1VPpIoh3pslgyDt4lVn7hz_9WnpCx4Umx/view), [readback](https://drive.google.com/file/d/14DAw_ZwlktUHozftVDjz-tsZPYg1Ozxj/view). Chưa nghiệm thu Word/AV/ký số. **Không sử dụng R10 làm nền hay phát hành; chỉ giữ lịch sử.**
 
 ## R10 StableResult — ứng viên sửa cảnh báo hoàn tất, 07/12/2026
 
