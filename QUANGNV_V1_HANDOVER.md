@@ -10,6 +10,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Ứng viên R3 xử lý đường kẻ trong nhóm Undo — 07/12/2026
+
+- Chủ dự án báo khi bấm Undo, Word lại nhảy tới đường kẻ. Ảnh trước xác nhận mục QuangNV tồn tại; chưa chứng minh nguyên nhân duy nhất hoặc hoàn tác phần nào. Hai đối chứng Word gốc đã đạt; không lặp công cụ bị treo.
+- Kiểm nguồn R2 đúng SHA-256, CRC và 235/235 manifest. Ứng viên R3 giữ các đường kẻ đã định dạng và đoạn neo trong XML mẫu, bỏ hai lời gọi TT12_CopyRules tạo lại shape đích. Thay bằng kiểm đọc số lượng, ID/neo/hình học đối tượng cũ và role/neo/hình học/kiểu nét đường kẻ nhập. Chuyển điều hướng con trỏ sau khi EndCustomRecord, kiểm vùng chọn placeholder và có fallback. Giữ kiểm cấu trúc XML, nội dung cũ và phục hồi chỉ khi còn sở hữu nhóm. Không chặn phím Ctrl+Z/Undo gốc, không tự Undo trên ca thành công.
+- [Nguồn R3 chỉ để rà soát](https://drive.google.com/file/d/1zYvwl9qQ4REQjA2KvfMJsiru8m2_FdEi/view), 14.057.631 byte, SHA-256 `183684166fb532a0eb1063babf9eb6978708ae80e647c09fee8843867cce141d`, CRC đạt 240 mục, 239/239 hash. 233/236 mục cha giữ nguyên; 150/151 mục nguồn hiện hành giữ nguyên. Module1 SHA-256 `3bedade4eb6f67d629193f6f2f2b9afd17389abdb0fcb30cd5bc444d62da0241`; 624/626 thủ tục giữ nguyên, 2 sửa, 3 helper mới, không bỏ. 22 kiểm tĩnh đạt, 648 ca trước +16 ca tập trung =664 Word NOT_RUN. Diff, manifest và giới hạn tại 02_EVIDENCE/FIX15_R3_SHAPE_SOURCE_REVIEW. Drive hash/kích thước khớp, riêng tư chủ sở hữu.
+- Chưa biết Word InsertXML có giữ đúng shape nổi, role, neo, chiều dài và kiểu nét; nếu không khớp ứng viên sẽ từ chối thay vì tạo lại hay bỏ nét. Vẫn cần nghiệm thu định dạng, header/PAGE, lịch sử Undo cũ và Undo/Redo một bước. Chưa biên dịch, không có DOTM/EXE/bộ CMD mới. R2 vẫn là TEST gần nhất, Undo FAIL. Không thay bảo mật, V2, OTA, AI hay Analytics.
+
 ## Ảnh danh sách Undo có mục QuangNV — 07/12/2026
 
 - Ảnh chủ dự án cho thấy mục `QuangNV - Them van ban mau` trong danh sách Undo của Document1; Cancel là mục hủy menu. Có đường kẻ đang được chọn (hai đầu điều khiển), tab Shape Format xuất hiện. Xác nhận tồn tại mục hoàn tác có tên, không còn coi lịch sử bị mất là giả thuyết chính. Chưa biết nội dung nhóm hoàn tác và nguyên nhân chọn shape; không kết luận ảnh chứng minh Add-in gây chọn shape.
