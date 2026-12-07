@@ -102,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Stop the hung probe safely; do not rerun. R2 remains owner-reported template Undo FAIL, both groups; native controls previously passed. No comparison evidence or R3 repair claim. Prefer direct source analysis and narrowly scoped, non-repetitive evidence.",
-  "last_completed": "Recorded user-reported hang of the native insertion probe before comparative cases. Retired this probe; no new code or installer.",
+  "next": "Do not repeat CMD diagnostics or package speculative R3. If owner can provide it from a normal disposable template insertion, inspect the native Undo dropdown immediately after insertion (whether named QuangNV record exists, other items, or disabled). No need to invoke Undo again. Distinguish absent entry vs partial/wrong entry. Require real Word test of both families before claiming fix.",
+  "last_completed": "Owner reconfirmed V1 Undo failure; exact R2 source reopened, ZIP CRC and source SHA matched. Audited post-insertion dialog/Ribbon callbacks and undo record guard. No verified root cause or new build.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1336,5 +1336,22 @@
     "evidence": "Owner screenshot: CMD displays ON_DISK_R15_R2_MATCH, no case outputs. Word shows QNV SYNTHETIC TEMPLATE, QNV TEST BODY and QNV A. Exact probe source creates these before XML export, SaveAs2 and comparison cases. Screenshot cannot identify exact blocked COM call; no comparison result. No evidence of an InsertFile or InsertXML failure from this run.",
     "action": "Stop CMD safely via Ctrl+C or close the console if unresponsive; only close the known disposable document after the script has stopped. Preserve user documents. Do not repeat this probe or run parallel copies. No source or installer changes.",
     "next": "Use existing R2 source and observed behavior; if additional runtime evidence is necessary, prefer a single visible native Undo history observation rather than another synthetic fixture generator. Exact root cause not proven."
+  },
+  "fix15_r2_undo_followup_20261207": {
+    "date": "2026-12-07",
+    "status": "OWNER_RECONFIRMED_UNDO_FAIL / DIRECT_SOURCE_REVIEW / NO_NEW_BUILD",
+    "evidence": {
+      "source_sha256": "93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603",
+      "source_zip_crc": "PASS",
+      "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+      "observed": "R3 native controls PASS; actual template test NO_BODY_CHANGE; R2 synthetic comparison retired after hang; owner reconfirms template Undo still fails."
+    },
+    "audit": [
+      "TT12_InsertDraft uses detached InsertXML then shape creation, formatting, PAGE/header and pagination; checks native record name/level before EndCustomRecord and only GetEnabledMso(\"Undo\") after, accepting Null. Availability is not evidence of complete or correct top undo record.",
+      "TT_CreateFromTemplate restores ScreenUpdating and shows success modal QNV_DocTypeForm after EndCustomRecord. TT_TaoMauTheoTag updates recent group setting and invalidates VBA Ribbon; Home bridge also invalidates selectors in finally. Source inspection of shown selectors finds in-memory profile collection/registry reads or migration, not identified document edits. No proven causal post-action.",
+      "WordOpenXML read occurs on draft before destination custom record, no direct proof it causes R2 failure. TT12_CopyRules calls Shapes.AddLine and TT10_FlatLine with numerous shape property writes. Exact undo history is missing."
+    ],
+    "next": "Do not repeat CMD diagnostics or package speculative R3. If owner can provide it from a normal disposable template insertion, inspect the native Undo dropdown immediately after insertion (whether named QuangNV record exists, other items, or disabled). No need to invoke Undo again. Distinguish absent entry vs partial/wrong entry. Require real Word test of both families before claiming fix.",
+    "limits": "Static analysis only; no new code, binary, security setting, V2 or OTA changes."
   }
 }
