@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — Demo ABC sau chuẩn hóa vẫn lỗi, tiêu đề ngoài bảng, 07/12/2026
+
+- ZIP mới giải nén và kiểm CRC đạt, có một DOCX sau chuẩn hóa. Đối chiếu mẫu Demo ABC(1).docx đã gửi trước: đủ 31 đoạn, 652 ký tự w:t theo thứ tự giống hệt; 2 bảng, cấu trúc hàng/ô và lề giữ nguyên; grid bảng đầu dịch 2 twip mỗi cột, grid chữ ký giữ nguyên. Đường kẻ 2 → 3, hai đường kẻ đầu chuyển neo từ đoạn trắng sang đoạn chữ, thêm một đường kẻ dưới tiêu đề chung dòng, đều 0,5 pt. Kết xuất LibreOffice mỗi tệp một trang; chưa kiểm Word-native.
+- Mẫu tiêu đề ngắn nằm ngoài bảng, không có Kính gửi/ô gộp tiêu đề; một đoạn trắng sau tiêu đề rồi đến thân bài. Chủ dự án báo sau chỉnh vẫn lỗi. Không có log tương ứng lượt mới, không khẳng định cùng lỗi 5941 hoặc tên loại/trích yếu chung dòng là nguyên nhân. Dùng mẫu này cùng mẫu ô gộp và mẫu dài để kiểm thử R9.
+- Khi được giao sửa: vá hẹp pha duyệt đoạn đã khoanh vùng, kiểm cả đoạn ngoài bảng và biên ô, phân biệt kết thúc hợp lệ/lỗi thật; điều tra lỗi hai lần bấm độc lập; giữ nguyên các kiểm tra nội dung, bố cục, Undo và các chức năng đã chạy tốt. Không ép thành công hoặc ẩn lỗi. Chưa sửa nguồn/biên dịch/đóng gói R9; không đổi V2/OTA. Chỉ lưu metadata.
+
 ## R8 — văn bản đã chỉnh nhưng vẫn báo chưa trả về kết quả, 07/12/2026
 
 - Chủ dự án xác nhận văn bản đã được chỉnh nhưng hộp cảnh báo vẫn xuất hiện. Ảnh cho thấy mẫu bảng gộp đặc biệt, quốc hiệu/tiêu ngữ và Kính gửi đã được định dạng; hộp thoại che tiêu đề, có đếm ngược tự đóng. Chưa có log riêng của lượt mới, chưa thể kết luận toàn bộ thể thức đúng hoặc cảnh báo sai. Phù hợp lỗi 5941 ở pha duyệt đoạn sau trích yếu đã khoanh vùng trước đó, nhưng chưa xác nhận cùng nguyên nhân.
