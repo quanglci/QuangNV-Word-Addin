@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner explicitly rejects R10 as base; use exact R9 full-source archive SHA-256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5 and Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f. Review existing progress.log (ZIP accepted) for latest R9 failed run and R10 comparison; no rerun original or repeat old document uploads. Determine VBA status4 phase vs malformed/missing COM report, then fix only demonstrated root causes on independent R9 copy. Preserve approved dimensions/formatting, AdaptiveTitle, exact content, one-step Undo/Redo and Stop, Party, 38 templates, AI and Ribbon. No R10 patch carryover without specific evidence; no forced status2, no hidden errors, no unbounded rerun. Native regression and security acceptance before release. No new source patch yet.",
+  "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
   "last_completed": "R9 compiler readback verified; integrated only DOTM into R8 full setup, verified 38 embedded payloads; archived four new files.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -3585,7 +3585,7 @@
   },
   "v1_resume_snapshot_20261207": {
     "date": "2026-12-07",
-    "status": "R9_BASE_RESTORED_IN_HANDOVER / R10_REJECTED / REQUIREMENTS_REVIEWED",
+    "status": "R9_ORIGINAL_BASE_RETAINED / R9_1_AND_R10_REJECTED / LINE_RULE_FAILURE_LOCALIZED",
     "latest_build": "fix16_r4cancel_r9_safenormalize_build_record",
     "source_archive": "fix16_r4cancel_r9_safenormalize_source_handover",
     "open_issues": [
@@ -3595,13 +3595,14 @@
       "fix16_r4cancel_r8_combined_title_after_owner_report_20261207",
       "fix16_r4cancel_r8_header_vertical_gap_owner_report_20261207",
       "fix16_r4cancel_r10_stableresult_owner_report_20261207",
-      "fix16_r4cancel_r9_rebase_requirements_20261207"
+      "fix16_r4cancel_r9_rebase_requirements_20261207",
+      "fix16_r4cancel_r9_1_line_trich_yeu_owner_report_20261207"
     ],
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
-    "blocker": "No matching R9 failure trace; R10 rejected by owner. Existing log needed for targeted repair.",
-    "next": "Owner explicitly rejects R10 as base; use exact R9 full-source archive SHA-256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5 and Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f. Review existing progress.log (ZIP accepted) for latest R9 failed run and R10 comparison; no rerun original or repeat old document uploads. Determine VBA status4 phase vs malformed/missing COM report, then fix only demonstrated root causes on independent R9 copy. Preserve approved dimensions/formatting, AdaptiveTitle, exact content, one-step Undo/Redo and Stop, Party, 38 templates, AI and Ribbon. No R10 patch carryover without specific evidence; no forced status2, no hidden errors, no unbounded rerun. Native regression and security acceptance before release. No new source patch yet.",
-    "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward.",
+    "blocker": "Specific failing predicate unknown; latest screenshot names the R9 rule check. Existing matched log and saved after-error document needed; no speculative build.",
+    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
+    "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change.",
     "pending_source_candidate": null
   },
   "fix16_r4cancel_r8_formatted_but_status4_owner_report_20261207": {
@@ -3793,7 +3794,7 @@
     "date": "2026-12-07",
     "stage": "OWNER_SELECTED_R9_BASE / GENERIC_WARNING_UNRESOLVED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "fix16_r4cancel_r9_safenormalize_build_record",
-    "next": "Owner explicitly rejects R10 as base; use exact R9 full-source archive SHA-256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5 and Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f. Review existing progress.log (ZIP accepted) for latest R9 failed run and R10 comparison; no rerun original or repeat old document uploads. Determine VBA status4 phase vs malformed/missing COM report, then fix only demonstrated root causes on independent R9 copy. Preserve approved dimensions/formatting, AdaptiveTitle, exact content, one-step Undo/Redo and Stop, Party, 38 templates, AI and Ribbon. No R10 patch carryover without specific evidence; no forced status2, no hidden errors, no unbounded rerun. Native regression and security acceptance before release. No new source patch yet.",
+    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
     "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes."
   },
   "fix16_r4cancel_r9_safenormalize_owner_report_20261207": {
@@ -4006,5 +4007,123 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "fix16_r4cancel_r10_stableresult_build_record"
+  "latest_compiled_test_history": "fix16_r4cancel_r9_1_resultrepair_build_record",
+  "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
+    "status": "COMPILED_READBACK_ARCHIVED / OWNER_REJECTED_AS_BASE",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "source_archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_1_ResultRepair_Source_REVIEW.zip",
+      "drive_id": "1wkCD3ZQ9_AbW8v1JOqodQfTRvgqiBEAs",
+      "bytes": 14772162,
+      "sha256": "af50f715810d401d5d00faae8bbfde01b3115ae473b7f947288db3dd32583984",
+      "manifest_verified": 462
+    },
+    "build_kit": {
+      "drive_id": "1pXVSo115nTH-miej8oxNR2l3zZcDaV3R",
+      "bytes": 297991,
+      "sha256": "f184bd755eff953f3e9dd68a3a3a1b9a152ad7c61983f6c8ee6f3b5374eac367",
+      "manifest_verified": 20,
+      "inputs": 14
+    },
+    "verification": {
+      "drive_id": "1RS9fWIo2K6s5CYgGBQNE-9oEyvUBL-dL",
+      "bytes": 7330,
+      "sha256": "e476f6f30e9c4d0c875d70704894cc029dededcb9d5f558780506c0a6227d168"
+    },
+    "module_sha256": "3a3a79767c13c866ec22b6f6308ca9a4449e9594832326c69694eabd4e3b8d0f",
+    "home_source_sha256": "7494d98e381785a11526f7b02f063169a6ef4f1ce0e9f9f040c9c4fca5ab68b6",
+    "source_files_unchanged": 149,
+    "source_files_total": 151,
+    "tests": {
+      "static": 24,
+      "independent_models": 44
+    },
+    "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change.",
+    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet."
+  },
+  "fix16_r4cancel_r9_1_resultrepair_build_record": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
+    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / OWNER_REJECTED_AS_BASE / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "source_candidate": "fix16_r4cancel_r9_1_resultrepair_source_candidate",
+    "owner_readback": {
+      "drive_id": "1miEQiFaBSQETpqYFsO_9vdluZyCWe9Ha",
+      "bytes": 1471387,
+      "sha256": "73bb3a6348c74ea030e6dd6119e55c926a030b156cb415c39ad7a66532b710ae",
+      "input_hash_matches": 14,
+      "output_hash_matches": 2,
+      "source_matches": 6,
+      "form_stream_matches": 12
+    },
+    "dotm": {
+      "bytes": 1416510,
+      "sha256": "f77f4770ed51769d768ea9b6873c2a64034e0d2e40daf2104a89cfa23a904159",
+      "opc_parts": 41,
+      "unchanged_parts": 40
+    },
+    "home": {
+      "bytes": 226816,
+      "sha256": "41d036fdcbb03f478f4589858468e596d349432937b9ba132acf3d8cba8c94bb",
+      "checks": "CLR/COM identity markers; not source/IL equivalence proof"
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_1_ResultRepair_Universal_TEST.exe",
+      "drive_id": "1-5b7L20f2zDJDytNrbezpCzWcj2wNATR",
+      "bytes": 34125312,
+      "sha256": "ba6070b10f0211e2b90d88ac8e84f77bb64e26cf68956de2e9e9a46b2a0d5a57",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_r9": 36,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm",
+        "local/AI_UI_V535/COM/QuangNV.Home.dll"
+      ],
+      "authenticode_present": false
+    },
+    "verification": {
+      "drive_id": "1biZ00wCHGXr6-wI-7Yheyf7fmXmUZZ7b",
+      "bytes": 16634,
+      "sha256": "fbf359651ed995cb712e2aa406a4225d1a327dc9e662ab1153d7e5bb28f38160"
+    },
+    "tests": {
+      "go_test_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "OWNER_REPORTED_FAILURE",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change.",
+    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet."
+  },
+  "fix16_r4cancel_r9_1_resultrepair_source_handover": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
+    "status": "HISTORICAL_REJECTED_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_1_ResultRepair_FullSetup_Source_Handover.zip",
+      "drive_id": "16jB0pT24pU_barLuOlWrkQRBOnPHMlMF",
+      "bytes": 14810664,
+      "sha256": "4c994519409ae3e1c31aae2d8eec1c3090ef1225450c35373539df1fd67e1db9",
+      "entries": 477,
+      "manifest_verified": 476,
+      "crc": "PASS"
+    },
+    "drive_verification": "All seven R9.1 artifacts previously verified hash/size/parent/owner-only; current full-source ZIP CRC and hash rechecked.",
+    "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change."
+  },
+  "fix16_r4cancel_r9_1_line_trich_yeu_owner_report_20261207": {
+    "date": "2026-12-07",
+    "status": "OWNER_REJECTED_R9_1 / R9_RULE_LINE_TRICH_YEU1_0X0_LOCALIZED / NO_NEW_PATCH",
+    "build": "fix16_r4cancel_r9_1_resultrepair_build_record",
+    "base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "observed": "Screenshot shows newly detailed warning 'Chuan hoa chua xac nhan hoan tat' with r9_rule_LineTrichYeu1 / 0x0; owner reports new warning, asks original R9 base, and asks why fixes keep introducing errors. Visible short combined title and line; dialog obscures some document; no native full layout or installed hash verification.",
+    "source_comparison": "Verified exact CRC and SHA256 R9 full archive and R9.1 full archive. Compared extracted VBA procedures: QNV16R9_SettleRule, QNV16R9_FinalRules, QNV16R9_RuleTarget, TT10R2_VisibleRule, TT_QNV_AdminLastLine identical. QNV16R6_LayoutFailure changed to expose detail. Thus the reported check pre-existed in original R9; not proof the latest run would fail identically in R9. R9 lines 21331–21356: failed if no unique valid shape, style/arrow/wrap mismatch, target unavailable, or residual >0.5pt on no-adjust final pass. 0x0 indicates Err.Number=0 at reporting, not a new VBA exception number. TT_QNV_AdminLastLine 17141–17198 can use Word-visible geometry or an estimate; possible drift, not confirmed. Earlier traced 5941 is distinct.",
+    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
+    "privacy": "Metadata only; no raw user documents, screenshot or log stored."
+  }
 }
