@@ -17,6 +17,9 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 ## R5 SafeNormalize — mẫu Báo cáo có ba bảng — 07/12/2026
 
+- Chủ dự án xác định rõ lỗi của mẫu này: phần Kính gửi không trình bày được. Bổ sung ca kiểm thử riêng bảng Kính gửi hai cột, giữ nhãn và đầy đủ danh sách người nhận, thứ tự, dấu câu; căn chỉnh đúng vị trí, xuống dòng và các dòng tiếp theo; không ảnh hưởng bảng đầu, Nơi nhận/chữ ký hoặc tính năng khác. Rà TT_QNV_AdminKinhGuiFinalize; chưa có log cùng lượt hoặc ảnh kết quả để xác định chính xác lệnh lỗi. Chỉ ghi nhận, chưa sửa mã.
+
+
 - Chủ dự án báo thêm một mẫu không chuẩn hóa được. Kiểm DOCX: CRC đạt, tên loại/trích yếu tách riêng, bảng đầu 1 hàng/2 cột cố định, bảng Kính gửi 1 hàng/2 cột tự động, bảng Nơi nhận/chữ ký 1 hàng/3 cột (ô giữa trống), 3 DrawingML anchor, không phát hiện thiết lập khóa chỉnh sửa. Đây là cấu trúc lưu trong DOCX, không phải hình học runtime.
 - Đối chiếu nguồn R5: bước 5 duyệt mọi bảng; nhận diện bảng hành chính khác bảng phụ Kính gửi/chữ ký. TT_QNV_AdminKinhGuiFinalize có lệnh SetWidth và Repaginate riêng. Không quy lỗi cho lệnh ép ô giữa bảng đầu 1,5 mm chỉ dựa trên cấu trúc mới; chưa có trace của lượt chạy mẫu này.
 - Bổ sung ca hồi quy R6 cho văn bản có đủ ba bảng; xác định log cùng lượt, sửa đúng nhánh gây lỗi, bảo toàn bố cục/nội dung, Undo/Redo, Dừng và các tính năng khác. Chưa thay mã, chưa phát hành, giữ mốc R5. Không lưu tài liệu hoặc nội dung người dùng.
