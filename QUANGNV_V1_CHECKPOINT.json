@@ -102,7 +102,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Do not repeat CMD diagnostics or package speculative R3. If owner can provide it from a normal disposable template insertion, inspect the native Undo dropdown immediately after insertion (whether named QuangNV record exists, other items, or disabled). No need to invoke Undo again. Distinguish absent entry vs partial/wrong entry. Require real Word test of both families before claiming fix.",
+  "next": "Confirm whether clicking Undo dropdown produces no list or a list; no repetition of Undo tests, diagnostic CMD, or compile. If unavailable, focus on missing native history record; retain all prior evidence and acceptance limits.",
   "last_completed": "Owner reconfirmed V1 Undo failure; exact R2 source reopened, ZIP CRC and source SHA matched. Audited post-insertion dialog/Ribbon callbacks and undo record guard. No verified root cause or new build.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -1353,5 +1353,12 @@
     ],
     "next": "Do not repeat CMD diagnostics or package speculative R3. If owner can provide it from a normal disposable template insertion, inspect the native Undo dropdown immediately after insertion (whether named QuangNV record exists, other items, or disabled). No need to invoke Undo again. Distinguish absent entry vs partial/wrong entry. Require real Word test of both families before claiming fix.",
     "limits": "Static analysis only; no new code, binary, security setting, V2 or OTA changes."
+  },
+  "fix15_r2_undo_screenshot_20261207": {
+    "date": "2026-12-07",
+    "status": "TEMPLATE_VISIBLE / UNDO_DROPDOWN_NOT_DISPLAYED / CAUSE_UNPROVEN",
+    "observation": "Owner screenshot shows inserted administrative plan template in Document1; Undo icon and dropdown appear dim, but other title-bar controls also dim. Cannot establish empty Undo stack solely from screenshot or whether dropdown click occurred. Previous owner-reported failure stands.",
+    "source_audit": "Exact R2 archive hash 93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603, CRC passes. Module1 TT12_InsertDraft sets undoAvailable=Null, uses On Error Resume Next for CommandBars.GetEnabledMso(\"Undo\"), and skips negative result check if Null. Therefore unavailable or failed query can be accepted; availability alone does not prove record identity or reversal. No proof this causes failure. No new patch/installer.",
+    "next": "Confirm whether clicking Undo dropdown produces no list or a list; no repetition of Undo tests, diagnostic CMD, or compile. If unavailable, focus on missing native history record; retain all prior evidence and acceptance limits."
   }
 }
