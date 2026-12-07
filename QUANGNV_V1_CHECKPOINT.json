@@ -107,8 +107,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Collect QuangNV_V1_FIX16_R1_KetQua.zip from the normal authorized Windows compiler environment, validate VBA source readback and Home.dll compiler evidence and matching progress UI; then assess coherent three-payload TEST installer, full actual Word cancellation/Undo and R4 regression acceptance. No official release or security bypass.",
-  "last_completed": "FIX16 R1 integration on exact R4; 32 static checks; Go progress component compiled and vetted; verified private cumulative source and native compiler-only kit archived. R4 remains accepted working installation.",
+  "next": "Use FIX16 R1 BUILD_FIX01 in a new folder in authorized development environment. Collect QuangNV_V1_FIX16_R1_KetQua.zip; validate three output payloads and compiler evidence before TEST integration. No installer, official release or security bypass.",
+  "last_completed": "Corrected PowerShell HOME variable collision in FIX16 R1 compiler kit, exact 17 compiler inputs preserved; FIX01 archive privately stored and verified. Native compile pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -2038,5 +2038,34 @@
       "retained_parent_targets": 35
     },
     "limits": "VBA/C# native compile pending; cooperative polling cannot interrupt a blocked native COM call. Oversized snapshots limit yielding; format-only edits during message pump may not be detected. Normalize/AI Undo split into groups; template Undo retained. No measured latency, Word runtime, installer or independent safety clearance. No official release/OTA. Existing security policies and applicable gates remain. Do not install separately or bypass warning."
+  },
+  "fix16_r1_build_fix01": {
+    "date": "2026-12-07",
+    "status": "BUILD_SCRIPT_VARIABLE_COLLISION_CORRECTED / NATIVE_COMPILATION_PENDING",
+    "owner_evidence": "Screenshot: [1/2] Compiling Home.dll; BUILD STOPPED: Cannot overwrite variable HOME because it is read-only or constant. Exit code 1. The script assigned $home before invoking csc.exe; native Home and VBA compile not reached.",
+    "parent_build_kit_sha256": "0237d65c23e6e1f9c7c44ce6a97c5f2cc23a032607f3a3f5c234a09288624fbd",
+    "change": "Rename five $home variable tokens to $homeDllPath, preserving other script bytes. Update README, verification and package manifest only. No change to compiler invocation, protection settings or compiler inputs.",
+    "archive": {
+      "name": "QuangNV_V1_FIX16_R1_BUILD_FIX01.zip",
+      "drive_id": "1KQwB0g_Q5JGNj9-JO-1zpo3TKP2wflvg",
+      "bytes": 1797322,
+      "sha256": "e2a2a1566771d696d7e2ec157aaa20c1842ad6bb477cc72121e0350d6f9fa77b",
+      "entries": 50,
+      "manifest_verified": 49,
+      "unchanged_entries": 46,
+      "compiler_inputs_unchanged": 17,
+      "crc": "PASS",
+      "owner_only": true,
+      "metadata_verified": true
+    },
+    "script_sha256": {
+      "parent": "dbb3ba45f2998177e7f200e3d7ab50768c5b49029f621a1e950ec5e389d38939",
+      "corrected": "b29c36a7eca5e935cef4d927fbc8ff1ff67f4d11b8a8354c0d0eb44635c4c925"
+    },
+    "input_manifest_sha256": "5cf42acb153531b63ec3ac2d20e252b31e5bc181e1f6fdfdea8e99b2b4aa7791",
+    "verification": "CRC; exact reverse rename; 17/17 original input bytes; 49/49 package hash; simple reserved-variable assignment scan (intentional $null sink excluded). PowerShell/Windows compilation not executed here.",
+    "launcher": "BUILD_FIX16_R1.cmd",
+    "expected_output": "QuangNV_V1_FIX16_R1_KetQua.zip",
+    "limits": "Compiler kit only. No new DLL/DOTM/installer or runtime acceptance. Exact functional source candidate unchanged; R4 working baseline remains. Stop on warning or error, no security-policy changes."
   }
 }
