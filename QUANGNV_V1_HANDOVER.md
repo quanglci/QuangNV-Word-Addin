@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — chủ dự án loại R10 khỏi nền phát triển, chọn lại R9 SafeNormalize. Đã rà soát yêu cầu và kiểm đúng kho R9; chưa vá tiếp. R10 đã biên dịch/đóng gói chỉ giữ lịch sử, không nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9.1 và R10 bị loại khỏi nền phát triển; giữ R9 gốc. Đã khoanh vùng r9_rule_LineTrichYeu1/0x0, chưa xác định điều kiện thất bại và chưa vá mới.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9.1 — lỗi hậu kiểm LineTrichYeu1/0x0, chủ dự án chọn lại R9 gốc, 07/12/2026
+
+- Chủ dự án báo R9.1 vẫn hiện cảnh báo mới có mã `r9_rule_LineTrichYeu1 / 0x0`, yêu cầu sửa lại từ R9 gốc; phản ánh càng sửa càng lỗi. Giữ R9 làm nền duy nhất, R9.1 và R10 chỉ lưu lịch sử. Chưa vá thêm.
+- Đối chiếu trực tiếp hai ZIP tích lũy, CRC và SHA-256 đều khớp. Năm hàm QNV16R9_SettleRule, QNV16R9_FinalRules, QNV16R9_RuleTarget, TT10R2_VisibleRule, TT_QNV_AdminLastLine giữ nguyên giữa R9 và R9.1. QNV16R6_LayoutFailure đã bổ sung chi tiết. Mã 0x0 là Err.Number=0 khi báo lỗi điều kiện; không phải lỗi VBA mới. Bước kiểm tra đã tồn tại ở R9; chưa chứng minh cùng mẫu/lượt sẽ lỗi y hệt ở R9. Nguồn R9 21331–21356 kiểm số đường hợp lệ, neo, kiểu/màu/đầu mũi tên/wrap, mục tiêu và sai lệch quá 0,5 pt ở lượt cuối. Chưa biết điều kiện cụ thể nào không đạt. Hàm đo 17141–17198 có thể dùng hình học Word hoặc ước lượng; nguy cơ sai lệch chưa xác nhận. Không nhầm với 5941 trước đó.
+- R9.1 đã biên dịch/đóng gói ở lượt trước, 14/14 input, 2/2 output, 6/6 VBA, 12/12 luồng form, 38/38 payload, 36 nguyên byte R9, Go đạt; không chứng minh nghiệm thu Word hoặc tương đương IL. [Bộ cài lịch sử](https://drive.google.com/file/d/1-5b7L20f2zDJDytNrbezpCzWcj2wNATR/view), [nguồn tích lũy lịch sử](https://drive.google.com/file/d/16jB0pT24pU_barLuOlWrkQRBOnPHMlMF/view) SHA256 `4c994519409ae3e1c31aae2d8eec1c3090ef1225450c35373539df1fd67e1db9`, 477 mục, manifest 476/476; [báo cáo](https://drive.google.com/file/d/1biZ00wCHGXr6-wI-7Yheyf7fmXmUZZ7b/view), [readback](https://drive.google.com/file/d/1miEQiFaBSQETpqYFsO_9vdluZyCWe9Ha/view). Nguồn ứng viên, BUILD, báo cáo và 4 tệp đóng gói đã kiểm hash/kích thước/quyền riêng tư trong lượt trước. Không sử dụng R9.1 làm nền hoặc phát hành.
+- Bước tiếp: lấy đúng log hiện có và tệp lưu sau lỗi (có thể ZIP), không yêu cầu chạy lại bản gốc hoặc gửi trùng mẫu. Khoanh chính xác điều kiện của SettleRule trước khi sửa trên R9 gốc; giữ cơ chế cảnh báo lỗi thật, nội dung, Undo/Dừng, toàn bộ yêu cầu R9, không tiếp tục sửa rộng theo phỏng đoán. Chưa tạo bản vá/EXE mới. R9 cũng chưa nghiệm thu. Không đổi V2/OTA/AI.
 
 ## Chủ dự án chọn lại R9 làm nền — rà soát yêu cầu sửa, 07/12/2026
 
