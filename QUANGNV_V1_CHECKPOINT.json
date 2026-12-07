@@ -3581,5 +3581,20 @@
     "limits": "Prior pair establishes exact ordered main-text preservation and final rule position in independent render, not success on the first click. No separately identified first-pass output, second-pass output, matching per-run traces or installed binary identity; no definitive cause. Do not conflate with traced 5941 next-phase failure.",
     "proposal": "Investigate first-pass geometry/pagination and ordering of final layout steps, only if supported by evidence. Keep one native owned Undo transaction with bounded local convergence; never rerun entire algorithm unconditionally or conceal failure. Preserve all existing gates and other functions.",
     "next": "On owner authorization, R9: retain the targeted 5941 paragraph traversal fix; investigate owner-reported two-click convergence using the original long-summary sample and first/second pass outputs with matching trace. If evidence supports, narrowly reconcile affected layout after pagination and final verification within one owned Undo transaction, bounded iterations only; no unconditional second full normalization, no hidden errors, preserve AdaptiveTitle/content/Kinh gui/Party/Undo/Redo/Stop and all other functions. Acceptance requires correct layout after one click, subsequent click no material layout/content changes, one Ctrl+Z and Ctrl+Y, Stop and regression. No source/installer changes yet."
+  },
+  "v1_resume_snapshot_20261207": {
+    "date": "2026-12-07",
+    "status": "OWNER_REQUESTED_HANDOVER_SAVED / R8_TEST_RETAINED / R9_NOT_STARTED",
+    "latest_build": "fix16_r4cancel_r8_adaptivetitle_build_record",
+    "source_archive": "fix16_r4cancel_r8_adaptivetitle_source_handover",
+    "open_issues": [
+      "fix16_r4cancel_r8_summary_gap_next_diagnosis_20261207",
+      "fix16_r4cancel_r8_two_pass_owner_report_20261207"
+    ],
+    "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
+    "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
+    "blocker": "Owner reports attachment/send control greyed out in ChatGPT. Cause unconfirmed. Resume via new chat or private Drive link; no additional file received after two-click report.",
+    "next": "On owner authorization, R9: retain the targeted 5941 paragraph traversal fix; investigate owner-reported two-click convergence using the original long-summary sample and first/second pass outputs with matching trace. If evidence supports, narrowly reconcile affected layout after pagination and final verification within one owned Undo transaction, bounded iterations only; no unconditional second full normalization, no hidden errors, preserve AdaptiveTitle/content/Kinh gui/Party/Undo/Redo/Stop and all other functions. Acceptance requires correct layout after one click, subsequent click no material layout/content changes, one Ctrl+Z and Ctrl+Y, Stop and regression. No source/installer changes yet.",
+    "limits": "R8 TEST only, no official release, no AV/runtime acceptance, no new R9 patch or installer. No V2/OTA/AI/Analytics changes. No raw documents, images or logs uploaded."
   }
 }
