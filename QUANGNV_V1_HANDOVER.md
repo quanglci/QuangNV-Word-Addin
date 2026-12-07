@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — chủ dự án xác nhận R4 đã sửa OK; lấy R4 làm mốc nguồn V1 đang hoạt động tốt, giữ R3 hoàn nguyên. Chưa phát hành chính thức.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R1 Full Setup TEST đã biên dịch, kiểm 38/38 payload, chờ nghiệm thu chống treo/dừng thực tế. R4 vẫn là bản đã xác nhận hoạt động và mốc hoàn nguyên. Chưa phát hành chính thức.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R1 Full Setup TEST — 07/12/2026
+
+- [ZIP kết quả](https://drive.google.com/file/d/1N_H6dZ21qnDwFzUA-o3C3n4VKYbF3KNT/view) 2.771.008 byte SHA-256 `91908d9956c46f167efa8c77449fb07e6c2ad1437e16ce21331b07b7093c42dd`, 7 mục CRC đạt. HOME CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE. 17/17 input, 3/3 output hash; 6/6 nguồn VBA đọc lại chuẩn hóa khớp, 12/12 luồng form nguyên, chỉ Module1 đổi. DOTM tích hợp 1.280.166 byte SHA-256 `248a551198f2bb393293863c675748ace2e3e1618afea4415b80f32af6b77339`, 40/40 phần OPC khác, 2 Ribbon nguyên, 51 quan hệ nội bộ, 0 External. Home.dll 220.160 byte SHA-256 `4c826d365741217b897535fe056d6f555c9c49393955f4c492de1abf502af865`; tiến độ 2.382.336 byte SHA-256 `ee1cc6ff8f8b9e0a137af39b31535c13f42827ae91ed11ecd56cbed02e158fe3` đúng kit.
+- Phát hiện bằng metadata Assembly/TypeDef/InterfaceImpl và custom attribute blob của DLL: assembly cũ Unified30_TT_Test, DLL mới QuangNV.Home, version 0.0.0.0; các trường đã kiểm khác nguyên, CLSID/ProgID/class/interface/CLR/ref/AnyCPU. Sửa đúng hai tên assembly trong đăng ký COM và kiểm tra sau cài của main_windows.go, một giá trị kỳ vọng trong com_readback_test.go, cùng manifest. Không thay logic kiểm, khóa registry, đường dẫn, backup/rollback hay bảo vệ. 48/51 mục nguồn setup nguyên. Không khẳng định C# source/IL tương đương độc lập, chưa đăng ký COM thực tế.
+- [Full Setup Universal TEST](https://drive.google.com/file/d/1hVFpFnoMNgERR36o0wOpz80HaPVbgvX8/view), 33.985.536 byte SHA-256 `17bd9033bc50c491cdef71f31d2eb47d4a0bac4bcc8cab40efe872e39ca25831`. Go 1.23.2 test Linux, vet Windows 386/amd64, crossbuild GUI 386 exit 0. 38/38 payload đọc từ PE đúng hash và byte, 35 nguyên R4, thay đồng bộ DOTM, Home.dll và StabilityProgress.exe. 9 tài nguyên PE nguyên, asInvoker, chưa ký. Không chạy EXE tại đây.
+- [Nguồn tích lũy/hồ sơ FIX16 R1](https://drive.google.com/file/d/1sJZl5GINwVhMOwUOvRVazdUVTwaRBp8i/view), 15.906.157 byte SHA-256 `f2c049dcf2dccc1c9b77b6fff67556c4e932f4431b16dc0e5509059a77a3b74a`, 318 mục, 317/317 hash, CRC đạt, 289/294 mục ứng viên nguyên; 3 nguồn setup + README/SOURCE_ORIGINS đổi. Bằng chứng 02_EVIDENCE/FIX16_R1_BUILD. 3/3 tệp Drive đúng hash/kích thước, riêng tư chủ sở hữu. Chưa phải cây nguồn độc lập tái tạo mọi binary.
+- Chờ kiểm thử Word/Windows thực tế trong môi trường được phép: Ribbon, chuẩn hóa hai nhóm, offline/online/kết hợp, sửa lỗi AI, dừng lúc chờ mạng/đang xử lý, Undo và giữ nguyên thêm mẫu R4. Cơ chế hợp tác không bảo đảm ngắt lời gọi COM đang chặn. Chưa đo tốc độ/phản hồi, chưa thử install/rollback/OTA compatibility, chưa ký hoặc kiểm định bảo mật độc lập. Dừng nếu cảnh báo/chặn, không vượt bảo vệ; không phát hành/OTA/V2/AI riêng/Analytics. R4 vẫn mốc hoàn nguyên. Không yêu cầu biên dịch lại.
 
 ## FIX16 R1 — sửa lỗi biến HOME trong bộ BUILD FIX01 — 07/12/2026
 
