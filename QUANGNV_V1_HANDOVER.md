@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9 CleanRedraw đã sửa nguồn hẹp từ R9 gốc theo sổ 16 yêu cầu, kiểm tĩnh và lưu BUILD; chờ biên dịch Word. R9 gốc là nền, R9.1/R10 chỉ giữ lịch sử; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9 CleanRedraw đã biên dịch theo nhật ký, đối chiếu đọc ngược và đóng gói Full Setup TEST; chờ nghiệm thu thực tế. Giữ R9 gốc làm nền được chỉ định, R9.1/R10 chỉ giữ lịch sử; không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 CleanRedraw — Full Setup Universal TEST, 07/12/2026
+
+- Chủ dự án gửi ZIP kết quả biên dịch đúng bản CleanRedraw. CRC đạt, 12/12 đầu vào, 1/1 đầu ra, nhật ký VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 6/6 module nguồn đọc ngược khớp, ThisDocument chỉ thuộc tính, 12/12 luồng form nguyên byte. Không chứng minh thực thi Word hoặc tương đương p-code.
+- Xác minh đúng R9 gốc và ứng viên CleanRedraw: 455/455 và 460/460 manifest nguồn, 18/18 kit; 150/151 tệp nghiệp vụ giữ nguyên. Chỉ tích hợp vbaProject.bin vào DOTM R9 gốc, 40/41 OPC part và 2 Ribbon giữ nguyên. 38/38 payload EXE kiểm byte, 37/38 nguyên byte R9 gốc; Home.dll giữ nguyên; 9 tài nguyên PE và manifest khớp. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt.
+- [Bộ cài CleanRedraw TEST](https://drive.google.com/file/d/1xjnElRiwzWhIoDphyC6JgldAV16XuLl2/view), 34.132.992 byte, SHA-256 `931056709097fd754dd00dc06e23320153b245a631401340ac0cd12b939786d0`. [Mã nguồn tích lũy](https://drive.google.com/file/d/1G2QSwQlwYFJbrCcz2myHhYTfjGtdcEMs/view), 14.807.190 byte, 475 mục, manifest 474/474, SHA-256 `f7f4bd697e3074b057bb9cb3534c1b309e26eb0eea50c95cb699965f761050b1`; [báo cáo xác minh](https://drive.google.com/file/d/1bmTXJH5XwRw1IwBlWPk12W7rHRRpuOu0/view), [ZIP kết quả](https://drive.google.com/file/d/1FQynnTenF9qsEh7CwDkwc5-1N0-_RwSt/view). Cả 4 tệp kiểm SHA-256/kích thước/đúng kho/quyền riêng.
+- Bản TEST mới nhất, không coi đã fix hết lỗi. Giữ R9 gốc làm nền được chủ dự án chỉ định đến khi nghiệm thu và có chỉ đạo khác; R9.1/R10 không dùng. Sau kiểm tra bảo mật, thử các bản sao mẫu SỞ Y TẾ và 1111, 2222, Demo ABC, ô gộp/Kính gửi, trích yếu ngắn/dài, đường cũ/viền/ký tự, độ rộng/khoảng cách, công văn/Đảng, đúng một lần bấm/lặp ổn định, bảo toàn chữ, Ctrl+Z/Y/Dừng, tính năng cũ. Nếu còn lỗi gửi log có r9clean:START/pha lỗi và kết quả lưu; không yêu cầu gửi lại mẫu cũ. Chưa kiểm Word native, cài/nâng cấp/rollback, AV cuối hoặc ký số. Không vượt bảo mật, không phát hành/OTA/V2/AI.
 
 ## R9 CleanRedraw — bản vá hẹp theo sổ yêu cầu, 07/12/2026
 
