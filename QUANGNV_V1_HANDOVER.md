@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX15 R3 đã biên dịch VBA, đóng gói Full Setup TEST và kiểm 38/38 payload; chưa nghiệm thu Undo thực tế. FIX15 R2 là mốc nền lịch sử với lỗi Undo.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — chủ dự án xác nhận R3 Undo đạt ở hai nhóm mẫu; còn chậm và nhấp nháy. R4 đã sửa nguồn chuẩn bị mẫu ẩn, giữ nguyên nhóm Undo R3; bộ biên dịch đã chuẩn bị, chưa biên dịch/nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R3 đạt Undo; ứng viên FIX15 R4 tối ưu thêm mẫu — 07/12/2026
+
+- Chủ dự án báo Undo đã OK cả hai khối Hành chính và Đảng, nhưng thêm mẫu chậm, Word nhấp nháy, xuất hiện tài liệu Word tạm rồi đóng. Ghi nhận đạt Undo theo chủ dự án, chưa suy ra đạt Redo, toàn bộ định dạng, lịch sử cũ, 664 ca formal hay phát hành. Giữ R3 làm mốc hoàn nguyên.
+- Đối chiếu nguồn R3 SHA-256 `109642e1f6f43c1c69501752d8c856df39c7c5cdd17086b6aa735191fccb337e`, CRC và 257/257 manifest đạt. TT_CreateFromTemplate đặt ScreenUpdating=False nhưng mở Documents.Add(Visible:=True). R4 mở tài liệu tạm bằng Documents.Add(Visible:=False) cho DANG/NHA_NUOC tương tác, dùng targetDoc rõ ràng, kiểm 4 lần tài liệu tạm ẩn/đích vẫn hoạt động, kiểm đường kẻ bắt buộc, nội dung/vùng chọn đích trước khi chuyển vào TT12_InsertDraft. Không activate tài liệu tạm, không ẩn Word chủ dự án, không fallback mở cửa sổ hiện. Các nhóm khác và showMsg=False giữ nguyên. R3 TT12_InsertDraft, TT17_VerifyImportedRules, TT16_SelectFirstPlaceholder, XML guard, ChuanHoa_VanBanDang và dựng mẫu nguyên mã. Không thay thuật toán Undo.
+- Tăng tốc bằng bộ nhớ đệm phép chuyển ToAscii thuần túy, tối đa 512 chuỗi, mỗi chuỗi tối đa 512 đơn vị UTF-16, binary compare, giữ lõi chuyển đổi nguyên mã, hủy cache trước nhóm Undo và khi lỗi. Giữ trạng thái debug trong một lần chuẩn bị, giảm kiểm tra tệp debug lặp. Không cache toàn bộ mẫu lâu dài, không thay dữ liệu/cấu hình đơn vị hay bỏ kiểm tra phân trang. 31 kiểm tra tĩnh đạt, mô hình Python cache giả lập 1.827 lượt khớp (không phải kiểm VBA hoặc tốc độ). Module1 SHA-256 `177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7`, 629→634 thủ tục, 625 nguyên, 4 sửa, 5 helper thêm, 0 bỏ; 150/151 mục nguồn hiện hành giữ nguyên, 38 mẫu và 2 Ribbon nguyên. 664+54=718 ca Word formal NOT_RUN.
+- [Nguồn R4](https://drive.google.com/file/d/1LRDw3rDaT33v8XTz6j7e8-CobotvzD4q/view) 14.105.920 byte SHA-256 `4f61cddcc5fa9bae585df66e586a15c56a3994f690a895951138807feaf458ed`, 263 mục, 262/262 hash, CRC đạt; 255/258 mục cha nguyên. Bằng chứng 02_EVIDENCE/FIX15_R4_SMOOTH_SOURCE_REVIEW. Giữ nguyên lịch sử R3. [Bộ biên dịch R4](https://drive.google.com/file/d/1HeCLDrk82_opNowYuvBMZHimVtcPZ1wH/view) 261.761 byte SHA-256 `d7dd04910d0c39ce32708c01315afeef7e1fc49ae49a4649abefff662760eded`, 40 mục, 39/39 hash, CRC đạt, 12 đầu vào 11 nguyên R3, helper VBA nguyên byte; manifest đầu vào SHA-256 `a4897e43576b486a8fdebaa1f120c4842660855051670df1ab1725db076cf5a6`. Hai tệp Drive hash/kích thước khớp, riêng tư chủ sở hữu.
+- Chưa biên dịch, không có EXE R4. Môi trường Word phát triển được phép: lưu/thoát Word, giải nén, chạy BUILD_FIX15_R4.cmd, BUILD, đóng Word biên dịch theo thông báo, gửi QuangNV_V1_FIX15_R4_KetQua.zip. Dừng nếu cảnh báo/chặn; không thay bảo mật. Phải kiểm tra Word thực tế: tài liệu ẩn có thể không trả tọa độ hiển thị; dùng fallback sẵn có, kiểm đường kẻ bắt buộc nhưng kích thước nét, xuống dòng, vị trí ngày/số, Kính gửi, căn lề và PAGE cần so sánh R3/R4; nếu không đạt giữ R3. Không hứa tăng bao nhiêu giây, không khẳng định hết nhấp nháy hoặc Undo R4 trước nghiệm thu. Không đổi V2/AI/Analytics/OTA/phát hành.
 
 ## Full Setup TEST FIX15 R3 — 07/12/2026
 
