@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — đã lưu mã nguồn ứng viên R8 AdaptiveTitle và bộ BUILD; chưa biên dịch Word. R7 vẫn là Full Setup TEST mới nhất. Chưa nghiệm thu hoặc phát hành R8.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R8 AdaptiveTitle đã biên dịch theo nhật ký và đóng gói Full Setup Universal TEST; chờ kiểm thử thực tế. Giữ R7 làm mốc dự phòng; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R8 AdaptiveTitle — Full Setup Universal TEST, 07/12/2026
+
+- Đã nhận ZIP kết quả VBA từ chủ dự án, CRC đạt, 12/12 hash đầu vào, 1/1 đầu ra, nhật ký VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 6/6 module đọc ngược khớp sau chuẩn hóa, 12/12 luồng biểu mẫu nguyên byte. Không đồng nhất với nghiệm thu thực thi.
+- Đã xác minh chính xác hash nguồn tích lũy R7 cuối, manifest và EXE R7; dùng manifest R7 cuối làm nền thay cho manifest R6 còn lưu ở ứng viên nguồn R8. Tích hợp duy nhất vbaProject.bin, giữ 40/41 OPC part và hai Ribbon. 38/38 payload EXE kiểm byte, 37/38 nguyên byte từ R7 (Home.dll giữ nguyên), manifest khớp, 9 tài nguyên PE giữ nguyên. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt.
+- [Bộ cài R8 TEST](https://drive.google.com/file/d/1GAnNzmyKRWUNBTQvJ6gtr5fNAXJia5rN/view): 34.084.352 byte, SHA-256 `76c4b73199283941a4635be13c6bd2e2e5e1d799aa46d0266b7b0a1b92eefd0b`. [Mã nguồn tích lũy](https://drive.google.com/file/d/1ksryjO9qn2AjSshQ2H8UD73SZw5NTaQh/view): 14.650.556 byte, 437 mục, 436 mục manifest đạt, SHA-256 `a1c1e17f0db8840bfa2a217e7af28425327e27c872eab65a2dbc791fcef51446`; bổ sung bằng chứng đóng gói R7 còn thiếu. [ZIP readback](https://drive.google.com/file/d/1j0uMdCZQt7T0j_14_rtDWPLnC6lNT97D/view), [xác minh](https://drive.google.com/file/d/1AE0Nm_4ETf1Ez6nWZA4UwyhU4JxCKKWx/view). Cả 4 tệp mới đã kiểm hash/kích thước/đúng kho V1/quyền chỉ chủ sở hữu.
+- Tiếp theo: sau kiểm tra bảo mật, chủ dự án thử trên bản sao trong Word Windows được phép; mẫu Demo ABC, mẫu trích yếu dài, mẫu ngắn, Enter/Shift+Enter, ô gộp, Kính gửi, văn bản Đảng, 38 mẫu và các chức năng cũ, đúng đường kẻ dưới dòng cuối, không mất chữ, ngay một lần bấm, chạy lặp, Ctrl+Z/Y/Dừng. Nếu lỗi gửi tên ca, log và bản trước/sau. Giữ R7, chưa cần biên dịch lại. Chưa nghiệm thu Word/cài/nâng cấp/rollback, AV cuối hoặc ký số. Không tắt bảo vệ, không phát hành chính thức/OTA, không đổi V2/AI/Analytics.
 
 ## R8 AdaptiveTitle — mã nguồn ứng viên, 07/12/2026
 
