@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## FIX16-CANCEL A02 — đóng gói bàn giao nguồn, chưa tạo bộ cài — 07/12/2026
+
+- Theo yêu cầu đóng gói, mở lại ba ZIP R4, FIX16 A01, FIX16 A02; SHA-256 đúng mốc lưu, CRC đạt, kiểm 280+5+11=296/296 hash. Kiểm mã Module1 và progress UI trước/sau theo REVIEW.json A02. Không chạy lại các phép thử cũ.
+- [Gói bàn giao nguồn FIX16 A02 REVIEW ONLY](https://drive.google.com/file/d/1Z3uRonyjotubBpRECIYniyoVkF9NWMPA/view) 14.302.136 byte, SHA-256 `2eab75543b4de90fb09dee39fe89e22e8d751f3abbbdc2fd911ffa03d5e34be8`, 10 mục, CRC và 9/9 hash đạt, Drive kích thước/hash khớp, riêng tư chủ sở hữu. Ba ZIP gốc nguyên byte; kèm README, bản đồ chuẩn hóa, kết quả rà soát, nhật ký test lịch sử, danh sách điều kiện đóng gói và bằng chứng kiểm toàn vẹn. Không áp bản vá rà soát vào cây R4.
+- Chưa tạo EXE/DOTM hoặc bộ biên dịch FIX16 vì WaitForResponse(1) vẫn chặn luồng Word, worker chưa nối host/HTTP, chuẩn hóa chưa chia bước, đóng Undo và xác nhận dừng chưa nghiệm thu. Đây là gói bàn giao, không phải bộ cài. Không yêu cầu chạy CMD. R4 vẫn là mốc đang dùng, giữ R3 hoàn nguyên. Tiếp tục công việc tích hợp đã ghi nhận khi chủ dự án giao; không đổi V2, AI riêng, Analytics, OTA hoặc bảo vệ.
+
 ## FIX16-CANCEL A02 — tối ưu nhẹ và bộ điều phối dừng — 07/12/2026
 
 - Chủ dự án yêu cầu xử lý dứt điểm tình trạng treo Word, nhẹ và hiệu quả. Giữ R4 nền hoạt động; xác minh CRC, 280/280 hash nguồn. Không thêm dịch vụ thường trực, Python hoặc mô hình cho riêng cơ chế dừng. Không đổi OTA/V2/AI riêng/Analytics.
