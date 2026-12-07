@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Rà lại Undo FIX15 R2 — 07/12/2026
+
+- Chủ dự án xác nhận lỗi vẫn còn. Mở lại đúng nguồn R2 SHA-256 `93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603`, CRC đạt; Module1 `2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122`. TT12_InsertDraft chèn XML, dựng shape, chỉnh format/PAGE và phân trang; kiểm tên/cấp nhóm Undo trước EndCustomRecord, sau đó chỉ GetEnabledMso("Undo"), chấp nhận Null. Không chứng minh nội dung nhóm Undo. TT_CreateFromTemplate khôi phục ScreenUpdating và hiện form thành công sau nhóm; TT_TaoMauTheoTag lưu nhóm gần nhất và làm mới Ribbon, Home bridge làm mới selector trong finally. Rà callback được gọi: lựa chọn profile trong bộ nhớ và truy xuất/di trú registry, chưa tìm được lệnh sửa tài liệu sau nhóm. Chưa xác định nguyên nhân chính xác.
+- R3 hai đối chứng native đã đạt, ca mẫu NO_BODY_CHANGE; phép thử chèn gốc R2 bị treo đã loại bỏ. Không lặp CMD, không đóng gói R3 suy đoán. Nếu có thể lấy từ thao tác thêm mẫu trên tài liệu thử bình thường, chỉ cần ảnh danh sách Undo ngay sau thêm mẫu, không cần bấm Undo lại; phân biệt mục QuangNV vắng, có mục khác, hoặc bị vô hiệu. Chưa sửa nguồn, chưa biên dịch/phát hành, không đổi V2/OTA.
+
 ## Công cụ so sánh bị treo lúc tạo mẫu giả lập — 06/12/2026
 
 - Chủ dự án gửi ảnh CMD đứng tại ON_DISK_R15_R2_MATCH; Word đã hiện QNV SYNTHETIC TEMPLATE, QNV TEST BODY, QNV A. Đối chiếu mã New-Fixture: nội dung này được tạo trước xuất XML, SaveAs2 và sáu ca so sánh. Không xác định chính xác lời gọi COM đang treo từ ảnh; không có kết quả InsertFile/InsertXML hoặc Undo của phép thử.
