@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 đã biên dịch và đóng gói Full Setup Universal TEST trên nền FIX15 R4, chưa nghiệm thu Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 được báo chuẩn hóa và dừng hoạt động nhưng Undo chưa đạt; R3 Undo đã sửa nguồn, chờ biên dịch và nghiệm thu.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R3 Undo — sửa hoàn tác chuẩn hóa — 07/12/2026
+
+- Chủ dự án báo chuẩn hóa và dừng được nhưng Undo không về trước chuẩn hóa. Chưa xác minh hash bản cài hoặc nguyên nhân thực tế duy nhất. Đối chiếu mã R2 thấy C# phục hồi định dạng mã hiệu mẫu sau khi VBA đóng UndoRecord; thêm nữa ClearColors luôn ghi nền dù đã trắng. Đây là các điểm nghi vấn có căn cứ từ mã, không phải chứng minh lỗi runtime.
+- Giữ nhận diện mã hiệu C# nguyên, truyền mô tả giới hạn trong bộ nhớ; lấy bản sao ParagraphFormat/Font, phục hồi trong cùng nhóm Undo VBA đang sở hữu. Không ghi định dạng mã hiệu ngoài nhóm, không tự Undo/Save hoặc đổi Ctrl+Z. Nếu Word tự đóng nhóm sớm, không tuyên bố Undo một bước; nếu còn mã hiệu cần phục hồi thì báo chưa xác nhận định dạng. Bỏ ghi lại nền không fill/trắng sẵn chỉ trong chuẩn hóa COM; nền thực sự có màu vẫn đổi trắng như trước, cần thử Undo với loại này. Đường tạo mẫu và VBA trực tiếp giữ nguyên. Thêm trace trạng thái sở hữu ở checkpoint cưỡng bức, trước/sau nền và kết thúc; chỉ mã trạng thái, không ghi nội dung/mã hiệu vào log mới.
+- Giữ thân chuẩn hóa R2 nguyên từng byte về nội dung dòng, 31 checkpoint lõi, giao diện và tín hiệu Dừng nguyên. Chỉ sửa 2/151 tệp hiện hành so R2 FullSetup, 149 nguyên byte; VBA 637→644 thủ tục, 633 nguyên, 4 sửa, 7 thêm, không xóa. Manifest cài R2 trong cây giữ làm lịch sử, chưa có manifest R3. 35 kiểm tra tĩnh và 1280 ca mô hình trừu tượng đạt; không phải kiểm thử Word. 
+- [Nguồn tích lũy R3 Undo](https://drive.google.com/file/d/1kGcu5Y6tzWUmhsBIDqsO0DGB2RMaarae/view), 14266986 byte SHA-256 `3df090f086349e1c9e623fc71d16fae310fed1521de8382578cc1bb4445ea0bb`, CRC PASS, 320/320 manifest. [Bộ biên dịch R3 Undo](https://drive.google.com/file/d/1MF1W1RV-vm803x5zemqs6iOxU-4QVGH5/view), 271619 byte SHA-256 `c31f68647e17ada612ef3a405e97f0b5feb229a7ede80bc134c79e75c851bdde`, CRC PASS, 20/20 manifest, 14 input, 12 nguyên R2. Đối chiếu metadata Drive 2/2, owner-only. Bằng chứng/diff ở `02_EVIDENCE/FIX16_R4CANCEL_R3_UNDO/`.
+- Bước tiếp: môi trường phát triển Word được phép, giải nén kit mới, đóng Word bình thường, chạy `BUILD_FIX16_R4Cancel_R3_Undo.cmd`, nhập BUILD, xem kết quả và đóng Word phát triển bình thường, gửi `QuangNV_V1_FIX16_R4Cancel_R3_Undo_KetQua.zip`. Dừng khi cảnh báo/chặn/lỗi, không đổi bảo vệ. Sau kiểm readback mới đóng gói TEST. Nghiệm thu Ctrl+Z một lần/Ctrl+Y, cả hai nhóm văn bản, có/không mã hiệu, nền mặc định/trắng/màu, thao tác người dùng trước đó, dừng và hồi quy R4. Nếu lỗi, xem dòng NORMALIZE UNDO trong progress.log và menu Undo thực tế. Chưa có EXE R3, chưa chứng minh khôi phục Undo thực tế. Giữ R4 và R2, không đổi V2/AI/Analytics/OTA, không phát hành chính thức.
 
 ## FIX16 R4Cancel R2 — Full Setup TEST, nhận kết quả biên dịch — 07/12/2026
 
