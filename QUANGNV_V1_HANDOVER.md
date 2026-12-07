@@ -10,12 +10,18 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — văn bản đã chỉnh nhưng vẫn báo chưa trả về kết quả, 07/12/2026
+
+- Chủ dự án xác nhận văn bản đã được chỉnh nhưng hộp cảnh báo vẫn xuất hiện. Ảnh cho thấy mẫu bảng gộp đặc biệt, quốc hiệu/tiêu ngữ và Kính gửi đã được định dạng; hộp thoại che tiêu đề, có đếm ngược tự đóng. Chưa có log riêng của lượt mới, chưa thể kết luận toàn bộ thể thức đúng hoặc cảnh báo sai. Phù hợp lỗi 5941 ở pha duyệt đoạn sau trích yếu đã khoanh vùng trước đó, nhưng chưa xác nhận cùng nguyên nhân.
+- R9 phải xử lý nguyên nhân và trạng thái trả về: kết thúc hợp lệ ở biên ô/story không được biến thành lỗi; lỗi thật vẫn báo đúng; chỉ xác nhận thành công sau khi hậu kiểm nội dung, bố cục và nhóm Undo đạt. Không ép status 2, không ẩn thông báo, không tự chạy lại toàn bộ chuẩn hóa. Kiểm thử riêng mẫu ô gộp/Kính gửi, ca trích yếu dài cần hai lần bấm, một lần bấm đạt, Ctrl+Z/Y/Dừng, và chức năng cũ.
+- Chủ dự án gửi được Desktop.zip, bên trong là cặp trước/sau trích yếu dài đã kiểm tra, chưa có bản riêng sau lần bấm đầu hoặc nhật ký mới. Không lưu bản trùng hoặc dữ liệu thô. Chỉ ghi nhận; chưa sửa mã R9, chưa tạo bộ cài, không đổi V2/OTA.
+
 ## Mốc tiếp tục dự án — lưu theo yêu cầu chủ dự án, 07/12/2026
 
 - Phiên bản mới nhất vẫn là R8 AdaptiveTitle Full Setup Universal TEST. [Bộ cài R8](https://drive.google.com/file/d/1GAnNzmyKRWUNBTQvJ6gtr5fNAXJia5rN/view), [mã nguồn tích lũy R8](https://drive.google.com/file/d/1ksryjO9qn2AjSshQ2H8UD73SZw5NTaQh/view), [báo cáo xác minh](https://drive.google.com/file/d/1AE0Nm_4ETf1Ez6nWZA4UwyhU4JxCKKWx/view). Giữ R7 dự phòng; chưa phát hành chính thức.
 - Hai việc chưa xong: lỗi VBA 5941 pha r8_summary_gap_next_pre ở duyệt đoạn sau trích yếu trong ô gộp (đã khoanh pha, chưa xác định chính xác câu lệnh); chuẩn hóa trích yếu dài vẫn cần hai lần bấm (chưa xác định nguyên nhân). Cặp mẫu trước/sau 2222.docx đã đối chiếu, giữ đủ 1251 ký tự và 20 đoạn; dùng làm ca hồi quy, không coi là nghiệm thu lần bấm đầu.
 - R9 chưa sửa mã, chưa biên dịch/đóng gói. Khi chủ dự án giao thực hiện: vá hẹp 5941, điều tra thứ tự định dạng/cập nhật bố cục, hiệu chỉnh cục bộ có giới hạn trong một nhóm Undo nếu đủ căn cứ. Yêu cầu một lần bấm đạt, lần sau không thay đổi đáng kể; không tự chạy lại toàn bộ hai lần, không che cảnh báo. Bảo toàn AdaptiveTitle, nội dung, Kính gửi, Đảng, Undo/Redo/Dừng, Ribbon, mẫu và toàn bộ tính năng đã chạy ổn; không đổi V2, AI, Analytics hoặc OTA.
-- Hiện chủ dự án báo nút gửi tệp bị mờ trên ChatGPT, chưa rõ nguyên nhân; chưa nhận thêm tệp sau phản hồi hai lần bấm. Có thể tiếp tục bằng lệnh MỞ V1 ở trên trong chat mới hoặc liên kết Drive riêng. Chỉ lưu mốc bàn giao; không thay đổi nguồn/bộ cài hoặc lưu tài liệu/log thô lên GitHub.
+- Hiện chủ dự án báo nút gửi tệp bị mờ trên ChatGPT, chưa rõ nguyên nhân; đã gửi được ZIP chứa cặp trước/sau cũ, chưa có bản lưu riêng lần bấm đầu hoặc nhật ký mới. Có thể tiếp tục bằng lệnh MỞ V1 ở trên trong chat mới hoặc liên kết Drive riêng. Chỉ lưu mốc bàn giao; không thay đổi nguồn/bộ cài hoặc lưu tài liệu/log thô lên GitHub.
 
 ## R8 — chuẩn hóa vẫn cần hai lần bấm, 07/12/2026
 
