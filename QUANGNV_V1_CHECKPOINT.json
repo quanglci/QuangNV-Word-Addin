@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 is the accepted working V1 baseline. FIX16 R1 is the last assembled TEST, with owner-reported normalization regression; FIX16 R2/R3 retained as historical unaccepted candidates. FIX16 R4Cancel is the active source-only candidate, not a compiled or accepted release. Last assembled source/build fields remain historical R1 records.",
+  "baseline_note": "FIX15 R4 remains owner-accepted working baseline. R4Cancel R2 is active source-only candidate; previous R4Cancel and FIX16 R1/R2/R3 retained as historical unaccepted candidates. Latest assembled TEST remains FIX16 R1 (reported regression).",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "In authorized Windows/Word development environment, extract BUILD ZIP to new folder, close Word normally, run BUILD_FIX16_R4Cancel.cmd, enter BUILD; close development Word normally and return QuangNV_V1_FIX16_R4Cancel_KetQua.zip. Stop on warning/block; do not change protection settings. Verify native C#/VBA and output hashes, R4 assembly identity, baseline payload preservation before packaging. Test both normalizations, report/Undo, cancellation at multiple stages and real responsiveness; verify existing R4 features. If necessary design short cooperative work batches on Word STA separately. No official release until owner acceptance.",
-  "last_completed": "FIX16 R4Cancel source review and compile-only kit completed; 149/151 current R4 files byte-identical, 24 static checks and 384 abstract model cases pass; both private Drive artifacts verified. Native compile and runtime pending.",
+  "next": "Use only new R4Cancel R2 BUILD kit in authorized Windows/Word development environment. Close Word normally; BUILD_FIX16_R4Cancel_R2.cmd; enter BUILD; review compile output, close developer Word normally; return QuangNV_V1_FIX16_R4Cancel_R2_KetQua.zip. Stop on warnings/block, do not change protections. Validate both native outputs and exact R4 payload preservation before TEST packaging, then real Word normalization, report, Undo, stop, responsiveness and feature regression. No official release.",
+  "last_completed": "R4Cancel R2 minimal stop cleanup/status-return source correction, verified private source and compile kit. Native compilation and Word validation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -696,7 +696,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_source_candidate",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r2_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -2341,5 +2341,43 @@
     },
     "limits": "No confirmed root cause of new report or installed version. Cooperative cancellation; Word main STA still runs normalization synchronously. Native COM/Repaginate may block and cannot be forcibly interrupted; no proof of full responsiveness or instant stop. Static checks are not actual Word runtime or full regression. R4 accepted working baseline retained. No changes to V2, standalone AI, analytics, OTA, installer publication or security settings.",
     "next": "In authorized Windows/Word development environment, extract BUILD ZIP to new folder, close Word normally, run BUILD_FIX16_R4Cancel.cmd, enter BUILD; close development Word normally and return QuangNV_V1_FIX16_R4Cancel_KetQua.zip. Stop on warning/block; do not change protection settings. Verify native C#/VBA and output hashes, R4 assembly identity, baseline payload preservation before packaging. Test both normalizations, report/Undo, cancellation at multiple stages and real responsiveness; verify existing R4 features. If necessary design short cooperative work batches on Word STA separately. No official release until owner acceptance."
+  },
+  "fix16_r4cancel_r2_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R2",
+    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_PENDING",
+    "parent": "fix16_r4cancel_source_candidate",
+    "r4_parent_sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R2_Source_REVIEW.zip",
+      "drive_id": "11Jr858bboyxZlUHFSSFPm7giwZHAhIFF",
+      "bytes": 14196756,
+      "sha256": "cf223fda67cd6b5bfc7e574dd80a87321e5fdfa5ec99e769bb550c231ec6d621",
+      "entries": 293,
+      "manifest_entries": 292,
+      "crc": "PASS",
+      "owner_only": true
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R2_BUILD.zip",
+      "drive_id": "164w758qeHZt4pPASFaAV1t9vz_Lrg6hx",
+      "bytes": 268974,
+      "sha256": "29a15c4440d1dc303eb5b52740394ed6529fd326e8c7df3af921ac8663738f29",
+      "entries": 21,
+      "manifest_entries": 20,
+      "inputs": 14,
+      "input_manifest_sha256": "32cb8e3a7aa098923861f603bef02d3773d299b9d2d7988aa539b2d261c5c7b6",
+      "owner_only": true
+    },
+    "changes": {
+      "module1_sha256": "47ae078ce8925c116d5e92f2cf1ce4273054e0d90a141e7fd61ac1cf1158fa2c",
+      "home_sha256": "39f770b3af7794fa5660589fde88970e1e2293732cc34cb64e175b17c033d881",
+      "unchanged_R4_files": 149,
+      "total_R4_files": 151,
+      "summary": "Review found unused full-document read before normalization, redundant post-stop full-document snapshot and label restoration outside the owned Undo group, and an extra COM status call. Removed unused read; two early cancel checks in wrapper plus existing 31 in core. Return exact status token from the same macro, preserve normal R4 report/label path and undo; clear special Undo state on partial stop, no extra read or post-stop label mutation, no automatic save/undo. Legacy direct/template core unchanged."
+    },
+    "verification": "20 static checks and 24 abstract status-return cases pass. Exact package bytes verified after ZIP creation, previous manifests and R4 280/280 verified, two Drive files metadata size/hash match and owner-only. Native compile, Word COM, installer and runtime NOT RUN.",
+    "limits": "Owner repeated request to fix, supplied previous build kit, not compiler output. Exact root cause of reported runtime problem unknown. Cooperative stop only; synchronous native Word calls can still block. Partial formatting incl template label possible after cancellation. No change to other tracks, active R4, OTA, release or protection.",
+    "next": "Use only new R4Cancel R2 BUILD kit in authorized Windows/Word development environment. Close Word normally; BUILD_FIX16_R4Cancel_R2.cmd; enter BUILD; review compile output, close developer Word normally; return QuangNV_V1_FIX16_R4Cancel_R2_KetQua.zip. Stop on warnings/block, do not change protections. Validate both native outputs and exact R4 payload preservation before TEST packaging, then real Word normalization, report, Undo, stop, responsiveness and feature regression. No official release."
   }
 }
