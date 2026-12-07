@@ -102,8 +102,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Confirm whether clicking Undo dropdown produces no list or a list; no repetition of Undo tests, diagnostic CMD, or compile. If unavailable, focus on missing native history record; retain all prior evidence and acceptance limits.",
-  "last_completed": "Owner reconfirmed V1 Undo failure; exact R2 source reopened, ZIP CRC and source SHA matched. Audited post-insertion dialog/Ribbon callbacks and undo record guard. No verified root cause or new build.",
+  "next": "On same disposable document, dismiss dropdown, press Esc to leave shape selection, place caret in body without editing, reopen native Undo dropdown and choose QuangNV - Them van ban mau directly once. Distinguish complete removal, partial removal, or no change. No CMD, new diagnostic, compilation, or new installer. Only patch on adequate evidence; preserve R2 source and historical records.",
+  "last_completed": "Observed actual named Undo entry in owner photo, verified exact R2 source and identified unchecked final selection path. No confirmed cause or new source/installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -1360,5 +1360,20 @@
     "observation": "Owner screenshot shows inserted administrative plan template in Document1; Undo icon and dropdown appear dim, but other title-bar controls also dim. Cannot establish empty Undo stack solely from screenshot or whether dropdown click occurred. Previous owner-reported failure stands.",
     "source_audit": "Exact R2 archive hash 93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603, CRC passes. Module1 TT12_InsertDraft sets undoAvailable=Null, uses On Error Resume Next for CommandBars.GetEnabledMso(\"Undo\"), and skips negative result check if Null. Therefore unavailable or failed query can be accepted; availability alone does not prove record identity or reversal. No proof this causes failure. No new patch/installer.",
     "next": "Confirm whether clicking Undo dropdown produces no list or a list; no repetition of Undo tests, diagnostic CMD, or compile. If unavailable, focus on missing native history record; retain all prior evidence and acceptance limits."
+  },
+  "fix15_r2_undo_dropdown_20261207": {
+    "date": "2026-12-07",
+    "status": "NAMED_NATIVE_RECORD_VISIBLE / SHAPE_SELECTION_VISIBLE / REVERSAL_UNVERIFIED",
+    "observation": "Owner photograph shows native Undo dropdown with QuangNV - Them van ban mau as the visible action (Cancel is menu footer), Document1 and selected line shape with handles, Shape Format tab. This supersedes the prior unconfirmed hypothesis of a missing named record. Does not establish what happens on invoking the named record or why shape is selected.",
+    "source_audit": {
+      "archive_sha256": "93547973983a5bbaf25e5b1d24c88f53e1500d7004a87abe2765ca6044768603",
+      "module1_sha256": "2282b44720831645adbfd112ab79aad9c60b5b2c1d35e9d4236697f568d0c122",
+      "findings": [
+        "TT12_InsertDraft invokes TT12_CopyRules within custom record, then TT16_SelectFirstPlaceholder in blank branch before EndCustomRecord. TT16_SelectFirstPlaceholder uses On Error Resume Next and exits when an opening bracket is found even if no closing bracket or Select fails; no explicit verification of final text selection.",
+        "Existing-content branch selects insertion range before EndCustomRecord. Named record visible is evidence of a record, not proof all mutations are reversible.",
+        "Shape selection could be from user clicking line after insertion; screenshot alone does not prove Add-in caused it. No exact root cause established."
+      ]
+    },
+    "next": "On same disposable document, dismiss dropdown, press Esc to leave shape selection, place caret in body without editing, reopen native Undo dropdown and choose QuangNV - Them van ban mau directly once. Distinguish complete removal, partial removal, or no change. No CMD, new diagnostic, compilation, or new installer. Only patch on adequate evidence; preserve R2 source and historical records."
   }
 }
