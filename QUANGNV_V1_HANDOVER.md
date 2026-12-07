@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## FIX16 R1 — sửa lỗi biến HOME trong bộ BUILD FIX01 — 07/12/2026
+
+- Chủ dự án gửi ảnh bước [1/2] Home.dll: Cannot overwrite variable HOME because it is read-only or constant, exit 1. Đối chiếu đúng ZIP BUILD gốc, PowerShell gán $home trùng biến hệ thống $HOME trước khi gọi csc.exe; chưa đến compile VBA. Sửa đúng năm tham chiếu thành $homeDllPath; đảo tên cho lại byte script gốc. Không thay lệnh compiler, bảo mật hoặc 17 đầu vào. Chỉ PS1, README, BUILD_KIT_VERIFICATION và PACKAGE_SHA256 đổi.
+- [Bộ biên dịch FIX01](https://drive.google.com/file/d/1KQwB0g_Q5JGNj9-JO-1zpo3TKP2wflvg/view), 1.797.322 byte, SHA-256 `e2a2a1566771d696d7e2ec157aaa20c1842ad6bb477cc72121e0350d6f9fa77b`, 50 mục, CRC đạt, 49/49 hash, 46 mục nguyên byte, 17/17 input nguyên byte, input manifest SHA-256 `5cf42acb153531b63ec3ac2d20e252b31e5bc181e1f6fdfdea8e99b2b4aa7791`. PS1 mới SHA-256 `b29c36a7eca5e935cef4d927fbc8ff1ff67f4d11b8a8354c0d0eb44635c4c925`. Kiểm tĩnh tên biến thông dụng không thấy va chạm khác (gán $null chủ ý để bỏ đầu ra); chưa chạy PowerShell/Word Windows. Drive kích thước/hash khớp, chỉ chủ sở hữu.
+- Giải nén FIX01 vào thư mục mới, đóng Word, BUILD_FIX16_R1.cmd, nhập BUILD, gửi QuangNV_V1_FIX16_R1_KetQua.zip. Dừng khi cảnh báo hoặc lỗi. Chưa có bộ cài FIX16, R4 giữ nguyên. Không thay V2, AI riêng, Analytics, OTA hoặc phát hành.
+
 ## FIX16 R1 — đồng bộ nguồn và gói biên dịch — 07/12/2026
 
 - Theo yêu cầu đồng bộ để sử dụng, tiếp tục đúng nền R4. Đã ghép bốn tệp nguồn (Module1.bas, hai tệp C# Home, Go progress UI) trong cây ứng viên riêng. Dùng WinHTTP bất đồng bộ hiện có với WaitForResponse(0), nhịp chờ 50ms, bơm thông điệp Word chỉ sau khi đóng nhóm Undo sở hữu; không dùng dịch vụ nền mới. Bộ điều phối Go nghiên cứu A02 giữ trong hồ sơ lịch sử, không phải thành phần chạy mới. Dừng có latch, mở tiến độ trước offline, tối ưu chỉ mục/ghi trạng thái, 24 checkpoint chuẩn hóa có điều kiện không ảnh hưởng chèn mẫu, phục hồi nhãn mẫu trước xác nhận kết thúc, chặn callback lồng nhau. 32/32 kiểm tra tĩnh, 634→648 thủ tục (583 nguyên, 51 sửa, 14 thêm). Hàm chèn mẫu cốt lõi và Ribbon nguyên. Go Windows 386 build thường và vet Windows 386/amd64 đạt; không chạy Windows.
