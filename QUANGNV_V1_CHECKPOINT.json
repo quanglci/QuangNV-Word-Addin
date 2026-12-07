@@ -242,13 +242,13 @@
     },
     "fix16_r5_repeat_undo_warning_20261207": {
       "date": "2026-12-07",
-      "status": "OWNER_REPORTED_PERSISTENT_NORMALIZE_UNDO_WARNING / DIAGNOSIS_PENDING",
+      "status": "REPRODUCED_TRACE_LOCALIZED_TO_MIDDLE_CELL_SETWIDTH / NO_NEW_PATCH",
       "build": "fix16_r4cancel_r5_safenormalize_build_record",
       "installed_version_verified": false,
       "observed": "Screenshot shows exact warning corresponding to status 10 in R5 Home C#; not a proof of final document state.",
       "document_structure": "DOCX CRC PASS; administrative document type standalone, one long summary paragraph, one 1-row 3-cell header table, 3 logical line drawing objects (DrawingML with VML fallbacks), no documentProtection/writeProtection/trackRevisions in settings. No original-before/after comparison for this report.",
       "source_review": "Verified cumulative R5 archive SHA-256 equals checkpoint. QNV16N_CloseLive / CloseOwned cleanup failure or final record state check can produce status 10; R5 content-failed flag takes precedence as status 13. Prior stage5/6 mismatch trace only historical. Header fitting and rule operations remain candidate branches, not proven cause.",
-      "next": "Collect latest same-run NORMALIZE UNDO and NORMALIZE STATUS and verify actual installed version; review exact stage tags, no further normalization on original. Record as unresolved regression, retain current owner trial and all unrelated features. No new source/build/release.",
+      "next": "See fix16_r4cancel_r5_cell_gap_diagnosis.",
       "privacy": "No user document text or raw document uploaded."
     }
   },
@@ -3014,5 +3014,14 @@
     "checks": "Go 1.23.2 offline, 3 test groups PASS, Windows vet 386/amd64 PASS, crossbuild GUI 386 PASS. Identical SHA-256 to historical binary. 2/2 private Drive uploads verified size/hash/owner-only.",
     "scope": "50 exact catalog paths and 59 SHA-256 values plus legacy receipts and validated HKCU COM/Run. Up to 26.11.25.2, current account, default Word STARTUP. 19 exact shared path/hash matches with R5 manifest; stop if BaselineV1, QuangNV.Home.dll or QuangNV.dotm found. Do not use AllVersions 0.4 for this purpose. Backup before removal; no bulk unknown removal, no forced shutdown, no security changes.",
     "limits": "Unknown/mixed/custom startup/HKLM/unverified components may remain or block. No all-versions claim. Unsigned TEST, no fresh AV/runtime; use only on legacy test machines with normal protections; stop on security warning. Preserve R5 trial, no V1 code, V2, OTA or release edits."
+  },
+  "fix16_r4cancel_r5_cell_gap_diagnosis": {
+    "date": "2026-12-07",
+    "status": "REPRODUCED_TRACE_LOCALIZED_TO_MIDDLE_CELL_SETWIDTH / NO_NEW_PATCH",
+    "build": "fix16_r4cancel_r5_safenormalize_build_record",
+    "trace": "New owner progress(1).log, 1931 physical lines; 14 R5-signature traces between 15:22:05 and 16:13:58: 11 status 2 with closed record; 2 status 10 and 1 status 8. Both status 10 traces identical sequence s5_cell_left_after:OWNED;s5_cell_gap_before:OWNED;s5_fit_error:NAME_CHANGED;s5_fit_return:NAME_CHANGED;s5_admin_after:NAME_CHANGED;text8:OK;before_close:NAME_CHANGED;end:NAME_CHANGED. Status 8 immediately after first failure: preexisting:FOREIGN. Trace matches R5 source instrumentation; installed binary hash not independently verified.",
+    "source": "Verified exact R5 FullSetup source archive SHA-256 5da09dddcf00a5e532c8f8169153706c04805fc67794f8992f2ee707d85e2c5a and Module1 SHA-256 af9ce2f8bca954d83db5db7fceeb82a2615e837a676e60feb2cb50d67137cfdd. TT_QNV_AdminFit lines 16740,16806–16811: gap=MillimetersToPoints(1.5); guarded t.Cell(1,2).SetWidth gap, wdAdjustNone occurs between s5_cell_gap_before and s5_cell_gap_after. Both failing traces jump instead to QFail at line 16887, QNV16N_LayoutGuard(s5_fit_error); exact Err.Number not recorded, so narrow culprit strongly supported, underlying Word error reason not proven. Rename handling only permits observed change after successful bracketed native layout; error path doesn't meet conditions. Do not relax ownership checks blindly.",
+    "document_structure": "Previously supplied DOCX first-row 3 cells with middle empty; OOXML middle grid width 264 twips (3.35 mm), cell preferred width 283 twips (3.59 mm), not actual runtime geometry. Algorithm requests 1.5 mm (4.25 pt). No before/after runtime document comparison; text8:OK is limited content check, not full text/format verification.",
+    "next": "When owner requests repair, scope to admin three-cell header fitting: preserve usable existing middle-cell gap when valid, account for it in total column width, avoid forcing 1.5 mm on existing three-cell table; preflight geometry, capture exact numeric Err.Number immediately and safe fallback on verified-owned record only; verify resulting widths/text/Undo and repeated runs on copies. Keep original two-column and unrelated paths unchanged unless evidence requires. Do not blindly force-close unknown record or hide status. No new patch/build/release; no raw logs or document content uploaded."
   }
 }
