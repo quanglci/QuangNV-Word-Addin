@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
+  "next": "Use ONLY verified R9 original cumulative source; R10 and R9.1 are rejected history. New log confirms real VBA STATUS4 in two distinct R9 code paths, not missing Home result: QNV16R9_SettleRule(LineTrichYeu1) and QNV16R9_HeaderCompact phase plan. Prioritize both. Compare saved 1111 with prior R8 2222 identical three rule geometries and original So Y Te; review R8 1pt vs R9 0.5pt remeasurement, exact shape anchor/style and final target with native Word before deciding a geometry correction; no global tolerance change. Review header plan range index/text snapshots and safety before any destructive blank removal; optional unconfirmed compaction must not leave partially edited data or be treated as completed. Preserve exact text, approved header geometry, AdaptiveTitle, Party, Kinh gui, Undo/Redo/Stop, other functions; no Home rewrite, forced status2, hidden errors, broad layout rewrite or blind second pass. Existing log/doc pair sufficient to localize two failure classes, not exact predicate or run-to-file matching. No further duplicate file request. Need native diagnostics/regression on copies to establish exact failed predicates and acceptance; no new TEST or patch created in this review.",
   "last_completed": "R9 compiler readback verified; integrated only DOTM into R8 full setup, verified 38 embedded payloads; archived four new files.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -3585,7 +3585,7 @@
   },
   "v1_resume_snapshot_20261207": {
     "date": "2026-12-07",
-    "status": "R9_ORIGINAL_BASE_RETAINED / R9_1_AND_R10_REJECTED / LINE_RULE_FAILURE_LOCALIZED",
+    "status": "R9_ORIGINAL_BASE / TWO_FAILURE_CLASSES_LOCALIZED",
     "latest_build": "fix16_r4cancel_r9_safenormalize_build_record",
     "source_archive": "fix16_r4cancel_r9_safenormalize_source_handover",
     "open_issues": [
@@ -3596,12 +3596,13 @@
       "fix16_r4cancel_r8_header_vertical_gap_owner_report_20261207",
       "fix16_r4cancel_r10_stableresult_owner_report_20261207",
       "fix16_r4cancel_r9_rebase_requirements_20261207",
-      "fix16_r4cancel_r9_1_line_trich_yeu_owner_report_20261207"
+      "fix16_r4cancel_r9_1_line_trich_yeu_owner_report_20261207",
+      "fix16_r4cancel_r9_two_failure_paths_log_and_docs_20261207"
     ],
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
-    "blocker": "Owner reports both short combined title and long summary show the same rule warning; after OK document appears adjusted. Exact predicate still unknown without matched log/after-error document.",
-    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
+    "blocker": "New log and docs localize both code paths; exact failed predicate and per-run file association not established. No duplicate file requests, no speculative patch.",
+    "next": "Use ONLY verified R9 original cumulative source; R10 and R9.1 are rejected history. New log confirms real VBA STATUS4 in two distinct R9 code paths, not missing Home result: QNV16R9_SettleRule(LineTrichYeu1) and QNV16R9_HeaderCompact phase plan. Prioritize both. Compare saved 1111 with prior R8 2222 identical three rule geometries and original So Y Te; review R8 1pt vs R9 0.5pt remeasurement, exact shape anchor/style and final target with native Word before deciding a geometry correction; no global tolerance change. Review header plan range index/text snapshots and safety before any destructive blank removal; optional unconfirmed compaction must not leave partially edited data or be treated as completed. Preserve exact text, approved header geometry, AdaptiveTitle, Party, Kinh gui, Undo/Redo/Stop, other functions; no Home rewrite, forced status2, hidden errors, broad layout rewrite or blind second pass. Existing log/doc pair sufficient to localize two failure classes, not exact predicate or run-to-file matching. No further duplicate file request. Need native diagnostics/regression on copies to establish exact failed predicates and acceptance; no new TEST or patch created in this review.",
     "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change.",
     "pending_source_candidate": null
   },
@@ -3792,9 +3793,9 @@
   },
   "fix16_r4cancel_r9_safenormalize_owner_field_trial": {
     "date": "2026-12-07",
-    "stage": "OWNER_SELECTED_R9_BASE / GENERIC_WARNING_UNRESOLVED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_SELECTED_R9_BASE / TWO_NATIVE_FAILURE_CLASSES_CONFIRMED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "fix16_r4cancel_r9_safenormalize_build_record",
-    "next": "Use ONLY exact original R9 source (archive SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f). R9.1 and R10 historical only. Diagnose r9_rule_LineTrichYeu1/0x0 in QNV16R9_SettleRule: distinguish shape identity/anchor, style, target acquisition, and final geometry mismatch; inspect existing same-run progress.log and saved after-error DOCX, without rerunning originals or requiring duplicate prior samples. Actual code may select measured vs estimated geometry; do not assert this is the failed predicate. Stop broad speculative patches; repair only evidence-supported cause, preserve approved formatting and genuine failure reporting, validate on native Word copies before acceptance. No new build yet.",
+    "next": "Use ONLY verified R9 original cumulative source; R10 and R9.1 are rejected history. New log confirms real VBA STATUS4 in two distinct R9 code paths, not missing Home result: QNV16R9_SettleRule(LineTrichYeu1) and QNV16R9_HeaderCompact phase plan. Prioritize both. Compare saved 1111 with prior R8 2222 identical three rule geometries and original So Y Te; review R8 1pt vs R9 0.5pt remeasurement, exact shape anchor/style and final target with native Word before deciding a geometry correction; no global tolerance change. Review header plan range index/text snapshots and safety before any destructive blank removal; optional unconfirmed compaction must not leave partially edited data or be treated as completed. Preserve exact text, approved header geometry, AdaptiveTitle, Party, Kinh gui, Undo/Redo/Stop, other functions; no Home rewrite, forced status2, hidden errors, broad layout rewrite or blind second pass. Existing log/doc pair sufficient to localize two failure classes, not exact predicate or run-to-file matching. No further duplicate file request. Need native diagnostics/regression on copies to establish exact failed predicates and acceptance; no new TEST or patch created in this review.",
     "limits": "Compiler/readback, source matching and structural packaging checks only. Word runtime, real installation/upgrade/rollback, final AV and signing not tested; no p-code equivalence proof. No claim that all reported errors are fixed in Word. Preserve security protections and stop on warnings; not officially released; no OTA, V2 or AI changes."
   },
   "fix16_r4cancel_r9_safenormalize_owner_report_20261207": {
@@ -4131,5 +4132,84 @@
       "observed": "Second screenshot shows administrative plan with multi-line summary and same r9_rule_LineTrichYeu1 / 0x0 modal. Owner says after pressing OK the document is already adjusted. This extends the reported failure to short combined title and long summary; distinguishes visible formatting followed by warning from earlier two-click issue. No matched log, saved after-error document, full visual verification or proof of specific failed predicate. Do not infer success merely from OK dismissal.",
       "decision": "Prioritize targeted final rule check on original R9; retain all approved formatting, report real errors, no forced status2 or suppressed modal. Existing matching trace and saved document required before another speculative build. No code change."
     }
+  },
+  "fix16_r4cancel_r9_two_failure_paths_log_and_docs_20261207": {
+    "date": "2026-12-07",
+    "status": "MATCHED_R9_FAMILY_FAILURE_CLASSES_CONFIRMED / EXACT_PREDICATES_UNCONFIRMED / NO_NEW_PATCH",
+    "base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "related": "fix16_r4cancel_r9_1_line_trich_yeu_owner_report_20261207",
+    "observed": "Owner says 1111.docx is adjusted but warning persists; So Y Te Tinh Lao Cai.docx does not normalize. Received Desktop(1).zip CRC PASS with these two DOCX and progress.log. No per-run document name or installed binary hash in log; cannot link individual runs to files.",
+    "log": {
+      "bytes": 376883,
+      "sha256": "8ea9e5cc9ba33ddf4b0b3638331030c8fcbd6fb0dbfb8a405ae1be7ef5f75d44",
+      "physical_lines": 3419,
+      "groups": [
+        {
+          "version": "R9 instrumentation, inferred from tags",
+          "from": "19:42:58",
+          "to": "19:44:52",
+          "runs": 8,
+          "status4": 8,
+          "failures": {
+            "r9_rule_LineTrichYeu1": 6,
+            "r9_header_plan": 2
+          }
+        },
+        {
+          "version": "R10 explicit r10:START",
+          "from": "20:04:09",
+          "to": "20:08:10",
+          "runs": 15,
+          "status4": 15,
+          "failures": {
+            "r6_header_fit": 15
+          }
+        },
+        {
+          "version": "R9.1 explicit r9rf:START",
+          "from": "20:26:28",
+          "to": "20:31:17",
+          "runs": 11,
+          "status4": 11,
+          "failures": {
+            "r9_rule_LineTrichYeu1": 9,
+            "r9_header_plan": 2
+          }
+        }
+      ],
+      "common": "All 34 runs text8:OK; end:CLOSED;undo_available:1; no text7:OK. Every failure code 0. R9 and R9.1 total 15 final summary line checks fail after header_compact:OK; 4 header plan failures. Home received actual status4; generic warning not explained by missing report. Undo log is not actual native Undo proof."
+    },
+    "documents": {
+      "original": {
+        "name": "SỞ Y TẾ TỈNH LÀO CAI.docx",
+        "sha256": "6a7ec96ada62bb74ca3ff38d47a616e9ca2bd6a59f3d472f4c0b45b0e4a650a1",
+        "bytes": 24390,
+        "identical_to_prior_original": "Desktop.zip original SHA256 exact",
+        "grid_twips": [
+          3473,
+          264,
+          5619
+        ],
+        "right_margin_twips": 850,
+        "rules": "2 header rules 0.75pt on blank paras, 1 summary line 0.5pt on blank para",
+        "notes": "Saved file identical to old original, no evidence of persisted changes; in-memory failed run not available."
+      },
+      "after": {
+        "name": "1111.docx",
+        "sha256": "ecdd4a100579ab3c7dc227e34404ceca25e621f2e954d9971d1b5d30fc2dc944",
+        "bytes": 23281,
+        "grid_twips": [
+          3375,
+          264,
+          5603
+        ],
+        "right_margin_twips": 964,
+        "rules": "Three unique role-prefixed 0.5pt black lines on associated heading/motto/summary paragraphs, locked anchors, no arrow, wrapNone, column/paragraph relative coordinates. Summary x=179.9pt, top=50.5pt, width=102.21283464566929pt.",
+        "notes": "Exact 3 line geometry and table grid match previous R8 2222.docx output; names/IDs differ. Still two blank body paras below summary, header gaps remain. Both docs 20 paragraphs, 1251 ordered w:t characters identical, 1 table, no direct documentProtection; CRC PASS; each one page rendered via LibreOffice. Not Word runtime or full compliance proof."
+      }
+    },
+    "source_review": "Verified R9 cumulative SHA256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5, Module1 ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f. R9 QNV16R9_SettleRule 21331-21356 checks unique shape, line style, anchor, target and 0.5pt residual on last pass; R9 FinalRules 21359-21386 calls it before QNV16R8_VerifyRule. R8 previously checks top/width within 1pt for adaptive title; R9 also adds x check. R9 HeaderCompact 21145-21249 phase plan includes identifying number/date and blank ranges, uniform font snapshot, constructing expected text using range start offsets. Explicit failed path may be preflight range/text mismatch or object access, not proven; cannot equate code0 with VBA 5941. Saved 1111 geometry corroborates formatting completed but does not identify live failed predicate.",
+    "next": "Use ONLY verified R9 original cumulative source; R10 and R9.1 are rejected history. New log confirms real VBA STATUS4 in two distinct R9 code paths, not missing Home result: QNV16R9_SettleRule(LineTrichYeu1) and QNV16R9_HeaderCompact phase plan. Prioritize both. Compare saved 1111 with prior R8 2222 identical three rule geometries and original So Y Te; review R8 1pt vs R9 0.5pt remeasurement, exact shape anchor/style and final target with native Word before deciding a geometry correction; no global tolerance change. Review header plan range index/text snapshots and safety before any destructive blank removal; optional unconfirmed compaction must not leave partially edited data or be treated as completed. Preserve exact text, approved header geometry, AdaptiveTitle, Party, Kinh gui, Undo/Redo/Stop, other functions; no Home rewrite, forced status2, hidden errors, broad layout rewrite or blind second pass. Existing log/doc pair sufficient to localize two failure classes, not exact predicate or run-to-file matching. No further duplicate file request. Need native diagnostics/regression on copies to establish exact failed predicates and acceptance; no new TEST or patch created in this review.",
+    "privacy": "Only metadata/hash/trace tags; no raw user files, documents, images or logs uploaded."
   }
 }
