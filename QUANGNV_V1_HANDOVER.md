@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Ảnh danh sách Undo có mục QuangNV — 07/12/2026
+
+- Ảnh chủ dự án cho thấy mục `QuangNV - Them van ban mau` trong danh sách Undo của Document1; Cancel là mục hủy menu. Có đường kẻ đang được chọn (hai đầu điều khiển), tab Shape Format xuất hiện. Xác nhận tồn tại mục hoàn tác có tên, không còn coi lịch sử bị mất là giả thuyết chính. Chưa biết nội dung nhóm hoàn tác và nguyên nhân chọn shape; không kết luận ảnh chứng minh Add-in gây chọn shape.
+- Đối chiếu nguồn R2 đúng hash: TT12_InsertDraft tạo đường kẻ trong nhóm Undo rồi gọi TT16_SelectFirstPlaceholder trước EndCustomRecord ở nhánh trống. Hàm chọn ô dùng On Error Resume Next, có thể thoát khi gặp dấu mở ngoặc dù thiếu dấu đóng hoặc Select thất bại; không xác minh kiểu lựa chọn cuối. Nhánh tài liệu có nội dung chọn range trước EndCustomRecord. Đây là điểm cần sửa/kiểm chứng nếu xác định lỗi focus, chưa phải nguyên nhân đã chứng minh.
+- Trên chính tài liệu thử, đóng danh sách Undo, Esc thoát chọn shape, đặt con trỏ trong nội dung không sửa chữ, mở lại danh sách và chọn trực tiếp mục QuangNV một lần; ghi nhận mất toàn bộ/một phần/không đổi. Không chạy CMD, không biên dịch, không đóng gói suy đoán. Chưa thay nguồn, V2 hay OTA. Không đưa ảnh hoặc nội dung tài liệu lên GitHub.
+
 ## Ảnh Word sau chèn mẫu Hành chính — 07/12/2026
 
 - Ảnh người dùng cho thấy mẫu Kế hoạch đã chèn vào Document1; Undo và mũi tên danh sách mờ, nhưng các nút thanh tiêu đề khác cũng mờ. Không có danh sách Undo mở trong ảnh; chưa đủ kết luận lịch sử trống. Không đưa ảnh hay nội dung đơn vị lên GitHub.
