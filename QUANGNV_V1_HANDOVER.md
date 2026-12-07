@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9.1 và R10 bị loại khỏi nền phát triển; giữ R9 gốc. Đã khoanh vùng r9_rule_LineTrichYeu1/0x0, chưa xác định điều kiện thất bại và chưa vá mới.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9 gốc là nền duy nhất; nhật ký mới xác nhận hai nhánh lỗi r9_rule_LineTrichYeu1 và r9_header_plan. Đã đối chiếu 1111 và mẫu SỞ Y TẾ, chưa vá mới; R9.1/R10 chỉ giữ lịch sử.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 gốc — nhật ký và 2 mẫu xác nhận hai nhánh lỗi, 07/12/2026
+
+- Chủ dự án gửi Desktop(1).zip (CRC đạt), gồm 1111.docx, SỞ Y TẾ TỈNH LÀO CAI.docx và progress.log. Chủ dự án xác nhận 1111 đã chỉnh nhưng báo lỗi, mẫu SỞ Y TẾ chưa chỉnh được. Log 376883 byte, 3419 dòng; không có tên tệp gắn từng lượt nên không gán chắc từng mã cho từng tệp.
+- Nhóm dấu R9 gốc 19:42:58–19:44:52: 8/8 STATUS4, 6 lần r9_rule_LineTrichYeu1:0 và 2 lần r9_header_plan:0. R10 có marker r10:START 20:04:09–20:08:10: 15/15 STATUS4 tại r6_header_fit:0. R9.1 có r9rf:START 20:26:28–20:31:17: 11/11 STATUS4, 9 rule và 2 header_plan. Cả 34 lượt text8:OK, end:CLOSED;undo_available:1, không tới text7:OK. Không phải lỗi Home đọc thiếu kết quả, không phải lỗi VBA 5941 ở các lượt này, không chứng minh Ctrl+Z thực tế.
+- Hai DOCX CRC đạt, 20 đoạn và 1251 ký tự w:t theo thứ tự trùng nhau, một bảng, mỗi tệp kết xuất một trang qua LibreOffice. Mẫu SỞ Y TẾ có SHA256 trùng hệt tệp gốc trước, giữ 3 neo đường kẻ trên đoạn trắng, hai nét header 0,75pt; không có chứng cứ thay đổi được lưu. 1111 có 3 đường kẻ đen 0,5pt đúng vai trò/neo đoạn chữ, lề phải 1,7cm thay 1,5cm, grid 3375/264/5603 twip. Tọa độ và chiều dài cả 3 đường kẻ trùng hệt mẫu 2222 đầu ra R8 (summary x=179,9pt, top=50,5pt, width=102,2128pt). Khoảng trắng dưới trích yếu và trong header còn lớn. Không khẳng định đúng hoàn toàn trên Word.
+- Nguồn R9 đúng SHA256. QNV16R9_SettleRule 21331–21356 kiểm duy nhất hình, neo/kiểu/vị trí tương đối, đo mục tiêu và sai lệch 0,5pt; QNV16R9_FinalRules gọi trước QNV16R8_VerifyRule. R8 từng kiểm top/width 1pt trong AdaptiveTitle, R9 thêm x và hậu kiểm chặt hơn. Cần kiểm chính xác phép đo và điều kiện thất bại, không mặc định chỉ do dung sai. QNV16R9_HeaderCompact 21145–21249 phase plan gồm nhận diện Số/ngày, vùng trắng, snapshot font và dự kiến chuỗi văn bản bằng offset Range. Chưa biết cụ thể phép kiểm nào thất bại, cần đặt preflight an toàn trước khi chỉnh/xóa khoảng trắng.
+- Chỉ sửa từ R9 gốc, không dùng R9.1/R10; không sửa Home vì đã có status4 thật, không ép thành công, không hạ chốt an toàn, không chỉnh rộng bố cục hoặc chạy lại toàn bộ vô điều kiện. Kiểm hai nhánh lỗi riêng và giữ toàn bộ yêu cầu R9. Dữ liệu hiện đủ khoanh vùng hai nhánh; chưa đủ chứng minh nguyên nhân từng điều kiện, chưa vá hay tạo bộ cài mới. Không yêu cầu gửi trùng file. Không lưu tài liệu/log thô lên GitHub, không đổi V2/OTA/AI.
 
 ## R9.1 — lỗi hậu kiểm LineTrichYeu1/0x0, chủ dự án chọn lại R9 gốc, 07/12/2026
 
