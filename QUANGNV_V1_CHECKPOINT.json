@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Wait for owner-initiated follow-up; no autonomous work or release. Preserve R5 source/build and FIX15 R4 baseline. On further reports read this checkpoint, reproduce and fix only confirmed regressions, preserve other functions. Continue testing copies, normalization content/layout, one-step Undo/Redo, repeat, stop and full regression. If failures collect state-only NORMALIZE UNDO/STATUS, exact version and Undo dropdown. Do not bypass protections; stop on warning/block. No official release/OTA before owner acceptance and applicable security gates.",
-  "last_completed": "R5 SafeNormalize Full Setup TEST and cumulative source archived, owner confirmed mark insertion works with separate type and summary lines; hold current version for field trial. No code or installer change.",
+  "next": "Owner compiles VBA-only kit in authorized Windows/Word development environment; run BUILD_FIX16_R4Cancel_R6_AdaptiveTable.cmd and type BUILD; stop on security warning, retain protections; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_KetQua.zip. Verify native readback, integrate only DOTM into exact R5 setup preserving 37 other targets (including Home.dll). Runtime regression and acceptance required. No R6 EXE exists; R5 remains most recent compiled test.",
+  "last_completed": "R6 source candidate and VBA-only compiler kit created, checked and privately archived; native compilation pending, R5 is latest compiled TEST.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -740,7 +740,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r5_safenormalize_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r6_adaptivetable_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3050,5 +3050,47 @@
     "source": "Verified exact R5 FullSetup source archive SHA-256 5da09dddcf00a5e532c8f8169153706c04805fc67794f8992f2ee707d85e2c5a and Module1 SHA-256 af9ce2f8bca954d83db5db7fceeb82a2615e837a676e60feb2cb50d67137cfdd. TT_QNV_AdminFit lines 16740,16806–16811: gap=MillimetersToPoints(1.5); guarded t.Cell(1,2).SetWidth gap, wdAdjustNone occurs between s5_cell_gap_before and s5_cell_gap_after. Both failing traces jump instead to QFail at line 16887, QNV16N_LayoutGuard(s5_fit_error); exact Err.Number not recorded, so narrow culprit strongly supported, underlying Word error reason not proven. Rename handling only permits observed change after successful bracketed native layout; error path doesn't meet conditions. Do not relax ownership checks blindly.",
     "document_structure": "Previously supplied DOCX first-row 3 cells with middle empty; OOXML middle grid width 264 twips (3.35 mm), cell preferred width 283 twips (3.59 mm), not actual runtime geometry. Algorithm requests 1.5 mm (4.25 pt). No before/after runtime document comparison; text8:OK is limited content check, not full text/format verification.",
     "next": "When owner requests repair, scope to admin three-cell header fitting: preserve usable existing middle-cell gap when valid, account for it in total column width, avoid forcing 1.5 mm on existing three-cell table; preflight geometry, capture exact numeric Err.Number immediately and safe fallback on verified-owned record only; verify resulting widths/text/Undo and repeated runs on copies. Keep original two-column and unrelated paths unchanged unless evidence requires. Do not blindly force-close unknown record or hide status. No new patch/build/release; no raw logs or document content uploaded."
+  },
+  "fix16_r4cancel_r6_adaptivetable_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R6 AdaptiveTable",
+    "status": "SOURCE_CANDIDATE_ARCHIVED_NATIVE_VBA_COMPILE_AND_WORD_RUNTIME_PENDING",
+    "parent": "fix16_r4cancel_r5_safenormalize_build_record",
+    "parent_full_source_sha256": "5da09dddcf00a5e532c8f8169153706c04805fc67794f8992f2ee707d85e2c5a",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_Source_REVIEW.zip",
+      "drive_id": "1PX5EcANcddiqgxWyzKrDqzv5jbou_5Fd",
+      "bytes": 14466983,
+      "sha256": "a43b5fecbc34d45046564e92e487414badbc8ea0dc48cc6b7766d3db55c6930b",
+      "entries": 387,
+      "manifest_verified": 386
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_BUILD.zip",
+      "drive_id": "12gWPMu0RgMz11pBPhsbra2VV9rjdGat5",
+      "bytes": 211689,
+      "sha256": "33be90d434299f30be23c649bd1b011f408e1e01fc6a39e5c1f7a4d670ba1f17",
+      "entries": 19,
+      "manifest_verified": 18,
+      "input_count": 12,
+      "unchanged_inputs": 11,
+      "input_manifest_sha256": "ec3f2b17c16333108b9e6235186018c1ea2a81961ad1464f3cef4a646a60c2bf",
+      "native_vbs_byte_identical": true
+    },
+    "module1_sha256": "01375faeeeb5feed7d78ebf26043a9912496d64d39359c6e8f743e5081115afc",
+    "scope": "Only Module1.bas changes, 150/151 current source files byte identical; 648/655 old VBA procedures unchanged, 7 changed, 14 added, zero removed. Narrow live national header gap readback without direct spacer SetWidth; guarded row-local KG geometry, title/summary in verified merged table, original KG one/multiple recipients contract, R5 strict Undo ownership retained and explicit errors; no Home/Ribbon/AI source change. R5 setup and manifest remain parent history, not R6 build.",
+    "tests": {
+      "static_checks_pass": 31,
+      "independent_model_cases_pass": 17,
+      "docx_structure_cases": 3,
+      "native_vba_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "install_rollback": "NOT_RUN",
+      "security_release": "NOT_RUN"
+    },
+    "drive_verification": "Both uploaded archives matched local size/SHA256, owner-only permissions, parent folder verified.",
+    "next": "Owner compiles VBA-only kit in authorized Windows/Word development environment; run BUILD_FIX16_R4Cancel_R6_AdaptiveTable.cmd and type BUILD; stop on security warning, retain protections; close developer Word normally and return QuangNV_V1_FIX16_R4Cancel_R6_AdaptiveTable_KetQua.zip. Verify native readback, integrate only DOTM into exact R5 setup preserving 37 other targets (including Home.dll). Runtime regression and acceptance required. No R6 EXE exists; R5 remains most recent compiled test.",
+    "limits": "Independent structural/model checks not actual VBA execution. Conservative recognition excludes ambiguous/complex or unsafe layouts; if native geometry/Undo ownership cannot be confirmed, warning remains instead of suppressing errors. No official release, no OTA/V2/AI/Analytics changes. No user document content archived."
   }
 }
