@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "On owner authorization, R9: narrowly repair traced 5941 next-phase traversal using verified main-story/paragraph and cell bounds, and check outside-table title branch as well as merged title cell. Distinguish valid end-of-range from true errors. Investigate two-click convergence separately with first/second-pass snapshots and matched trace; only bounded local layout correction within existing owned Undo transaction if supported. Keep genuine errors and content/layout/Undo checks; no forced status2, no unconditional full rerun. Regression cases: short title outside table with type/summary on one line (Demo ABC before/after), merged title and Kinh gui, separate short/long/multi-paragraph summaries, boundary blank paragraphs, all existing working functions, one-click correct result and repeat stability, Ctrl+Z/Y and Stop. Also correct excessive vertical gap between administrative issuer/anthem lines and number/date row, based on verified existing V1 approved spacing and native Word measurements; inspect spacing, empty rule-anchor paragraphs, row heights/cell padding and final line anchoring without changing valid text, horizontal header alignment, placeholders, fonts or Party profile. No R9 source/build changes yet.",
+  "next": "Native compiler readback only in authorized Windows Word development environment, with all protections retained. Extract R9 BUILD, close Word normally, run BUILD_FIX16_R4Cancel_R9_SafeNormalize.cmd, type BUILD; stop on security warning or compiler error. Return QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_KetQua.zip. Verify input/output manifests, native VBA compile and readback before integrating ONLY word_startup/QuangNV.dotm into verified R8 installer, preserving other 37 payloads. Native regression: one-click/repeat stability, 5941, header width/spacing/number/date/rules, short combined and long summary, merged title/Kinh gui, Party, Ctrl+Z/Y/Stop, existing functions. No release or OTA without acceptance and security gates.",
   "last_completed": "R8 native compiler readback verified; integrated only DOTM into exact R7 full setup, verified 38 payloads and archived four new artifacts.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -806,7 +806,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r8_adaptivetitle_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r9_safenormalize_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3597,8 +3597,9 @@
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
     "blocker": "Direct DOCX attachment issue reported; ZIP workaround succeeds. Latest after DOCX compared; no new matched trace or separate first-pass/second-pass outputs.",
-    "next": "On owner authorization, R9: narrowly repair traced 5941 next-phase traversal using verified main-story/paragraph and cell bounds, and check outside-table title branch as well as merged title cell. Distinguish valid end-of-range from true errors. Investigate two-click convergence separately with first/second-pass snapshots and matched trace; only bounded local layout correction within existing owned Undo transaction if supported. Keep genuine errors and content/layout/Undo checks; no forced status2, no unconditional full rerun. Regression cases: short title outside table with type/summary on one line (Demo ABC before/after), merged title and Kinh gui, separate short/long/multi-paragraph summaries, boundary blank paragraphs, all existing working functions, one-click correct result and repeat stability, Ctrl+Z/Y and Stop. Also correct excessive vertical gap between administrative issuer/anthem lines and number/date row, based on verified existing V1 approved spacing and native Word measurements; inspect spacing, empty rule-anchor paragraphs, row heights/cell padding and final line anchoring without changing valid text, horizontal header alignment, placeholders, fonts or Party profile. No R9 source/build changes yet.",
-    "limits": "R8 TEST only, no official release, no AV/runtime acceptance, no new R9 patch or installer. No V2/OTA/AI/Analytics changes. No raw documents, images or logs uploaded."
+    "next": "Native compiler readback only in authorized Windows Word development environment, with all protections retained. Extract R9 BUILD, close Word normally, run BUILD_FIX16_R4Cancel_R9_SafeNormalize.cmd, type BUILD; stop on security warning or compiler error. Return QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_KetQua.zip. Verify input/output manifests, native VBA compile and readback before integrating ONLY word_startup/QuangNV.dotm into verified R8 installer, preserving other 37 payloads. Native regression: one-click/repeat stability, 5941, header width/spacing/number/date/rules, short combined and long summary, merged title/Kinh gui, Party, Ctrl+Z/Y/Stop, existing functions. No release or OTA without acceptance and security gates.",
+    "limits": "R8 TEST only, no official release, no AV/runtime acceptance, no new R9 patch or installer. No V2/OTA/AI/Analytics changes. No raw documents, images or logs uploaded.",
+    "pending_source_candidate": "fix16_r4cancel_r9_safenormalize_source_candidate"
   },
   "fix16_r4cancel_r8_formatted_but_status4_owner_report_20261207": {
     "date": "2026-12-07",
@@ -3633,5 +3634,70 @@
     "limits": "Screenshot only, no corresponding DOCX or Word measurement supplied for this report; no exact cause or dimension established.",
     "privacy": "Only structural description stored, no screenshot/document content.",
     "next": "On owner authorization, R9: narrowly repair traced 5941 next-phase traversal using verified main-story/paragraph and cell bounds, and check outside-table title branch as well as merged title cell. Distinguish valid end-of-range from true errors. Investigate two-click convergence separately with first/second-pass snapshots and matched trace; only bounded local layout correction within existing owned Undo transaction if supported. Keep genuine errors and content/layout/Undo checks; no forced status2, no unconditional full rerun. Regression cases: short title outside table with type/summary on one line (Demo ABC before/after), merged title and Kinh gui, separate short/long/multi-paragraph summaries, boundary blank paragraphs, all existing working functions, one-click correct result and repeat stability, Ctrl+Z/Y and Stop. Also correct excessive vertical gap between administrative issuer/anthem lines and number/date row, based on verified existing V1 approved spacing and native Word measurements; inspect spacing, empty rule-anchor paragraphs, row heights/cell padding and final line anchoring without changing valid text, horizontal header alignment, placeholders, fonts or Party profile. No R9 source/build changes yet."
+  },
+  "fix16_r4cancel_r9_safenormalize_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9 SafeNormalize",
+    "status": "SOURCE_CANDIDATE_STATIC_CHECKED_NOT_COMPILED",
+    "owner_authorization": "User explicitly requested correction of all reported R9 issues, including width of prior samples; preserve established functions.",
+    "parent": "fix16_r4cancel_r8_adaptivetitle_build_record",
+    "parent_full_source_sha256": "a1c1e17f0db8840bfa2a217e7af28425327e27c872eab65a2dbc791fcef51446",
+    "source_archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_Source_REVIEW.zip",
+      "drive_id": "1idq3SGvpPptjx0qnwuqTMjAkCde-GK1C",
+      "bytes": 14693441,
+      "sha256": "a2f25882b21eeb13d5c8f9874ceb27892107dbf21e82ef75ed8fe07f0afa8586",
+      "entries": 442,
+      "manifest_verified": 441
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_BUILD.zip",
+      "drive_id": "1wJMBroLiy7UXY2nlPE_N4c3-aEcyaXO4",
+      "bytes": 228497,
+      "sha256": "324da826c4113c5f5b55c7306e30a09f07ae6d989c8ae38c930a9706c635b2f7",
+      "inputs": 12,
+      "unchanged_inputs": 11,
+      "manifest_verified": 18,
+      "input_manifest_sha256": "8204dadf740a6c01537e2ba12f370d855fb59967f2597b821fd6436e8fb25f80"
+    },
+    "verification": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_Verification.json",
+      "drive_id": "1OfLk1xuKTHk6u8bExknZLpWVVQCmfV_B",
+      "bytes": 8326,
+      "sha256": "7793f084d26bf47be16f3701e8e34e51d6280432ad047cf3be0799d966113b2e"
+    },
+    "module1_old_sha256": "a0f2fae781334629105882acf69f4b9299a771fd56e1fa49d70a8df51aa17fb3",
+    "module1_new_sha256": "ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f",
+    "patch_sha256": "b677b27dd194fb0d53a02b5381c3cbdb6a5a8139cafec19a846c5feec77f1c80",
+    "current_source_files": 151,
+    "unchanged_current_source_files": 150,
+    "procedures": {
+      "R8": 688,
+      "R9": 702,
+      "unchanged": 676,
+      "modified": 12,
+      "new": 14,
+      "removed": 0
+    },
+    "scope": [
+      "Bounded numeric Range traversal in summary-gap helper, cell/story boundaries, actual error trace, no Paragraph.Next or error swallowing in that helper.",
+      "Administrative 2/3-column logical width estimates and measured fit, existing spacer preserved, late local width recheck.",
+      "Recognized administrative header compact safe blank paragraphs after old rules replaced, exact header/tail and number/date text checks, established profile spacing, bounded number/date alignment.",
+      "Verified former summary anchor blank compacted without merging or deleting body paragraphs; shared rule geometry with bounded final settle in same Undo transaction.",
+      "Late measured Kinh gui alignment residual correction via existing logic; preserve recognition, punctuation, and formatting routines."
+    ],
+    "tests": {
+      "static_checks_passed": 24,
+      "independent_model_cases_passed": 48,
+      "fixtures_structural_only": 4,
+      "source_manifest": "441/441",
+      "kit_manifest": "18/18",
+      "drive_readback": "3/3 size/hash/owner-only verified",
+      "native_compile": "NOT_RUN",
+      "native_runtime": "NOT_RUN",
+      "installer": "NOT_BUILT"
+    },
+    "limits": "Not a compiled/accepted R9. Independent models and static checks do not establish native Word correctness. No matched first-pass/second-pass trace; old line-anchor blank is a structural finding, plausible contributor, not confirmed cause. Recognized simple administrative headers only; unsafe or ambiguous structures preserved or warned, coordinates may be unmeasured. No forced success. All native regression/security gates pending. R8 remains latest compiled TEST; R7 retained. No V2/OTA/AI changes or raw user files stored.",
+    "next": "Native compiler readback only in authorized Windows Word development environment, with all protections retained. Extract R9 BUILD, close Word normally, run BUILD_FIX16_R4Cancel_R9_SafeNormalize.cmd, type BUILD; stop on security warning or compiler error. Return QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_KetQua.zip. Verify input/output manifests, native VBA compile and readback before integrating ONLY word_startup/QuangNV.dotm into verified R8 installer, preserving other 37 payloads. Native regression: one-click/repeat stability, 5941, header width/spacing/number/date/rules, short combined and long summary, merged title/Kinh gui, Party, Ctrl+Z/Y/Stop, existing functions. No release or OTA without acceptance and security gates."
   }
 }
