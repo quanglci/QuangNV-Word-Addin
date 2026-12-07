@@ -54,16 +54,16 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_FIX15_R4_BUILD_VBA.zip",
-    "drive_id": "1HeCLDrk82_opNowYuvBMZHimVtcPZ1wH",
-    "bytes": 261761,
-    "sha256": "d7dd04910d0c39ce32708c01315afeef7e1fc49ae49a4649abefff662760eded",
-    "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
-    "role": "FIX15 R4 verified native VBA compile inputs; exact parent R3 retained",
+    "name": "QuangNV_V1_FIX16_R1_BUILD_FIX01.zip",
+    "drive_id": "1KQwB0g_Q5JGNj9-JO-1zpo3TKP2wflvg",
+    "bytes": 1797322,
+    "sha256": "e2a2a1566771d696d7e2ec157aaa20c1842ad6bb477cc72121e0350d6f9fa77b",
+    "module1_sha256": "8a4459384d88968daab5f26096cf5498eaca6c14bce4e62199499b8881f5d953",
+    "role": "FIX16 R1 verified native compilation inputs; exact R4 parent retained",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "R4 is the latest owner-confirmed working V1 baseline; preserve R3 rollback and cumulative history. Owner's confirmation is general, not a measured regression suite or official release.",
+  "baseline_note": "FIX16 R1 latest compiled Full Setup TEST and cumulative source, not runtime accepted. FIX15 R4 remains owner-confirmed working baseline and rollback. Prior R3 Undo acceptance retained.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -78,7 +78,7 @@
     "word_x86": "NOT_RUN",
     "word_x64": "NOT_RUN",
     "inherited_regressions": "224 original cases across six matrices, NOT_RUN",
-    "setup": "FIX15 R4 Full Setup TEST from exact retained standard R3 source; 50/51 setup-source entries unchanged, manifest changed; 38/38 embedded payloads verified, 37 unchanged. Windows install/runtime NOT_RUN.",
+    "setup": "FIX16 R1 38/38 actual embedded payloads verified, 35 exact R4. Setup source 48/51 unchanged, manifest plus two COM identity references and test expected value corrected. Windows install/rollback not run.",
     "security": "Historical V1 and V2 incidents remain separate and unresolved; no independent security clearance or final EXE AV, no release approval. Record existing owner-directed build and preserve evidence; no blocked sample recovery or protection bypass.",
     "fix11_r1": "Owner Windows build readback verified, VBA static comparison 6/6 and 12 form streams; integrated DOTM and Full Setup TEST assembled. 289 Word cases NOT_RUN. No runtime speedup proven.",
     "fix12_r1": "6/6 normalized source matches, 12/12 form streams unchanged; 386 Word cases NOT_RUN. Final EXE unsigned; no independent security assessment or AV verdict.",
@@ -93,7 +93,8 @@
     "fix15_r3_compile": "COMPILE_KIT_PREPARED; 12/12 input hashes; helper identical to R2. No native compile run or actual Word test.",
     "fix15_r3_undo": "OWNER_REPORTED_PASS_BOTH_FAMILIES; formal full regression suite otherwise not run; speed and flicker issues remain.",
     "fix15_r4": "Owner compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads. Five core R3 procedures exact. 718 Word scenarios NOT_RUN; timing/flicker and layout not measured. No final independent AV assessment or signing.",
-    "fix15_r4_owner": "OWNER_REPORTED_GENERAL_PASS; no independent timing, per-item results or 718-case suite."
+    "fix15_r4_owner": "OWNER_REPORTED_GENERAL_PASS; no independent timing, per-item results or 718-case suite.",
+    "fix16_r1": "17/17 input hashes, 3/3 outputs, 6/6 normalized VBA sources, 12/12 form streams, 40/40 other OPC parts, 2/2 Ribbon XMLs. Actual COM assembly name read and synchronized, C# compile reported success; no independent C# source/IL equivalence proof. Go tests/vet/build pass. No Word cancellation or responsiveness acceptance."
   },
   "rules": {
     "preserve": [
@@ -107,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use FIX16 R1 BUILD_FIX01 in a new folder in authorized development environment. Collect QuangNV_V1_FIX16_R1_KetQua.zip; validate three output payloads and compiler evidence before TEST integration. No installer, official release or security bypass.",
-  "last_completed": "Corrected PowerShell HOME variable collision in FIX16 R1 compiler kit, exact 17 compiler inputs preserved; FIX01 archive privately stored and verified. Native compile pending.",
+  "next": "Await owner FIX16 R1 actual Word/installer TEST feedback in authorized environment; verify Ribbon, normalize HC/Party, offline/online/combined scan and AI repair, cancellation, UI responsiveness, valid partial results, Undo and unchanged template insertion. Keep R4 rollback; no additional compile or diagnostics unless necessary. No official release/OTA or protection changes.",
+  "last_completed": "Verified owner FIX16 R1 compile ZIP, integrated three exact outputs, corrected actual Home COM assembly-name mismatch in standard setup, built TEST and verified 38 payloads. Three private archives verified.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -129,74 +130,88 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX15 R4",
-    "status": "FULL_SETUP_TEST / OWNER_REPORTED_FIX_OK / WORKING_BASELINE / NOT_OFFICIAL_RELEASE",
-    "parent": "fix15_r3_build_record",
+    "version": "1.0.1 FIX16 R1",
+    "status": "FULL_SETUP_TEST / NATIVE_COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix15_r4_build_record",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX15_R4_KetQua.zip",
-      "drive_id": "1vftwcmlKijyhMYuDWG5B4oZHEZtHq1bP",
-      "bytes": 1216110,
-      "sha256": "cf25959666b54dedebbbe0374df1552912ca46d330479877698c2684b196738b",
+      "name": "QuangNV_V1_FIX16_R1_KetQua.zip",
+      "drive_id": "1N_H6dZ21qnDwFzUA-o3C3n4VKYbF3KNT",
+      "bytes": 2771008,
+      "sha256": "91908d9956c46f167efa8c77449fb07e6c2ad1437e16ce21331b07b7093c42dd",
       "crc": "PASS",
-      "zip_entries": 5,
-      "input_hash_matches": 12,
-      "output_hash_matches": 1,
-      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "zip_entries": 7,
+      "input_hash_matches": 17,
+      "output_hash_matches": 3,
+      "log": "HOME CSC EXIT 0; VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
       "readback_dotm": {
-        "bytes": 1222467,
-        "sha256": "f9603b321d4e4030fcfd096f30cb6a8d6f112e8d9ddf75cf59fb179931526dea"
+        "bytes": 1243317,
+        "sha256": "eab9ced32d1610b3a2dde8e34c8340fe49ba0d7f3fb89606f9da7772038a50b3"
       },
       "source_matches": 6,
       "form_stream_matches": 12,
       "only_changed_normalized_module": "Module1"
     },
     "dotm": {
-      "name": "QuangNV_V1_FIX15_R4_Integrated_TEST.dotm",
-      "bytes": 1260240,
-      "sha256": "2b4b739462c4b6e922e827e5935668cde0c843b49bee485a65faca7bcf14f760",
-      "vba_project_sha256": "7b28fb14ea94c4be8540e4bd39abd29f3b2a2949ab7ebf07a05e6254ef1d600a",
+      "name": "QuangNV_V1_FIX16_R1_Integrated_TEST.dotm",
+      "bytes": 1280166,
+      "sha256": "248a551198f2bb393293863c675748ace2e3e1618afea4415b80f32af6b77339",
+      "vba_project_sha256": "f0a3ee54f7103938610ab51cb106e6904ed018abbe1b5661760e13fe81110c04",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "external_relationships": 0,
       "internal_relationships": 51,
       "ribbon_xml_unchanged": 2
     },
+    "home": {
+      "bytes": 220160,
+      "sha256": "4c826d365741217b897535fe056d6f555c9c49393955f4c492de1abf502af865",
+      "assembly_name": "QuangNV.Home",
+      "prior_assembly_name": "Unified30_TT_Test",
+      "assembly_version": "0.0.0.0",
+      "metadata_checks": "Assembly row, TypeDef, InterfaceImpl and target class custom attribute blobs; only assembly_name differs among checked fields. Same CLR v4.0.30319, IL-only neither 32bit-required nor preferred, COM class QuangNV.Progress.Connect, CLSID 2F5A90CB-9C69-4CBA-956D-2438178D90A2, ProgID, six assembly references and interfaces. No independent C# source/IL equivalence proof or COM runtime test."
+    },
+    "progress": {
+      "bytes": 2382336,
+      "sha256": "ee1cc6ff8f8b9e0a137af39b31535c13f42827ae91ed11ecd56cbed02e158fe3",
+      "exact_kit_bytes": true
+    },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX15_R4_Universal_TEST.exe",
-      "drive_id": "14T_acYrYeyuZUy2oH2xlQy0v0c23LhSx",
-      "bytes": 33960960,
-      "sha256": "f061742a8786966c60205bac00156ce3b35722ca6a70f5a1f670c97d644fa5b8",
-      "manifest_sha256": "e851fac78704880103dd6ba5326e8ed16c04ed44f732ad9fb4d9e1d0ff33e379",
+      "name": "QuangNV_Setup_1.0.1_FIX16_R1_Universal_TEST.exe",
+      "drive_id": "1hVFpFnoMNgERR36o0wOpz80HaPVbgvX8",
+      "bytes": 33985536,
+      "sha256": "17bd9033bc50c491cdef71f31d2eb47d4a0bac4bcc8cab40efe872e39ca25831",
+      "manifest_sha256": "c60d3f5ebb616d01de799b787450aa839a5b1214f3a3688c881aad9f58ccc7f3",
       "embedded_payloads_verified": 38,
-      "unchanged_payloads": 37,
-      "changed_payload": "word_startup/QuangNV.dotm",
+      "unchanged_payloads": 35,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm",
+        "local/AI_UI_V535/COM/QuangNV.Home.dll",
+        "local/AI_DoublePass_Pilot_231/bin/QuangNV_AI_StabilityProgress.exe"
+      ],
       "resource_count": 9,
-      "resources_identical_to_fix15_r3": true,
+      "resources_identical_to_fix15_r4": true,
       "authenticode_present": false,
       "pe_machine": "i386",
-      "gui": true
+      "gui": true,
+      "source_entries": 51,
+      "unchanged_source_entries": 48,
+      "changed_source_entries": [
+        "manifest.json",
+        "main_windows.go",
+        "com_readback_test.go"
+      ],
+      "assembly_identity_sync": "Two old assembly-name literals in existing registration/report code and one expected test literal replaced with actual new assembly name. No other registry, backup/restore, security or installer logic changes."
     },
     "tests": {
       "go_linux": "PASS",
       "go_vet_windows_386": "PASS",
       "go_vet_windows_amd64": "PASS",
       "go_crossbuild_windows_386": "PASS",
-      "word_718": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
       "install_upgrade_rollback": "NOT_RUN",
-      "av_final_exe": "NOT_RUN"
+      "AV_final_EXE": "NOT_RUN"
     },
-    "undo_source_preservation": {
-      "procedures_exact_parent": [
-        "TT12_InsertDraft",
-        "TT17_VerifyImportedRules",
-        "TT16_SelectFirstPlaceholder",
-        "TT14_BodyXML",
-        "ChuanHoa_VanBanDang"
-      ],
-      "parent_undo_status": "OWNER_REPORTED_PASS_BOTH_FAMILIES"
-    },
-    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes.",
-    "owner_acceptance_ref": "fix15_r4_owner_acceptance"
+    "limits": "Owner-directed standard V1 bugfix TEST build. Actual Word/Windows installation, cancellation, layout, responsiveness, Undo, COM registration/OTA compatibility and rollback not tested. Cooperative cancellation cannot interrupt a blocked native COM call. Unsigned; no independent final safety clearance, keep protections and stop on warnings. No official release, published OTA, V2, standalone AI or Analytics changes. R4 remains accepted rollback baseline."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -609,22 +624,22 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-07",
-    "version": "1.0.1 FIX15 R4",
+    "version": "1.0.1 FIX16 R1",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
     "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
     "archive": {
-      "name": "QuangNV_V1_FIX15_R4_FullSetup_Source_Handover.zip",
-      "drive_id": "1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF",
-      "bytes": 14144479,
-      "sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
-      "entries": 281,
-      "manifest_verified": 280,
+      "name": "QuangNV_V1_FIX16_R1_FullSetup_Source_Handover.zip",
+      "drive_id": "1sJZl5GINwVhMOwUOvRVazdUVTwaRBp8i",
+      "bytes": 15906157,
+      "sha256": "f2c049dcf2dccc1c9b77b6fff67556c4e932f4431b16dc0e5509059a77a3b74a",
+      "entries": 318,
+      "manifest_verified": 317,
       "crc": "PASS",
-      "candidate_entries_unchanged": 260,
-      "role": "Cumulative source and build evidence, latest manifest 02_EVIDENCE/FIX15_R4_BUILD/CUMULATIVE_SHA256_R4_BUILD.json; historical archives retained. Not independently complete binary build tree."
+      "candidate_entries_unchanged": 289,
+      "role": "Cumulative source and actual build evidence, including corrected COM identity, original FIX01 compiler evidence, latest manifest 02_EVIDENCE/FIX16_R1_BUILD/CUMULATIVE_SHA256_FIX16_R1_BUILD.json. Not independently complete binary build tree."
     },
     "drive_verification": "3/3 new files byte lengths and SHA-256 verified, owner-only access.",
-    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes."
+    "limits": "Owner-directed standard V1 bugfix TEST build. Actual Word/Windows installation, cancellation, layout, responsiveness, Undo, COM registration/OTA compatibility and rollback not tested. Cooperative cancellation cannot interrupt a blocked native COM call. Unsigned; no independent final safety clearance, keep protections and stop on warnings. No official release, published OTA, V2, standalone AI or Analytics changes. R4 remains accepted rollback baseline."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -2067,5 +2082,118 @@
     "launcher": "BUILD_FIX16_R1.cmd",
     "expected_output": "QuangNV_V1_FIX16_R1_KetQua.zip",
     "limits": "Compiler kit only. No new DLL/DOTM/installer or runtime acceptance. Exact functional source candidate unchanged; R4 working baseline remains. Stop on warning or error, no security-policy changes."
+  },
+  "fix15_r4_source_handover": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX15 R4",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R4_FullSetup_Source_Handover.zip",
+      "drive_id": "1f5q5qqoVk4QsX9CuvWdjxfpoV-KsV6HF",
+      "bytes": 14144479,
+      "sha256": "0b4329dd26df49100721f90afe978c572d87521d6b73a0f504c29ee16f72b84b",
+      "entries": 281,
+      "manifest_verified": 280,
+      "crc": "PASS",
+      "candidate_entries_unchanged": 260,
+      "role": "Cumulative source and build evidence, latest manifest 02_EVIDENCE/FIX15_R4_BUILD/CUMULATIVE_SHA256_R4_BUILD.json; historical archives retained. Not independently complete binary build tree."
+    },
+    "drive_verification": "3/3 new files byte lengths and SHA-256 verified, owner-only access.",
+    "limits": "Standard V1 bugfix TEST build. R4 actual Windows/Word runtime, timing/flicker, hidden-draft layout and Undo acceptance not established. Unsigned, no independent security clearance. Preserve protections and stop on warnings. No official release, OTA/V2/AI/Analytics changes."
+  },
+  "fix15_r4_working_source": {
+    "name": "QuangNV_V1_FIX15_R4_BUILD_VBA.zip",
+    "drive_id": "1HeCLDrk82_opNowYuvBMZHimVtcPZ1wH",
+    "bytes": 261761,
+    "sha256": "d7dd04910d0c39ce32708c01315afeef7e1fc49ae49a4649abefff662760eded",
+    "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
+    "role": "FIX15 R4 verified native VBA compile inputs; exact parent R3 retained",
+    "private_access_verified": true
+  },
+  "fix16_r1_build_record": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R1",
+    "status": "FULL_SETUP_TEST / NATIVE_COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix15_r4_build_record",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX16_R1_KetQua.zip",
+      "drive_id": "1N_H6dZ21qnDwFzUA-o3C3n4VKYbF3KNT",
+      "bytes": 2771008,
+      "sha256": "91908d9956c46f167efa8c77449fb07e6c2ad1437e16ce21331b07b7093c42dd",
+      "crc": "PASS",
+      "zip_entries": 7,
+      "input_hash_matches": 17,
+      "output_hash_matches": 3,
+      "log": "HOME CSC EXIT 0; VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "readback_dotm": {
+        "bytes": 1243317,
+        "sha256": "eab9ced32d1610b3a2dde8e34c8340fe49ba0d7f3fb89606f9da7772038a50b3"
+      },
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "only_changed_normalized_module": "Module1"
+    },
+    "dotm": {
+      "name": "QuangNV_V1_FIX16_R1_Integrated_TEST.dotm",
+      "bytes": 1280166,
+      "sha256": "248a551198f2bb393293863c675748ace2e3e1618afea4415b80f32af6b77339",
+      "vba_project_sha256": "f0a3ee54f7103938610ab51cb106e6904ed018abbe1b5661760e13fe81110c04",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "external_relationships": 0,
+      "internal_relationships": 51,
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "bytes": 220160,
+      "sha256": "4c826d365741217b897535fe056d6f555c9c49393955f4c492de1abf502af865",
+      "assembly_name": "QuangNV.Home",
+      "prior_assembly_name": "Unified30_TT_Test",
+      "assembly_version": "0.0.0.0",
+      "metadata_checks": "Assembly row, TypeDef, InterfaceImpl and target class custom attribute blobs; only assembly_name differs among checked fields. Same CLR v4.0.30319, IL-only neither 32bit-required nor preferred, COM class QuangNV.Progress.Connect, CLSID 2F5A90CB-9C69-4CBA-956D-2438178D90A2, ProgID, six assembly references and interfaces. No independent C# source/IL equivalence proof or COM runtime test."
+    },
+    "progress": {
+      "bytes": 2382336,
+      "sha256": "ee1cc6ff8f8b9e0a137af39b31535c13f42827ae91ed11ecd56cbed02e158fe3",
+      "exact_kit_bytes": true
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R1_Universal_TEST.exe",
+      "drive_id": "1hVFpFnoMNgERR36o0wOpz80HaPVbgvX8",
+      "bytes": 33985536,
+      "sha256": "17bd9033bc50c491cdef71f31d2eb47d4a0bac4bcc8cab40efe872e39ca25831",
+      "manifest_sha256": "c60d3f5ebb616d01de799b787450aa839a5b1214f3a3688c881aad9f58ccc7f3",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads": 35,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm",
+        "local/AI_UI_V535/COM/QuangNV.Home.dll",
+        "local/AI_DoublePass_Pilot_231/bin/QuangNV_AI_StabilityProgress.exe"
+      ],
+      "resource_count": 9,
+      "resources_identical_to_fix15_r4": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true,
+      "source_entries": 51,
+      "unchanged_source_entries": 48,
+      "changed_source_entries": [
+        "manifest.json",
+        "main_windows.go",
+        "com_readback_test.go"
+      ],
+      "assembly_identity_sync": "Two old assembly-name literals in existing registration/report code and one expected test literal replaced with actual new assembly name. No other registry, backup/restore, security or installer logic changes."
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN"
+    },
+    "limits": "Owner-directed standard V1 bugfix TEST build. Actual Word/Windows installation, cancellation, layout, responsiveness, Undo, COM registration/OTA compatibility and rollback not tested. Cooperative cancellation cannot interrupt a blocked native COM call. Unsigned; no independent final safety clearance, keep protections and stop on warnings. No official release, published OTA, V2, standalone AI or Analytics changes. R4 remains accepted rollback baseline."
   }
 }
