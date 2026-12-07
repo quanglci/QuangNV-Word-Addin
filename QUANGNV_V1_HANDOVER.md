@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Bộ biên dịch VBA FIX15 R3 — 07/12/2026
+
+- Chủ dự án yêu cầu biên dịch R3. Dùng đúng nguồn R3 đã lưu, không sửa thêm mã. Kiểm 239/239 manifest nguồn R3, 33/33 manifest bộ R2, 12/12 đầu vào. Module1 SHA-256 `3bedade4eb6f67d629193f6f2f2b9afd17389abdb0fcb30cd5bc444d62da0241`; 11/12 đầu vào nguyên byte R2. Helper VBA SHA-256 `3be1bce5f2bea96a629135ed3cdf13c54b6b99be9f90839bc5a91ef87660ae51` nguyên byte; CMD/PowerShell chỉ đổi tên phiên bản, tên kết quả và SHA manifest đầu vào `f61e2cf23ee346da92bd4fafb2c2ed7104194b8039a5615fa9ef14aa4471396b`. Không đổi chính sách bảo vệ.
+- [Bộ biên dịch R3](https://drive.google.com/file/d/1Qe9DGLGCh_HwuhUIFh6oKjeexVFBnJ_y/view), 254.142 byte SHA-256 `039215635f5cc62eb8d7bb0e4844239dfbbe0cb15cb4e0ee62677bb44fc2df34`, 37 mục, CRC và 36/36 hash đạt; Drive hash/kích thước khớp, riêng tư chủ sở hữu. Chạy trong môi trường Word phát triển được phép, giữ chính sách hiện có, đóng Word, chạy BUILD_FIX15_R3.cmd, nhập BUILD, đóng Word biên dịch bình thường theo thông báo, gửi QuangNV_V1_FIX15_R3_KetQua.zip. Dừng nếu bị cảnh báo/chặn, không vượt bảo vệ.
+- Chỉ chuẩn bị đầu vào biên dịch chuẩn, chưa biên dịch Windows, chưa có DOTM/EXE R3. Không lặp bộ chẩn đoán trước. 664 ca Word NOT_RUN; chưa xác nhận Undo/Redo, đường kẻ hay định dạng. Khi nhận ZIP, đối chiếu readback/6 thành phần, tài nguyên và 37 mục giữ nguyên trước khi xét tích hợp. Không đổi V2, AI, Analytics, OTA hay phát hành.
+
 ## Ứng viên R3 xử lý đường kẻ trong nhóm Undo — 07/12/2026
 
 - Chủ dự án báo khi bấm Undo, Word lại nhảy tới đường kẻ. Ảnh trước xác nhận mục QuangNV tồn tại; chưa chứng minh nguyên nhân duy nhất hoặc hoàn tác phần nào. Hai đối chứng Word gốc đã đạt; không lặp công cụ bị treo.
