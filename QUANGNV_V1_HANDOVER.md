@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — mẫu bảng gộp vẫn báo chưa trả về kết quả, 07/12/2026
+
+- Chủ dự án báo R8 vẫn hiện cảnh báo chung. DOCX CRC đạt, 3 bảng, tiêu đề/trích yếu ngắn riêng đoạn trong ô gộp hàng đầu bảng Kính gửi, 3 đường kẻ neo, không có pBdr trực tiếp hoặc documentProtection. Toàn chữ w:t nối, đoạn thân bài trực tiếp, grid và tên 3 Shape trùng mẫu báo lỗi R7 trước đó; không phải bằng chứng đủ của trạng thái trước/sau, Undo hay lượt chạy R8.
+- Đã đối chiếu SHA nguồn tích lũy R8 và Module1. Home dòng 865–918 dùng thông báo chung khi status mặc định 4 hoặc kết quả không hợp lệ. Nhánh nghi vấn: QNV16R7_SummaryGap 20529–20592 đã bỏ Between và có trace pha, QNV16R7_FinalKGCheck 18106–18129, nhận diện/định dạng title table. Trích yếu ngắn trong ô gộp không cần nhánh AdaptiveTitle mở rộng khi nhận diện bình thường; chưa biết nhánh chạy thực tế. Không kết luận lỗi 5941 còn tồn tại, không quy lỗi cho Kính gửi khi chưa có trace.
+- Cần chủ dự án gửi `%LOCALAPPDATA%\QuangNV\ProgressPilot\progress.log` mới nhất (đọc NORMALIZE UNDO/STATUS, tag và mã lỗi cùng lượt). Không chạy lại trên bản gốc, không che cảnh báo/nới Undo/bảo toàn nội dung. Chỉ ghi nhận, chưa sửa mã hoặc bộ cài, giữ R8 TEST và R7, không phát hành/OTA/V2. Không lưu tài liệu hoặc ảnh/log thô của người dùng.
+
 ## R8 AdaptiveTitle — Full Setup Universal TEST, 07/12/2026
 
 - Đã nhận ZIP kết quả VBA từ chủ dự án, CRC đạt, 12/12 hash đầu vào, 1/1 đầu ra, nhật ký VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 6/6 module đọc ngược khớp sau chuẩn hóa, 12/12 luồng biểu mẫu nguyên byte. Không đồng nhất với nghiệm thu thực thi.
