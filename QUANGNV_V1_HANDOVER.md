@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel đã sửa ở mức mã nguồn trên nền FIX15 R4; chờ biên dịch và kiểm thử Word thực tế. FIX16 R1 bị báo lỗi chuẩn hóa; R2/R3 chưa nghiệm thu, không dùng làm nền.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R2 sửa thêm nhánh dừng/trả kết quả trên nền FIX15 R4; chờ biên dịch và nghiệm thu Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## FIX16 R4Cancel R2 — giảm xử lý thừa sau dừng — 07/12/2026
+
+- Chủ dự án yêu cầu sửa tiếp; chưa nhận ZIP kết quả native, chưa xác định nguyên nhân lỗi runtime. Rà soát R4Cancel tìm thấy đọc toàn văn bản không dùng trước chuẩn hóa, đọc lại toàn văn/số đoạn sau dừng, phục hồi mã hiệu ngoài nhóm Undo và gọi COM thêm để lấy trạng thái. R2 bỏ các bước thừa; hai checkpoint sớm trước/sau preflight cùng 31 checkpoint lõi giữ nguyên; kết quả dừng trả token từ cùng lời gọi, không gọi COM truy vấn trạng thái lần hai. Khi thành công giữ nguyên báo cáo, phục hồi mã hiệu và đường Undo R4. Khi dừng một phần xóa metadata Undo riêng, không đọc snapshot, không ghi lại mã hiệu sau dừng, không tự lưu/hoàn tác. Có thể còn định dạng một phần, kể cả mã hiệu. Ctrl+Z thực tế chưa nghiệm thu.
+- Chỉ 2/151 tệp nguồn hiện hành đổi so với R4; 149 tệp giữ byte; lõi chuẩn hóa R4Cancel không đổi. 20/20 kiểm tĩnh, 24/24 ca mô hình trả trạng thái đạt; không phải test Word. R4 manifest 280/280 và manifest ứng viên trước đã kiểm. Chưa có EXE, không bảo đảm ngắt lời gọi COM đang chặn, Word STA vẫn đồng bộ; không khẳng định đã sửa lỗi thực tế. Không thay V2, AI riêng, analytics, OTA, bộ cài R4 hay bảo vệ.
+- [Nguồn R2](https://drive.google.com/file/d/11Jr858bboyxZlUHFSSFPm7giwZHAhIFF/view), 14196756 byte SHA-256 `cf223fda67cd6b5bfc7e574dd80a87321e5fdfa5ec99e769bb550c231ec6d621`, CRC PASS, 293 mục, 292 mục manifest; [bộ biên dịch R2](https://drive.google.com/file/d/164w758qeHZt4pPASFaAV1t9vz_Lrg6hx/view), 268974 byte SHA-256 `29a15c4440d1dc303eb5b52740394ed6529fd326e8c7df3af921ac8663738f29`, CRC PASS, 21 mục, 20 mục manifest, 14 input, chỉ hai input mã đổi so với R4Cancel. Metadata Drive 2/2 hash/kích thước khớp và owner-only. Bằng chứng/diff ở `02_EVIDENCE/FIX16_R4CANCEL_R2/`.
+- Bước tiếp: dùng bộ BUILD R2 trong môi trường phát triển Windows/Word được phép, đóng Word bình thường, chạy `BUILD_FIX16_R4Cancel_R2.cmd`, nhập BUILD, đóng Word phát triển bình thường, gửi `QuangNV_V1_FIX16_R4Cancel_R2_KetQua.zip`. Dừng khi cảnh báo/chặn, không đổi bảo vệ. Kiểm đầu ra native, bảo toàn payload R4 trước đóng gói TEST; nghiệm thu cả hai nhóm chuẩn hóa, kết quả, dừng, Undo, đáp ứng và hồi quy. R4 giữ làm nền, các ứng viên trước chỉ lịch sử; không phát hành.
 
 ## FIX16 R4Cancel — khôi phục logic R4, dừng chuẩn hóa an toàn — 07/12/2026
 
