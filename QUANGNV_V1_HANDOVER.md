@@ -10,6 +10,11 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Yêu cầu chung giao diện tiến độ và dừng xử lý — 07/12/2026
+
+- Chủ dự án yêu cầu không xưng “anh” trong giao diện phần mềm; dùng “Bạn” hoặc câu trung tính. Dùng chung cơ chế tiến độ/dừng cho chuẩn hóa Hành chính/Đảng, các chế độ soát lỗi offline, online, kết hợp, sửa lỗi AI và QuangNV AI Offline khi tích hợp. Tiêu đề và thông tin tiến độ thay đổi đúng tác vụ đang chạy.
+- Chỉ ghi nhận yêu cầu thiết kế bổ sung. Không tuyên bố đã triển khai, không sửa mã/bộ cài R4, không thay V2/OTA. Trạng thái FIX16 vẫn chờ triển khai và nghiệm thu thực tế.
+
 ## FIX16-CANCEL A01 — cơ chế dừng an toàn cho V1 — 07/12/2026
 
 - Chủ dự án gửi ảnh Word Not Responding, sửa lỗi chính tả AI 4/6 (66%), 04:34, đã yêu cầu dừng; chưa biết lời gọi nào đang chặn. Yêu cầu mở rộng cho Chuẩn hóa thể thức, Soát lỗi AI, Sửa lỗi AI. Không công bố ảnh, tên tài liệu hoặc nội dung riêng tư.
