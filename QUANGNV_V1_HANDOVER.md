@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — FIX16 R4Cancel R4 Repair đã biên dịch và đóng gói Full Setup Universal TEST cho ba lỗi chuẩn hóa; chờ nghiệm thu Word thực tế.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R4Cancel R4 Repair TEST vẫn lỗi trên một số văn bản; nhật ký thực tế khoanh vùng chuyển trạng thái Undo cuối bước 5/đầu bước 6. Chưa có bản sửa mới.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R4 Repair — phân tích nhật ký lỗi thực tế — 07/12/2026
+
+- Đã nhận progress.log chủ dự án. Trong đoạn 14:23:50–14:26:55 có 14 kết quả: 4 mã 10, 8 mã 8, 2 mã 2. Cả 4 lỗi 10 có stage5:OWNED → stage6:FOREIGN → before_close:FOREIGN → end:FOREIGN. Lượt tiếp theo có preexisting:FOREIGN và mã 8; hai lượt mã 2 đóng được (close1:0:CLOSED;end:CLOSED). Không coi mã 2 là nghiệm thu Ctrl+Z.
+- Đối chiếu Module1.bas từ kit R4 Repair: checkpoint đầu bước 6 nằm trước Repaginate và TT10_ResetAndDraw. Vùng nghi vấn là hoàn thiện bảng/cuối bước 5 (TT_QNV_AdminFinalize/TT_QNV_AdminFit, các nhánh bảng khác, tùy chọn TT_GomChuLeCuoiDoan). Không đủ bằng chứng đổ lỗi cho dựng đường kẻ cuối bước 6. FOREIGN trong QNV16N_RecordState cũng được trả về khi tên UndoRecord không khớp, không nhất thiết có nhóm khác. Bốn trace lỗi mới không có cảnh báo depth:rec hoặc DOC_CHANGED, phù hợp khả năng tên nhóm đổi trong khi level 1 và recording=True; chưa biết tên thực tế và lệnh gây ra. Hai tệp mẫu trước đó có khác biệt nội dung trích yếu, nhưng chưa chứng minh lệnh xóa chữ cụ thể.
+- Ưu tiên bảo toàn nội dung, khoanh từng nhánh bước 5, trace state-only trước/sau lệnh nghi vấn (level/recording/name-match/active-document); sửa lệnh gây lỗi sau khi xác minh, không ép đóng nhóm lạ, không UndoClear, không phát hành bản vá phỏng đoán. Nghiệm thu trên bản sao tài liệu, đối chiếu toàn văn, định dạng, một lần Ctrl+Z/Ctrl+Y, chạy liên tiếp, Dừng và hồi quy. Giữ nguyên R4 và tính năng khác; chưa sửa mã/biên dịch/phát hành, không thay V2. Chỉ lưu kết luận kỹ thuật, không đưa nhật ký gốc hay nội dung tài liệu cá nhân lên GitHub.
 
 ## FIX16 R4Cancel R4 Repair — Full Setup TEST, nhận kết quả biên dịch — 07/12/2026
 
