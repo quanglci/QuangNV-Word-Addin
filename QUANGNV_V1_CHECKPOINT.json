@@ -250,6 +250,15 @@
       "source_review": "Verified cumulative R5 archive SHA-256 equals checkpoint. QNV16N_CloseLive / CloseOwned cleanup failure or final record state check can produce status 10; R5 content-failed flag takes precedence as status 13. Prior stage5/6 mismatch trace only historical. Header fitting and rule operations remain candidate branches, not proven cause.",
       "next": "See fix16_r4cancel_r5_cell_gap_diagnosis.",
       "privacy": "No user document text or raw document uploaded."
+    },
+    "fix16_r5_additional_report_table_layout_20261207": {
+      "date": "2026-12-07",
+      "status": "ADDITIONAL_OWNER_REPORTED_NORMALIZATION_FAILURE / DISTINCT_TABLE_LAYOUT / NO_SAME_RUN_LOG",
+      "build": "fix16_r4cancel_r5_safenormalize_build_record",
+      "document_structure": "DOCX CRC PASS; administrative report type and summary in separate paragraphs. Three top-level one-row tables: first 2-cell fixed administrative header (3802/5440 twips declared grid); second 2-cell recipient table (4248/4984 twips grid, automatic width); third 3-cell signature/recipients footer with empty middle cell (4677/1022/3543 twips grid, preferred percentage width). Three DrawingML anchors; no documentProtection/writeProtection/trackRevisions settings found. These are saved OOXML values, not runtime dimensions.",
+      "source_review": "R5 cumulative archive SHA-256 verified. Stage 5 iterates all doc.Tables. TT_QNV_AdminHeader recognizes administrative heading, distinct from auxiliary IsKinhGuiTable/IsFooterSignatureTable; TT_QNV_AdminKinhGuiFinalize contains separate native SetWidth and Repaginate operations, plus auxiliary AutoFit in stage 5. The previously diagnosed header-middle-cell SetWidth failure cannot be attributed to this two-cell saved header from structure alone; earlier transformations may change layout. No new same-run log or screenshot supplied.",
+      "next": "Retain this distinct sample class for R6 regression alongside earlier 3-cell header. Obtain latest same-run NORMALIZE UNDO/STATUS (or identify exact timestamp in new log) to localize before editing other branches. Apply scoped fixes only; preserve correct 2-cell header, recipient and signature alignment, text, Undo/Redo, cancellation and other functions. No code change, packaging or release; owner trial continues.",
+      "privacy": "Store only structural findings, not user text or document bytes."
     }
   },
   "fix11_r1_build_record": {
