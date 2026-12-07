@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## R8 — khoảng cách dọc dòng Số/ngày tháng với tên cơ quan/tiêu ngữ quá rộng, 07/12/2026
+
+- Chủ dự án gửi ảnh phần đầu văn bản hành chính và phản ánh khoảng trống từ đường kẻ dưới tên cơ quan/tiêu ngữ đến dòng Số/ngày tháng quá lớn, không đúng yêu cầu đã duyệt. Chưa có DOCX tương ứng hoặc số đo Word nên chưa xác định nguyên nhân hay trị số đích.
+- Đối chiếu hồ sơ lịch sử tại commit ce3f22b4518ef7fac51fb78bde4587273c2ff96c: đã có điều chỉnh SpaceBefore dòng số/ngày theo hình học cùng trang, rollback khi không khớp, và LINE-RESET-03 xử lý đoạn trang trí/đoạn trắng thừa xác định rõ vai trò. Không nhầm khoảng cách dọc này với ô giữa 1,5 mm hoặc khoảng cách Kính gửi 6 pt. Khôi phục đúng thông số V1 đã nghiệm thu từ nguồn/mẫu chuẩn, không tự đặt trị số.
+- Bổ sung phạm vi R9: kiểm SpaceBefore/After, giãn dòng, đoạn trắng/neo đường kẻ, chiều cao hàng và đệm ô; thu gọn khoảng cách dọc phần đầu hành chính và giữ Số/ngày tháng đồng hàng, không đổi chữ, chỗ điền, cỡ chữ cơ quan 14pt, đường kẻ đen 0,5pt, căn ngang đúng, quy tắc Đảng và chức năng khác. Không xóa trắng toàn tài liệu. Kiểm thử lần đầu/lặp, bảng 2/3 cột và các bố cục đã duyệt; giữ Undo/Dừng và hậu kiểm thật. Chưa sửa nguồn, chưa đóng gói R9.
+
 ## R8 — Demo ABC sau chuẩn hóa vẫn lỗi, tiêu đề ngoài bảng, 07/12/2026
 
 - ZIP mới giải nén và kiểm CRC đạt, có một DOCX sau chuẩn hóa. Đối chiếu mẫu Demo ABC(1).docx đã gửi trước: đủ 31 đoạn, 652 ký tự w:t theo thứ tự giống hệt; 2 bảng, cấu trúc hàng/ô và lề giữ nguyên; grid bảng đầu dịch 2 twip mỗi cột, grid chữ ký giữ nguyên. Đường kẻ 2 → 3, hai đường kẻ đầu chuyển neo từ đoạn trắng sang đoạn chữ, thêm một đường kẻ dưới tiêu đề chung dòng, đều 0,5 pt. Kết xuất LibreOffice mỗi tệp một trang; chưa kiểm Word-native.
