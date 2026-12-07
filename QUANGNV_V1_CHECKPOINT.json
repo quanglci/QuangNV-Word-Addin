@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 remains owner-accepted working baseline. R4Cancel R2 owner reported normalization and cancellation working but Undo failed; R3 Undo owner reported three normalization regressions. R4 Repair is latest compiled TEST, runtime acceptance pending. Keep historical builds and R4 rollback.",
+  "baseline_note": "FIX15 R4 remains accepted working baseline. R4Cancel R4 Repair remains latest compiled TEST, not accepted; user log localizes a recurring Undo ownership mismatch between stage 5 and first stage 6.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "No repeat compile. Test R4 Repair in authorized Word environment, normal protections intact; stop on security warning/block. On copies of supplied original Demo and Hành chính/Đảng samples, verify correct normalization/layout, header/summary lines, one Ctrl+Z restoring pre-normalization, Ctrl+Y, three consecutive normalizations, stop and full old-feature regression. If failed collect NORMALIZE UNDO and NORMALIZE STATUS state codes and Word Undo dropdown, exact installed version. Installation/upgrade/rollback 32/64-bit, signing and final security validation pending. No official release/OTA until acceptance and applicable gates.",
-  "last_completed": "Received R4 Repair compiler results; verified 14 inputs, 2 outputs, 6 normalized source modules, 12 form streams, exact checked COM metadata versus R3, 38 embedded payloads plus manifest, 36 unchanged exact R3 bytes and R4 manifest hashes. Go test/vet/crossbuild passed; 4/4 private Drive files verified. TEST only.",
+  "next": "Prioritize text integrity and narrow stage5 instrumentation (before/after table AutoFit/finalization, per-table branch, optional orphan-word compression, with non-content state markers for record level, recording, expected-name match and active document). Investigate and correct offending operation and native Undo lifecycle; do not force-close a foreign record, clear undo history, or claim success based solely on status. Introduce content-preservation validation and test on copies of supplied examples, compare full text, layout and single Ctrl+Z/Ctrl+Y, repeated normalization and stop. Do not ship another speculative installer. Keep FIX15 R4, all earlier builds and unrelated features unchanged. No native runtime available here.",
+  "last_completed": "Reviewed owner runtime log and actual R4 Repair VBA source; localized first failure before final rule redraw. No new source changes or build.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -244,6 +244,11 @@
       "report": "Three owner-reported defects in R3: normalization completion warning and incomplete Undo, normalization layout not matching requirements, subsequent normalization reports cannot open native Undo record. Exact installed hash and runtime root cause not independently verified.",
       "installed_version_verified": false,
       "date": "2026-12-07"
+    },
+    "fix16_r4cancel_r4_repair_repeat_regression": {
+      "date": "2026-12-07",
+      "report": "User reports persistent completion warning and supplied document with truncated summary and log.",
+      "installed_version_verified": false
     }
   },
   "fix11_r1_build_record": {
@@ -2808,5 +2813,14 @@
     },
     "drive_verification": "4/4 new files verified size, SHA-256 and owner-only permissions.",
     "limits": "Not independently executed on Windows/Word. No proof of C# source/IL equivalence, single-step Undo/Redo, repeat normalization, correct runtime layout, cancellation or full regression. No final AV/security clearance; unsigned TEST. Retain existing protections and release gates. No official release/OTA, V2, standalone AI or Analytics changes."
+  },
+  "fix16_r4cancel_r4_repair_runtime_diagnosis": {
+    "date": "2026-12-07",
+    "status": "RUNTIME_REGRESSION_LOCALIZED / ROOT_CAUSE_NOT_YET_PROVEN / NO_NEW_CODE",
+    "build": "fix16_r4cancel_r4_repair_build_record",
+    "evidence": "Owner-supplied progress.log, 1638 physical lines, latest log interval 14:23:50–14:26:55: 14 reported normalization results, status 10 four times, status 8 eight times, status 2 twice. Four status 10 traces have last stage5:OWNED and first stage6:FOREIGN, before_close:FOREIGN, end:FOREIGN. Subsequent status 8 shows preexisting:FOREIGN. Two status 2 show close1:0:CLOSED, end:CLOSED. Earlier versions also exhibit this transition.",
+    "source_findings": "First stage6 checkpoint precedes doc.Repaginate and TT10_ResetAndDraw. Last stage5 checkpoint precedes table finalization (including TT_QNV_AdminFinalize, TT_QNV_AdminFit, and auxiliary table alignment) or optional TT_GomChuLeCuoiDoan. Therefore the first ownership failure occurs before final rule rebuild, not established to be caused by it. In QNV16N_RecordState, FOREIGN can mean exact CustomRecordName mismatch, not necessarily a different record. No depth:rec: warning or DOC_CHANGED logged in the four latest failure traces; consistent with level=1, recording=True and differing name. The precise changed name or causing statement is not logged. Two prior supplied copies also differ in non-whitespace title-summary text; origin of deletion not independently proven.",
+    "next": "Prioritize text integrity and narrow stage5 instrumentation (before/after table AutoFit/finalization, per-table branch, optional orphan-word compression, with non-content state markers for record level, recording, expected-name match and active document). Investigate and correct offending operation and native Undo lifecycle; do not force-close a foreign record, clear undo history, or claim success based solely on status. Introduce content-preservation validation and test on copies of supplied examples, compare full text, layout and single Ctrl+Z/Ctrl+Y, repeated normalization and stop. Do not ship another speculative installer. Keep FIX15 R4, all earlier builds and unrelated features unchanged. No native runtime available here.",
+    "privacy": "Only state-code summary; no raw log or user document contents uploaded to repository."
   }
 }
