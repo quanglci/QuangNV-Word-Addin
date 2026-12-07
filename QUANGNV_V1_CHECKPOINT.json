@@ -63,7 +63,7 @@
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
-  "baseline_note": "FIX15 R4 remains working baseline. R4 Repair reported runtime regression. Latest R5 SafeNormalize compiled TEST; content and Undo validation on Word pending.",
+  "baseline_note": "FIX15 R4 remains working baseline. R5 SafeNormalize is latest compiled TEST and current owner field-trial version; two-line title mark insertion reported working, overall runtime acceptance pending.",
   "published_ota": {
     "version": "26.11.25.2",
     "enabled": true,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "No repeat compile. Test R5 only on copies in authorized Windows/Word environment, normal protections intact. Compare entire text and formatting, long-summary sample and Demo, Hanh chinh and Dang, one Ctrl+Z and Ctrl+Y, three consecutive normalizations, stop and other-feature regression. If failure collect state-only NORMALIZE UNDO/STATUS and Undo dropdown. Stop on security warning/block; no official release/OTA before runtime acceptance and applicable security gates.",
-  "last_completed": "Verified R5 native compiler readback 14 inputs, 2 outputs, 6 normalized VBA modules, 12 form streams, 40/41 OPC unchanged, CLR/COM markers, 38 embedded payloads and manifest (36 unchanged R4 Repair), Go tests/vet/crossbuild, PE resources and 4/4 private Drive files.",
+  "next": "Wait for owner-initiated follow-up; no autonomous work or release. Preserve R5 source/build and FIX15 R4 baseline. On further reports read this checkpoint, reproduce and fix only confirmed regressions, preserve other functions. Continue testing copies, normalization content/layout, one-step Undo/Redo, repeat, stop and full regression. If failures collect state-only NORMALIZE UNDO/STATUS, exact version and Undo dropdown. Do not bypass protections; stop on warning/block. No official release/OTA before owner acceptance and applicable security gates.",
+  "last_completed": "R5 SafeNormalize Full Setup TEST and cumulative source archived, owner confirmed mark insertion works with separate type and summary lines; hold current version for field trial. No code or installer change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -234,6 +234,11 @@
       "date": "2026-12-07",
       "report": "User reports persistent completion warning and supplied document with truncated summary and log.",
       "installed_version_verified": false
+    },
+    "fix16_r4cancel_r5_safenormalize_mark_title_case": {
+      "date": "2026-12-07",
+      "result": "PASS_REPORTED_FOR_TWO_LINE_TITLE",
+      "report": "Combined title case was a title-structure issue, not a confirmed software defect. Owner confirmed insertion works after separating the title into two lines. No mark-insertion algorithm changes required."
     }
   },
   "fix11_r1_build_record": {
@@ -2947,5 +2952,24 @@
     },
     "drive_verification": "4/4 new files verified size, SHA-256 and owner-only permissions.",
     "limits": "Native compile reported successful; structural readback and packaging verified. No independent C# IL equivalence proof or full assembly metadata comparison; checked CLR and COM identity markers. Actual Word/Windows runtime, content preservation, Undo/Redo, successive normalization, cancellation, installation/rollback and full regression not run. Unsigned TEST, final AV/security clearance not run. Keep normal protections and existing release gates. No official release or OTA, V2, standalone AI or Analytics changes."
+  },
+  "fix16_r4cancel_r5_safenormalize_owner_field_trial": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R5 SafeNormalize",
+    "stage": "OWNER_FIELD_TRIAL / NO_FURTHER_CHANGES_UNTIL_OWNER_REQUEST / NOT_RELEASED",
+    "owner_confirmation": {
+      "feature": "Thêm chỉ dấu văn bản",
+      "result": "PASS_REPORTED_FOR_TWO_LINE_TITLE",
+      "sample": "Administrative document with separate document type and summary paragraphs",
+      "clarification": "Combined title case was a title-structure issue, not a confirmed software defect. Owner confirmed insertion works after separating the title into two lines. No mark-insertion algorithm changes required."
+    },
+    "pending": [
+      "Normalization content preservation and correct formatting on actual Word documents",
+      "One Ctrl+Z restoring prior content and formatting; Ctrl+Y",
+      "Repeated normalization without Undo-record error",
+      "Cancellation and regression of other existing features"
+    ],
+    "scope": "Hold current R5 TEST installer/source unchanged; keep FIX15 R4 baseline and prior versions. No V2, AI, Analytics, OTA or official release changes. Continue only when owner reports further issues or requests release.",
+    "limits": "Owner-confirmed mark insertion only for reported case. Other features not fully accepted. Native Word/Windows end-to-end verification, install/rollback, signing and final AV/security gates remain pending."
   }
 }
