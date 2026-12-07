@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — đã lưu đầy đủ mốc R8 TEST, lỗi 5941 và phản hồi phải chuẩn hóa hai lần; R9 chưa thực hiện. Giữ R7 dự phòng, chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 07/12/2026 — R9 SafeNormalize đã sửa mã nguồn, kiểm tra tĩnh và lưu BUILD kit; chờ biên dịch Word. R8 là bộ cài TEST mới nhất, giữ R7 dự phòng; chưa nghiệm thu/phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 SafeNormalize — đã sửa nguồn, chờ biên dịch Word, 07/12/2026
+
+- Chủ dự án giao sửa toàn bộ lỗi đã báo, cả độ rộng/khoảng cách hai mẫu trước, giữ chức năng cũ. Đã xác minh đúng nguồn tích lũy R8 (436 hash) và BUILD kit R8 (18 hash). Chỉ thay Module1.bas trong 151 tệp nguồn hiện hành; 150 giữ nguyên. 688 thủ tục cũ đều còn, 676 nguyên byte theo nội dung thủ tục, 12 điều chỉnh, 14 mới. Giữ các helper nhận diện AdaptiveTitle, Đảng, kiểm nội dung/Undo và nhận diện/định dạng Kính gửi cũ; chỉ thêm hiệu chỉnh hình học đo được ở bước cuối.
+- Sửa duyệt đoạn sau trích yếu bằng Range giới hạn ô/story, không dùng Paragraph.Next tại helper lỗi, phân biệt hết phạm vi và lỗi thật. Căn bề ngang bảng hành chính 2/3 cột theo vùng in, giữ ô giữa hợp lệ, kiểm đo logic dòng và tổng chiều rộng cuối. Tại header nhận diện rõ, thu gọn đoạn trắng an toàn sau thay đường kẻ; kiểm chữ header/tail và phục hồi định dạng Số/ngày, dùng khoảng cách profile sẵn có (6/8 hoặc 10/10 pt), đồng hàng theo đo thực. Đo lại đường kẻ 0,5pt và chỉnh cục bộ có giới hạn trong một nhóm Undo; chỉ thu nhỏ đoạn trắng neo đường kẻ trích yếu đã xác minh, không xóa đoạn thân bài. Không chạy lại toàn bộ hai lần, không ép status 2.
+- Kiểm tra tĩnh 24/24, mô hình độc lập 48/48, phân tích cấu trúc 4 nhóm mẫu; đây không phải kiểm thử Word native. Chưa có cặp lần 1/lần 2 và trace ghép, chưa chứng minh nguyên nhân hai lần bấm. Khoảng trắng neo cũ là phát hiện cấu trúc có thể góp phần. Bố cục không nhận diện chắc chắn giữ hoặc cảnh báo; không khẳng định tất cả biến thể đã hết lỗi. Chưa biên dịch, chưa EXE R9, chưa AV/runtime/rollback. R8 vẫn là Full Setup TEST mới nhất, giữ R7 dự phòng.
+- [BUILD R9](https://drive.google.com/file/d/1wJMBroLiy7UXY2nlPE_N4c3-aEcyaXO4/view) (228497 byte, SHA-256 324da826c4113c5f5b55c7306e30a09f07ae6d989c8ae38c930a9706c635b2f7); [nguồn R9 tích lũy](https://drive.google.com/file/d/1idq3SGvpPptjx0qnwuqTMjAkCde-GK1C/view) (14693441 byte, SHA-256 a2f25882b21eeb13d5c8f9874ceb27892107dbf21e82ef75ed8fe07f0afa8586); [báo cáo kiểm tra](https://drive.google.com/file/d/1OfLk1xuKTHk6u8bExknZLpWVVQCmfV_B/view). Đã kiểm 3/3 hash/kích thước và quyền chủ sở hữu riêng tư. Diff và manifest 441/441 nằm trong gói nguồn. Không lưu văn bản/log thô trên GitHub.
+- Bước tiếp theo: giải nén BUILD R9 tại môi trường Windows Word phát triển được phép, lưu/đóng Word, chạy BUILD_FIX16_R4Cancel_R9_SafeNormalize.cmd, nhập BUILD, giữ bảo vệ và dừng nếu cảnh báo/lỗi. Gửi QuangNV_V1_FIX16_R4Cancel_R9_SafeNormalize_KetQua.zip; chỉ tích hợp DOTM sau xác minh biên dịch/readback, giữ 37 payload R8 còn lại. Kiểm thử Word các mẫu, một lần bấm/lặp ổn định, Ctrl+Z/Y/Dừng, Đảng, chức năng cũ và điều kiện bảo mật trước nghiệm thu. Không thay V2/OTA.
 
 ## R8 — khoảng cách dọc dòng Số/ngày tháng với tên cơ quan/tiêu ngữ quá rộng, 07/12/2026
 
