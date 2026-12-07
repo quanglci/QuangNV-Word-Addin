@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner tests copies after security checks. Retain R6 and report exact case, progress.log and before/after files on any failure. No official release or OTA until acceptance.",
+  "next": "Extract R8 BUILD ZIP on authorized Word Windows developer environment; save/close Word; run BUILD_FIX16_R4Cancel_R8_AdaptiveTitle.cmd, type BUILD, preserve protections and stop on warning; return QuangNV_V1_FIX16_R4Cancel_R8_AdaptiveTitle_KetQua.zip. Validate native readback and only then integrate DOTM into R7 setup, retaining 37 other payloads. Regression on copies before release.",
   "last_completed": "R7 TEST full installer, compiler readback verification, cumulative source and private archival completed; owner runtime acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -810,7 +810,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r7_stablenormalize_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r8_adaptivetitle_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3376,5 +3376,66 @@
       "installation/upgrade/rollback, AV/security clearance"
     ],
     "next": "Await owner authorization for narrowly scoped 5941 summary-gap border repair; retain R7 and R6. No official release/OTA."
+  },
+  "fix16_r4cancel_r8_adaptivetitle_source_candidate": {
+    "version": "1.0.1 FIX16 R4Cancel R8 AdaptiveTitle",
+    "date": "2026-12-07",
+    "status": "SOURCE_CANDIDATE_NOT_COMPILED",
+    "parent": "fix16_r4cancel_r7_stablenormalize_build_record",
+    "parent_source_review_sha256": "3484db0c4dfb99e0876e62840d6814558721ec6a2a37f47a0acb72e6e30c0b85",
+    "parent_build_kit_sha256": "c2935d5f4c59cdc4fc4d78adb9dabfdeebed47df88e526d5d51bad3b73939595",
+    "parent_full_source_sha256": "9433bada3050b611102f2bfc27d64b092ebe3201c9b86e89e6991b6d13bb35c9",
+    "parent_full_source_validation": "Drive metadata; exact R7 source review and kit bytes verified",
+    "source_review": {
+      "file": "QuangNV_V1_FIX16_R4Cancel_R8_AdaptiveTitle_Source_REVIEW.zip",
+      "drive_id": "1pEiRi2W7LwtO2Y3yUw7CQIjXZn9upS8k",
+      "bytes": 14578522,
+      "sha256": "7ace599fd33842f8bab0a2028d5018c8c7644f36b1dae1a710fc4a1ae3f296ca",
+      "manifest_verified": 408
+    },
+    "build_kit": {
+      "file": "QuangNV_V1_FIX16_R4Cancel_R8_AdaptiveTitle_BUILD.zip",
+      "drive_id": "1kGnkcso_h0DEpPd_WtjWWfVqNrslt9Sy",
+      "bytes": 222338,
+      "sha256": "9be24736267b06281ca5c5ff5e3d9a321d43b233c4be5353e02fab29dc1f1ef3",
+      "manifest_verified": 18,
+      "input_manifest_sha256": "dd1f9e78ca2ab3a568e0be34d61192b47955b652ac4440f79deeaf28aa3ccdca",
+      "inputs_unchanged": 11,
+      "inputs_total": 12
+    },
+    "verification": {
+      "drive_id": "1-Jteq9AETBc8sEcUsCfHE1-nns9Mou2z",
+      "bytes": 3697,
+      "sha256": "b3d96a0703d6be79897441e88c9a09b806016bbc031df78320a268d4a58eb32f"
+    },
+    "module_sha256": "a0f2fae781334629105882acf69f4b9299a771fd56e1fa49d70a8df51aa17fb3",
+    "tests": {
+      "current_files_unchanged": 150,
+      "current_files": 151,
+      "vba_unchanged": 670,
+      "vba_old": 677,
+      "vba_changed": 7,
+      "vba_added": 11,
+      "vba_removed": 0,
+      "static_checks_passed": 13,
+      "model_cases_passed": 35,
+      "sample_structure_only": 2,
+      "native_compile": "NOT_RUN",
+      "native_runtime": "NOT_RUN"
+    },
+    "changes": [
+      "Restrict paragraph border access to top and bottom; same story/cell; preserve error reporting.",
+      "Conditional AdaptiveTitle for verified centered bold national headings with LINE rule; protect selected range, exact text check, final rule anchor/geometry check; legacy branch retained for normal titles.",
+      "Extend verified title cell length/paragraph guard with stronger evidence; preserve Kinh gui logic."
+    ],
+    "limitations": [
+      "Ambiguous headings fall back or warn/stop; no runtime guarantee.",
+      "When no verified header exists initially, stage-one legacy soft-break conversion may precede recognition.",
+      "Cross-page final paragraph or geometry mismatch stops; geometry may use existing estimate.",
+      "No security validation, Word runtime, installer, official release or OTA. No V2/AI/Analytics change."
+    ],
+    "drive_parent": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "drive_validation": "Three uploads checked size, SHA256, correct parent, owner-only",
+    "next": "Extract R8 BUILD ZIP on authorized Word Windows developer environment; save/close Word; run BUILD_FIX16_R4Cancel_R8_AdaptiveTitle.cmd, type BUILD, preserve protections and stop on warning; return QuangNV_V1_FIX16_R4Cancel_R8_AdaptiveTitle_KetQua.zip. Validate native readback and only then integrate DOTM into R7 setup, retaining 37 other payloads. Regression on copies before release."
   }
 }
