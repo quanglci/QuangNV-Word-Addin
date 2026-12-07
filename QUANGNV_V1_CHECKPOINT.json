@@ -239,6 +239,17 @@
       "date": "2026-12-07",
       "result": "PASS_REPORTED_FOR_TWO_LINE_TITLE",
       "report": "Combined title case was a title-structure issue, not a confirmed software defect. Owner confirmed insertion works after separating the title into two lines. No mark-insertion algorithm changes required."
+    },
+    "fix16_r5_repeat_undo_warning_20261207": {
+      "date": "2026-12-07",
+      "status": "OWNER_REPORTED_PERSISTENT_NORMALIZE_UNDO_WARNING / DIAGNOSIS_PENDING",
+      "build": "fix16_r4cancel_r5_safenormalize_build_record",
+      "installed_version_verified": false,
+      "observed": "Screenshot shows exact warning corresponding to status 10 in R5 Home C#; not a proof of final document state.",
+      "document_structure": "DOCX CRC PASS; administrative document type standalone, one long summary paragraph, one 1-row 3-cell header table, 3 logical line drawing objects (DrawingML with VML fallbacks), no documentProtection/writeProtection/trackRevisions in settings. No original-before/after comparison for this report.",
+      "source_review": "Verified cumulative R5 archive SHA-256 equals checkpoint. QNV16N_CloseLive / CloseOwned cleanup failure or final record state check can produce status 10; R5 content-failed flag takes precedence as status 13. Prior stage5/6 mismatch trace only historical. Header fitting and rule operations remain candidate branches, not proven cause.",
+      "next": "Collect latest same-run NORMALIZE UNDO and NORMALIZE STATUS and verify actual installed version; review exact stage tags, no further normalization on original. Record as unresolved regression, retain current owner trial and all unrelated features. No new source/build/release.",
+      "privacy": "No user document text or raw document uploaded."
     }
   },
   "fix11_r1_build_record": {
