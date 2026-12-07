@@ -286,6 +286,15 @@
       "acceptance": "One click fully normalizes original copy, checks final geometry and required text/lines/recipient formatting before success; re-run must not introduce meaningful formatting changes or extra blank pages/duplicate lines; Ctrl+Z/Y and Stop verified. Never run entire normalization twice silently, relax Undo ownership or mask warnings. No changes to unrelated paths.",
       "next": "Collect updated progress.log containing first and second runs and first-pass result screenshot/outputs if available, avoid re-running original. Keep R6 TEST, record only; no source/build/release change.",
       "privacy": "Only technical structure and diagnosis; no user document or raw log uploaded."
+    },
+    "fix16_r6_kg_offcenter_20261207": {
+      "date": "2026-12-07",
+      "status": "OWNER_REPORTED_KG_OFFCENTER / SAVED_LAYOUT_CONFIRMED / WORD_ROOT_CAUSE_PENDING",
+      "build": "fix16_r4cancel_r6_adaptivetable_build_record",
+      "observed": "CRC PASS; separate recipient table fixed 9242 twips, grid 5641/3601 (previous sample 4248/4984). Correct line breaks and punctuation. Render LibreOffice: whole-group center 390.83pt versus text-area center 316.10pt, right offset 74.7pt (26.4mm). Not native Word measurement; no same-run trace.",
+      "source_review": "Verified R6 archive and Module1 hashes equal checkpoint. QNV16R6_KGFinalize 17956–18023 conditionally shifts widths, but lacks final horizontal center residual check after adjustment/rollback; exact runtime cause unverified.",
+      "acceptance": "Restore TT-FIX08-KG-CENTER-01 from K to longest rendered line end, center between section margins. Keep approved one/multiple recipients, 14pt/6pt/punctuation, continuation indent, Party rules and unrelated paths. Final horizontal postcheck and bounded local correction if safe, first-pass and repeat/Undo validation; no whole-document double run or hidden errors.",
+      "next": "Collect further cases and new R6 log. No source/build/release change; retain R6 TEST. No user document content stored."
     }
   },
   "fix11_r1_build_record": {
