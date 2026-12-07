@@ -90,7 +90,9 @@
     "fix15_r2": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 648 Word scenarios NOT_RUN. No independent final EXE assessment/signing.",
     "fix15_r2_undo": "OWNER_REPORTED_FAIL for both administrative and Party template insertion. Actual R2 version disk verification not received. No formal 648-case regression acceptance.",
     "fix15_r3": "Owner VBA compile log, 12/12 inputs, 6/6 normalized source, 12/12 form streams, 2/2 ribbons, 40/40 other OPC parts, 38/38 payloads; 664 Word scenarios NOT_RUN. No independent final EXE assessment/signing.",
-    "fix15_r3_compile": "COMPILE_KIT_PREPARED; 12/12 input hashes; helper identical to R2. No native compile run or actual Word test."
+    "fix15_r3_compile": "COMPILE_KIT_PREPARED; 12/12 input hashes; helper identical to R2. No native compile run or actual Word test.",
+    "fix15_r3_undo": "OWNER_REPORTED_PASS_BOTH_FAMILIES; formal full regression suite otherwise not run; speed and flicker issues remain.",
+    "fix15_r4": "31 static checks PASS; synthetic pure cache model 1827/1827 matches; 718 Word scenarios NOT_RUN, VBA not compiled, no measured speed or flicker evidence."
   },
   "rules": {
     "preserve": [
@@ -104,8 +106,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await R3 actual Word tests in authorized test environment. No repeat compile or hung probe. Test administrative and Party template insertion, imported lines preserved, one-step native Undo/Redo on blank and existing documents. R3 may reject mismatched imported drawing; if rejected record exact error. No official release/OTA, no protection changes, stop on warnings.",
-  "last_completed": "FIX15 R3 native compile readback verified, standard Universal TEST installer assembled, 38/38 payloads verified. EXE, readback and cumulative source archive privately saved, 3/3 metadata verified.",
+  "next": "Await native R4 compile readback QuangNV_V1_FIX15_R4_KetQua.zip in authorized Windows/Word development environment with existing protections. Verify source/readback and preserve 37 setup payloads before test integration. Compare cold/repeated insertion time, visible windows/flicker, geometry/layout and one-step Undo/Redo against retained R3 for both families. No repeat hung probes, no release/OTA approval.",
+  "last_completed": "Owner confirms R3 Undo works in both families; R4 hidden-draft preparation and operation-local performance improvements implemented on exact R3, 31 static checks, entire R3 insertion procedure preserved, native compile-only kit prepared. Both private archives verified. Not compiled or runtime tested.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -193,7 +195,8 @@
     "fix13_installed": "NOT_CONFIRMED",
     "fix14_installed": "NOT_CONFIRMED",
     "fix15_installed": "OWNER_REPORTED_TESTED; R3 confirms exact R15 file hash on disk, not in-memory identity. Native template Undo failure previously reported by owner; diagnostic template case did not observe insertion.",
-    "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, Undo fails. Native probe now verifies exact R2 file hash on disk; in-memory identity not independently established."
+    "fix15_r2_installed": "OWNER_REPORTED_TESTED: both administrative and Party templates insert successfully, Undo fails. Native probe now verifies exact R2 file hash on disk; in-memory identity not independently established.",
+    "fix15_r3_installed": "OWNER_REPORTED_TESTED: Undo now works for both administrative and Party template groups. Insertion still slow; Word flickers and temporarily shows a second document window. No measured duration, exact installed hash or full regression acceptance reported."
   },
   "fix11_r1_build_record": {
     "date": "2026-12-04",
@@ -657,7 +660,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": null,
+  "latest_v1_pending_source_review": "fix15_r4_smooth_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -1552,5 +1555,106 @@
       "av_final_exe": "NOT_RUN"
     },
     "limits": "Owner-directed standard V1 bugfix TEST build. No actual Windows/Word runtime acceptance, no proven Undo fix, imported line geometry or speed measurement. Unsigned, no independent security clearance or official release. Preserve protections and stop on warnings. No OTA/V2/AI/Analytics changes."
+  },
+  "fix15_r3_owner_undo_acceptance": {
+    "date": "2026-12-07",
+    "status": "OWNER_REPORTED_UNDO_PASS_BOTH_FAMILIES / PERFORMANCE_AND_VISIBLE_DRAFT_ISSUES_OPEN",
+    "scope": "Owner explicitly confirms Undo works for both requested template families. Redo, existing-document preservation, exact line geometry, installed hash and full 664-case suite not independently reported. Do not infer production acceptance.",
+    "preserve": "R3 native TT12_InsertDraft including closed scratch before record, imported lines, guards and final selection must remain intact."
+  },
+  "fix15_r4_smooth_source_candidate": {
+    "date": "2026-12-07",
+    "status": "SOURCE_CANDIDATE_STATIC_CHECKS_PASS / NATIVE_VBA_COMPILE_KIT_PREPARED / NOT_COMPILED / NOT_RUNTIME_ACCEPTED",
+    "scope": "Owner-directed speed and flicker correction in interactive Party and administrative template insertion only. R3 Undo is owner-reported working. No other feature or release changes.",
+    "parent": {
+      "archive_sha256": "109642e1f6f43c1c69501752d8c856df39c7c5cdd17086b6aa735191fccb337e",
+      "module1_sha256": "3bedade4eb6f67d629193f6f2f2b9afd17389abdb0fcb30cd5bc444d62da0241",
+      "setup_sha256": "929f2615ff11f48ef29fb8f6bb8a6e189c60234b1872ab88ee306d4732b8b187",
+      "source_manifest_matches": 257
+    },
+    "implementation": "R3 used Documents.Add(Visible:=True) despite ScreenUpdating=False. R4 uses native Documents.Add(Visible:=False) for interactive DANG/NHA_NUOC, explicit document references and four hidden-window/destination-focus guards, checks required heading rules plus destination text/selection before handing off to byte-identical R3 TT12_InsertDraft. No activation of hidden draft, no hiding owner's Word window, no visible fallback on failure. Other template groups and showMsg=False retained. Pure ToAscii core unchanged; operation-local binary dictionary capped 512 strings of at most 512 UTF-16 units, released before insertion and on failure. Snapshot debug flag during preparation. No persistent document/fragment cache, no skip of layout validation. No changed global proofing/security settings.",
+    "source": {
+      "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
+      "procedures_parent": 629,
+      "procedures_candidate": 634,
+      "unchanged": 625,
+      "changed": [
+        "TT11_DebugEnabled",
+        "TT_CreateFromTemplate",
+        "TT_DebugLog",
+        "ToAscii"
+      ],
+      "added": [
+        "TT18_BeginPreparation",
+        "TT18_EndPreparation",
+        "TT18_RequireHiddenDraft",
+        "TT18_RequirePreparedRules",
+        "TT18_ToAsciiCore"
+      ],
+      "removed": 0,
+      "static_checks_passed": 31,
+      "conservative_reachable_functions": 279,
+      "cache_model_cases": 1827,
+      "cache_model_note": "Synthetic Python memoization check, not VBA runtime or timing.",
+      "unchanged_current_entries": 150,
+      "total_current_entries": 151,
+      "templates_preserved": 38,
+      "ribbons_preserved": 2,
+      "word_cases_not_run": 718,
+      "undo_procedure_normalized_sha256": "140173157e67705d6fcd678d96b5efec9e26347228778a489be652b7f7b12c28"
+    },
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R4_Full_Source_Candidate.zip",
+      "drive_id": "1LRDw3rDaT33v8XTz6j7e8-CobotvzD4q",
+      "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+      "bytes": 14105920,
+      "sha256": "4f61cddcc5fa9bae585df66e586a15c56a3994f690a895951138807feaf458ed",
+      "entries": 263,
+      "manifest_verified": 262,
+      "crc": "PASS",
+      "parent_entries_unchanged": 255,
+      "evidence": "02_EVIDENCE/FIX15_R4_SMOOTH_SOURCE_REVIEW",
+      "drive_hash_size_verified": true,
+      "owner_only": true
+    },
+    "limits": "Hidden Word windows may return unavailable screen coordinates. Existing fallback measurements retained; mandatory line presence is guarded but actual line widths, wrapping, baseline, Kinh gui, layout and fidelity need R3/R4 visual comparison. No native compile, no flicker/time measurements, no runtime R4 Undo acceptance. Keep R3 for rollback. 664 inherited +54 new cases NOT_RUN formal suite. No new installer, production or OTA; no V2/AI/Analytics changes."
+  },
+  "fix15_r4_vba_build_kit": {
+    "date": "2026-12-07",
+    "status": "STANDARD_NATIVE_VBA_COMPILE_ONLY_KIT_PREPARED / WINDOWS_NOT_RUN / NOT_INSTALLER",
+    "archive": {
+      "name": "QuangNV_V1_FIX15_R4_BUILD_VBA.zip",
+      "drive_id": "1HeCLDrk82_opNowYuvBMZHimVtcPZ1wH",
+      "bytes": 261761,
+      "sha256": "d7dd04910d0c39ce32708c01315afeef7e1fc49ae49a4649abefff662760eded",
+      "entries": 40,
+      "manifest_verified": 39,
+      "crc": "PASS",
+      "drive_size_sha256_verified": true,
+      "owner_only": true
+    },
+    "source_binding": {
+      "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
+      "source_candidate_sha256": "4f61cddcc5fa9bae585df66e586a15c56a3994f690a895951138807feaf458ed",
+      "parent_kit_sha256": "039215635f5cc62eb8d7bb0e4844239dfbbe0cb15cb4e0ee62677bb44fc2df34",
+      "parent_manifest_matches": 36,
+      "inputs": 12,
+      "unchanged_inputs": 11,
+      "changed_input": "VBA/source/Module1.bas",
+      "input_manifest_sha256": "a4897e43576b486a8fdebaa1f120c4842660855051670df1ab1725db076cf5a6",
+      "compiler_helper_sha256": "3be1bce5f2bea96a629135ed3cdf13c54b6b99be9f90839bc5a91ef87660ae51",
+      "compiler_helper_unchanged": true,
+      "launcher_changes": "R4 names and manifest binding only; no policy changes."
+    },
+    "launcher": "BUILD_FIX15_R4.cmd",
+    "expected_readback": "QuangNV_V1_FIX15_R4_KetQua.zip",
+    "expected_readback_entries": [
+      "QuangNV_Dev_Readback.dotm",
+      "BuildLog.txt",
+      "VBA_KetQua.txt",
+      "BuildResults.json",
+      "BUILD_INPUTS_SHA256.json"
+    ],
+    "limits": "Native Word compile-only, no installer, no protection bypass. No measured speed improvement or actual Word acceptance."
   }
 }
