@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Original R9 only; evaluate owner's reset-and-redraw simplification. TT10_ResetAndDraw currently creates and validates fresh rules before deleting old identified header rules, then runs HeaderCompact, removes verified paragraph rules and repaginates; QNV16R9_FinalRules later remeasures/adjusts up to three passes. Plan preflight of header and old anchors before changes; complete required formatting, width and spacing first; remove only verified official-format rules, not body/table borders, diagram lines, signatures or unrelated objects; draw fresh role rules after final pagination, using established R9 profile widths, 0.5pt, anchors and no dispatch-summary rule; retain transactional rollback or old-rule recovery on drawing failure and native one-step Undo/Stop/content checks. Avoid repeated remeasurement of the same target, retain meaningful final verification, never force success or conceal real failure. Separately address confirmed r9_header_plan failure rather than presume redrawing alone fixes it. Test existing 1111 and Sở Y tế, Demo ABC, merged/title/Kính gửi, long summaries, Party and old features. R9.1/R10 rejected history; no new source or build in this proposal review.",
+  "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates.",
   "last_completed": "R9 compiler readback verified; integrated only DOTM into R8 full setup, verified 38 embedded payloads; archived four new files.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -807,7 +807,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_safenormalize_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r9_cleanredraw_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3585,7 +3585,7 @@
   },
   "v1_resume_snapshot_20261207": {
     "date": "2026-12-07",
-    "status": "R9_ORIGINAL_BASE / OWNER_RESET_REDRAW_PROPOSAL_REVIEWED",
+    "status": "R9_CLEANREDRAW_SOURCE_CANDIDATE_SAVED / NATIVE_COMPILE_PENDING",
     "latest_build": "fix16_r4cancel_r9_safenormalize_build_record",
     "source_archive": "fix16_r4cancel_r9_safenormalize_source_handover",
     "open_issues": [
@@ -3603,9 +3603,9 @@
     "regression_reference": "fix16_r4cancel_r8_long_summary_pair_20261207",
     "user_priority": "Preserve all working functions. One-click normalization; subsequent clicks should not materially change correct layout or content.",
     "blocker": "New log and docs localize both code paths; exact failed predicate and per-run file association not established. No duplicate file requests, no speculative patch.",
-    "next": "Original R9 only; evaluate owner's reset-and-redraw simplification. TT10_ResetAndDraw currently creates and validates fresh rules before deleting old identified header rules, then runs HeaderCompact, removes verified paragraph rules and repaginates; QNV16R9_FinalRules later remeasures/adjusts up to three passes. Plan preflight of header and old anchors before changes; complete required formatting, width and spacing first; remove only verified official-format rules, not body/table borders, diagram lines, signatures or unrelated objects; draw fresh role rules after final pagination, using established R9 profile widths, 0.5pt, anchors and no dispatch-summary rule; retain transactional rollback or old-rule recovery on drawing failure and native one-step Undo/Stop/content checks. Avoid repeated remeasurement of the same target, retain meaningful final verification, never force success or conceal real failure. Separately address confirmed r9_header_plan failure rather than presume redrawing alone fixes it. Test existing 1111 and Sở Y tế, Demo ABC, merged/title/Kính gửi, long summaries, Party and old features. R9.1/R10 rejected history; no new source or build in this proposal review.",
-    "limits": "Owner reports R9.1 still fails and explicitly requests R9 original base. No matched native runtime trace and after-error document for this particular case. No proof of exact failing predicate, no new patch or installer. No AV/signing or install/rollback acceptance. Preserve all real failure, content, ownership/Undo and Stop checks. No V2/OTA/AI change.",
-    "pending_source_candidate": null
+    "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates.",
+    "limits": "Native VBA compile and Word runtime not run; no EXE, AV, signing or installation/rollback acceptance. Source/static checks and original fixture structures only. Exact previous failed predicate still unconfirmed. Final proof compares created shape against same recorded target and layout inputs, not independent physical geometry. Uncertain blank scope retains warning, real failures remain failures. Old-rule deletion is inside existing owned native Undo; recovery is via existing Ctrl+Z after successful closure, not automatic rollback. Party/template/direct paths unchanged. Existing line classifiers remain; ambiguous graphics are preserved/warned. Do not claim all errors fixed until native trial. No R9.1/R10 carryover; no V2/OTA/AI change.",
+    "pending_source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate"
   },
   "fix16_r4cancel_r8_formatted_but_status4_owner_report_20261207": {
     "date": "2026-12-07",
@@ -4360,5 +4360,94 @@
     ],
     "limits": "Consolidated from actual owner messages and retrieved historical records, not a complete verbatim transcript of every past conversation. Historical profile dimensions sometimes conflict (see YC01) and exact vertical spacing not established (YC13); preserve prior approved profile and do not invent values. No code/build changed. Static/source comparison is not native acceptance."
   },
-  "owner_requirements_register": "v1_owner_requirements_register_20261207"
+  "owner_requirements_register": "v1_owner_requirements_register_20261207",
+  "fix16_r4cancel_r9_cleanredraw_source_candidate": {
+    "date": "2026-12-07",
+    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
+    "status": "SOURCE_CANDIDATE_STATIC_CHECKED_NOT_COMPILED",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "owner_authorization": "Owner explicitly requests a new fix from R9 original, strictly retaining recorded requirements, avoiding unrequested changes and recent regressions; owner previously proposed removing old official-format rules and drawing fresh rules.",
+    "requirements_register": "v1_owner_requirements_register_20261207",
+    "requirement_ids": [
+      "V1-YC03",
+      "V1-YC04",
+      "V1-YC09",
+      "V1-YC10",
+      "V1-YC11",
+      "V1-YC12",
+      "V1-YC13",
+      "V1-YC14",
+      "V1-YC15",
+      "V1-YC16"
+    ],
+    "base_source_sha256": "028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5",
+    "base_setup_sha256": "fc72e6857173c59f5265af54afaa80f072db06a76d8e487e7f0bd2d810db6e57",
+    "base_kit_sha256": "324da826c4113c5f5b55c7306e30a09f07ae6d989c8ae38c930a9706c635b2f7",
+    "module1_old_sha256": "ea58d844063d746f2351affa7689bba53dbca612098160683f59df81a5135e0f",
+    "module1_new_sha256": "30db8384623db15dff45a0a8f8419dfd965e525f7e02e4414fbd0e7ac562546e",
+    "patch_sha256": "e6ea10b30911e80cbdd3dbcc24e7ad0e915df3dc5ea8cb6a8ac14c1b14346e4f",
+    "source_archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_Source_REVIEW.zip",
+      "drive_id": "1Qeq4e6APl3FahlMvLq3LE485ls9GxMPg",
+      "bytes": 14769347,
+      "sha256": "9d4478d77848ed394e97ad76742792527c06b92a8e2dd8149ddba85bd469e45f",
+      "entries": 461,
+      "manifest_verified": 460
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_BUILD.zip",
+      "drive_id": "1lfehjC8As6SbLDzvHwaNw2vrYaHIzqUE",
+      "bytes": 229901,
+      "sha256": "a4e739d11b84a779d307c7aad231c8ebcac03ae54bc2d1b425bfcd1721a1d544",
+      "entries": 19,
+      "manifest_verified": 18,
+      "inputs": 12,
+      "unchanged_inputs": 11,
+      "input_manifest_sha256": "afa652c3e9fdcc7a8d4dd9fa776bf5b246b535162db58f6338424b3fb7a1a72d"
+    },
+    "verification": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_Verification.json",
+      "drive_id": "1Tp_zCIwHk445EPkcety0bkkOrPft2cXZ",
+      "bytes": 6775,
+      "sha256": "29f150a764c25da422e66f8111e55fc45ca26a1675a7092fece423e3f61785c1"
+    },
+    "current_source_files": 151,
+    "unchanged_current_source_files": 150,
+    "procedures": {
+      "R9": 702,
+      "candidate": 706,
+      "unchanged": 698,
+      "modified": [
+        "ChuanHoa_VanBanDang",
+        "QNV16R8_VerifyRule",
+        "QNV16R9_FinalRules",
+        "QNV16R9_HeaderCompact"
+      ],
+      "new": [
+        "QNV16R9_CheckFinalRule",
+        "QNV16R9_CreateFinalRule",
+        "QNV16R9_PrepareRules",
+        "QNV16R9_RuleLayoutKey"
+      ],
+      "removed": []
+    },
+    "scope": [
+      "Administrative live COM QUOC_HIEU path only: prepare/identify old free lines by existing scope classifiers, remove recognized old rules before final draw, preserve old direct/template/Party path. Keep paragraph rule and typed separator helpers. Native Undo checks before and after deletions.",
+      "HeaderCompact: preflight all verified blank ranges, compact in place using existing obsolete-anchor 1pt profile, preserve entire exact document text/marks and field font, existing 6/8 or 10/10pt heading spacing and existing number/date alignment; remove deletion offset plan that can explicitly fail. Optional uncertain compaction retains prior warning, not falsely certified geometry.",
+      "Defer drawing until footer, appendix, color, final KG and width operations complete. Use unchanged R9 RuleTarget ratios/dimensions and flat 0.5pt black rule style. Verify unique shape, role, anchor, style, layout inputs, coordinates against one recorded creation target; at most one local correction to that target, no remeasure loop. Adaptive verify retains identity/content/page checks and reuses successful final proof; no forced status2.",
+      "Final warnings collected after layout proof, stage-specific trace r9clean:START and prepare/draw/verify failure phase. Existing Home, width estimator, Kinh gui, AdaptiveTitle recognition and protected text/Undo/Stop helpers unchanged."
+    ],
+    "tests": {
+      "static_checks_passed": 28,
+      "fixture_structure_checks": "2 actual DOCX same ordered 1251 chars and 20 paras, prior log SHA verified; no candidate Word execution",
+      "source_manifest": "460/460",
+      "kit_manifest": "18/18",
+      "drive_readback": "3/3 hash, size, private parent and owner-only verified",
+      "native_compile": "NOT_RUN",
+      "native_runtime": "NOT_RUN",
+      "installer": "NOT_BUILT"
+    },
+    "limits": "Native VBA compile and Word runtime not run; no EXE, AV, signing or installation/rollback acceptance. Source/static checks and original fixture structures only. Exact previous failed predicate still unconfirmed. Final proof compares created shape against same recorded target and layout inputs, not independent physical geometry. Uncertain blank scope retains warning, real failures remain failures. Old-rule deletion is inside existing owned native Undo; recovery is via existing Ctrl+Z after successful closure, not automatic rollback. Party/template/direct paths unchanged. Existing line classifiers remain; ambiguous graphics are preserved/warned. Do not claim all errors fixed until native trial. No R9.1/R10 carryover; no V2/OTA/AI change.",
+    "next": "In authorized dedicated Windows Word development environment, keep protections, extract R9 CleanRedraw BUILD, save/close Word normally, run BUILD_FIX16_R4Cancel_R9_CleanRedraw.cmd, type BUILD, stop on any security/compiler warning. Return QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip. Verify input/output manifest and VBA readback before integrating only DOTM into exact R9 original EXE, retaining 37 other payloads. Native regression: existing original So Y Te and 1111, 2222, Demo ABC, merged Kinh gui, short and long titles, header width and spacing, old free lines/typed lines and borders, dispatch, Party, one-click/repeat stability, exact content, actual one-step Ctrl+Z/Y/Stop, old functions. No official release/OTA until acceptance/security gates."
+  }
 }
