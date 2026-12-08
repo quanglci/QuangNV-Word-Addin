@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 08/12/2026 — R9 ResetReview đã sửa nguồn tổng hợp, chưa biên dịch/kiểm thử Word; SummaryGuard chưa nghiệm thu. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — R9 ResetReview đã đối chiếu kết quả biên dịch, đóng gói Full Setup TEST, chưa nghiệm thu Word. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 ResetReview — Full Setup Universal TEST, 08/12/2026
+
+- Đã nhận ZIP kết quả ResetReview, 5/5 tệp CRC đạt, 12/12 hash đầu vào, 1/1 đầu ra, nhật ký VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 6/6 module VBA đọc ngược khớp nguồn sau chuẩn hóa không đáng kể, ThisDocument chỉ thuộc tính, 12/12 luồng form nguyên byte. Nguồn REVIEW đúng 459/459 manifest, BUILD 18/18, R9 gốc 455/455. Chỉ Module1.bas thay ở cây nguồn nghiệp vụ. Chỉ tích hợp vbaProject.bin vào DOTM nền R9 gốc; 40/41 OPC part và 2 Ribbon giữ nguyên. 38/38 payload nhúng kiểm byte, 37/38 giữ nguyên R9 gốc; Home.dll và 9 tài nguyên PE giữ nguyên. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt. Không chứng minh tương đương p-code hoặc thực thi Word.
+- [Full Setup ResetReview TEST](https://drive.google.com/file/d/1eKs3ts1lS7KWlPMt-5PtyfcxPTuPmqz9/view), 34.143.744 byte, SHA-256 `d953563defa18825ee5c969eee6606cb3a2b9c45add3d6539f7aae1cae7d5526`; [nguồn tích lũy](https://drive.google.com/file/d/1Bg7XnMR3tm_ZR5PopjCUq8crYQBOcQok/view), 14.804.022 byte, 474 mục, manifest 473/473, SHA-256 `7a2a7b1c90e22987566277ec8fa57687ba7ad678280d9841996ab413fd1f1885`; [báo cáo xác minh](https://drive.google.com/file/d/1r1SmVfqzH8CkZwaYLZJLeqv_pa35xaFT/view), [ZIP kết quả](https://drive.google.com/file/d/16mJT0SrxlB2lRkOAWvwv99hZiu4yBx-h/view). 4/4 tệp khớp hash, kích thước, thư mục riêng, owner-only. [Kho ResetReview](https://drive.google.com/drive/folders/1R0qWS7Uld7SMXZxpbgMEp3byIvqhHaFg). Checkpoint fix16_r4cancel_r9_resetreview_build_record là TEST mới nhất.
+- Sau đánh giá bảo mật, thử trên bản sao 1111, SỞ Y TẾ, Demo ABC và các mẫu hồi quy trước. Kiểm toàn bộ đường kẻ thể thức cũ được thay mới, đủ đường đúng vai trò, không mất/trùng/thừa đường hoặc chữ, bố cục đúng, một lần bấm, lặp ổn định, Ctrl+Z/Y/Dừng, văn bản Đảng/công văn và tính năng cũ. Không xóa đường bắt buộc theo suy đoán khi ảnh chưa xác định đường thừa. Chỉ luồng COM hành chính thay đổi, các luồng Đảng/trực tiếp/mẫu giữ nguyên, cần nghiệm thu. Nếu lỗi gửi progress.log cùng lượt và đầu ra, không gửi trùng mẫu. Không yêu cầu biên dịch lại. Chưa nghiệm thu Word, cài đặt/nâng cấp/rollback, AV cuối, ký số; không tắt bảo vệ. Không phát hành/OTA, không đổi V2/AI. R9 gốc vẫn là nền phát triển chỉ định.
 
 ## R9 ResetReview — bản sửa tổng hợp, SOURCE REVIEW, 08/12/2026
 
