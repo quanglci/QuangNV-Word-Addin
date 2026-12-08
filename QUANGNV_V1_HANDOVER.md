@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 08/12/2026 — R9 SummaryGuard đã đối chiếu kết quả biên dịch, đóng gói Full Setup TEST, chờ nghiệm thu thực tế. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — R9 ResetReview đã sửa nguồn tổng hợp, chưa biên dịch/kiểm thử Word; SummaryGuard chưa nghiệm thu. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 ResetReview — bản sửa tổng hợp, SOURCE REVIEW, 08/12/2026
+
+- Chủ dự án đã tổng hợp xong và cho phép sửa 3 lỗi: mất đường kẻ, bỏ đường kẻ thừa, cảnh báo chuẩn hóa vẫn xuất hiện. SummaryGuard chưa nghiệm thu; không tiếp tục chồng bản vá. Đối chiếu hai cặp DOCX: Demo ABC 3→2 đường, 652 ký tự nguyên vẹn; 1111 mới nhất 2→0 đường, 1251 ký tự nguyên vẹn. Log CleanRedraw trước đây 8/8 STATUS4 tại đích trích yếu; chưa có log cùng lượt SummaryGuard. Ảnh chưa xác định duy nhất đường kẻ thừa; không suy đoán xóa đường bắt buộc.
+- Lấy nguồn R9 SafeNormalize gốc (SHA-256 028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5). Chỉ Module1.bas thay đổi, 150/151 tệp nghiệp vụ nguyên byte, 697/702 thủ tục gốc giữ nguyên, sửa 5/thêm 9. Lập kế hoạch đủ các vai trò, chuẩn hóa bố cục, đo và dựng đủ đường mới, xác minh trước khi xóa toàn bộ đường thể thức cũ đã phân loại; kiểm tra cuối số lượng, vị trí, nét và ID mới. Dùng fallback số dòng Word để đo dòng cuối trích yếu; giữ tỷ lệ, nét đen 0,5pt và profile đã duyệt. Không ép status2, không tự Undo, không che lỗi thật; đường cũ giữ tạm trước commit không phải kết quả thành công. Gián đoạn có thể cần Ctrl+Z; bảo vệ hình chưa xác định. Chỉ luồng Hành chính trực tiếp; Party/luồng trực tiếp cũ/mẫu không đổi, cần hồi quy thực tế.
+- [Nguồn REVIEW](https://drive.google.com/file/d/1QGlCr36H3e6MhuwFnlZdjo4NNr7-ESzE/view), 14.765.993 byte, 459/459 manifest, SHA-256 1aad0a1f120daa1a9b51727fbf9ba93fdb3224f96836dde8d83663def94d34f4; [BUILD](https://drive.google.com/file/d/10UeboyVoFJ5yb5Tov4CcpqJ7r1tx-TW5/view), 231.914 byte, 18/18 manifest, SHA-256 4c0cbf688c73ff8a6df987dec3451f2282055cc9da1686c39d8b0aa8fc25302f; [báo cáo](https://drive.google.com/file/d/1de2WeASic5Xv6nRu2ggwpssy1wQoD20Q/view). 3/3 SHA-256, kích thước, thư mục và owner-only đối chiếu. [Kho riêng](https://drive.google.com/drive/folders/1R0qWS7Uld7SMXZxpbgMEp3byIvqhHaFg).
+- 63 ca kiểm mô hình trừu tượng, không phải thực thi VBA. Chưa biên dịch native, chưa chạy Word, chưa đóng gói EXE. Sau đánh giá bảo mật, trong môi trường Word phát triển được phép, chạy BUILD và gửi ZIP KetQua; kiểm readback trước tích hợp TEST. Nghiệm thu trên bản sao các mẫu đã gửi: đủ đường mới, không thừa/mất chữ, không cảnh báo sai, một lần bấm, lặp ổn định, Ctrl+Z/Y/Dừng, hồi quy văn bản Đảng và công văn. Không phát hành/OTA, không đổi V2, AI. Giữ R9 gốc làm nền chỉ định.
 
 ## R9 SummaryGuard — Full Setup Universal TEST, 08/12/2026
 
