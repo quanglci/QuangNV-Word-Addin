@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates.",
-  "last_completed": "R9 SummaryGuard native compiler report and source readback verified; Full Setup TEST 38/38 payloads verified, 37 unchanged from R9 original; four new artifacts archived privately and hash-verified.",
+  "next": "After applicable security assessment, compile ResetReview in authorized Windows/Word developer environment; return QuangNV_V1_FIX16_R4Cancel_R9_ResetReview_KetQua.zip. Verify readback before packaging any TEST. Native trial on copies of prior samples: all recognized old rules replaced, no lost or duplicate rules/text, no excess verified paragraph borders, actual one-click completion and stable repeat, Undo/Redo/Stop and Party/dispatch regression. Do not release/OTA before acceptance and security gates.",
+  "last_completed": "ResetReview source-only candidate from R9 original, static and model review, three artifacts privately archived and verified; prior SummaryGuard reported failing.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_summaryguard_build_record",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r9_resetreview_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4736,5 +4736,81 @@
     "build": "fix16_r4cancel_r9_summaryguard_build_record",
     "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates.",
     "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes."
+  },
+  "fix16_r4cancel_r9_resetreview_source_candidate": {
+    "date": "2026-12-08",
+    "version": "1.0.1 FIX16 R4Cancel R9 ResetReview",
+    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_AND_WORD_NOT_RUN / NO_NEW_EXE",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "owner_authorization": "Owner completed collection of three requirements and authorized one consolidated correction; previous SummaryGuard not accepted.",
+    "requirements": [
+      "Replace all old official-format lines with new compliant lines; preserve unrelated content and drawings",
+      "Remove verified excess lines and paragraph borders, not required role lines; specific screenshot line not identified",
+      "Correct actual normalization failure, no cosmetic suppression or forced success"
+    ],
+    "evidence": {
+      "demo_abc": {
+        "rules_before": 3,
+        "rules_after": 2,
+        "text_chars": 652,
+        "visible_text_equal": true
+      },
+      "latest_pair": {
+        "rules_before": 2,
+        "rules_after": 0,
+        "text_chars": 1251,
+        "visible_text_equal": true
+      },
+      "prior_cleanredraw_log": "8/8 STATUS4 at r9clean_draw_LineTrichYeu1_target:0; no same-run SummaryGuard log"
+    },
+    "scope": "Exact R9 original source base, selected reviewed layout helpers, only Module1.bas differs. Stage all required new lines and verify before removing classified old lines; success requires new IDs and correct inventory. Bounded final geometry check; use Word line count fallback for summary target. Preserve approved ratio/0.5pt black rule profile, no automatic Undo or forced status2. Live administrative normalization path only; Party/direct/template path unchanged. Unclassified drawings protected.",
+    "base_source_sha256": "028970541fb02fb592999a26e769ed8fa3d7f9b0e70d234ba9831a70eb4f95b5",
+    "module_sha256": "848c30c5492db37c6d380d068d627b44ea7a9d8d9dbc4b7ca9009be5c62f92c6",
+    "patch_sha256": "9a1ea108125a8432d2e2804d5d433c82734decbe978f05f50bd368284d1f058e",
+    "procedures": {
+      "before": 702,
+      "after": 711,
+      "unchanged": 697,
+      "modified": 5,
+      "added": 9
+    },
+    "source": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_ResetReview_Source_REVIEW.zip",
+      "drive_id": "1QGlCr36H3e6MhuwFnlZdjo4NNr7-ESzE",
+      "bytes": 14765993,
+      "sha256": "1aad0a1f120daa1a9b51727fbf9ba93fdb3224f96836dde8d83663def94d34f4",
+      "entries": 460,
+      "manifest_verified": 459
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_ResetReview_BUILD.zip",
+      "drive_id": "10UeboyVoFJ5yb5Tov4CcpqJ7r1tx-TW5",
+      "bytes": 231914,
+      "sha256": "4c0cbf688c73ff8a6df987dec3451f2282055cc9da1686c39d8b0aa8fc25302f",
+      "entries": 19,
+      "manifest_verified": 18,
+      "input_count": 12,
+      "unchanged_inputs": 11
+    },
+    "verification": {
+      "drive_id": "1de2WeASic5Xv6nRu2ggwpssy1wQoD20Q",
+      "bytes": 4391,
+      "sha256": "64959468c7efa5f98667e6b44c903422509064b06f69e140035fed02dbdd83b7"
+    },
+    "folder_drive_id": "1R0qWS7Uld7SMXZxpbgMEp3byIvqhHaFg",
+    "drive_readback": "3/3 SHA-256, size, parent and owner-only verified",
+    "tests": {
+      "static_review": "PASS",
+      "model_transitions": "63 abstract cases, not VBA runtime",
+      "native_compile": "NOT_RUN",
+      "native_word": "NOT_RUN",
+      "installer": "NOT_BUILT"
+    },
+    "limits": "Owner screenshot does not uniquely identify extra line. Do not remove approved role line by guess. Old lines retained temporarily before commit; interruptions may need Ctrl+Z. No claim actual native success or removal of genuine failure warnings. Security gates remain.",
+    "next": "After applicable security assessment, compile ResetReview in authorized Windows/Word developer environment; return QuangNV_V1_FIX16_R4Cancel_R9_ResetReview_KetQua.zip. Verify readback before packaging any TEST. Native trial on copies of prior samples: all recognized old rules replaced, no lost or duplicate rules/text, no excess verified paragraph borders, actual one-click completion and stable repeat, Undo/Redo/Stop and Party/dispatch regression. Do not release/OTA before acceptance and security gates."
+  },
+  "fix16_r4cancel_r9_summaryguard_owner_failure_20261208": {
+    "status": "OWNER_REPORTED_NOT_ACCEPTED",
+    "note": "User reported continued warning and loss of lines, requested consolidated fix. Same-run log and installed version not independently verified."
   }
 }
