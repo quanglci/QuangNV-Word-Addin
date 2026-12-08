@@ -110,7 +110,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Run standalone Undo Alternative TEST after security assessment in approved Windows/Word environment with real documents saved and closed; extract all files together, run QuangNV_Undo_Alternative.vbs, return QuangNV_Undo_Alternative_Result.log. A_TEXT control; E_ADDLINE_ONLY tests whether AddLine alone fragments Undo; F_XML_INSERT tests preformatted floating lines via Range.InsertXML without shape setters; G_XML_REPLACE tests new XML lines followed by old shape deletion; H_XML_PARAGRAPH_REPLACE tests replacement of synthetic drawing-only run using WordOpenXML/MSXML6. Require correct text, formatting, native line geometry/anchors, one Undo and Redo, earlier history; CASE_ERROR not pass. These alternate paths are unverified on Word, no production implementation yet. Keep UndoReview baseline and remove UndoFix1 flicker approach, preserve all other functions, no V2/AI/OTA/release changes. Do not request duplicate docs/logs.",
-  "last_completed": "Native isolation V2 completed: text-only pass, 3/3 drawing cases reproduce partial Undo. Standalone alternative-path probe archived; no production patch.",
+  "last_completed": "Owner approved alternative line-operation approach with strict regression preservation; await native alternative probe result before production integration. No production source or binary changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5642,5 +5642,21 @@
     },
     "next": "Run standalone Undo Alternative TEST after security assessment in approved Windows/Word environment with real documents saved and closed; extract all files together, run QuangNV_Undo_Alternative.vbs, return QuangNV_Undo_Alternative_Result.log. A_TEXT control; E_ADDLINE_ONLY tests whether AddLine alone fragments Undo; F_XML_INSERT tests preformatted floating lines via Range.InsertXML without shape setters; G_XML_REPLACE tests new XML lines followed by old shape deletion; H_XML_PARAGRAPH_REPLACE tests replacement of synthetic drawing-only run using WordOpenXML/MSXML6. Require correct text, formatting, native line geometry/anchors, one Undo and Redo, earlier history; CASE_ERROR not pass. These alternate paths are unverified on Word, no production implementation yet. Keep UndoReview baseline and remove UndoFix1 flicker approach, preserve all other functions, no V2/AI/OTA/release changes. Do not request duplicate docs/logs.",
     "privacy": "Only metadata, no raw user log or documents uploaded to GitHub."
+  },
+  "v1_1_0_2_undo_alternative_owner_authorization_20261208": {
+    "date": "2026-12-08",
+    "status": "OWNER_APPROVED_ALTERNATIVE_APPROACH / NATIVE_PROBE_PENDING / NO_PRODUCTION_PATCH",
+    "owner_request": "vậy theo phương án của bạn đi, nhưng đảm bảo ko ảnh hưởng tới các chức năng đã hoạt động theo đúng yêu cầu",
+    "reference": "v1_1_0_2_undo_shape_reproducer_20261208",
+    "implementation_reference": "v1_1_0_2_undoreview_build_record",
+    "designated_base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "scope": "Use native alternative probe result to choose line insertion/removal implementation for live normalization only; preserve formatting algorithms, exact approved rule appearance and placement, content, all non-normalization command paths, both ribbons, Home/Extras, 38 templates, AI configuration/model, V2 and OTA. Do not retain UndoFix1 screen-update workaround. No forced success, automatic Undo in real docs, keyboard interception, history clearing, or weakening security.",
+    "gates": [
+      "A control and relevant alternative cases for creation AND replacement must demonstrate native single-step Undo/Redo, prior history, correct content, anchors and geometry; do not treat CASE_ERROR as pass.",
+      "Before packaging compare source and binary payloads with exact UndoReview; identify any changed paths and protect other functions.",
+      "Regression test latest 1111, old-rule replacement, repeat normalization, long summary, dispatch, Party, both ribbons, Stop, prior Undo history, speed and visual stability. No official release until owner acceptance and security gates."
+    ],
+    "limits": "Owner approval of approach is not proof alternative works. No alternative native log received yet. No new production code or installer. Exact latest compiled TEST remains UndoFix1, rejected; UndoReview is comparison/fallback, not an accepted Undo fix.",
+    "next": "Run standalone Undo Alternative TEST after security assessment in approved Windows/Word environment with real documents saved and closed; extract all files together, run QuangNV_Undo_Alternative.vbs, return QuangNV_Undo_Alternative_Result.log. A_TEXT control; E_ADDLINE_ONLY tests whether AddLine alone fragments Undo; F_XML_INSERT tests preformatted floating lines via Range.InsertXML without shape setters; G_XML_REPLACE tests new XML lines followed by old shape deletion; H_XML_PARAGRAPH_REPLACE tests replacement of synthetic drawing-only run using WordOpenXML/MSXML6. Require correct text, formatting, native line geometry/anchors, one Undo and Redo, earlier history; CASE_ERROR not pass. These alternate paths are unverified on Word, no production implementation yet. Keep UndoReview baseline and remove UndoFix1 flicker approach, preserve all other functions, no V2/AI/OTA/release changes. Do not request duplicate docs/logs."
   }
 }
