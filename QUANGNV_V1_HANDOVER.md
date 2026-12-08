@@ -10,6 +10,10 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## Nghiên cứu bổ sung — Analytics & Support A02 (08/12/2026)
+
+- Chủ dự án yêu cầu làm thử thống kê cài đặt/kích hoạt, hoạt động, lượt dùng chức năng, góp ý/báo lỗi qua Google, chỉ tích hợp nếu đạt. A02 độc lập, chưa thay đổi UndoFix2. [Kho riêng A02](https://drive.google.com/drive/folders/1NN6SI37n97BsOZDqb_PW308_yCSO2u1_), 3/3 tệp kiểm SHA-256, byte, quyền owner-only; [mã nguồn thử](https://drive.google.com/file/d/1qAYWWhzV5Wx5wJ6O2qW61jm1zh0TUL76/view), [demo](https://drive.google.com/file/d/1A7W_X15R44DnAmDC7wcU-JxTLStmUoCb/view), [checkpoint A02](https://drive.google.com/file/d/179K6lnTuuGkBwAS4jhh4tnizYcMsgxxx/view). A02 Node 45/45 (Google Services và DOM mô phỏng), A01 38/38; đối chiếu chỉ đọc 163 action, 30 callback, 38 tên mẫu, 21 nhóm chức năng dự kiến. Callback trả về không đủ chứng minh thành công. Google thật, Word/Windows, tốc độ/Undo, bảo mật và quyền riêng tư chưa nghiệm thu. Không thu dữ liệu thật, không triển khai endpoint, không tích hợp V1, không phát hành. Chỉ tiến tới bản TEST riêng sau khi đủ điều kiện; mốc `v1_analytics_support_a02_review_20261208` trong checkpoint V1. Giữ nguyên trạng thái UndoFix2 và các nhánh khác.
+
 ## V1 1.0.2 UndoFix2 — Full Setup Universal TEST, 08/12/2026
 
 - **Phản hồi thực tế bước đầu của chủ dự án (08/12/2026):** “ok, cơ bản ok rồi đó, tôi sẽ test thêm, cảm ơn bạn”. Ghi nhận cơ bản ổn; tiếp tục kiểm thử, chưa có kết quả từng ca hoặc log cùng lượt để xác nhận nghiệm thu đầy đủ. Giữ nguyên bản TEST UndoFix2, không sửa thêm, không OTA/phát hành/V2/AI. Mốc checkpoint `v1_1_0_2_undofix2_owner_field_trial`.
