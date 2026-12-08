@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI.",
-  "last_completed": "ResetReview owner reports normalization OK but Undo fails; additional saved file has 3 new role rules, prior Undo output has 6; identical visible text, different shape IDs; same-run trace still needed. No code change.",
+  "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI. Apply V1-YC17 universal document-changing-command Undo/Redo regression inventory after targeted ResetReview diagnosis; retain existing working paths.",
+  "last_completed": "Owner expanded V1 Undo acceptance to every document-changing command; recorded V1-YC17, no source or installer change. Known ResetReview normalization Undo regression remains under diagnosis.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -4962,5 +4962,30 @@
       "visible_text_equal_to_prior_undo_file": true,
       "qualification": "Newly supplied saved output contains all three new role lines and no old lines. IDs differ from prior six-line Undo output; not a verified same-run before/after pair. No same-run progress log or confirmed Undo command sequence, no inference of native Undo history from DOCX alone."
     }
+  },
+  "v1_owner_universal_undo_requirement_20261208": {
+    "date": "2026-12-08",
+    "id": "V1-YC17",
+    "status": "OWNER_REQUIREMENT_RECORDED / IMPLEMENTATION_AND_RUNTIME_VALIDATION_PENDING",
+    "owner_request": "đúng rồi, tôi muốn phần mềm đã là tất cả những thao tác gì xong mà người dùng có thể undo (ctrn + Z) đc",
+    "scope": "V1: every add-in command that modifies the active Word document must be natively undoable. Applies across Home and Thể thức Văn bản, Hành chính and Đảng, not only normalization.",
+    "acceptance": [
+      "One completed document-changing command corresponds to one meaningful native Undo item; Ctrl+Z restores the complete pre-command state, Ctrl+Y restores the completed result where Word supports redo.",
+      "Preserve prior user Undo history; no UndoClear, synthetic Ctrl+Z interception, automatic undo or fake success.",
+      "Test formatting/line reset, insertion of templates and marks, page numbering, add/delete/rotate page, blank page removal, whitespace cleanup, AI correction and any other write commands. Read-only analysis does not need an undo entry.",
+      "Document changes from a cancelled or partially failed command remain recoverable by native Undo; keep existing Stop and security guards.",
+      "External actions, installation/OTA, files already closed, application settings and read-only commands are not inherently reversible by Word Ctrl+Z; do not promise otherwise."
+    ],
+    "implementation_boundary": "Record broader owner requirement; do not alter functioning ResetReview formatting or unrelated functionality. First diagnose known normalization Undo failure using same-run trace; then inventory all document-changing entry points and verify native Undo/Redo, only patch failed paths. No new code or installer in this milestone; no V2, AI model, OTA or release changes.",
+    "related": [
+      "V1-YC06",
+      "V1-YC07",
+      "V1-YC08",
+      "V1-YC09",
+      "V1-YC12",
+      "V1-YC16"
+    ],
+    "baseline": "fix16_r4cancel_r9_safenormalize_build_record",
+    "latest_test": "1.0.1 FIX16 R4Cancel R9 ResetReview"
   }
 }
