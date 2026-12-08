@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use exact archived UndoReview source as implementation reference (not failed flickering UndoFix1). Restrict changes to live administrative normalization rule insertion and final settling. Generate fully formatted floating line XML from existing computed geometry, assign collision-safe IDs/names, use collapsed Range.InsertXML; no post-insert Shape property setters. Retain existing classification, stage/verify-new-before-delete-old, text guards, Stop and ownership checks. In final settle, if geometry requires correction, stage a new complete XML line, validate it, delete only previously owned staged line, rebind inventory/reference and revalidate; do not use Width/Left/Top setters. Preserve paragraph marks and spacing explicitly, since F showed raw paragraph format change; validate actual formatting and anchors, unrelated shapes, multiple/repeated normalization, original and long summary, dispatch, Party and both ribbons. Reuse existing ScreenUpdating=False behavior. No production patch or EXE yet; compile/readback and integrated Word Undo/Redo regression required. No more standalone probe requested for already tested alternatives. Preserve existing features and prior history, no forced Undo, keyboard interception, UndoClear or weakening security; no OTA/V2/AI changes or release.",
-  "last_completed": "Alternative V2 native log: F and G pass Undo/Redo/prior history; F raw formatting discrepancy recorded. Selected preformatted floating XML + verified old-shape deletion, including setter-free final settle. Source review performed; production unchanged.",
+  "next": "After security assessment, on authorized Windows/Word developer machine save and close Word normally, extract UndoFix2 BUILD ZIP into regular local folder, run BUILD_QuangNV_V1_1.0.2_UndoFix2.cmd, enter BUILD, return QuangNV_V1_1.0.2_UndoFix2_KetQua.zip; stop on warnings/errors, no weakening protection. Verify native VBA source/readback, form streams and payloads; use UndoReview base setup 8eaaf8d9a9c2bc9adcdb51bfbadddceff6edc61e31cbf120549c1e2d80857491; only VBA payload changes, 37 others remain byte-identical. Then integrated Word regressions on 1111 (new lines), old lines, settle, repeat, long summaries and tables, dispatch, Party, both ribbons, other commands, Stop, prior history, speed/flicker and compatibility. No independent probe requested, no new installer/release until verified. Existing compiled TEST records stay historical.",
+  "last_completed": "UndoFix2 source candidate integrated F+G on exact UndoReview; 717/719 original procedures and 150/151 current files unchanged. 3 private Drive artifacts verified; VBA compile/readback and integrated runtime pending. No EXE or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -757,20 +757,20 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-08",
-    "version": "1.0.2 UndoFix1",
-    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
-    "folder_drive_id": "1jb_Rqu9euUOu4pHUe4t1nxY_f2SpazpX",
+    "version": "1.0.2 UndoFix2",
+    "status": "CUMULATIVE_SOURCE_CANDIDATE_ARCHIVED_NOT_COMPILED",
+    "folder_drive_id": "1MHLS35T9THav845udmlYlacExDrb4UV1",
     "archive": {
-      "name": "QuangNV_V1_1.0.2_UndoFix1_FullSetup_Source_Handover.zip",
-      "drive_id": "1iuE-9hFhSg-xQIzOUtMurmgk7jZsHDHl",
-      "bytes": 14956879,
-      "sha256": "d2cb61a1a3ae85c0e9074c5086a88ba4a73bdcadb080721039898bfaf3cfce64",
-      "entries": 519,
-      "manifest_verified": 518,
+      "name": "QuangNV_V1_1.0.2_UndoFix2_Source_REVIEW.zip",
+      "drive_id": "16YhCCcVL3ts2yjRLjnq2XIlXxiwC_vGy",
+      "bytes": 14909428,
+      "sha256": "50fab4c3b68025a8de0cab662d2ab18d40d1d1ee6ea1e8f3a36413bd3ee841c5",
+      "entries": 503,
+      "manifest_verified": 502,
       "crc": "PASS"
     },
-    "drive_verification": "4/4 new files SHA-256, size, parent and owner-only verified",
-    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm."
+    "drive_verification": "3/3 SHA-256, sizes, parent and owner-only permission verified; folder parent verified V1 private.",
+    "limits": "Static candidate only. F raw key first difference was paragraph range end, so offsets alone not compared; exact raw text and selected real formatting remain guarded, not exhaustive XML equivalence. A different imported name, anchor, paragraph formatting, group or text may cause a conservative refusal; tracked changes, comments and non-simple target paragraphs refused by new guard. Compatibility, speed, cleanup on failed import and native one-step Undo/Redo not proven. Party and other old paths unchanged, not claimed fixed. Existing setup payloads in source archive are historical UndoReview, not UndoFix2. No security changes, public release, OTA, V2 or AI changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -819,7 +819,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_2_undofix1_build_record",
+  "latest_v1_pending_source_review": "v1_1_0_2_undofix2_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -5726,5 +5726,75 @@
     },
     "next": "Use exact archived UndoReview source as implementation reference (not failed flickering UndoFix1). Restrict changes to live administrative normalization rule insertion and final settling. Generate fully formatted floating line XML from existing computed geometry, assign collision-safe IDs/names, use collapsed Range.InsertXML; no post-insert Shape property setters. Retain existing classification, stage/verify-new-before-delete-old, text guards, Stop and ownership checks. In final settle, if geometry requires correction, stage a new complete XML line, validate it, delete only previously owned staged line, rebind inventory/reference and revalidate; do not use Width/Left/Top setters. Preserve paragraph marks and spacing explicitly, since F showed raw paragraph format change; validate actual formatting and anchors, unrelated shapes, multiple/repeated normalization, original and long summary, dispatch, Party and both ribbons. Reuse existing ScreenUpdating=False behavior. No production patch or EXE yet; compile/readback and integrated Word Undo/Redo regression required. No more standalone probe requested for already tested alternatives. Preserve existing features and prior history, no forced Undo, keyboard interception, UndoClear or weakening security; no OTA/V2/AI changes or release.",
     "limits": "Decision and source review only; no production source, compilation, installer, runtime acceptance or release. Exact prior build remains archived; UndoFix1 rejected."
+  },
+  "v1_1_0_2_undofix2_source_candidate": {
+    "date": "2026-12-08",
+    "version": "1.0.2 UndoFix2",
+    "status": "SOURCE_CANDIDATE_STATIC_VERIFIED / VBA_COMPILE_PENDING / NO_NEW_SETUP / NOT_RUNTIME_ACCEPTED",
+    "parent": "v1_1_0_2_undoreview_build_record",
+    "designated_base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "decision": "v1_1_0_2_undo_alternative_selected_20261208",
+    "requirement": "V1-YC17",
+    "parent_archive_sha256": "3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c",
+    "parent_module_sha256": "a0a2c73f033ed3fb4cb25ebac9286888af8bf64e63542032c75038af9078f626",
+    "module_sha256": "d1f624236b25ab6d3934632cdc8b07115940e28fb2a24b8c21644ee405646a1a",
+    "patch_sha256": "3e43bb68970be008b8fdc9b010811f03f2ad458fb663dda7f3dda06d9912a1eb",
+    "scope": {
+      "before": 719,
+      "after": 724,
+      "unchanged": 717,
+      "changed": [
+        "QNV16R9_CreateReplacement",
+        "QNV16R9_FinalRules"
+      ],
+      "added": 5,
+      "removed": 0,
+      "current_files": 151,
+      "unchanged_files": 150,
+      "only_module": "01_CURRENT/VBA/source/Module1.bas",
+      "details": "Collapsed Range.InsertXML from exact native-tested Flat OPC line with dynamic integer EMU coordinates and generated role ID/name; verify group, shape inventory, exact raw text, paragraph/table/section counts and selected font/paragraph-mark formatting; require new shape validated before old deletion; setter-free replacement in final settle; maintain staged references and IDs; no post-insert shape setters in the two active administrative procedures. Preserve RuleTarget, Rebind, VerifySpan, NormalizeOwned, original text guards, Stop and screen updating; Party/template and unused other drawing paths unchanged."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.2_UndoFix2_Source_REVIEW.zip",
+      "drive_id": "16YhCCcVL3ts2yjRLjnq2XIlXxiwC_vGy",
+      "bytes": 14909428,
+      "sha256": "50fab4c3b68025a8de0cab662d2ab18d40d1d1ee6ea1e8f3a36413bd3ee841c5",
+      "entries": 503,
+      "manifest_verified": 502,
+      "crc": "PASS"
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_1.0.2_UndoFix2_BUILD.zip",
+      "drive_id": "1KtCTIYTBPI8dfRebkqckNUwhm0TPaqsr",
+      "bytes": 235274,
+      "sha256": "86483ca30657cf83435c3cf7147e971075c8890be2277b7461edbe1efb012fba",
+      "entries": 19,
+      "manifest_verified": 18,
+      "inputs": 12,
+      "unchanged_inputs": 11
+    },
+    "verification": {
+      "name": "QuangNV_V1_1.0.2_UndoFix2_Verification.json",
+      "drive_id": "1flMdEt7wwv08wefuhnCIuSAkiavIh-Pi",
+      "bytes": 3009,
+      "sha256": "472c125c165202322575f382a75477558762f6c1125a61cc55c3194f7b50196f"
+    },
+    "folder_drive_id": "1MHLS35T9THav845udmlYlacExDrb4UV1",
+    "drive_verification": "3/3 SHA-256, sizes, parent and owner-only permission verified; folder parent verified V1 private.",
+    "tests": {
+      "parent_manifest": "497/497 PASS",
+      "source_manifest": "502/502 PASS",
+      "build_manifest": "18/18 PASS",
+      "native_inputs": "12/12 PASS",
+      "xml_template_roundtrip": "PASS",
+      "dynamic_xml_3_roles": "PASS",
+      "active_setters_absent": "PASS",
+      "native_vba": "NOT_RUN",
+      "native_word": "NOT_RUN",
+      "regression_groups_not_run": 12,
+      "installer": "NOT_BUILT"
+    },
+    "limits": "Static candidate only. F raw key first difference was paragraph range end, so offsets alone not compared; exact raw text and selected real formatting remain guarded, not exhaustive XML equivalence. A different imported name, anchor, paragraph formatting, group or text may cause a conservative refusal; tracked changes, comments and non-simple target paragraphs refused by new guard. Compatibility, speed, cleanup on failed import and native one-step Undo/Redo not proven. Party and other old paths unchanged, not claimed fixed. Existing setup payloads in source archive are historical UndoReview, not UndoFix2. No security changes, public release, OTA, V2 or AI changes.",
+    "next": "After security assessment, on authorized Windows/Word developer machine save and close Word normally, extract UndoFix2 BUILD ZIP into regular local folder, run BUILD_QuangNV_V1_1.0.2_UndoFix2.cmd, enter BUILD, return QuangNV_V1_1.0.2_UndoFix2_KetQua.zip; stop on warnings/errors, no weakening protection. Verify native VBA source/readback, form streams and payloads; use UndoReview base setup 8eaaf8d9a9c2bc9adcdb51bfbadddceff6edc61e31cbf120549c1e2d80857491; only VBA payload changes, 37 others remain byte-identical. Then integrated Word regressions on 1111 (new lines), old lines, settle, repeat, long summaries and tables, dispatch, Party, both ribbons, other commands, Stop, prior history, speed/flicker and compatibility. No independent probe requested, no new installer/release until verified. Existing compiled TEST records stay historical."
   }
 }
