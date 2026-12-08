@@ -5954,5 +5954,48 @@
     "verified": "3/3 Drive size/hash/parent/owner-only; A01 regression 38/38, A02 Node 45/45 (including 8 Apps Script mock and 2 DOM mock); base manifest 516/516, A01 13/13; read-only inventory 163 action occurrences, 30 callback names, 38 template labels, 21 proposed feature groups.",
     "limitations": "No actual Google endpoint, native Word adapter, deployment, visual browser QA, live data or measured Word overhead. Installation/activation 365-day reported receipts, usage 90-day window; opted-in profiles not exact machines/humans. Manual support text only, separately consented; no automatic files/logs. Callback return is not proof of terminal success; native mapping and outcomes must be verified. Consent off default; per-install credentials, no shared key; future native secure enrollment/transport required. No security/privacy acceptance.",
     "next": "Review applicable hold; verify private Google pilot with synthetic data, exact terminal outcomes and native isolated Windows adapter; compare all existing regressions and Undo/Redo with UndoFix2, test x86/x64, speed and no-network. Conditional integration only after passing; separate TEST candidate suggested 1.0.3, not approved release version. No changes to existing UndoFix2/V2/AI/OTA."
+  },
+  "v1_analytics_support_a03_private_google_pilot_20261208": {
+    "date": "2026-12-08",
+    "status": "PRIVATE_GOOGLE_SHEET_CREATED_READBACK_VERIFIED / A03_LOCAL_MOCK_PASS / OWNER_BOUND_APPS_SCRIPT_RUN_PENDING / NO_ENDPOINT / NOT_INTEGRATED",
+    "parent": "v1_analytics_support_a02_review_20261208",
+    "scope": "Owner requests continuation of A02 pilot, preserve UndoFix2; synthetic-only private Google Sheets and owner-run test harness.",
+    "folder_drive_id": "15Wavjtu1_JqEr_M_XhAOu6zsaXQEBlaU",
+    "sheet": {
+      "id": "1uXR2UtxGYsVSZYrYoNoUY0OAJ3UeR9H4uVDFvDCTejI",
+      "native": true,
+      "owner_only": true,
+      "tabs": [
+        "DASHBOARD",
+        "REGISTRY",
+        "EVENTS",
+        "PILOT_RESULT",
+        "HUONG_DAN"
+      ],
+      "readback": "5/5 tab values, headers and frozen rows, export verified; REGISTRY and EVENTS empty. PILOT_RESULT explicitly Apps Script not run.",
+      "import": "Native import failed connector parameter; built equivalent Google Sheet via create and batch updates.",
+      "visual": "Metadata and native export formatting checked; direct visual rendering unavailable."
+    },
+    "archive": {
+      "name": "QuangNV_Analytics_A03_PRIVATE_GOOGLE_PILOT.zip",
+      "drive_id": "1FSe8VXzvb9l-I1uTL3Nt6x6fsAS7Idfh",
+      "bytes": 75575,
+      "sha256": "29b41a75e2a2902fa53b3d619d58a827776577423780634ef31e411cbdee40e1",
+      "entries": 11,
+      "manifest_verified": 10
+    },
+    "paste_source": {
+      "drive_id": "1P7t79dLxhD8qreyduT-NMNm7TkY_7-kh",
+      "bytes": 22613,
+      "sha256": "f995b7137b74c8aac242d5b55d14f29037d7f390fc69f0af1e18d624a8f7368d"
+    },
+    "checkpoint": {
+      "drive_id": "1_dWLRroZoMMxtRz-UCyzti7Ud_TB-oXj",
+      "bytes": 2249,
+      "sha256": "56cd2064b8f2f4223fb4bdf1e1205fa20b243dcb41035a4bc30fa37975faf6fa"
+    },
+    "verify": "3/3 uploaded artifacts SHA-256, bytes, parent, owner-only verified. Parent A02 18/18 manifest, A02 regression 45/45, A03 mock 8/8 (main 16 checks), native Google readback. Apps Script real execution NOT_RUN. No HTTP endpoint, native Word adapter or actual user data.",
+    "limits": "A03 bound-sheet harness restricted to exact new spreadsheet with spreadsheets.currentonly; public doPost permanently disabled, no network or deployment. 13 synthetic events: 3 installation receipts, 2 activated profiles, 4 feature calls, 1 feedback, 1 bug, 2 heartbeats. Mock cleanup only known synthetic rows. Real Apps Script, HTTPS, consent/enrollment, Word/Windows regression, privacy/security and performance remain gates; don't bypass warnings. Existing V1, V2, AI and OTA unchanged.",
+    "next": "After applicable security review, owner opens exact private Google Sheet, Extensions > Apps Script, pastes reviewed single file into new Code.gs, saves, runs runA03PrivatePilot. No Deploy; stop on unexpected permissions/security warnings. Return PILOT_RESULT with A03 summary and 16 checks, registry/events empty. Connector does not support editing or running Apps Script; no public endpoint or integration until real test and subsequent security/Word gates."
   }
 }
