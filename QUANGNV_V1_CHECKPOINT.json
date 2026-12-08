@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI. Apply V1-YC17 universal document-changing-command Undo/Redo regression inventory after targeted ResetReview diagnosis; retain existing working paths.",
-  "last_completed": "Owner expanded V1 Undo acceptance to every document-changing command; recorded V1-YC17, no source or installer change. Known ResetReview normalization Undo regression remains under diagnosis.",
+  "next": "After applicable security assessment, compile VBA and Extras C# in authorized Windows/Word developer environment: run BUILD_QuangNV_V1_1.0.2_UndoReview.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoReview_KetQua.zip. Stop on warnings/errors, do not alter security settings. Verify both native outputs and readback before assembling 1.0.2 TEST EXE. Obtain same-run progress.log for unresolved normalization Undo (no duplicate original samples); test native Ctrl+Z/Y and previous user history, Stop, all editing commands in both ribbons and document families. No official release/OTA until acceptance/security gates.",
+  "last_completed": "1.0.2 UndoReview source review, guarded editing routes and version bump; source/build kit/report privately archived; native compilation, normalization Undo diagnosis and installer pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_resetreview_build_record",
+  "latest_v1_pending_source_review": "v1_1_0_2_undoreview_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4987,5 +4987,72 @@
     ],
     "baseline": "fix16_r4cancel_r9_safenormalize_build_record",
     "latest_test": "1.0.1 FIX16 R4Cancel R9 ResetReview"
+  },
+  "v1_1_0_2_undoreview_source_candidate": {
+    "date": "2026-12-08",
+    "version": "1.0.2 UndoReview",
+    "status": "SOURCE_AND_BUILD_KIT_ARCHIVED / NATIVE_COMPILE_PENDING / FULL_SETUP_NOT_BUILT",
+    "requirement": "V1-YC17",
+    "owner_request": "Review entire V1 for native Undo/Redo, repackage as 1.0.2 to distinguish versions",
+    "reference_build": "fix16_r4cancel_r9_resetreview_build_record",
+    "designated_base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "reference_sha256": "7a2a7b1c90e22987566277ec8fa57687ba7ad678280d9841996ab413fd1f1885",
+    "review": {
+      "files": 151,
+      "unchanged": 142,
+      "modified": 9,
+      "vba_original_procedures": 711,
+      "vba_unchanged": 700,
+      "vba_modified": 11,
+      "vba_added": 8,
+      "normalization_and_line_procedures_unchanged": 24,
+      "home_actions": 10,
+      "template_entries": 38,
+      "ribbon_onAction_names_each": 15,
+      "scope": "Source-level exposed write-command review; native Undo guards for page numbering, blank-page removal, rotation, marks, whitespace, AI document-write paths, legacy direct normalization and direct layout; existing template/style/hyperlink Undo retained. Existing normalization transaction only diagnostics added; actual formatting and line algorithms untouched. Root cause of normalization Undo not established; no same-run log. No claim of runtime resolution."
+    },
+    "version_changes": "1.0.2 local installer source, manifest/resources and two Ribbon version labels; no OTA, V2 or AI model change",
+    "planned_payloads_changed": [
+      "word_startup/QuangNV.dotm",
+      "Extras DLL",
+      "Extras source"
+    ],
+    "existing_payload_manifest": "1.0.1 retained pending native outputs; do not mislabel old binaries",
+    "module_sha256": "a0a2c73f033ed3fb4cb25ebac9286888af8bf64e63542032c75038af9078f626",
+    "extras_source_sha256": "d8d52f817affd8d3daa542d1e1c8448ef849d3d0b301789ba75393957bdf4068",
+    "folder_drive_id": "1lhGedOvdY0XNMErFbd7Dha1w9INSiGUg",
+    "source": {
+      "drive_id": "1kwzs2Hq0IaTPhTP7rU7qqVflsAR-MR-B",
+      "name": "QuangNV_V1_1.0.2_UndoReview_Source_REVIEW.zip",
+      "bytes": 14839966,
+      "sha256": "2932e9d666383b9e5ce8f319802bbad2fa9b79ec6bad6ce4bd40925a8813675b",
+      "manifest_verified": 481
+    },
+    "build_kit": {
+      "drive_id": "1zRQ_dRAIv-tYIRtXZC03dxFjVAGUPPYB",
+      "name": "QuangNV_V1_1.0.2_UndoReview_BUILD.zip",
+      "bytes": 267553,
+      "sha256": "669dc79438fe5642a74e09665bb1ac84f2248c64b93658529b6dcba45659531b",
+      "manifest_verified": 19,
+      "inputs_verified": 13
+    },
+    "verification": {
+      "drive_id": "15M2JSskURnE9VxSqENEyNt3rvgPwoBpI",
+      "sha256": "cfe37e4bf43b935bbeb57d0418942e3431a01e8b87719367f8cbd4b2fe44484d",
+      "bytes": 8279
+    },
+    "drive_readback": "3/3 SHA-256, bytes, folder, owner-only verified",
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "abstract_state_cases": 64,
+      "native_vba": "NOT_RUN",
+      "native_csharp": "NOT_RUN",
+      "native_word": "NOT_RUN",
+      "installer": "NOT_BUILT"
+    },
+    "limits": "No native Word or C# compiler in current environment. Existing normalization Undo is unresolved; source guards not proof of actual Undo; no final AV or signing. Guard may stop edit if Word cannot maintain expected record ownership. Read-only and external operations not covered by Word Undo. Prior ResetReview remains most recent compiled TEST.",
+    "next": "After applicable security assessment, compile VBA and Extras C# in authorized Windows/Word developer environment: run BUILD_QuangNV_V1_1.0.2_UndoReview.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoReview_KetQua.zip. Stop on warnings/errors, do not alter security settings. Verify both native outputs and readback before assembling 1.0.2 TEST EXE. Obtain same-run progress.log for unresolved normalization Undo (no duplicate original samples); test native Ctrl+Z/Y and previous user history, Stop, all editing commands in both ribbons and document families. No official release/OTA until acceptance/security gates."
   }
 }
