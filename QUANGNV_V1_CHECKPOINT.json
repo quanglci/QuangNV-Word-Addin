@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-07",
+  "updated_date": "2026-12-08",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -4551,5 +4551,14 @@
     "build": "fix16_r4cancel_r9_cleanredraw_build_record",
     "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates.",
     "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes."
+  },
+  "fix16_r4cancel_r9_cleanredraw_owner_failure_20261208": {
+    "date": "2026-12-08",
+    "status": "OWNER_REPORT_FAILURE / NOT_RUNTIME_ACCEPTED / NO_NEW_PATCH",
+    "build": "fix16_r4cancel_r9_cleanredraw_build_record",
+    "observed": "Owner reports standardization still fails on administrative three-column header / long separate summary fixture, with generic no-result warning. Actual submitted DOCX ZIP CRC PASS; main XML contains one one-row three-cell header table, empty middle cell, 17 paragraphs, 1251 visible w:t characters, separate document-type paragraph and one centered bold 192-character summary (no explicit breaks), two logical existing floating header rules (DrawingML/VML alternative representations), no summary rule, no paragraph borders, no document variables. No same-run trace or installed-binary verification. The existing header rules may predate the last run.",
+    "source_review": "Fetched existing CleanRedraw BUILD ZIP; SHA-256 and CRC verified; Module1.bas SHA-256 matches checkpoint. Static source inspection: stage 6 QNV16R9_FinalRules draws Organ then Motto then Summary if wantSummary and title/summary identified; QNV16R9_CreateFinalRule checks target/layout key, creation, anchor; QNV16R8_VerifyRule checks actual summary role/identity/page. Other early/final failures remain possible. Two saved rules alone do not identify failing phase. Also inspect qnv16WantSummary / qTTLastSummary and QNV16R9_HeaderFinalWidth if trace directs. No executable run.",
+    "next": "Use existing same-run %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log to match latest NORMALIZE UNDO/STATUS, r9clean:START and phase; obtain log only, not duplicate document. Do not alter verified profiles, source or installer without authorized scope; preserve R9 original, 16 owner requirements, existing functions and Undo/Redo/Stop, genuine warnings; no release/OTA/V2/AI.",
+    "privacy": "Only nonsensitive structural/status metadata retained in GitHub; no raw user document, screenshot, log, business content or source stored here."
   }
 }
