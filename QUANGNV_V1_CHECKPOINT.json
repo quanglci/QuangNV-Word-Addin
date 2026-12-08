@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, in authorized Windows/Word environment trial this exact UndoFix2 TEST on copies: 1111 before Arial/0 lines -> normalize Times New Roman/3 black lines -> one Ctrl+Z restores Arial/0 lines -> one Ctrl+Y restores full normalization. Verify prior history, replace old rules, repeat, long summary/table, dispatch, Party, both ribbons, Stop, other commands, speed/flicker. Stop on warnings/errors, preserve protections. If failure return same-run progress.log and saved copies if needed; no duplicate independent probe or recompile required. No official release/OTA before runtime and security gates.",
-  "last_completed": "UndoFix2 compiler result verified, packaged exact UndoReview-derived Full Setup TEST, 38/38 embedded bytes and 37 unchanged. 4 private Drive artifacts verified. Word runtime and security acceptance pending; no release.",
+  "next": "Await further owner testing of UndoFix2 TEST; retain all existing runtime and security gates. No new development or release without owner direction.",
+  "last_completed": "Owner reports UndoFix2 basically OK in preliminary testing; further owner testing pending. Existing TEST preserved; no full acceptance or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5916,5 +5916,13 @@
     },
     "drive_verification": "4/4 SHA-256, bytes, parent and owner-only verified; original source candidate and earlier builds retained.",
     "limits": "Native compiler log and normalized source readback, static packaging verification, not p-code equivalence. FG synthetic probe passed; integrated single-step Undo/Redo, prior history, guard behavior including complex anchor restrictions, layout, performance, flicker, Stop and other commands not accepted. Party and other old drawing paths unchanged. Windows x86/x64 install/upgrade/rollback, final AV/security clearance and signing unverified. No release/OTA/V2/AI changes. R9 original remains designated development base."
+  },
+  "v1_1_0_2_undofix2_owner_field_trial": {
+    "date": "2026-12-08",
+    "build": "v1_1_0_2_undofix2_build_record",
+    "status": "OWNER_REPORTED_PRELIMINARY_GENERAL_OK / FURTHER_TESTING_PENDING / NOT_FULLY_ACCEPTED",
+    "owner_report": "ok, cơ bản ok rồi đó, tôi sẽ test thêm, cảm ơn bạn",
+    "limits": "General preliminary owner feedback only. No detailed per-case results or same-run log supplied; no claim of complete Undo/Redo, regression, security or release acceptance.",
+    "next": "Keep current UndoFix2 TEST unchanged while owner tests further. If a problem occurs, collect specific symptoms and same-run progress.log as needed. No new build, OTA, release, V2 or AI changes."
   }
 }
