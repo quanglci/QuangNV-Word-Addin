@@ -5997,5 +5997,35 @@
     "verify": "3/3 uploaded artifacts SHA-256, bytes, parent, owner-only verified. Parent A02 18/18 manifest, A02 regression 45/45, A03 mock 8/8 (main 16 checks), native Google readback. Apps Script real execution NOT_RUN. No HTTP endpoint, native Word adapter or actual user data.",
     "limits": "A03 bound-sheet harness restricted to exact new spreadsheet with spreadsheets.currentonly; public doPost permanently disabled, no network or deployment. 13 synthetic events: 3 installation receipts, 2 activated profiles, 4 feature calls, 1 feedback, 1 bug, 2 heartbeats. Mock cleanup only known synthetic rows. Real Apps Script, HTTPS, consent/enrollment, Word/Windows regression, privacy/security and performance remain gates; don't bypass warnings. Existing V1, V2, AI and OTA unchanged.",
     "next": "After applicable security review, owner opens exact private Google Sheet, Extensions > Apps Script, pastes reviewed single file into new Code.gs, saves, runs runA03PrivatePilot. No Deploy; stop on unexpected permissions/security warnings. Return PILOT_RESULT with A03 summary and 16 checks, registry/events empty. Connector does not support editing or running Apps Script; no public endpoint or integration until real test and subsequent security/Word gates."
+  },
+  "v1_analytics_support_a04_worker_manager_20261208": {
+    "date": "2026-12-08",
+    "status": "A04_LOCAL_REFERENCE_WORKER_MANAGER_TEST_PASS / A03_REAL_APPS_SCRIPT_PENDING / NOT_INTEGRATED",
+    "parent": "v1_analytics_support_a03_private_google_pilot_20261208",
+    "scope": "Owner requests further completion of independent Analytics and Support; no changes to UndoFix2 or existing Google Pilot.",
+    "folder_drive_id": "1H46l1OcySfnSMIx1ck6jzqNh8k-oeGui",
+    "source": {
+      "name": "QuangNV_Analytics_A04_SOURCE_TEST.zip",
+      "drive_id": "1Fwul_hzLUJYSmA1qqWAPNeholBYmLz0P",
+      "bytes": 116593,
+      "sha256": "cdc7f0b442d3e621e5d2b502e66f74f943391d8f2b8a440971d60d393cdbc104",
+      "entries": 17,
+      "manifest_verified": 16
+    },
+    "demo": {
+      "name": "QuangNV_Analytics_A04_DEMO.html",
+      "drive_id": "1WMZh9CmrF2SA4tTUPwfhydxyMB-qK1oE",
+      "bytes": 35952,
+      "sha256": "b3a1deee3a237b48982ebdc10ff664c162d4401149dfc02e468a5c96704dfae2"
+    },
+    "checkpoint": {
+      "drive_id": "15JrmJmswSVQ0Z7QZ6IdmbKeLfwdZqCxI",
+      "bytes": 1840,
+      "sha256": "4caad413574b86d46bfae2c5cdf7eaa2dfbf66e25741d5f8cb4f3a5e69ee41f4"
+    },
+    "verified": "A02 manifest 18/18, A03 10/10, A04 16/16; A04 worker/manager 25/25 and demo DOM 4/4, A02 regression 45/45, A03 regression 8/8. 82/82 total local/mock. Google PILOT_RESULT still CHUA CHAY; intake sentinel reads only headers; no modifications. All 3 Drive files and owner-only parent verified.",
+    "scope_details": "Bounded memory queue and dedup, single-flight reference transport, strict ACK, retry/backoff/timeout, consent default off, independent manual support with stable ID and fresh approval before retry, 21 feature groups/38 templates, period filters, support ticket workflow in session, aggregate CSV formula neutralization. A02 core/catalog unchanged. No network or COM in local demo; no real data, no persistent tickets or native IDs/receipts; timing limits proposed, no native performance proof.",
+    "limits": "No real Apps Script result, public endpoint, native Windows worker/credential persistence, full terminal callback mapping, Word/Windows/Undo/security acceptance, visual browser QA. RAM queue drops on close, stale or overflow; cross-process dedup and actual machine count not guaranteed. No integration or release. Do not bypass security.",
+    "next": "After applicable security review, run the existing A03 runA03PrivatePilot in exact private Google Sheet; no Deploy and stop on unexpected permissions/security warning. Verify report, then separate native adapter, pilot HTTPS and Word gates; preserve UndoFix2, V2, AI, OTA."
   }
 }
