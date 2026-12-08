@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, compile only VBA in approved Windows/Word development environment: run BUILD_QuangNV_V1_1.0.2_UndoFix1.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoFix1_KetQua.zip. Stop on warning/error; preserve security settings. Verify native output and readback before packaging TEST using exact 1.0.2 UndoReview base, change only DOTM. Test latest 1111 original (Arial, no lines) -> normalized (Times New Roman, 3 black lines) -> one Ctrl+Z (Arial, zero lines) -> one Ctrl+Y. Validate prior Undo history, Stop and all prior normalizing/other feature regressions; no duplicate original or log requests. No release/OTA until acceptance/security gates.",
-  "last_completed": "1.0.2 UndoFix1 targeted source candidate, two Undo procedures changed and one helper added, 717/719 procedures preserved; source/build/report privately archived and hash-verified. Native VBA and Undo regression pending.",
+  "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates.",
+  "last_completed": "UndoFix1 compiler report and six-module readback verified; Full Setup TEST 38/38 payloads, 37 unchanged from UndoReview; four new artifacts privately archived and verified. Native Undo acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,79 +131,71 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-08",
-    "version": "1.0.2 UndoReview",
+    "version": "1.0.2 UndoFix1",
     "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "fix16_r4cancel_r9_resetreview_build_record",
-    "source_candidate": "v1_1_0_2_undoreview_source_candidate",
+    "parent": "v1_1_0_2_undoreview_build_record",
+    "source_candidate": "v1_1_0_2_undofix1_source_candidate",
     "requirement": "V1-YC17",
     "owner_readback": {
-      "name": "QuangNV_V1_1.0.2_UndoReview_KetQua.zip",
-      "drive_id": "1UA7TNr8JXPVSODcb0tTO8y_HvEUiNDn6",
-      "bytes": 1465978,
-      "sha256": "91c483de9ea224381eb4b4c27bca96c35c81d75d2a671af92de8dfd70ffe602a",
-      "crc": "PASS",
-      "input_hash_matches": 13,
-      "output_hash_matches": 2,
-      "log": "EXTRAS CSC EXIT 0; VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "name": "QuangNV_V1_1.0.2_UndoFix1_KetQua.zip",
+      "drive_id": "1RtjaAosqFiaz0ywZjS23NCWD_BhCcdP_",
+      "bytes": 1406186,
+      "sha256": "5c6d0c1fcb2955034f19c07fa9811903225349092c722dc7b4c7edea81c96aac",
+      "crc": "5/5 PASS",
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
       "source_matches": 6,
       "form_stream_matches": 12,
       "this_document": "attributes only",
-      "readback_dotm_bytes": 1412185,
-      "readback_dotm_sha256": "e0539ab2579e8966c171a6d6012e853f6bd61228ae8654f3f99fd8ba33833460"
+      "readback_dotm_bytes": 1413439,
+      "readback_dotm_sha256": "a5050543fb39405a2bc5f59d3727f70eaf66d23ecc781ad4c1e6e012d78a4c9c"
     },
     "dotm": {
-      "bytes": 1443741,
-      "sha256": "a94137a8dfc4acf29423c7b6a88b69c91b8ef62e7080d068ea302f655b8cbdf1",
-      "vba_project_sha256": "082f1146e90c88cabbd6e584b789614d784cdd148097c9e4b066287842b9dfb1",
+      "bytes": 1445594,
+      "sha256": "669b68fc24214baf8863f57410cb72de996c44844a98317a0c34b03573180a4b",
+      "vba_project_sha256": "2740b9b95affb71978b290817abb8a70aea1cf4195cebf720b40e5145903e1bd",
       "opc_parts": 41,
-      "unchanged_parts": 38,
+      "unchanged_parts": 40,
       "changed_parts": [
-        "word/vbaProject.bin",
-        "customUI/customUI.xml",
-        "customUI/customUI14.xml"
+        "word/vbaProject.bin"
       ],
-      "ribbon_changes": "Version label only"
-    },
-    "extras": {
-      "bytes": 179200,
-      "sha256": "cc4c6bd1ed271280c19574c1b0c6747b91cb77a1f5bf43be6e72780ed2a3a8a8",
-      "source_sha256": "d8d52f817affd8d3daa542d1e1c8448ef849d3d0b301789ba75393957bdf4068",
-      "clr": "i386 IL-only AnyCPU v4.0.30319",
-      "com_identity_markers": "MATCH",
-      "guard_markers": "PRESENT",
-      "limits": "Static checks only, no source-to-IL equivalence proof"
+      "ribbon_xml_unchanged": 2
     },
     "home": {
-      "bytes": 225280,
       "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
-      "checks": "Exact bytes retained from ResetReview"
+      "bytes": 225280,
+      "checks": "Exact bytes retained from UndoReview"
+    },
+    "extras": {
+      "sha256": "cc4c6bd1ed271280c19574c1b0c6747b91cb77a1f5bf43be6e72780ed2a3a8a8",
+      "bytes": 179200,
+      "checks": "Exact bytes retained from UndoReview; no rebuild"
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.2_UndoReview_Universal_TEST.exe",
-      "drive_id": "1UDdLbO032BXLSlaLxJ88H1nqSq9D6CbT",
-      "bytes": 34160640,
-      "sha256": "8eaaf8d9a9c2bc9adcdb51bfbadddceff6edc61e31cbf120549c1e2d80857491",
+      "name": "QuangNV_Setup_1.0.2_UndoFix1_Universal_TEST.exe",
+      "drive_id": "1Wm2IyK2cL0--strtzyocBJjrieF3_k_T",
+      "bytes": 34162688,
+      "sha256": "959b73471b0afee48102b991fc3d825720915e8d61682b939b6d8b7a4d6a8fce",
       "embedded_payloads_verified": 38,
-      "unchanged_payloads_resetreview": 35,
+      "unchanged_payloads_undoreview": 37,
       "changed_payloads": [
-        "word_startup/QuangNV.dotm",
-        "local/Extras/QuangNV.Extras.dll",
-        "local/Extras/QuangNV.Extras.cs"
+        "word_startup/QuangNV.dotm"
       ],
-      "manifest_sha256": "d43aec014e313ca21e64b6a00849bb77cc5689bb01e356c5873ea5f0077ee2fa",
+      "manifest_sha256": "9b0c19bc79b80711330147d001b317f3c07f22de0e8a0f6ef2b1c82dfe5e38e5",
       "manifest_version": "1.0.2",
       "manifest_identity_version": "1.0.2.0",
       "resource_count": 9,
-      "unchanged_resources": 8,
+      "resources_identical_to_parent": true,
       "authenticode_present": false,
       "pe_machine": "i386",
       "gui": true
     },
     "verification": {
-      "name": "QuangNV_V1_1.0.2_UndoReview_FullSetup_Verification.json",
-      "drive_id": "1Uw2JwwBPatskXxLz4Yt0nLIXYTftPDRA",
-      "bytes": 17017,
-      "sha256": "ae50fb9acea906da2ba67521bbe35f120158b12fd83f2040428197c7cc98d63c"
+      "name": "QuangNV_V1_1.0.2_UndoFix1_FullSetup_Verification.json",
+      "drive_id": "1C1uAAJ6vgJ6lTsI4nxuHfxTCskVc-msN",
+      "bytes": 16131,
+      "sha256": "bd1a15940dfe1af00353ee9b98ca226ed32c7bba8fcbbe1e5ba64912a9ad2623"
     },
     "tests": {
       "go_linux": "PASS",
@@ -215,8 +207,8 @@
       "AV_final_EXE": "NOT_RUN",
       "signing": "NOT_SIGNED"
     },
-    "limits": "Compiler report, normalized VBA source readback, static CLR metadata and COM/guard marker checks, structural packaging only; not proof of p-code or C# source-to-IL equivalence. Native Word runtime, installation/upgrade/rollback, Undo/Redo/Stop, final AV and signing unverified. Normalization Undo cause remains unresolved: only diagnostic changes in that transaction. Preserve security protections, stop on warnings. V2, AI models and OTA publication unchanged. R9 original remains designated development base; ResetReview formatting remains protected.",
-    "next": "After applicable security assessment, test 1.0.2 UndoReview Universal TEST in authorized Windows/Word environment on copies of prior samples. Confirm displayed/installed version; Ctrl+Z once restores full pre-command state and Ctrl+Y restores result, prior history retained, Stop recoverable, for normalization and all document-write commands in both ribbons and document families. Collect same-run progress.log (including u102_before_close/u102_after_settings) for normalization Undo; no duplicate originals. If issues remain isolate and patch only failed paths. No official release/OTA before acceptance/security gates."
+    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm.",
+    "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -765,20 +757,20 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-08",
-    "version": "1.0.2 UndoReview",
+    "version": "1.0.2 UndoFix1",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
-    "folder_drive_id": "1lhGedOvdY0XNMErFbd7Dha1w9INSiGUg",
+    "folder_drive_id": "1jb_Rqu9euUOu4pHUe4t1nxY_f2SpazpX",
     "archive": {
-      "name": "QuangNV_V1_1.0.2_UndoReview_FullSetup_Source_Handover.zip",
-      "drive_id": "1eGZbMr_Tzf4xsv7AK6X7KWpnAM0Sc791",
-      "bytes": 14885213,
-      "sha256": "3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c",
-      "entries": 498,
-      "manifest_verified": 497,
+      "name": "QuangNV_V1_1.0.2_UndoFix1_FullSetup_Source_Handover.zip",
+      "drive_id": "1iuE-9hFhSg-xQIzOUtMurmgk7jZsHDHl",
+      "bytes": 14956879,
+      "sha256": "d2cb61a1a3ae85c0e9074c5086a88ba4a73bdcadb080721039898bfaf3cfce64",
+      "entries": 519,
+      "manifest_verified": 518,
       "crc": "PASS"
     },
     "drive_verification": "4/4 new files SHA-256, size, parent and owner-only verified",
-    "limits": "Compiler report, normalized VBA source readback, static CLR metadata and COM/guard marker checks, structural packaging only; not proof of p-code or C# source-to-IL equivalence. Native Word runtime, installation/upgrade/rollback, Undo/Redo/Stop, final AV and signing unverified. Normalization Undo cause remains unresolved: only diagnostic changes in that transaction. Preserve security protections, stop on warnings. V2, AI models and OTA publication unchanged. R9 original remains designated development base; ResetReview formatting remains protected."
+    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -827,7 +819,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_2_undofix1_source_candidate",
+  "latest_v1_pending_source_review": "v1_1_0_2_undofix1_build_record",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4030,7 +4022,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_2_undoreview_build_record",
+  "latest_compiled_test_history": "v1_1_0_2_undofix1_build_record",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -5393,7 +5385,7 @@
   "v1_1_0_2_undofix1_source_candidate": {
     "date": "2026-12-08",
     "version": "1.0.2 UndoFix1",
-    "status": "TARGETED_SOURCE_CANDIDATE / NATIVE_COMPILE_AND_WORD_PENDING / NO_NEW_EXE",
+    "status": "SOURCE_COMPILED_READBACK_VERIFIED / FULL_SETUP_TEST_PACKAGED / NOT_RUNTIME_ACCEPTED",
     "parent": "v1_1_0_2_undoreview_build_record",
     "designated_base": "fix16_r4cancel_r9_safenormalize_build_record",
     "owner_authorization": "Fix normalization Undo only, preserve all working functions.",
@@ -5454,5 +5446,110 @@
     },
     "limits": "Deferred drawing/display transition and pairing End are plausible hypotheses, not proven root cause. ScreenRefresh is not documented to flush Undo records. Display timing/performance and geometry may differ, require native regression. Abstract branch checks are not Word tests. No new signed/AV-tested EXE; 1.0.2 UndoReview remains latest compiled TEST; no V2, AI, OTA or release change.",
     "next": "After applicable security assessment, compile only VBA in approved Windows/Word development environment: run BUILD_QuangNV_V1_1.0.2_UndoFix1.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoFix1_KetQua.zip. Stop on warning/error; preserve security settings. Verify native output and readback before packaging TEST using exact 1.0.2 UndoReview base, change only DOTM. Test latest 1111 original (Arial, no lines) -> normalized (Times New Roman, 3 black lines) -> one Ctrl+Z (Arial, zero lines) -> one Ctrl+Y. Validate prior Undo history, Stop and all prior normalizing/other feature regressions; no duplicate original or log requests. No release/OTA until acceptance/security gates."
+  },
+  "v1_1_0_2_undofix1_build_record": {
+    "date": "2026-12-08",
+    "version": "1.0.2 UndoFix1",
+    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "v1_1_0_2_undoreview_build_record",
+    "source_candidate": "v1_1_0_2_undofix1_source_candidate",
+    "requirement": "V1-YC17",
+    "owner_readback": {
+      "name": "QuangNV_V1_1.0.2_UndoFix1_KetQua.zip",
+      "drive_id": "1RtjaAosqFiaz0ywZjS23NCWD_BhCcdP_",
+      "bytes": 1406186,
+      "sha256": "5c6d0c1fcb2955034f19c07fa9811903225349092c722dc7b4c7edea81c96aac",
+      "crc": "5/5 PASS",
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "this_document": "attributes only",
+      "readback_dotm_bytes": 1413439,
+      "readback_dotm_sha256": "a5050543fb39405a2bc5f59d3727f70eaf66d23ecc781ad4c1e6e012d78a4c9c"
+    },
+    "dotm": {
+      "bytes": 1445594,
+      "sha256": "669b68fc24214baf8863f57410cb72de996c44844a98317a0c34b03573180a4b",
+      "vba_project_sha256": "2740b9b95affb71978b290817abb8a70aea1cf4195cebf720b40e5145903e1bd",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "changed_parts": [
+        "word/vbaProject.bin"
+      ],
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
+      "bytes": 225280,
+      "checks": "Exact bytes retained from UndoReview"
+    },
+    "extras": {
+      "sha256": "cc4c6bd1ed271280c19574c1b0c6747b91cb77a1f5bf43be6e72780ed2a3a8a8",
+      "bytes": 179200,
+      "checks": "Exact bytes retained from UndoReview; no rebuild"
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.2_UndoFix1_Universal_TEST.exe",
+      "drive_id": "1Wm2IyK2cL0--strtzyocBJjrieF3_k_T",
+      "bytes": 34162688,
+      "sha256": "959b73471b0afee48102b991fc3d825720915e8d61682b939b6d8b7a4d6a8fce",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_undoreview": 37,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm"
+      ],
+      "manifest_sha256": "9b0c19bc79b80711330147d001b317f3c07f22de0e8a0f6ef2b1c82dfe5e38e5",
+      "manifest_version": "1.0.2",
+      "manifest_identity_version": "1.0.2.0",
+      "resource_count": 9,
+      "resources_identical_to_parent": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true
+    },
+    "verification": {
+      "name": "QuangNV_V1_1.0.2_UndoFix1_FullSetup_Verification.json",
+      "drive_id": "1C1uAAJ6vgJ6lTsI4nxuHfxTCskVc-msN",
+      "bytes": 16131,
+      "sha256": "bd1a15940dfe1af00353ee9b98ca226ed32c7bba8fcbbe1e5ba64912a9ad2623"
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm.",
+    "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates."
+  },
+  "v1_1_0_2_undofix1_source_handover": {
+    "date": "2026-12-08",
+    "version": "1.0.2 UndoFix1",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1jb_Rqu9euUOu4pHUe4t1nxY_f2SpazpX",
+    "archive": {
+      "name": "QuangNV_V1_1.0.2_UndoFix1_FullSetup_Source_Handover.zip",
+      "drive_id": "1iuE-9hFhSg-xQIzOUtMurmgk7jZsHDHl",
+      "bytes": 14956879,
+      "sha256": "d2cb61a1a3ae85c0e9074c5086a88ba4a73bdcadb080721039898bfaf3cfce64",
+      "entries": 519,
+      "manifest_verified": 518,
+      "crc": "PASS"
+    },
+    "drive_verification": "4/4 new files SHA-256, size, parent and owner-only verified",
+    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm."
+  },
+  "v1_1_0_2_undofix1_owner_field_trial": {
+    "date": "2026-12-08",
+    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "build": "v1_1_0_2_undofix1_build_record",
+    "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates.",
+    "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm."
   }
 }
