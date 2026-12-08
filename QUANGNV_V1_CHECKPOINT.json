@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner explicitly reports Undo does not restore the original state. Treat 1.0.2 normalization Undo as FAILED, not accepted. Obtain same-run progress.log with u102_before_close/u102_after_settings and, if available, Word Undo menu/screen immediately after Ctrl+Z to distinguish actual native history fragmentation from saved-state representation. No duplicate document requested. Inspect only normalization transaction/Undo path; preserve ResetReview formatting and line algorithm. Correct failed paths only, native one-step Undo/Redo and earlier user history required. No release/OTA/V2 changes.",
-  "last_completed": "Recorded owner post-Undo screenshot showing blue misplaced rule above agency header and absent visible summary rule; native Undo remains failed, exact cause pending same-run trace. No source or binary changes.",
+  "next": "Owner reports live Ctrl+Z keeps nearly all normalized formatting, introduces blue misplaced line and loses visible summary rule. Same-run log family has 10 STATUS2 runs with owned record level1, paired close0, closed level0, Undo enabled; does not trace actual keystroke or contents of native Undo stack. Exact saved three-state XML shows prior and attempted-Undo summary shape blue #156082 1.5pt at -96.45pt vertical paragraph offset, normalized black 0.5pt +50.55pt; saved evidence must not override owner live failure. Use a distinct formatting sentinel in a disposable copy (e.g. body/title font size/color different from normalized target), capture before and after, run normalization once, then Ctrl+Z once without intervening Save As or edits. Observe Undo dropdown top entry and whether sentinel format, shape state and prior history return; then Ctrl+Y. If necessary use read-only live shape inspection with owner-approved diagnostic, not automatic undo/keyboard interception. Only patch proven failed Undo path; preserve normalization algorithm and safety, V2/OTA/AI model unchanged. No release.",
+  "last_completed": "Reviewed all 10 latest 1.0.2 log traces, exact saved summary rule properties, and Undo source. Group closure confirmed, actual restoration still owner-reported failed; no confirmed root cause and no code changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5182,7 +5182,7 @@
   },
   "v1_1_0_2_undoreview_owner_field_trial": {
     "date": "2026-12-08",
-    "stage": "OWNER_REPORTED_NORMALIZATION_UNDO_FAILED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_REPORTED_NORMALIZATION_UNDO_FAILED / LOG_REVIEWED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "v1_1_0_2_undoreview_build_record",
     "next": "After applicable security assessment, test 1.0.2 UndoReview Universal TEST in authorized Windows/Word environment on copies of prior samples. Confirm displayed/installed version; Ctrl+Z once restores full pre-command state and Ctrl+Y restores result, prior history retained, Stop recoverable, for normalization and all document-write commands in both ribbons and document families. Collect same-run progress.log (including u102_before_close/u102_after_settings) for normalization Undo; no duplicate originals. If issues remain isolate and patch only failed paths. No official release/OTA before acceptance/security gates.",
     "limits": "Compiler report, normalized VBA source readback, static CLR metadata and COM/guard marker checks, structural packaging only; not proof of p-code or C# source-to-IL equivalence. Native Word runtime, installation/upgrade/rollback, Undo/Redo/Stop, final AV and signing unverified. Normalization Undo cause remains unresolved: only diagnostic changes in that transaction. Preserve security protections, stop on warnings. V2, AI models and OTA publication unchanged. R9 original remains designated development base; ResetReview formatting remains protected."
@@ -5251,5 +5251,61 @@
       "limits": "Screenshot cannot establish the exact Undo stack, object identity, number of keystrokes, installed binary or sole technical cause. No same-run progress.log received yet. Do not infer that Word restored only a particular sequence of drawing operations.",
       "classification": "NATIVE_UNDO_OWNER_REPORTED_FAILURE"
     }
+  },
+  "v1_1_0_2_undoreview_log_analysis_20261208": {
+    "date": "2026-12-08",
+    "status": "NORMALIZE_SUCCESS_TRACE / NATIVE_UNDO_FAILURE_REPORTED / ROOT_CAUSE_NOT_PROVEN",
+    "build": "v1_1_0_2_undoreview_build_record",
+    "log": {
+      "name": "progress(6).log",
+      "sha256": "58b730ffe51ee32a4102bcd1ed59b9332c0e3b10c46d681cbb09ec40ae395d7a",
+      "lines": 4028,
+      "matched_trace_count": 10,
+      "trace_lines": [
+        3856,
+        3871,
+        3886,
+        3897,
+        3912,
+        3927,
+        3946,
+        3961,
+        3976,
+        3991
+      ],
+      "first": "2026-12-08T08:04:06",
+      "last": "2026-12-08T08:10:43",
+      "all_10": [
+        "r9reset_final:OK",
+        "u102_before_close:OWNED:1:1:0",
+        "close1:0:CLOSED",
+        "u102_after_settings:CLOSED:0:1:0",
+        "undo_available:1",
+        "NORMALIZE STATUS 2"
+      ],
+      "qualification": "Record ownership, level and enabled control do not establish actual Undo payload or execution. Exact correspondence of each trace to screenshot unknown; no native trace of Ctrl+Z."
+    },
+    "owner_latest": "After Undo almost all normalized formatting remains; blue line appears, horizontal line below title disappears; document does not restore to before normalization.",
+    "saved_state_recheck": {
+      "summary_before": {
+        "color": "156082",
+        "weight_pt": 1.5,
+        "relative_v_pt": -96.45
+      },
+      "summary_normalized": {
+        "color": "000000",
+        "weight_pt": 0.5,
+        "relative_v_pt": 50.55
+      },
+      "summary_attempted_undo": {
+        "color": "156082",
+        "weight_pt": 1.5,
+        "relative_v_pt": -96.45
+      },
+      "qualification": "DrawingML coordinates and VML style agree with stored positions/weight/color; prior and attempted Undo files both contain misplaced theme-blue summary rule. This contradicts treating blue appearance alone as proof of incomplete Undo. Does not establish other live formatting recovery, actual Undo history or cause."
+    },
+    "source_review": "QNV16N_NormalizeOwned opens native UndoRecord and restores application flags after close; QNV16R9_CreateReplacement calls AddLine then assigns name, geometry, anchor, wrap and style; QNV16R9_FinalRules creates/validates new lines then deletes classified old lines and settles geometry. No evidence proving a specific native drawing or post-close operation fragmented history. No code change.",
+    "next": "Owner reports live Ctrl+Z keeps nearly all normalized formatting, introduces blue misplaced line and loses visible summary rule. Same-run log family has 10 STATUS2 runs with owned record level1, paired close0, closed level0, Undo enabled; does not trace actual keystroke or contents of native Undo stack. Exact saved three-state XML shows prior and attempted-Undo summary shape blue #156082 1.5pt at -96.45pt vertical paragraph offset, normalized black 0.5pt +50.55pt; saved evidence must not override owner live failure. Use a distinct formatting sentinel in a disposable copy (e.g. body/title font size/color different from normalized target), capture before and after, run normalization once, then Ctrl+Z once without intervening Save As or edits. Observe Undo dropdown top entry and whether sentinel format, shape state and prior history return; then Ctrl+Y. If necessary use read-only live shape inspection with owner-approved diagnostic, not automatic undo/keyboard interception. Only patch proven failed Undo path; preserve normalization algorithm and safety, V2/OTA/AI model unchanged. No release.",
+    "privacy": "Store only diagnostic metadata and findings, no raw log/documents."
   }
 }
