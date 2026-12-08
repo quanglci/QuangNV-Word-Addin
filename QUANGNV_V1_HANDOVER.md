@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## V1-YC17 — Undo/Redo chung cho mọi thao tác sửa văn bản, 08/12/2026
+
+- Chủ dự án yêu cầu mọi thao tác của V1 làm thay đổi văn bản Word đều có thể Ctrl+Z. Tiêu chí: một lệnh hoàn tất tương ứng một mục Undo native có ý nghĩa; Ctrl+Z phục hồi toàn bộ trước lệnh, Ctrl+Y khôi phục kết quả nếu Word hỗ trợ. Giữ lịch sử Undo trước đó, cả Home và Thể thức Văn bản, Hành chính/Đảng. Không chặn phím, UndoClear, tự Undo hay ép thành công.
+- Phạm vi kiểm: chuẩn hóa, chèn mẫu/chỉ dấu, đánh số trang, thêm/xóa/xoay trang, xóa trang trắng/khoảng trắng, sửa bằng AI và mọi lệnh ghi khác. Khi Dừng hoặc lỗi giữa chừng, thay đổi phải còn khả năng hoàn tác. Lệnh chỉ đọc không cần mục Undo; cài đặt, OTA, cấu hình ứng dụng, thao tác bên ngoài văn bản hoặc đã đóng tệp không mặc nhiên hoàn tác được bằng Ctrl+Z của Word.
+- Trước hết chẩn đoán Undo chuẩn hóa ResetReview qua log cùng lượt; giữ nguyên thuật toán chuẩn hóa đang được chủ dự án báo OK. Sau đó lập danh mục và kiểm hồi quy các lệnh ghi, chỉ vá đường xử lý chưa đạt. Chưa sửa nguồn/đóng gói, chưa nghiệm thu; không đổi V2, mô hình AI, OTA hoặc phát hành. Mã yêu cầu V1-YC17 đã ghi checkpoint.
+
 ## R9 ResetReview — chuẩn hóa OK, Undo chưa đạt, 08/12/2026
 
 - Bổ sung đối chiếu tệp kết quả thứ hai: CRC đạt, 20 đoạn, 1.251 ký tự w:t giống hệt tệp Undo trước, 1 bảng, 3 đường kẻ mới đủ vai trò, không có đường cũ hay viền đoạn. ID đối tượng khác tệp 6 đường trước; không coi là cặp trước/sau cùng lượt đã xác minh. Cần log cùng lượt để xác định lịch sử Undo, không yêu cầu gửi thêm mẫu, chưa sửa mã.
