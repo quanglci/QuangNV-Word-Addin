@@ -5924,5 +5924,35 @@
     "owner_report": "ok, cơ bản ok rồi đó, tôi sẽ test thêm, cảm ơn bạn",
     "limits": "General preliminary owner feedback only. No detailed per-case results or same-run log supplied; no claim of complete Undo/Redo, regression, security or release acceptance.",
     "next": "Keep current UndoFix2 TEST unchanged while owner tests further. If a problem occurs, collect specific symptoms and same-run progress.log as needed. No new build, OTA, release, V2 or AI changes."
+  },
+  "v1_analytics_support_a02_review_20261208": {
+    "date": "2026-12-08",
+    "scope": "Standalone Analytics & Support A02 review; owner asks trial and integrate only if accepted; no V1 source or release edits.",
+    "status": "PROTOTYPE_LOCAL_TEST_PASS / REAL_GOOGLE_WORD_AND_SECURITY_GATES_PENDING / NOT_INTEGRATED",
+    "v1_reference": "v1_1_0_2_undofix2_build_record",
+    "parent_archive_sha256": "3627b53aa16dc079fcd412a409c71f377c16611ea27aa17f42175cc47245ccd7",
+    "folder_drive_id": "1NN6SI37n97BsOZDqb_PW308_yCSO2u1_",
+    "source": {
+      "name": "QuangNV_Analytics_A02_SOURCE_TEST.zip",
+      "drive_id": "1qAYWWhzV5Wx5wJ6O2qW61jm1zh0TUL76",
+      "bytes": 41237,
+      "sha256": "2bf65a4a31f39f92a3cb47210142fff9bbf4112a66ded5549e7b21af5193df7d",
+      "entries": 19,
+      "manifest_verified": 18
+    },
+    "demo": {
+      "name": "QuangNV_Analytics_A02_DEMO.html",
+      "drive_id": "1A7W_X15R44DnAmDC7wcU-JxTLStmUoCb",
+      "bytes": 22482,
+      "sha256": "c1e6c86ab177ec502a33f986fefe6e0a3987871b0bd5c6fc69e8d784f2814ad1"
+    },
+    "checkpoint": {
+      "drive_id": "179K6lnTuuGkBwAS4jhh4tnizYcMsgxxx",
+      "bytes": 2066,
+      "sha256": "a3d4951dcbc638984f703a502272b1bbd0554950ddae1e3d1a1c910a0bda3996"
+    },
+    "verified": "3/3 Drive size/hash/parent/owner-only; A01 regression 38/38, A02 Node 45/45 (including 8 Apps Script mock and 2 DOM mock); base manifest 516/516, A01 13/13; read-only inventory 163 action occurrences, 30 callback names, 38 template labels, 21 proposed feature groups.",
+    "limitations": "No actual Google endpoint, native Word adapter, deployment, visual browser QA, live data or measured Word overhead. Installation/activation 365-day reported receipts, usage 90-day window; opted-in profiles not exact machines/humans. Manual support text only, separately consented; no automatic files/logs. Callback return is not proof of terminal success; native mapping and outcomes must be verified. Consent off default; per-install credentials, no shared key; future native secure enrollment/transport required. No security/privacy acceptance.",
+    "next": "Review applicable hold; verify private Google pilot with synthetic data, exact terminal outcomes and native isolated Windows adapter; compare all existing regressions and Undo/Redo with UndoFix2, test x86/x64, speed and no-network. Conditional integration only after passing; separate TEST candidate suggested 1.0.3, not approved release version. No changes to existing UndoFix2/V2/AI/OTA."
   }
 }
