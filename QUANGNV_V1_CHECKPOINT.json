@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use exact latest three-file regression as authoritative: before Arial body, no drawing objects; normalized Times New Roman body and 3 newly created rules; Undo leaves same body formatting and same 3 object IDs, changes summary geometry/style only. Native undo failure is confirmed, not a rendering issue. Investigate/fix Word Undo transaction behavior around last shape creation/formatting and any post-close edits; group state is not sufficient. Preserve successful normalization geometry and other V1 functionality, avoid automatic Undo/keyboard interception/UndoClear. Native one-step Undo must restore Arial and remove all 3 newly created rules, Redo restore normalized state, retain prior history. No further duplicate sample or log requested. No code change, no release/OTA/V2/AI changes in this evidence milestone.",
-  "last_completed": "Exact latest three files prove incomplete Undo: 16 font records remain normalized, all three new shape IDs persist, last summary rule reverts style and position only. Latest log confirms group closure, not restoration. Source and binaries unchanged.",
+  "next": "After applicable security assessment, compile only VBA in approved Windows/Word development environment: run BUILD_QuangNV_V1_1.0.2_UndoFix1.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoFix1_KetQua.zip. Stop on warning/error; preserve security settings. Verify native output and readback before packaging TEST using exact 1.0.2 UndoReview base, change only DOTM. Test latest 1111 original (Arial, no lines) -> normalized (Times New Roman, 3 black lines) -> one Ctrl+Z (Arial, zero lines) -> one Ctrl+Y. Validate prior Undo history, Stop and all prior normalizing/other feature regressions; no duplicate original or log requests. No release/OTA until acceptance/security gates.",
+  "last_completed": "1.0.2 UndoFix1 targeted source candidate, two Undo procedures changed and one helper added, 717/719 procedures preserved; source/build/report privately archived and hash-verified. Native VBA and Undo regression pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -827,7 +827,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_2_undoreview_build_record",
+  "latest_v1_pending_source_review": "v1_1_0_2_undofix1_source_candidate",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -5389,5 +5389,70 @@
     },
     "next": "Use exact latest three-file regression as authoritative: before Arial body, no drawing objects; normalized Times New Roman body and 3 newly created rules; Undo leaves same body formatting and same 3 object IDs, changes summary geometry/style only. Native undo failure is confirmed, not a rendering issue. Investigate/fix Word Undo transaction behavior around last shape creation/formatting and any post-close edits; group state is not sufficient. Preserve successful normalization geometry and other V1 functionality, avoid automatic Undo/keyboard interception/UndoClear. Native one-step Undo must restore Arial and remove all 3 newly created rules, Redo restore normalized state, retain prior history. No further duplicate sample or log requested. No code change, no release/OTA/V2/AI changes in this evidence milestone.",
     "privacy": "Metadata only; no raw documents/logs shared."
+  },
+  "v1_1_0_2_undofix1_source_candidate": {
+    "date": "2026-12-08",
+    "version": "1.0.2 UndoFix1",
+    "status": "TARGETED_SOURCE_CANDIDATE / NATIVE_COMPILE_AND_WORD_PENDING / NO_NEW_EXE",
+    "parent": "v1_1_0_2_undoreview_build_record",
+    "designated_base": "fix16_r4cancel_r9_safenormalize_build_record",
+    "owner_authorization": "Fix normalization Undo only, preserve all working functions.",
+    "requirement": "V1-YC17",
+    "evidence": "v1_1_0_2_undoreview_confirmed_partial_undo_20261208",
+    "parent_source_sha256": "3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c",
+    "scope": {
+      "changed_procedures": [
+        "QNV16N_CloseLive",
+        "QNV16N_NormalizeOwned"
+      ],
+      "added": [
+        "QNV102F1_FinalDisplay"
+      ],
+      "unchanged": 717,
+      "before": 719,
+      "after": 720,
+      "current_files": 151,
+      "unchanged_files": 150,
+      "only_module": "01_CURRENT/VBA/source/Module1.bas",
+      "protected": "ChuanHoa_VanBanDang, QNV16R9_FinalRules, QNV16R9_CreateReplacement, QNV16R9_RuleTarget, TT10_FlatLine, checkpoints, direct and template paths unchanged. C#, Home, Extras, Ribbons, 38 templates unchanged."
+    },
+    "changes": "Keep live normalization ScreenUpdating enabled, synchronous display refresh under still-owned native group before close, pair EndCustomRecord with original record reference for normal and permitted renamed case; retain partial-start cleanup and exact ownership checks, no automatic Undo or keyboard interception. Prior Word flags restored via existing cleanup.",
+    "module_sha256": "f47aa1af2de2a396c64c60bb0d0071f62bb2c01d59ec4bcc83b287d22c2f0199",
+    "patch_sha256": "52febdb7d426549bf96ed12c49a60a3203959755b499ce37e4e68710f3b0df61",
+    "source": {
+      "name": "QuangNV_V1_1.0.2_UndoFix1_Source_REVIEW.zip",
+      "drive_id": "1zD4o1UnV-WptkLyKsdE4ywdIBKfPnANc",
+      "bytes": 14912272,
+      "sha256": "6f6b76aca14bb5141279b4509b826de1c493ec3caf3d98a0cc3ef65a26927782",
+      "entries": 503,
+      "manifest_verified": 502
+    },
+    "build_kit": {
+      "name": "QuangNV_V1_1.0.2_UndoFix1_BUILD.zip",
+      "drive_id": "1nNojK9Mu9V_PGIJ2dmLmdGCU9bx_TRZm",
+      "bytes": 233814,
+      "sha256": "af871f5bad90673820dfc889dc702b8817b09580c014ad8b5d2941ee929abb00",
+      "entries": 19,
+      "manifest_verified": 18,
+      "inputs": 12,
+      "unchanged_inputs": 11
+    },
+    "verification": {
+      "drive_id": "1RvBeXXwGZDyv9xbAKDJsMSIijEAGOTqR",
+      "bytes": 3125,
+      "sha256": "261c00aac17306e42b55d89742f3d1f77020fea81b8d9d3d99e290e757741750"
+    },
+    "folder_drive_id": "1jb_Rqu9euUOu4pHUe4t1nxY_f2SpazpX",
+    "drive_readback": "3/3 SHA-256, size, parent, owner-only verified",
+    "tests": {
+      "static_procedure_diff": "PASS",
+      "base_manifest": "497/497",
+      "abstract_close_branch_cases": 112,
+      "native_vba": "NOT_RUN",
+      "word": "NOT_RUN",
+      "exe": "NOT_BUILT"
+    },
+    "limits": "Deferred drawing/display transition and pairing End are plausible hypotheses, not proven root cause. ScreenRefresh is not documented to flush Undo records. Display timing/performance and geometry may differ, require native regression. Abstract branch checks are not Word tests. No new signed/AV-tested EXE; 1.0.2 UndoReview remains latest compiled TEST; no V2, AI, OTA or release change.",
+    "next": "After applicable security assessment, compile only VBA in approved Windows/Word development environment: run BUILD_QuangNV_V1_1.0.2_UndoFix1.cmd, type BUILD, return QuangNV_V1_1.0.2_UndoFix1_KetQua.zip. Stop on warning/error; preserve security settings. Verify native output and readback before packaging TEST using exact 1.0.2 UndoReview base, change only DOTM. Test latest 1111 original (Arial, no lines) -> normalized (Times New Roman, 3 black lines) -> one Ctrl+Z (Arial, zero lines) -> one Ctrl+Y. Validate prior Undo history, Stop and all prior normalizing/other feature regressions; no duplicate original or log requests. No release/OTA until acceptance/security gates."
   }
 }
