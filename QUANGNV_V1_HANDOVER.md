@@ -10,6 +10,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
 
+## V1 1.0.2 — đối chiếu mẫu 1111 trước/sau chuẩn hóa và sau Undo, 08/12/2026
+
+- Chủ dự án gửi ba trạng thái đã lưu. Cả ba ZIP hợp lệ, 1.251 ký tự w:t giống hệt, 17 đoạn, 1 bảng, 3 đường kẻ thực, không mất/trùng đường. Sau chuẩn hóa ID đường mới và hình học đường trích yếu thay đổi; sau Undo tọa độ, chiều dài và các thuộc tính đường kẻ trở về trạng thái trước.
+- Đối chiếu XML chuẩn hóa: word/document.xml, settings.xml, header1.xml, endnotes.xml, footnotes.xml trước chuẩn hóa và sau Undo khớp khi loại các ID phiên sửa, đoạn/chữ/neo/chỉnh sửa và hậu tố số tên đường nhận diện được. Không yêu cầu byte tệp hay ID đối tượng phải giống hệt. Đây là bằng chứng phục hồi trạng thái lưu, không phải kiểm thử Word có ghi log từng phím.
+- Chưa xác minh số lần Ctrl+Z, Ctrl+Y, lịch sử Undo trước lệnh, hash bản cài thực tế và các chức năng khác. Đề nghị xác nhận một Ctrl+Z và thử một Ctrl+Y trên bản sao, tiếp tục hồi quy YC17; nếu lỗi gửi log đúng lượt. Giữ 1.0.2 TEST nguyên trạng, không vá tiếp khi chưa có lỗi cụ thể, chưa nghiệm thu toàn bộ, không phát hành/OTA/V2. Chỉ lưu metadata, không lưu tài liệu thô.
+
 ## V1 1.0.2 UndoReview — Full Setup Universal TEST, 08/12/2026
 
 - Đã nhận ZIP kết quả 1.0.2: 6/6 mục CRC đạt, 13/13 đầu vào, 2/2 đầu ra đúng SHA-256, EXTRAS CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE theo log. 6/6 module VBA đọc ngược khớp sau chuẩn hóa không đáng kể, ThisDocument chỉ thuộc tính, 12/12 luồng form nguyên byte. Extras DLL 179.200 byte, CLR i386 IL-only AnyCPU v4.0.30319; marker COM identity/Undo guard đúng. Không chứng minh tương đương p-code/IL hoặc thực thi Word.
