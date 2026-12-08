@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, trial ResetReview Universal TEST in authorized Windows/Word environment on copies of existing 1111, SỞ Y TẾ, Demo ABC and previous regression samples; check replacement of every identified old official rule with new IDs, no missing/duplicate/excess lines, exact text, layout, no false warning, one-click and repeat stability, Ctrl+Z/Y/Stop, Party/dispatch and old features. If failure, collect same-run progress.log and saved output, not duplicate originals. No official release/OTA before acceptance/security gates.",
-  "last_completed": "R9 ResetReview compiler report and source readback verified, Full Setup TEST 38/38 payloads verified, 37 unchanged from R9 original, four new artifacts privately archived and hash-verified.",
+  "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI.",
+  "last_completed": "ResetReview owner reports normalization works but Undo fails; saved Undo output has six line objects, read-only code review completed; root cause awaits same-run trace; no new patch.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -4902,9 +4902,53 @@
   },
   "fix16_r4cancel_r9_resetreview_owner_field_trial": {
     "date": "2026-12-08",
-    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_REPORT_NORMALIZATION_OK / UNDO_FAILED / NOT_FULLY_ACCEPTED",
     "build": "fix16_r4cancel_r9_resetreview_build_record",
     "next": "After applicable security assessment, trial ResetReview Universal TEST in authorized Windows/Word environment on copies of existing 1111, SỞ Y TẾ, Demo ABC and previous regression samples; check replacement of every identified old official rule with new IDs, no missing/duplicate/excess lines, exact text, layout, no false warning, one-click and repeat stability, Ctrl+Z/Y/Stop, Party/dispatch and old features. If failure, collect same-run progress.log and saved output, not duplicate originals. No official release/OTA before acceptance/security gates.",
     "limits": "Compiler report, normalized source readback and structural packaging checks only, no compiled p-code equivalence proof. Word runtime, native geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV and signing unverified. Only live administrative COM path changed; Party/direct/template paths unchanged. Screenshot extra line not uniquely identified: no required role removed by guess. Existing genuine failure warnings and security protections retained. R9 original remains authorized base; no release/OTA/V2/AI changes."
+  },
+  "fix16_r4cancel_r9_resetreview_owner_undo_failure_20261208": {
+    "date": "2026-12-08",
+    "status": "OWNER_REPORT_NORMALIZATION_OK / UNDO_NOT_ACCEPTED / ROOT_CAUSE_UNCONFIRMED / NO_SOURCE_CHANGE",
+    "build": "fix16_r4cancel_r9_resetreview_build_record",
+    "owner_report": "Owner confirms normalization works, but Undo does not restore prior state. Scope next correction to normalization Undo only; preserve working normalization/line algorithm.",
+    "file_evidence": {
+      "zip_crc": "PASS",
+      "xml_main_paragraphs": 20,
+      "visible_w_t_characters": 1251,
+      "tables": 1,
+      "logical_drawingml_anchors": 6,
+      "recognized_new_roles": [
+        "LineCoQuanBanHanh",
+        "LineTieuNguQuocHieu",
+        "LineTrichYeu1"
+      ],
+      "other_line_shapes": 3,
+      "old_line_anchor_paragraphs": "blank",
+      "new_line_anchor_paragraphs": "role text",
+      "paragraph_borders": 0,
+      "qualification": "Vml fallback representations not counted separately. Saved output labelled undo contains six lines, consistent with partial undo of removal but exact run sequence, pre-run counterpart and installed binary not independently verified; no conclusion about sole cause."
+    },
+    "source_review": {
+      "archive": "ResetReview FullSetup source",
+      "module_sha256": "848c30c5492db37c6d380d068d627b44ea7a9d8d9dbc4b7ca9009be5c62f92c6",
+      "functions": [
+        "QNV16N_NormalizeOwned",
+        "QNV16N_CloseLive",
+        "QNV16N_CloseOwned",
+        "QNV16N_UndoState",
+        "QNV16R9_FinalRules"
+      ],
+      "observed": "VBA opens and checks a named native UndoRecord, stages new rules then deletes recognized old rules, closes record, checks state. Existing GetEnabledMso Undo is diagnostic only; depth/name/availability do not establish that every drawing and formatting action is in one undoable history item. No proof of actual fragmentation mechanism."
+    },
+    "requirements": [
+      "V1-YC03",
+      "V1-YC04",
+      "V1-YC09",
+      "V1-YC12",
+      "V1-YC16"
+    ],
+    "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI.",
+    "privacy": "Only structural/status metadata; no raw user document or log saved to GitHub."
   }
 }
