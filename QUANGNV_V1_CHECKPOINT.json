@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates.",
-  "last_completed": "UndoFix1 compiler report and six-module readback verified; Full Setup TEST 38/38 payloads, 37 unchanged from UndoReview; four new artifacts privately archived and verified. Native Undo acceptance pending.",
+  "next": "UndoFix1 owner reports Undo still fails and Word flickers during normalization. Reject UndoFix1 as a working baseline; recommend exact prior UndoReview TEST if needing to avoid its display regression, not a fix of Undo. Preserve both archived builds, no automatic installation/rollback/release/OTA. Run the standalone synthetic Undo Isolation TEST after security assessment in approved Windows/Word environment with all real documents saved and closed. No add-in installation, no compilation, no security changes; return QuangNV_Undo_Isolation_Result.log. Compare A_TEXT, B_SHAPES, C_SHAPES_LAYOUT, D_TEXT_FOCUS. If failure, isolate relevant Word API or wrapper before modifying production. Native external COM probe is not actual VBA callback acceptance. Continue preserve accepted normalization algorithm and prior Undo history; no change V2/AI. No duplicate original documents/logs requested.",
+  "last_completed": "UndoFix1 rejected after owner reports persistent Undo failure and new flicker. Exact UndoReview fallback verified, standalone synthetic Undo isolation probe created and privately archived; no production code/binary change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5547,9 +5547,40 @@
   },
   "v1_1_0_2_undofix1_owner_field_trial": {
     "date": "2026-12-08",
-    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "OWNER_REPORTED_UNDO_FAILED_AND_FLICKER / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "v1_1_0_2_undofix1_build_record",
     "next": "After applicable security assessment, trial 1.0.2 UndoFix1 Universal TEST on copies in authorized Windows/Word environment. Verify installed DOTM identity (same version label 1.0.2), latest 1111 before Arial and 0 lines -> normalize Times New Roman and 3 black lines -> one Ctrl+Z restores Arial and removes all 3 -> one Ctrl+Y restores normalized state; prior Undo history, Stop, speed and normalized geometry must remain correct. Regress prior long summary, Demo ABC, Party and all document-changing commands. If failure, collect same-run progress.log, output and Undo menu as needed; no duplicate originals or recompile request. No official release/OTA until acceptance/security gates.",
     "limits": "Compiler report, normalized VBA source readback and structural packaging verification only, not proof of p-code equivalence or native Word Undo. ScreenUpdating/ScreenRefresh and paired original record close changes remain hypotheses; may affect timing/performance or geometry. No native Word, installation/upgrade/rollback, final AV or signing tests. No release/OTA/V2/AI changes. R9 original remains designated development base; preserve UndoReview formatting algorithm."
+  },
+  "v1_1_0_2_undofix1_owner_failure_isolation_20261208": {
+    "date": "2026-12-08",
+    "status": "OWNER_REPORTED_UNDOFIX1_FAILED_AND_SCREEN_FLICKER / DIAGNOSTIC_ONLY / NO_NEW_PRODUCTION_PATCH",
+    "owner_report": "chuẩn hóa xong vẫn lỗi chưa undo đc; khi chuẩn hóa word nhấp nháy nhiều",
+    "screenshot": "Owner-reported post-Undo state shows a selected misplaced blue line above agency heading, two black header lines, and no visible summary line. Does not identify exact installed hash or actual Undo entries.",
+    "build": "v1_1_0_2_undofix1_build_record",
+    "source_review": "Compared UndoReview parent source and known UndoFix1 patch. ScreenUpdating=True during live normalization and ScreenRefresh before close did not resolve owner-reported fault and introduced flicker; reject that approach. Current live normalization uses AddLine with subsequent style/geometry assignments, table anchors, Repaginate and final geometry adjustments; not yet established which call or UI/COM path splits Undo.",
+    "fallback": {
+      "build": "v1_1_0_2_undoreview_build_record",
+      "source_sha256": "3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c",
+      "setup_sha256": "8eaaf8d9a9c2bc9adcdb51bfbadddceff6edc61e31cbf120549c1e2d80857491",
+      "qualification": "Exact prior TEST verified locally; no actual install/rollback performed. UndoReview has confirmed incomplete Undo; not acceptance or release."
+    },
+    "diagnostic": {
+      "name": "QuangNV_V1_1.0.2_Undo_Isolation_TEST.zip",
+      "drive_id": "1Kn_sJlamtLCbmbQ11-EP3MZYaa4OzZQk",
+      "folder_drive_id": "1jb_Rqu9euUOu4pHUe4t1nxY_f2SpazpX",
+      "bytes": 4736,
+      "sha256": "80c77166605721f3c657b9a884b46bf0cac8c192044ca0cfadef6100a8a03ef7",
+      "script_sha256": "e2befa5244621a3f2b489313e4964654c725011833b72b65b28e4e1440610296",
+      "cases": [
+        "A_TEXT",
+        "B_SHAPES",
+        "C_SHAPES_LAYOUT",
+        "D_TEXT_FOCUS"
+      ],
+      "checks": "Scratch-only new document with synthetic text and table; explicit prior-history sentinel; single native Document.Undo(1), Redo(1), repeat Undo, prior Undo, compare text, font/size/bold, spacing, table/paragraph count, shapes geometry/style/anchor. No user docs opened, install, network, clipboard, VBProject or security changes. Close only owned scratch; restore screen setting; stop on unexpected state.",
+      "validation": "ZIP CRC and SHA, static procedure/guard checks, private Drive owner-only metadata/readback matched; VBScript/Word runtime NOT_RUN. External COM synthetic test differs from in-process production VBA; not a guaranteed reproducer or fix."
+    },
+    "next": "UndoFix1 owner reports Undo still fails and Word flickers during normalization. Reject UndoFix1 as a working baseline; recommend exact prior UndoReview TEST if needing to avoid its display regression, not a fix of Undo. Preserve both archived builds, no automatic installation/rollback/release/OTA. Run the standalone synthetic Undo Isolation TEST after security assessment in approved Windows/Word environment with all real documents saved and closed. No add-in installation, no compilation, no security changes; return QuangNV_Undo_Isolation_Result.log. Compare A_TEXT, B_SHAPES, C_SHAPES_LAYOUT, D_TEXT_FOCUS. If failure, isolate relevant Word API or wrapper before modifying production. Native external COM probe is not actual VBA callback acceptance. Continue preserve accepted normalization algorithm and prior Undo history; no change V2/AI. No duplicate original documents/logs requested."
   }
 }
