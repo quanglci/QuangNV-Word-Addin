@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 07/12/2026 — R9 CleanRedraw đã biên dịch theo nhật ký, đối chiếu đọc ngược và đóng gói Full Setup TEST; chờ nghiệm thu thực tế. Giữ R9 gốc làm nền được chỉ định, R9.1/R10 chỉ giữ lịch sử; không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — R9 SummaryGuard đã đối chiếu kết quả biên dịch, đóng gói Full Setup TEST, chờ nghiệm thu thực tế. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 SummaryGuard — Full Setup Universal TEST, 08/12/2026
+
+- Chủ dự án gửi log CleanRedraw: 8/8 lượt ghi STATUS4 tại `r9clean_draw_LineTrichYeu1_target:0`; hai mẫu trước đó và Demo ABC trước/sau vẫn lỗi, Demo ABC từ 3 đường còn 2, mất đường trích yếu trong khi nội dung 652 ký tự giữ nguyên. Đã tạo SummaryTarget và SummaryGuard nguồn tích lũy, xử lý đích dòng cuối và giữ đường trích yếu cũ đã nhận diện cho tới khi xác minh đường mới, giữ tỷ lệ 40%, nét đen 0,5pt, không ép status2. Không coi sửa nguồn là nghiệm thu Word. Phạm vi bảo vệ đường có tên được phân loại, chưa bao quát mọi đường không tên hoặc dừng/mất quyền sở hữu giữa chừng.
+- Đã nhận ZIP biên dịch SummaryGuard, CRC đạt, 12/12 hash đầu vào, 1/1 đầu ra, log VBA EXIT 0 và COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; 6/6 module nguồn đọc ngược khớp sau chuẩn hóa không đáng kể, ThisDocument chỉ thuộc tính, 12/12 luồng form nguyên byte. Nền R9 gốc đúng hash, không dùng R9.1/R10; chỉ tích hợp vbaProject.bin, 40/41 OPC part và hai Ribbon giữ nguyên; 38/38 payload kiểm byte, 37/38 nguyên byte R9 gốc, Home.dll giữ nguyên; 9 tài nguyên PE giữ nguyên. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt. Không chứng minh p-code tương đương hoặc thực thi Word.
+- [Full Setup SummaryGuard TEST](https://drive.google.com/file/d/1SNsTZXlkp5zRfJYxFvUtZRbqlVybBRfl/view), 34.146.816 byte, SHA-256 `912acc3e861a73b29c8ee31279ecc3620a4f3aeab7d74e1ec3cf9f52038c4be6`; [nguồn tích lũy](https://drive.google.com/file/d/1h5ESzp_509qmKjucLfcOYQL7SusTgBdc/view), 14.902.105 byte, 497 mục, manifest 496/496, SHA-256 `b42fabbef23260efa7bf7faf9225118b4cb227c33c5917c4e9cc0fd061e63ea9`; [báo cáo xác minh](https://drive.google.com/file/d/1z3HFOs_IW54QXPeMGxO4dgu-v-jNEQ4Q/view), [ZIP kết quả](https://drive.google.com/file/d/1KHgi_IU60IdYNJmmi0MeTa7afZP0GpO8/view). 4/4 tệp đã đối chiếu SHA-256, kích thước, đúng thư mục riêng và quyền owner-only. [Kho SummaryGuard](https://drive.google.com/drive/folders/1SXHxdDoY4ZFUXYKWEh1Pam-52BrxN9c1). Checkpoint `fix16_r4cancel_r9_summaryguard_build_record` là bản TEST mới nhất.
+- Sau kiểm tra bảo mật, thử trên bản sao hai mẫu SỞ Y TẾ/1111, Demo ABC và ca hồi quy trước; chuẩn hóa một lần, lặp ổn định, đúng số lượng/vị trí/độ dài đường kẻ, không mất chữ/đường, không báo sai, Ctrl+Z/Y/Dừng và tính năng cũ. Nếu lỗi gửi log cùng lượt và đầu ra, không cần gửi lại mẫu gốc. Chưa thử cài/nâng cấp/rollback/Word thực tế, chưa AV cuối/ký số. Giữ R9 gốc là nền phát triển được chỉ định; không phát hành, không OTA, V2, AI. Không yêu cầu chạy lại biên dịch đã đạt.
 
 ## R9 CleanRedraw — Full Setup Universal TEST, 07/12/2026
 
