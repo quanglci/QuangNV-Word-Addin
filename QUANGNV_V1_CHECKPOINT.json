@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, use latest SummaryGuard BUILD only in approved Windows/Word developer environment; send QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_KetQua.zip if successful. Verify readback before TEST integration into original R9. Test supplied Demo ABC before/after, S1/S2 long summary and prior regressions, target failures, old rules, exact text, no false warnings, one click, repeat, Ctrl+Z/Y/Stop. No duplicate samples requested.",
-  "last_completed": "R9 SummaryGuard source-only candidate and compiler kit archived and hash-verified; Demo ABC before/after confirmed loss of summary rule; native build and Word acceptance remain pending.",
+  "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates.",
+  "last_completed": "R9 SummaryGuard native compiler report and source readback verified; Full Setup TEST 38/38 payloads verified, 37 unchanged from R9 original; four new artifacts archived privately and hash-verified.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -130,17 +130,16 @@
     "limitations": "Source and static checks plus verified owner build readback and Full Setup assembly; no runtime Word, performance, callback identity, installer/rollback acceptance or security clearance. Original screenshot showed LCI 2.0 TEST; V1 attribution not independently confirmed. 289 Word cases NOT_RUN."
   },
   "latest_v1_build_record": {
-    "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
+    "date": "2026-12-08",
+    "version": "1.0.1 FIX16 R4Cancel R9 SummaryGuard",
     "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
     "parent": "fix16_r4cancel_r9_safenormalize_build_record",
-    "source_candidate": "fix16_r4cancel_r9_cleanredraw_source_candidate",
-    "requirements_register": "v1_owner_requirements_register_20261207",
+    "source_candidate": "fix16_r4cancel_r9_summaryguard_source_candidate",
     "owner_readback": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_KetQua.zip",
-      "drive_id": "1FQynnTenF9qsEh7CwDkwc5-1N0-_RwSt",
-      "bytes": 1384273,
-      "sha256": "f200ec283784d7921dc91f2567e4970d4fd1a5d0b4771d381871602be8a3645e",
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_KetQua.zip",
+      "drive_id": "1KHgi_IU60IdYNJmmi0MeTa7afZP0GpO8",
+      "bytes": 1399397,
+      "sha256": "f110c08d8312a85598f6cf75d535bb0294a010b6f400ec942041b264de34bc8c",
       "crc": "PASS",
       "input_hash_matches": 12,
       "output_hash_matches": 1,
@@ -148,14 +147,13 @@
       "source_matches": 6,
       "form_stream_matches": 12,
       "this_document": "attributes only",
-      "readback_dotm_bytes": 1391569,
-      "readback_dotm_sha256": "67e8e05399edd941bb690d3521e077d23d78f9d172f8ff4582e45e8cb8f77ef1",
-      "source_comparison": "Source after insignificant normalization, not p-code equivalence."
+      "readback_dotm_bytes": 1406376,
+      "readback_dotm_sha256": "b72d0494bf9e86cc16beccfdc270942a9aeabcbd889a1252af0fac2e2538b053"
     },
     "dotm": {
-      "bytes": 1426006,
-      "sha256": "daa15fd39af6b74c53fc600e403183cc60a66e9535fae84ef7072adfeed2b495",
-      "vba_project_sha256": "d2d2d7059ae2c47bd9f92d04eaff7a2f4694764c1c1353a9ff7246abbc75bae2",
+      "bytes": 1439429,
+      "sha256": "43d9d4bc8254846109ee197cb541b8fa09d711765510522dc64dcabf80512664",
+      "vba_project_sha256": "f0c07266ed298dc55f904e5f2012446ddabdfeb38cf1de5a0ff296c6d90d21a2",
       "opc_parts": 41,
       "unchanged_parts": 40,
       "ribbon_xml_unchanged": 2
@@ -166,16 +164,16 @@
       "checks": "Exact bytes retained from R9 original"
     },
     "setup": {
-      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_CleanRedraw_Universal_TEST.exe",
-      "drive_id": "1xjnElRiwzWhIoDphyC6JgldAV16XuLl2",
-      "bytes": 34132992,
-      "sha256": "931056709097fd754dd00dc06e23320153b245a631401340ac0cd12b939786d0",
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_SummaryGuard_Universal_TEST.exe",
+      "drive_id": "1SNsTZXlkp5zRfJYxFvUtZRbqlVybBRfl",
+      "bytes": 34146816,
+      "sha256": "912acc3e861a73b29c8ee31279ecc3620a4f3aeab7d74e1ec3cf9f52038c4be6",
       "embedded_payloads_verified": 38,
       "unchanged_payloads_r9": 37,
       "changed_payloads": [
         "word_startup/QuangNV.dotm"
       ],
-      "manifest_sha256": "d132b92722172f64675aa136fdbe477ec52a2d937abe3e1b544c3ffa488ca3c4",
+      "manifest_sha256": "efae9e98416ecad62d6464e545010f484adbee59f736c27fedcaaa16f4200df9",
       "resource_count": 9,
       "resources_identical_to_parent": true,
       "authenticode_present": false,
@@ -183,10 +181,10 @@
       "gui": true
     },
     "verification": {
-      "name": "QuangNV_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Verification.json",
-      "drive_id": "1bmTXJH5XwRw1IwBlWPk12W7rHRRpuOu0",
-      "bytes": 16411,
-      "sha256": "27877348f49dc5b0c3fd8d6ef6b709155ca920d15c926625b15d2a1d62ffa418"
+      "name": "QuangNV_FIX16_R4Cancel_R9_SummaryGuard_FullSetup_Verification.json",
+      "drive_id": "1z3HFOs_IW54QXPeMGxO4dgu-v-jNEQ4Q",
+      "bytes": 16401,
+      "sha256": "a13cda62491736c320fdc26abc58683b8dff3fe16e1adcce611e9384d7734073"
     },
     "tests": {
       "go_linux": "PASS",
@@ -198,8 +196,8 @@
       "AV_final_EXE": "NOT_RUN",
       "signing": "NOT_SIGNED"
     },
-    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes.",
-    "next": "After applicable security assessment, owner field trial in authorized Windows/Word environment on copies of original samples, retain protections. Test So Y Te and 1111, 2222, Demo ABC, merged title/Kinh gui, short/long titles, header width/spacing, old line/typed decorations/borders, dispatch and Party, one-click/repeat stability, exact content, native Ctrl+Z/Y/Stop and existing functions. If warning occurs capture progress.log with r9clean:START and named phase plus saved output; do not ask for duplicate samples. Consult 16 requirement IDs; no unapproved changes; retain R9 original as development base until explicit owner acceptance. No official release or OTA before acceptance/security gates."
+    "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes.",
+    "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -747,22 +745,21 @@
     "limits": "Single Undo/Redo, XML import, styles, page layout, original content/objects and all 608 Word cases NOT_RUN. MSXML 6.0 and Flat OPC insertion require Word validation; unsupported positions should be refused without mutation. No installer runtime, AV clearance, signing, OTA or V2 change."
   },
   "latest_v1_source_handover": {
-    "date": "2026-12-07",
-    "version": "1.0.1 FIX16 R4Cancel R9 CleanRedraw",
+    "date": "2026-12-08",
+    "version": "1.0.1 FIX16 R4Cancel R9 SummaryGuard",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
-    "folder_drive_id": "1bozjcG8WikylLqmHaVEASnQDAaIYWCLE",
+    "folder_drive_id": "1SXHxdDoY4ZFUXYKWEh1Pam-52BrxN9c1",
     "archive": {
-      "name": "QuangNV_V1_FIX16_R4Cancel_R9_CleanRedraw_FullSetup_Source_Handover.zip",
-      "drive_id": "1G2QSwQlwYFJbrCcz2myHhYTfjGtdcEMs",
-      "bytes": 14807190,
-      "sha256": "f7f4bd697e3074b057bb9cb3534c1b309e26eb0eea50c95cb699965f761050b1",
-      "entries": 475,
-      "manifest_verified": 474,
-      "crc": "PASS",
-      "role": "Cumulative source, diff, final manifest, compilation/readback and packaging evidence; original binaries archived separately."
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_FullSetup_Source_Handover.zip",
+      "drive_id": "1h5ESzp_509qmKjucLfcOYQL7SusTgBdc",
+      "bytes": 14902105,
+      "sha256": "b42fabbef23260efa7bf7faf9225118b4cb227c33c5917c4e9cc0fd061e63ea9",
+      "entries": 497,
+      "manifest_verified": 496,
+      "crc": "PASS"
     },
-    "drive_verification": "4/4 new files verified SHA-256, bytes, parent and owner-only",
-    "limits": "Native compiler command reported successful, source readback and structural packaging verified; not compiled p-code equivalence proof. Word runtime, one-click/repeat stability, actual geometry and Undo/Redo/Stop, install/rollback, final AV and signing not tested. No claim both reported errors fixed until owner trial. Existing security restrictions remain. R9 original remains authorized development base pending owner acceptance; R9.1/R10 historical only. No release/OTA/V2/AI changes."
+    "drive_verification": "4/4 new files verified hash, size, parent and owner-only",
+    "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -811,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "fix16_r4cancel_r9_summaryguard_source_candidate",
+  "latest_v1_pending_source_review": "fix16_r4cancel_r9_summaryguard_build_record",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4014,7 +4011,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "fix16_r4cancel_r9_cleanredraw_build_record",
+  "latest_compiled_test_history": "fix16_r4cancel_r9_summaryguard_build_record",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -4564,7 +4561,7 @@
   "fix16_r4cancel_r9_summaryguard_source_candidate": {
     "date": "2026-12-08",
     "version": "1.0.1 FIX16 R4Cancel R9 SummaryGuard REVIEW",
-    "status": "SOURCE_REVIEW_ONLY / NATIVE_COMPILE_AND_RUNTIME_NOT_RUN / EXE_NOT_BUILT",
+    "status": "SOURCE_COMPILED_READBACK_VERIFIED / NOT_RUNTIME_ACCEPTED",
     "authorized_base": "R9 original; CleanRedraw and SummaryTarget candidate overlays; R9.1/R10 excluded",
     "parent": "fix16_r4cancel_r9_cleanredraw_build_record",
     "previous_candidate": {
@@ -4645,5 +4642,99 @@
     },
     "limits": "Protection applies to classified named summary shapes, not all unnamed lines/borders; if stop or ownership loss interrupts transaction, duplicates can remain until Undo. Native Word placement and one-click, repeat, Undo/Redo/Stop, security gates unverified. Existing genuine failure warnings retained. No release or OTA.",
     "next": "After applicable security assessment, use latest SummaryGuard BUILD only in approved Windows/Word developer environment; send QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_KetQua.zip if successful. Verify readback before TEST integration into original R9. Test supplied Demo ABC before/after, S1/S2 long summary and prior regressions, target failures, old rules, exact text, no false warnings, one click, repeat, Ctrl+Z/Y/Stop. No duplicate samples requested."
+  },
+  "fix16_r4cancel_r9_summaryguard_build_record": {
+    "date": "2026-12-08",
+    "version": "1.0.1 FIX16 R4Cancel R9 SummaryGuard",
+    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
+    "parent": "fix16_r4cancel_r9_safenormalize_build_record",
+    "source_candidate": "fix16_r4cancel_r9_summaryguard_source_candidate",
+    "owner_readback": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_KetQua.zip",
+      "drive_id": "1KHgi_IU60IdYNJmmi0MeTa7afZP0GpO8",
+      "bytes": 1399397,
+      "sha256": "f110c08d8312a85598f6cf75d535bb0294a010b6f400ec942041b264de34bc8c",
+      "crc": "PASS",
+      "input_hash_matches": 12,
+      "output_hash_matches": 1,
+      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
+      "source_matches": 6,
+      "form_stream_matches": 12,
+      "this_document": "attributes only",
+      "readback_dotm_bytes": 1406376,
+      "readback_dotm_sha256": "b72d0494bf9e86cc16beccfdc270942a9aeabcbd889a1252af0fac2e2538b053"
+    },
+    "dotm": {
+      "bytes": 1439429,
+      "sha256": "43d9d4bc8254846109ee197cb541b8fa09d711765510522dc64dcabf80512664",
+      "vba_project_sha256": "f0c07266ed298dc55f904e5f2012446ddabdfeb38cf1de5a0ff296c6d90d21a2",
+      "opc_parts": 41,
+      "unchanged_parts": 40,
+      "ribbon_xml_unchanged": 2
+    },
+    "home": {
+      "bytes": 225280,
+      "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
+      "checks": "Exact bytes retained from R9 original"
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.1_FIX16_R4Cancel_R9_SummaryGuard_Universal_TEST.exe",
+      "drive_id": "1SNsTZXlkp5zRfJYxFvUtZRbqlVybBRfl",
+      "bytes": 34146816,
+      "sha256": "912acc3e861a73b29c8ee31279ecc3620a4f3aeab7d74e1ec3cf9f52038c4be6",
+      "embedded_payloads_verified": 38,
+      "unchanged_payloads_r9": 37,
+      "changed_payloads": [
+        "word_startup/QuangNV.dotm"
+      ],
+      "manifest_sha256": "efae9e98416ecad62d6464e545010f484adbee59f736c27fedcaaa16f4200df9",
+      "resource_count": 9,
+      "resources_identical_to_parent": true,
+      "authenticode_present": false,
+      "pe_machine": "i386",
+      "gui": true
+    },
+    "verification": {
+      "name": "QuangNV_FIX16_R4Cancel_R9_SummaryGuard_FullSetup_Verification.json",
+      "drive_id": "1z3HFOs_IW54QXPeMGxO4dgu-v-jNEQ4Q",
+      "bytes": 16401,
+      "sha256": "a13cda62491736c320fdc26abc58683b8dff3fe16e1adcce611e9384d7734073"
+    },
+    "tests": {
+      "go_linux": "PASS",
+      "go_vet_windows_386": "PASS",
+      "go_vet_windows_amd64": "PASS",
+      "go_crossbuild_windows_386": "PASS",
+      "word_runtime": "NOT_RUN",
+      "install_upgrade_rollback": "NOT_RUN",
+      "AV_final_EXE": "NOT_RUN",
+      "signing": "NOT_SIGNED"
+    },
+    "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes.",
+    "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates."
+  },
+  "fix16_r4cancel_r9_summaryguard_source_handover": {
+    "date": "2026-12-08",
+    "version": "1.0.1 FIX16 R4Cancel R9 SummaryGuard",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
+    "folder_drive_id": "1SXHxdDoY4ZFUXYKWEh1Pam-52BrxN9c1",
+    "archive": {
+      "name": "QuangNV_V1_FIX16_R4Cancel_R9_SummaryGuard_FullSetup_Source_Handover.zip",
+      "drive_id": "1h5ESzp_509qmKjucLfcOYQL7SusTgBdc",
+      "bytes": 14902105,
+      "sha256": "b42fabbef23260efa7bf7faf9225118b4cb227c33c5917c4e9cc0fd061e63ea9",
+      "entries": 497,
+      "manifest_verified": 496,
+      "crc": "PASS"
+    },
+    "drive_verification": "4/4 new files verified hash, size, parent and owner-only",
+    "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes."
+  },
+  "fix16_r4cancel_r9_summaryguard_owner_field_trial": {
+    "date": "2026-12-08",
+    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "build": "fix16_r4cancel_r9_summaryguard_build_record",
+    "next": "After applicable security assessment, test latest SummaryGuard Universal TEST in authorized Windows/Word environment on copies of S1/S2 long-summary samples, Demo ABC and prior regressions; verify exactly one correct rule per role, no lost text/rules, no false warnings, one click and repeat stability, Ctrl+Z/Y/Stop, existing functions. If failure, send corresponding progress.log and saved output; no need to resend prior originals. No release/OTA before acceptance/security gates.",
+    "limits": "Compiler report, normalized VBA source readback and structural packaging checks only; no p-code equivalence proof, Word runtime, actual line geometry, one-click/repeat stability, Undo/Redo/Stop, installation/rollback, final AV or signing not verified. Existing genuine warnings and protections remain. SummaryGuard protection covers classified named summary rules, not all unnamed lines or interruption cases. R9 original remains development base until owner acceptance; no official release/OTA/V2/AI changes."
   }
 }
