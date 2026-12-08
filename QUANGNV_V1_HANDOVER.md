@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 08/12/2026 — R9 ResetReview được chủ dự án báo chuẩn hóa OK nhưng Undo chưa đạt; chờ log cùng lượt, chưa sửa nguồn. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — V1 1.0.2 UndoReview đã lưu nguồn và BUILD; chờ biên dịch native VBA/C#, chưa có Full Setup EXE; Undo chuẩn hóa chưa nghiệm thu. Giữ nền chỉ định R9 gốc, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,14 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## V1 1.0.2 UndoReview — nguồn và bộ BUILD, 08/12/2026
+
+- Chủ dự án yêu cầu soát lại toàn bộ V1, đổi phiên bản 1.0.2 để phân biệt. Nền chỉ định R9 gốc giữ nguyên; lấy chính xác nguồn ResetReview đã được báo chuẩn hóa OK làm đối chiếu bảo toàn thuật toán. Đã soát 151 tệp nguồn (142 giữ nguyên, 9 đổi), 711 thủ tục VBA gốc (700 giữ nguyên, 11 đổi, thêm 8), giữ nguyên 24 thủ tục chuẩn hóa/đường kẻ, 38 mẫu, 2 Ribbon. Kiểm các đường gọi lệnh ghi của Home/COM và Ribbon; bổ sung kiểm soát UndoRecord native ở các đường chưa được bảo vệ, không thay AI model, không đổi V2/OTA. Đổi phiên bản nguồn bộ cài, manifest/resources và nhãn Ribbon thành 1.0.2.
+- Undo chuẩn hóa ResetReview chưa xác định nguyên nhân: chỉ thêm chẩn đoán u102_before_close/u102_after_settings, chưa có log đúng lượt lỗi; không khẳng định đã sửa. Các đường chỉnh sửa khác đã củng cố nhóm Undo và kiểm tra quyền sở hữu, có thể dừng thao tác khi không giữ được nhóm hợp lệ. Nghiệm thu Word thực tế chưa chạy.
+- Kiểm tra manifest SOURCE 481/481, BUILD 19/19, đầu vào 13/13; Go test Linux và vet Windows 386/amd64 đạt, 64 ca mô hình trạng thái trừu tượng. Chưa biên dịch native VBA/C#, chưa đóng Full Setup, chưa kiểm tra AV/ký số. Manifest payload 1.0.1 giữ nguyên để tránh đóng nhầm binary cũ dưới tên 1.0.2. Dự kiến thay DOTM, DLL Extras và nguồn Extras; chưa tích hợp.
+- Kho riêng [V1_1.0.2_UndoReview_20261208](https://drive.google.com/drive/folders/1lhGedOvdY0XNMErFbd7Dha1w9INSiGUg): [nguồn](https://drive.google.com/file/d/1kwzs2Hq0IaTPhTP7rU7qqVflsAR-MR-B/view), [BUILD](https://drive.google.com/file/d/1zRQ_dRAIv-tYIRtXZC03dxFjVAGUPPYB/view), [báo cáo](https://drive.google.com/file/d/15M2JSskURnE9VxSqENEyNt3rvgPwoBpI/view). 3/3 đọc lại đúng SHA-256, kích thước, thư mục và quyền chỉ chủ sở hữu. Chi tiết hash trong checkpoint.
+- Tiếp theo: sau đánh giá bảo mật, giải nén BUILD, lưu/đóng Word bình thường, chạy `BUILD_QuangNV_V1_1.0.2_UndoReview.cmd` trong môi trường phát triển Windows/Word được phép, nhập BUILD; gửi `QuangNV_V1_1.0.2_UndoReview_KetQua.zip`. Dừng nếu cảnh báo/lỗi, không nới bảo mật. Nếu có, gửi progress.log mới nhất đúng lượt lỗi Undo chuẩn hóa. Kiểm hai kết quả native trước đóng EXE TEST 1.0.2. Bản cài TEST mới nhất vẫn là 1.0.1 R9 ResetReview, chưa phát hành 1.0.2. Nghiệm thu Ctrl+Z/Y thực tế, lịch sử cũ, Dừng và hồi quy mọi lệnh ghi trong hai Ribbon/hai họ văn bản.
 
 ## V1-YC17 — Undo/Redo chung cho mọi thao tác sửa văn bản, 08/12/2026
 
