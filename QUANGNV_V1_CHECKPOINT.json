@@ -110,7 +110,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Owner explicitly reports Undo does not restore the original state. Treat 1.0.2 normalization Undo as FAILED, not accepted. Obtain same-run progress.log with u102_before_close/u102_after_settings and, if available, Word Undo menu/screen immediately after Ctrl+Z to distinguish actual native history fragmentation from saved-state representation. No duplicate document requested. Inspect only normalization transaction/Undo path; preserve ResetReview formatting and line algorithm. Correct failed paths only, native one-step Undo/Redo and earlier user history required. No release/OTA/V2 changes.",
-  "last_completed": "Rechecked exact three 1111 files and corrected earlier acceptance inference per explicit owner report. Saved representations match visually in LibreOffice but rule IDs differ; live Word Undo not accepted, root cause unconfirmed. No code changed.",
+  "last_completed": "Recorded owner post-Undo screenshot showing blue misplaced rule above agency header and absent visible summary rule; native Undo remains failed, exact cause pending same-run trace. No source or binary changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5243,6 +5243,13 @@
         ]
       },
       "render": "LibreOffice one-page PNG each, before vs attempted Undo pixel-identical at 1414x2000; after vs before 1462 differing pixels. This does not verify interactive Microsoft Word undo or prove a successful single Undo. IDs and names differ; ID differences alone do not establish the cause."
+    },
+    "owner_word_screenshot": {
+      "date": "2026-12-08",
+      "reported_state": "Undo sau chuẩn hóa",
+      "observations": "A blue horizontal rule appears above the agency header; no visible rule below the summary. Two dark header rules remain visible. This is direct visual evidence of abnormal appearance in the owner-reported post-Undo Word state, unlike the saved-document LibreOffice recheck.",
+      "limits": "Screenshot cannot establish the exact Undo stack, object identity, number of keystrokes, installed binary or sole technical cause. No same-run progress.log received yet. Do not infer that Word restored only a particular sequence of drawing operations.",
+      "classification": "NATIVE_UNDO_OWNER_REPORTED_FAILURE"
     }
   }
 }
