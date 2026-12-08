@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 08/12/2026 — V1 1.0.2 UndoReview đã lưu nguồn và BUILD; chờ biên dịch native VBA/C#, chưa có Full Setup EXE; Undo chuẩn hóa chưa nghiệm thu. Giữ nền chỉ định R9 gốc, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — V1 1.0.2 UndoReview đã đối chiếu VBA/C# và đóng gói Full Setup TEST; chưa nghiệm thu Word, lỗi Undo chuẩn hóa còn cần chẩn đoán. Giữ nền chỉ định R9 gốc, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,13 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## V1 1.0.2 UndoReview — Full Setup Universal TEST, 08/12/2026
+
+- Đã nhận ZIP kết quả 1.0.2: 6/6 mục CRC đạt, 13/13 đầu vào, 2/2 đầu ra đúng SHA-256, EXTRAS CSC EXIT 0, VBA EXIT 0, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE theo log. 6/6 module VBA đọc ngược khớp sau chuẩn hóa không đáng kể, ThisDocument chỉ thuộc tính, 12/12 luồng form nguyên byte. Extras DLL 179.200 byte, CLR i386 IL-only AnyCPU v4.0.30319; marker COM identity/Undo guard đúng. Không chứng minh tương đương p-code/IL hoặc thực thi Word.
+- Tích hợp đúng 3 payload DOTM, Extras DLL và Extras CS, 35/38 payload giữ nguyên ResetReview; kiểm byte 38/38. DOTM 38/41 part nguyên byte, đổi vbaProject.bin và nhãn phiên bản trong hai Ribbon. DLL Home và 38 mẫu giữ nguyên. PE 8/9 tài nguyên nguyên byte, manifest identity 1.0.2.0, manifest payload 1.0.2. Go test Linux, vet Windows 386/amd64, crossbuild GUI 386 đạt.
+- [Full Setup 1.0.2 Universal TEST](https://drive.google.com/file/d/1UDdLbO032BXLSlaLxJ88H1nqSq9D6CbT/view), 34.160.640 byte, SHA-256 `8eaaf8d9a9c2bc9adcdb51bfbadddceff6edc61e31cbf120549c1e2d80857491`; [nguồn tích lũy](https://drive.google.com/file/d/1eGZbMr_Tzf4xsv7AK6X7KWpnAM0Sc791/view), 14.885.213 byte, 498 mục, manifest 497/497, SHA-256 `3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c`; [báo cáo](https://drive.google.com/file/d/1Uw2JwwBPatskXxLz4Yt0nLIXYTftPDRA/view), [ZIP kết quả](https://drive.google.com/file/d/1UA7TNr8JXPVSODcb0tTO8y_HvEUiNDn6/view). Cả 4 tệp đã đối chiếu SHA-256, byte, thư mục và owner-only. [Kho riêng 1.0.2](https://drive.google.com/drive/folders/1lhGedOvdY0XNMErFbd7Dha1w9INSiGUg). Checkpoint v1_1_0_2_undoreview_build_record là TEST mới nhất.
+- Sau đánh giá bảo mật, thử trên bản sao mẫu cũ tại Windows/Word được phép: kiểm phiên bản cài và hiển thị, một Ctrl+Z/ Ctrl+Y cho từng lệnh ghi ở cả hai Ribbon/hai họ văn bản, giữ lịch sử cũ, Dừng có thể hoàn tác. Riêng lỗi Undo chuẩn hóa chưa xác định nguyên nhân: chỉ thêm chẩn đoán, giữ thuật toán ResetReview. Lấy progress.log cùng lượt nếu lỗi (u102_before_close/u102_after_settings), không gửi trùng mẫu, không yêu cầu biên dịch lại. Chưa nghiệm thu Word, cài đặt/nâng cấp/rollback, AV cuối, ký số. Không tắt bảo vệ, không phát hành chính thức/OTA, không đổi V2 hay AI model. R9 gốc vẫn là nền chỉ định, ResetReview là đối chiếu thuật toán.
 
 ## V1 1.0.2 UndoReview — nguồn và bộ BUILD, 08/12/2026
 
