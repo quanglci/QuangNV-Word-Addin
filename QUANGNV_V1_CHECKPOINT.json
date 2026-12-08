@@ -110,7 +110,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI.",
-  "last_completed": "ResetReview owner reports normalization works but Undo fails; saved Undo output has six line objects, read-only code review completed; root cause awaits same-run trace; no new patch.",
+  "last_completed": "ResetReview owner reports normalization OK but Undo fails; additional saved file has 3 new role rules, prior Undo output has 6; identical visible text, different shape IDs; same-run trace still needed. No code change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -4949,6 +4949,18 @@
       "V1-YC16"
     ],
     "next": "Collect latest same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot; examine NORMALIZE UNDO (r9reset_plan, r9reset_old_removed, r9reset_final, start, before_close, close/paired_close, end, undo_available, continuous) and NORMALIZE STATUS; if available capture Word Undo dropdown after successful normalization before pressing Undo on a copy. Do not request duplicate document, do not re-run on original. Distinguish partial native Undo vs disabled/missing or split history, diagnose before source change. Preserve exact ResetReview formatting source as reference for this targeted Undo fix; R9 original remains designated development base unless owner explicitly changes. Ctrl+Z once must restore pre-normalization including original lines, Ctrl+Y restores normalized result; prior user history and Stop preserved; no simulated success, keyboard interception, UndoClear or automatic undo. No release/OTA/V2/AI.",
-    "privacy": "Only structural/status metadata; no raw user document or log saved to GitHub."
+    "privacy": "Only structural/status metadata; no raw user document or log saved to GitHub.",
+    "additional_file_evidence": {
+      "zip_crc": "PASS",
+      "xml_main_paragraphs": 20,
+      "visible_w_t_characters": 1251,
+      "tables": 1,
+      "logical_drawingml_anchors": 3,
+      "recognized_roles": 3,
+      "old_line_shapes": 0,
+      "paragraph_borders": 0,
+      "visible_text_equal_to_prior_undo_file": true,
+      "qualification": "Newly supplied saved output contains all three new role lines and no old lines. IDs differ from prior six-line Undo output; not a verified same-run before/after pair. No same-run progress log or confirmed Undo command sequence, no inference of native Undo history from DOCX alone."
+    }
   }
 }
