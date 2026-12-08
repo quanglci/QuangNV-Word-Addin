@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security assessment, test 1.0.2 UndoReview Universal TEST in authorized Windows/Word environment on copies of prior samples. Confirm displayed/installed version; Ctrl+Z once restores full pre-command state and Ctrl+Y restores result, prior history retained, Stop recoverable, for normalization and all document-write commands in both ribbons and document families. Collect same-run progress.log (including u102_before_close/u102_after_settings) for normalization Undo; no duplicate originals. If issues remain isolate and patch only failed paths. No official release/OTA before acceptance/security gates.",
-  "last_completed": "1.0.2 UndoReview compiler reports and source readback verified, Full Setup TEST 38/38 payloads, 35 unchanged from ResetReview; four new artifacts privately archived and verified. Undo native acceptance pending.",
+  "next": "Confirm single Ctrl+Z, then single Ctrl+Y on copy of test sample and check prior user history. Continue V1-YC17 regression of all document-changing commands, both ribbons and document families; send same-run progress.log if Undo anomaly persists. Keep 1.0.2 TEST unchanged unless a failed path is identified and owner directs patch. No release/OTA/V2 changes.",
+  "last_completed": "1.0.2 UndoReview: compared three supplied 1111 saved states; before and Undo normalized document XML and related checked parts match, three lines each and text preserved. Single-step native Undo/Redo and full regression remain unconfirmed. No source change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5182,9 +5182,35 @@
   },
   "v1_1_0_2_undoreview_owner_field_trial": {
     "date": "2026-12-08",
-    "stage": "READY_FOR_OWNER_FIELD_TRIAL / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "POSITIVE_1111_SAVED_STATE_RESTORATION_EVIDENCE / ONE_STEP_REDO_AND_FULL_REGRESSION_PENDING / NOT_RELEASED",
     "build": "v1_1_0_2_undoreview_build_record",
     "next": "After applicable security assessment, test 1.0.2 UndoReview Universal TEST in authorized Windows/Word environment on copies of prior samples. Confirm displayed/installed version; Ctrl+Z once restores full pre-command state and Ctrl+Y restores result, prior history retained, Stop recoverable, for normalization and all document-write commands in both ribbons and document families. Collect same-run progress.log (including u102_before_close/u102_after_settings) for normalization Undo; no duplicate originals. If issues remain isolate and patch only failed paths. No official release/OTA before acceptance/security gates.",
     "limits": "Compiler report, normalized VBA source readback, static CLR metadata and COM/guard marker checks, structural packaging only; not proof of p-code or C# source-to-IL equivalence. Native Word runtime, installation/upgrade/rollback, Undo/Redo/Stop, final AV and signing unverified. Normalization Undo cause remains unresolved: only diagnostic changes in that transaction. Preserve security protections, stop on warnings. V2, AI models and OTA publication unchanged. R9 original remains designated development base; ResetReview formatting remains protected."
+  },
+  "v1_1_0_2_undoreview_owner_1111_three_state_evidence_20261208": {
+    "date": "2026-12-08",
+    "status": "SAVED_OUTPUT_RESTORATION_MATCH / NORMALIZATION_AND_UNDO_SAMPLE_POSITIVE / NATIVE_SINGLE_STEP_AND_REDO_UNCONFIRMED",
+    "build": "v1_1_0_2_undoreview_build_record",
+    "requirement": "V1-YC17",
+    "evidence": {
+      "sequence": [
+        "before normalization",
+        "after normalization",
+        "after Undo"
+      ],
+      "all_three": {
+        "visible_w_t_characters": 1251,
+        "main_paragraphs": 17,
+        "tables": 1,
+        "logical_line_shapes": 3,
+        "visible_text_equal": true,
+        "no_missing_or_duplicate_lines": true
+      },
+      "before_vs_after": "document.xml differs after excluding volatile revision/object identifiers; new rule IDs, geometry changes",
+      "before_vs_undo": "Canonical XML equality for word/document.xml, word/settings.xml, word/header1.xml, word/endnotes.xml and word/footnotes.xml after excluding volatile revision IDs, paragraph/text/anchor/edit identifiers, and numeric suffixes of identified QuangNV line names. Original role line geometry restored, no six-line duplication; file bytes and object IDs need not match.",
+      "limits": "Structural comparison of three owner-supplied saved states; not an instrumented same-session Word test. Number of Ctrl+Z presses, installed build hash, same-run log, redo, prior Undo history and other commands are not independently established."
+    },
+    "next": "Confirm single Ctrl+Z, then single Ctrl+Y on copy of test sample and check prior user history. Continue V1-YC17 regression of all document-changing commands, both ribbons and document families; send same-run progress.log if Undo anomaly persists. Keep 1.0.2 TEST unchanged unless a failed path is identified and owner directs patch. No release/OTA/V2 changes.",
+    "privacy": "Only structural/status metadata; no raw documents or text uploaded to GitHub."
   }
 }
