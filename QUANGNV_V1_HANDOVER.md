@@ -1,6 +1,6 @@
 # QUANGNV V1 — SỔ DỰ ÁN VÀ BÀN GIAO RIÊNG
 
-**Cập nhật mốc 08/12/2026 — R9 ResetReview đã đối chiếu kết quả biên dịch, đóng gói Full Setup TEST, chưa nghiệm thu Word. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
+**Cập nhật mốc 08/12/2026 — R9 ResetReview được chủ dự án báo chuẩn hóa OK nhưng Undo chưa đạt; chờ log cùng lượt, chưa sửa nguồn. Giữ R9 gốc làm nền chỉ định, không phát hành.** Chủ dự án trực tiếp quyết định mọi công việc. Đây là nhánh V1, không phải LCI Office 2.0/V2.
 
 ## 1. Mở lại dự án
 
@@ -9,6 +9,12 @@ MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_
 ```
 
 Đọc [checkpoint V1 mới nhất](./QUANGNV_V1_CHECKPOINT.json) trước khi làm. Kho riêng [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). Không dùng checkpoint/nguồn V2 để sửa V1, không trộn nhánh. V2 có [sổ bàn giao riêng](./QUANGNV_V2_HANDOVER.md).
+
+## R9 ResetReview — chuẩn hóa OK, Undo chưa đạt, 08/12/2026
+
+- Chủ dự án xác nhận chuẩn hóa đã OK nhưng không Undo về trước chuẩn hóa. Tệp kết quả Undo kiểm CRC đạt, 20 đoạn XML chính, 1.251 ký tự w:t, 1 bảng, 6 đối tượng đường kẻ thực (không đếm lặp biểu diễn VML): 3 đường tên vai trò QuangNV neo tại đoạn chữ và 3 đường khác neo tại đoạn trắng; không viền đoạn. Phù hợp khả năng hoàn tác một phần, chưa chứng minh thứ tự thao tác hoặc nguyên nhân duy nhất; chưa có log cùng lượt và xác minh bản cài trên máy.
+- Đã đọc đúng Module1.bas ResetReview (hash khớp checkpoint), kiểm QNV16N_NormalizeOwned/CloseLive/CloseOwned/UndoState và QNV16R9_FinalRules: nhóm Undo native được mở, kiểm danh tính và đóng; tạo đường mới rồi xóa đường cũ. Chỉ kiểm được trạng thái nhóm, chưa chứng minh mọi thao tác vào cùng một mục lịch sử Word. Không sửa thuật toán bố cục/đường kẻ đang được báo chạy OK, chưa thay mã hay tạo bản cài.
+- Tiếp theo: lấy progress.log mới nhất trong %LOCALAPPDATA%\QuangNV\ProgressPilot, đối chiếu NORMALIZE UNDO/STATUS, r9reset_plan/old_removed/final, before_close/close/end/undo_available/continuous. Nếu có, xem danh sách Undo của Word ngay sau chuẩn hóa trên bản sao. Không yêu cầu gửi trùng văn bản, không chạy lại trên gốc. Chỉ sửa phạm vi hoàn tác: Ctrl+Z một lần phục hồi toàn bộ trước chuẩn hóa, Ctrl+Y phục hồi kết quả, giữ lịch sử trước và Dừng; không chặn phím, UndoClear/tự Undo, ép thành công hay nới bảo mật. Chưa nghiệm thu đầy đủ; không phát hành, OTA, V2, AI. R9 gốc vẫn là nền được chỉ định, giữ chính xác thuật toán ResetReview làm đối chiếu sửa Undo. Chỉ lưu metadata, không lưu tệp thô.
 
 ## R9 ResetReview — Full Setup Universal TEST, 08/12/2026
 
