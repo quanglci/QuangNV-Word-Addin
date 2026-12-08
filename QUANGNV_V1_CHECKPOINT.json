@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After applicable security checks, with real Word documents saved and closed, extract all files of Undo Alternative TEST V2 together, run QuangNV_Undo_Alternative_V2.vbs in the authorized environment, return QuangNV_Undo_Alternative_Result_V2.log. A/E/F/G/H plus I (role XML insertion without old drawing). Separate raw formatting/anchor-marker differences, visible text/format and geometry from actual native Undo; prior sentinel in body away from drawing anchors. Only owned synthetic documents can be edited/undone. A content or geometry failure cannot pass acceptance even if Undo/Redo succeeds; E is a control using default line appearance. If no valid create AND replacement path, do not integrate. Preserve UndoReview normalization, no UndoFix1 flicker approach; no real-document automatic Undo, key interception, history clearing, security changes, V2/AI/OTA/release changes. No duplicate originals or logs requested.",
-  "last_completed": "Alternative probe A passed; E/F stopped before Undo, G/H prior sentinel failed. Revised V2 diagnostic with body sentinel, separate semantic/raw comparison and measured Undo on owned scratch even when pre-gate fails, privately archived; no production changes.",
+  "next": "Use exact archived UndoReview source as implementation reference (not failed flickering UndoFix1). Restrict changes to live administrative normalization rule insertion and final settling. Generate fully formatted floating line XML from existing computed geometry, assign collision-safe IDs/names, use collapsed Range.InsertXML; no post-insert Shape property setters. Retain existing classification, stage/verify-new-before-delete-old, text guards, Stop and ownership checks. In final settle, if geometry requires correction, stage a new complete XML line, validate it, delete only previously owned staged line, rebind inventory/reference and revalidate; do not use Width/Left/Top setters. Preserve paragraph marks and spacing explicitly, since F showed raw paragraph format change; validate actual formatting and anchors, unrelated shapes, multiple/repeated normalization, original and long summary, dispatch, Party and both ribbons. Reuse existing ScreenUpdating=False behavior. No production patch or EXE yet; compile/readback and integrated Word Undo/Redo regression required. No more standalone probe requested for already tested alternatives. Preserve existing features and prior history, no forced Undo, keyboard interception, UndoClear or weakening security; no OTA/V2/AI changes or release.",
+  "last_completed": "Alternative V2 native log: F and G pass Undo/Redo/prior history; F raw formatting discrepancy recorded. Selected preformatted floating XML + verified old-shape deletion, including setter-free final settle. Source review performed; production unchanged.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5645,7 +5645,7 @@
   },
   "v1_1_0_2_undo_alternative_owner_authorization_20261208": {
     "date": "2026-12-08",
-    "status": "OWNER_APPROVED_ALTERNATIVE_APPROACH / NATIVE_PROBE_PENDING / NO_PRODUCTION_PATCH",
+    "status": "OWNER_APPROVED / FG_SELECTED_AFTER_NATIVE_PROBE / PRODUCTION_IMPLEMENTATION_PENDING",
     "owner_request": "vậy theo phương án của bạn đi, nhưng đảm bảo ko ảnh hưởng tới các chức năng đã hoạt động theo đúng yêu cầu",
     "reference": "v1_1_0_2_undo_shape_reproducer_20261208",
     "implementation_reference": "v1_1_0_2_undoreview_build_record",
@@ -5697,5 +5697,34 @@
     },
     "next": "After applicable security checks, with real Word documents saved and closed, extract all files of Undo Alternative TEST V2 together, run QuangNV_Undo_Alternative_V2.vbs in the authorized environment, return QuangNV_Undo_Alternative_Result_V2.log. A/E/F/G/H plus I (role XML insertion without old drawing). Separate raw formatting/anchor-marker differences, visible text/format and geometry from actual native Undo; prior sentinel in body away from drawing anchors. Only owned synthetic documents can be edited/undone. A content or geometry failure cannot pass acceptance even if Undo/Redo succeeds; E is a control using default line appearance. If no valid create AND replacement path, do not integrate. Preserve UndoReview normalization, no UndoFix1 flicker approach; no real-document automatic Undo, key interception, history clearing, security changes, V2/AI/OTA/release changes. No duplicate originals or logs requested.",
     "privacy": "Only structural/status metadata in GitHub; no raw documents/logs."
+  },
+  "v1_1_0_2_undo_alternative_selected_20261208": {
+    "date": "2026-12-08",
+    "status": "FG_INSERTXML_SELECTED / NATIVE_SYNTHETIC_CREATION_AND_REPLACEMENT_PASS / PRODUCTION_IMPLEMENTATION_PENDING",
+    "owner_request": "vậy bẠN LỰA CHỌN PHƯƠNG ÁN TỐI ƯU NHẤT ĐI",
+    "parent": "v1_1_0_2_undo_alternative_probe_v2_20261208",
+    "owner_approval": "v1_1_0_2_undo_alternative_owner_authorization_20261208",
+    "log": {
+      "name": "QuangNV_Undo_Alternative_Result_V2.log",
+      "sha256": "5017d61ecddf3948a3aa2c64292bfad8283d2436564be8b50896f4f642e1229f",
+      "word": "16.0 build 16.0.20625",
+      "results": {
+        "A_TEXT": "PASS_UNDO_REDO_PRIOR_HISTORY",
+        "E_ADDLINE_ONLY": "PASS_UNDO_REDO_PRIOR_HISTORY; default blue 1.5pt and displaced summary, unsuitable appearance",
+        "F_XML_INSERT": "PASS_UNDO_REDO_PRIOR_HISTORY; 3 black 0.5pt lines, expected geometry, visible text equal; raw formatting key differs P:0:11:0 vs P:0:12:0",
+        "G_XML_REPLACE": "PASS_UNDO_REDO_PRIOR_HISTORY; visible and raw text equal; 3 red old lines restored by Undo and new black lines restored by Redo",
+        "H_XML_PARAGRAPH_REPLACE": "CASE_ERROR Expected one old drawing-only run; no Undo result",
+        "I_XML_PARAGRAPH_INSERT": "CASE_ERROR record depth became 0 after first paragraph XML operation"
+      },
+      "qualification": "External COM synthetic probe on one Word build, not integrated VBA or keyboard Undo acceptance. F raw formatting difference must not be silently ignored. H inconclusive; I observed record closure."
+    },
+    "selection": "F+G, collapsed Range.InsertXML with preformatted floating line and staged old-shape deletion; not whole-paragraph XML replacement or any live shape property setters.",
+    "source_review": {
+      "reference_archive_sha256": "3c6491757337016ddf23f3442c30a1dfea662687ebdb40373a44a3140128985c",
+      "module_sha256": "a0a2c73f033ed3fb4cb25ebac9286888af8bf64e63542032c75038af9078f626",
+      "findings": "QNV16R9_CreateReplacement uses AddLine plus geometry/style setters at source lines 21968–21996; QNV16R9_FinalRules stages replacements, commits deletion of classified old shapes, compacts layout, then directly sets Width/Left/Top in settle (21565–21579). Both active sites must avoid setters. Keep QNV16R9_RuleTarget calculations unchanged; retain unused/other paths unless verified call graph shows relevant risk."
+    },
+    "next": "Use exact archived UndoReview source as implementation reference (not failed flickering UndoFix1). Restrict changes to live administrative normalization rule insertion and final settling. Generate fully formatted floating line XML from existing computed geometry, assign collision-safe IDs/names, use collapsed Range.InsertXML; no post-insert Shape property setters. Retain existing classification, stage/verify-new-before-delete-old, text guards, Stop and ownership checks. In final settle, if geometry requires correction, stage a new complete XML line, validate it, delete only previously owned staged line, rebind inventory/reference and revalidate; do not use Width/Left/Top setters. Preserve paragraph marks and spacing explicitly, since F showed raw paragraph format change; validate actual formatting and anchors, unrelated shapes, multiple/repeated normalization, original and long summary, dispatch, Party and both ribbons. Reuse existing ScreenUpdating=False behavior. No production patch or EXE yet; compile/readback and integrated Word Undo/Redo regression required. No more standalone probe requested for already tested alternatives. Preserve existing features and prior history, no forced Undo, keyboard interception, UndoClear or weakening security; no OTA/V2/AI changes or release.",
+    "limits": "Decision and source review only; no production source, compilation, installer, runtime acceptance or release. Exact prior build remains archived; UndoFix1 rejected."
   }
 }
