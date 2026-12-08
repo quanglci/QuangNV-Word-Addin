@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner reports live Ctrl+Z keeps nearly all normalized formatting, introduces blue misplaced line and loses visible summary rule. Same-run log family has 10 STATUS2 runs with owned record level1, paired close0, closed level0, Undo enabled; does not trace actual keystroke or contents of native Undo stack. Exact saved three-state XML shows prior and attempted-Undo summary shape blue #156082 1.5pt at -96.45pt vertical paragraph offset, normalized black 0.5pt +50.55pt; saved evidence must not override owner live failure. Use a distinct formatting sentinel in a disposable copy (e.g. body/title font size/color different from normalized target), capture before and after, run normalization once, then Ctrl+Z once without intervening Save As or edits. Observe Undo dropdown top entry and whether sentinel format, shape state and prior history return; then Ctrl+Y. If necessary use read-only live shape inspection with owner-approved diagnostic, not automatic undo/keyboard interception. Only patch proven failed Undo path; preserve normalization algorithm and safety, V2/OTA/AI model unchanged. No release.",
-  "last_completed": "Reviewed all 10 latest 1.0.2 log traces, exact saved summary rule properties, and Undo source. Group closure confirmed, actual restoration still owner-reported failed; no confirmed root cause and no code changes.",
+  "next": "Use exact latest three-file regression as authoritative: before Arial body, no drawing objects; normalized Times New Roman body and 3 newly created rules; Undo leaves same body formatting and same 3 object IDs, changes summary geometry/style only. Native undo failure is confirmed, not a rendering issue. Investigate/fix Word Undo transaction behavior around last shape creation/formatting and any post-close edits; group state is not sufficient. Preserve successful normalization geometry and other V1 functionality, avoid automatic Undo/keyboard interception/UndoClear. Native one-step Undo must restore Arial and remove all 3 newly created rules, Redo restore normalized state, retain prior history. No further duplicate sample or log requested. No code change, no release/OTA/V2/AI changes in this evidence milestone.",
+  "last_completed": "Exact latest three files prove incomplete Undo: 16 font records remain normalized, all three new shape IDs persist, last summary rule reverts style and position only. Latest log confirms group closure, not restoration. Source and binaries unchanged.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -5182,7 +5182,7 @@
   },
   "v1_1_0_2_undoreview_owner_field_trial": {
     "date": "2026-12-08",
-    "stage": "OWNER_REPORTED_NORMALIZATION_UNDO_FAILED / LOG_REVIEWED / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
+    "stage": "CONFIRMED_PARTIAL_UNDO_IN_SAVED_DOCUMENT / NOT_RUNTIME_ACCEPTED / NOT_RELEASED",
     "build": "v1_1_0_2_undoreview_build_record",
     "next": "After applicable security assessment, test 1.0.2 UndoReview Universal TEST in authorized Windows/Word environment on copies of prior samples. Confirm displayed/installed version; Ctrl+Z once restores full pre-command state and Ctrl+Y restores result, prior history retained, Stop recoverable, for normalization and all document-write commands in both ribbons and document families. Collect same-run progress.log (including u102_before_close/u102_after_settings) for normalization Undo; no duplicate originals. If issues remain isolate and patch only failed paths. No official release/OTA before acceptance/security gates.",
     "limits": "Compiler report, normalized VBA source readback, static CLR metadata and COM/guard marker checks, structural packaging only; not proof of p-code or C# source-to-IL equivalence. Native Word runtime, installation/upgrade/rollback, Undo/Redo/Stop, final AV and signing unverified. Normalization Undo cause remains unresolved: only diagnostic changes in that transaction. Preserve security protections, stop on warnings. V2, AI models and OTA publication unchanged. R9 original remains designated development base; ResetReview formatting remains protected."
@@ -5307,5 +5307,87 @@
     "source_review": "QNV16N_NormalizeOwned opens native UndoRecord and restores application flags after close; QNV16R9_CreateReplacement calls AddLine then assigns name, geometry, anchor, wrap and style; QNV16R9_FinalRules creates/validates new lines then deletes classified old lines and settles geometry. No evidence proving a specific native drawing or post-close operation fragmented history. No code change.",
     "next": "Owner reports live Ctrl+Z keeps nearly all normalized formatting, introduces blue misplaced line and loses visible summary rule. Same-run log family has 10 STATUS2 runs with owned record level1, paired close0, closed level0, Undo enabled; does not trace actual keystroke or contents of native Undo stack. Exact saved three-state XML shows prior and attempted-Undo summary shape blue #156082 1.5pt at -96.45pt vertical paragraph offset, normalized black 0.5pt +50.55pt; saved evidence must not override owner live failure. Use a distinct formatting sentinel in a disposable copy (e.g. body/title font size/color different from normalized target), capture before and after, run normalization once, then Ctrl+Z once without intervening Save As or edits. Observe Undo dropdown top entry and whether sentinel format, shape state and prior history return; then Ctrl+Y. If necessary use read-only live shape inspection with owner-approved diagnostic, not automatic undo/keyboard interception. Only patch proven failed Undo path; preserve normalization algorithm and safety, V2/OTA/AI model unchanged. No release.",
     "privacy": "Store only diagnostic metadata and findings, no raw log/documents."
+  },
+  "v1_1_0_2_undoreview_confirmed_partial_undo_20261208": {
+    "date": "2026-12-08",
+    "status": "CONFIRMED_PARTIAL_UNDO_IN_SAVED_DOCUMENT / ROOT_CAUSE_NOT_YET_PROVEN / NOT_ACCEPTED",
+    "build": "v1_1_0_2_undoreview_build_record",
+    "requirement": "V1-YC17",
+    "files": [
+      {
+        "name": "1111_trước chuẩn hóa(2).docx",
+        "bytes": 18551,
+        "sha256": "76649bb5c8cef136c37eac8e8305c92a4b19b2fcc993afedbf5767977cd3dec0",
+        "rules": 0,
+        "body_font": "Arial"
+      },
+      {
+        "name": "1111_sau chuẩn hóa(3).docx",
+        "bytes": 24934,
+        "sha256": "fb4605e868a879de9be577f69d9e712a6b1ddb1aadb5243a520f6f22f9bd327f",
+        "rules": 3,
+        "body_font": "Times New Roman"
+      },
+      {
+        "name": "1111_undo sau chuẩn hóa(2).docx",
+        "bytes": 24739,
+        "sha256": "7743dec18ef14279afecd19e6bd80c3c0aa3fffae80f3479fa46797fb52c576a",
+        "rules": 3,
+        "body_font": "Times New Roman"
+      }
+    ],
+    "evidence": {
+      "crc": "3/3 PASS",
+      "visible_text_chars": 1251,
+      "paragraphs": 17,
+      "tables": 1,
+      "main_document_xml_without_drawings_and_volatile_ids": "after and attempted Undo exactly identical; before differs in 16 Arial rFonts records (including 11 body text runs and 5 paragraph mark formats); original has zero DrawingML anchors and VML shapes, after and Undo same three IDs.",
+      "shape_ids_after_and_undo": [
+        1482253784,
+        2110978008,
+        1964929128
+      ],
+      "summary": {
+        "after": {
+          "color": "000000",
+          "weight_pt": 0.5,
+          "x_pt": 179.9,
+          "y_pt": 50.55
+        },
+        "undo": {
+          "color": "156082",
+          "weight_pt": 1.5,
+          "x_pt": 94.9,
+          "y_pt": -96.45
+        }
+      },
+      "render": {
+        "engine": "LibreOffice",
+        "page_count_each": 1,
+        "pixel_dimensions": [
+          1414,
+          2000
+        ],
+        "different_pixels_before_after": 188651,
+        "different_pixels_before_undo": 189141,
+        "different_pixels_after_undo": 1462
+      },
+      "qualification": "These are the newest exact filenames and supersede earlier comparisons as acceptance evidence. Actual before has no lines; blue line after Undo is NOT an original rule. Saved-state data proves incomplete restoration; precise native Undo stack/sole triggering API not proven."
+    },
+    "latest_log": {
+      "name": "progress(7).log",
+      "sha256": "2a4ea198b1405a5d2c5e2eadd26544c3e3ddf7e62d575535276a6b390b2ba41c",
+      "trace_count": 13,
+      "all_13_status2": true,
+      "latest": "2026-12-08T08:21:07",
+      "latest_old_removed": 0,
+      "qualification": "All marker-bearing traces closed own record and report Undo enabled; latest trace matches no-old-lines pattern, exact file-to-run association not independently established."
+    },
+    "source_review": {
+      "module_sha256": "a0a2c73f033ed3fb4cb25ebac9286888af8bf64e63542032c75038af9078f626",
+      "scope": "QNV16N_NormalizeOwned, QNV16N_CloseLive, QNV16R9_CreateReplacement, QNV16R9_FinalRules. AddLine then applies geometry/style on live doc; owner record checks pass, but latest summary remains same ID with properties reverted. Suspect native shape-operation Undo granularity; not proven sole cause."
+    },
+    "next": "Use exact latest three-file regression as authoritative: before Arial body, no drawing objects; normalized Times New Roman body and 3 newly created rules; Undo leaves same body formatting and same 3 object IDs, changes summary geometry/style only. Native undo failure is confirmed, not a rendering issue. Investigate/fix Word Undo transaction behavior around last shape creation/formatting and any post-close edits; group state is not sufficient. Preserve successful normalization geometry and other V1 functionality, avoid automatic Undo/keyboard interception/UndoClear. Native one-step Undo must restore Arial and remove all 3 newly created rules, Redo restore normalized state, retain prior history. No further duplicate sample or log requested. No code change, no release/OTA/V2/AI changes in this evidence milestone.",
+    "privacy": "Metadata only; no raw documents/logs shared."
   }
 }
