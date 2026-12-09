@@ -6176,5 +6176,36 @@
     "scope": "Four original C# patch files and two PNG icon assets byte-identical to FIX1 review. New release_version.go.patch changes only local version constant to 1.0.4, isolated text application passed. Installer manifest and PE metadata remain pending actual validated DLL/build; no fabricated binary or digest. No changes to print algorithm or existing other features.",
     "blockers": "Linux environment has no native C# .NET Framework/WPF compiler or Word runtime. Prior Drive security warning on exact parent archive is unresolved. UI-only scope does not establish safety. No full installer, DLL, native tests or OTA produced.",
     "next": "Resume authorized safe-input verification and native build/test process; after verified DLL, update installer manifest and PE version metadata to 1.0.4, preserve unaffected payloads, verify actual full setup before delivery. Retain original checkpoints and existing release pointers; no V2, AI, Analytics or OTA changes."
+  },
+  "v1_1_0_4_native_build_tool_ready_20261209": {
+    "date": "2026-12-09",
+    "version": "1.0.4",
+    "status": "BUILD_TOOL_READY / OWNER_NATIVE_COMPILER_READBACK_PENDING / NO_FULL_SETUP",
+    "parent": "v1_1_0_4_owner_version_change_source_review_20261209",
+    "base_sha256": "b2f8218d8b5137d6f12a2d4a1acd14ec9d509ce12c3cc93e555f7902b81fa46f",
+    "approved_patch_sha256": "9ba9a45accc95185c2693899ebadd360d016dd9f1341196ffb5c86e61d23d29a",
+    "security": "Owner reports Kaspersky clean scan of resupplied source and supplies screenshot. This is owner-side evidence, not independent attestation or proof of a false positive. New unsigned build tool not independently scanned. No security setting changed or bypass requested.",
+    "scope": "Exact approved four C# patches; 10/14 inputs byte-identical to previous build. New receipt QNV104 includes completion=6. Send unchanged, embedded icon matches approved PNG, original COM identity audit preserved. No new features, install, registry, Word launch, actual print, V2, AI, Analytics, OTA.",
+    "folder_drive_id": "1aOKxEI-aXwL7ZF06ElMvBRxONOIuX7AX",
+    "build_tool": {
+      "id": "1KK2hey1WfrUOMkOHu8mjTo0Oc6O9O-h_",
+      "name": "QuangNV_V1_1.0.4_BUILD_TEST.exe",
+      "bytes": 3887616,
+      "sha256": "8e255bf1bd99e0dd072e6f018b5d4fe781a43060c291561b2b9c20193938f719",
+      "verified": true,
+      "pe": "Windows GUI i386 unsigned"
+    },
+    "source": {
+      "id": "1uXPIBMLm6mGjkPHyed4q7SRhwUBxUBCM",
+      "name": "QuangNV_V1_1.0.4_BUILD_Source_Handover.zip",
+      "bytes": 2482838,
+      "sha256": "a0b8d463c4fd3b6efb28930512d15ce4bd4bd17a7400ad87074ebd99edb4dabe",
+      "verified": true,
+      "entries": 26,
+      "manifest_verified": 25
+    },
+    "input_manifest_sha256": "7ea6fb5814ee2f512cc58a48a5bd0545a9d40737ffbb8a5267126ba65676053e",
+    "tests": "133/133 base, 9/9 approved patch, 38/38 prior build kit manifest verified. Four exact patch applications. Go Windows 386/amd64 vet and Windows GUI386 cross-build PASS. Native compilation and x86/x64 self-tests pending.",
+    "next": "Owner runs exact BUILD_TEST.exe on authorized Windows with normal security checks enabled, accepts build-only confirmation, sends QuangNV_V1_1.0.4_KetQua.zip. Do not install from build kit. Verify native results, exact input manifest and output hashes, COM audit and x86/x64 self-tests. Then package Full Setup TEST with only Home DLL replacement and required local version metadata. No OTA or official release until authorized; existing release pointer unchanged."
   }
 }
