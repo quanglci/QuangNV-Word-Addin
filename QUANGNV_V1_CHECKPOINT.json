@@ -6416,4 +6416,49 @@
     "limitations": "Plain recognition conservative (no complex objects, ambiguous cases stay original path); screenshot runtime not reproduced. Success distinction includes explicit operator confirmation for driver uncertainty. Very small screens may need accessible fallback. User-reported Kaspersky scan clean, provider warning not independently resolved; direct upload verified and static source review only. No old binary execution. No V2/AI/Analytics/OTA changes.",
     "next": "Run CSharp_BUILD_TEST.exe on permitted Windows with unchanged protections, return QuangNV_V1_1.0.5_CSharp_KetQua.zip even on failure. VBA Module1 requires native compile/readback on separate trusted exact baseline DOTM copy SHA 6d37308d9a6f869efab5ab0f3857af5abfa827bbf88e8d47b65310ff4a978dc4, no change to installed Word/permissions. Native VBA helper not supplied in this milestone. After verified native readback, package Full Setup 1.0.5 TEST preserving unaffected payloads, verify 38 templates/Undo/Redo/Stop/print/A5/DPI and existing security gates."
   }
+,
+  "v1_1_0_5_csharp_readback_vba_build_ready_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.5",
+    "parent": "v1_1_0_5_source_candidate_20261209",
+    "status": "CSHARP_NATIVE_READBACK_PASS / VBA_BUILD_TOOL_READY / NO_FULL_SETUP",
+    "csharp_readback": {
+      "id": "16EXY6CPw9IORXbUDC0ySX2fJd0gTI0FA",
+      "name": "QuangNV_V1_1.0.5_CSharp_KetQua.zip",
+      "bytes": 134001,
+      "sha256": "1d8cf3dc8a3d96c754fbc1502ca282b3e80c7eadbeb6079c3043e01ac68c5b49",
+      "entries": 8,
+      "crc": "PASS",
+      "input_hashes": "22/22 exact match to source candidate",
+      "dll": {
+        "bytes": 303104,
+        "sha256": "d18d9105df2f4dd0cec8d29579a48ab37a08fe5c5bbaa9b1af0256d8a0959459",
+        "managed": "ILONLY PE32 AnyCPU"
+      },
+      "owner_logs": "Both x86/x64 HOME_AUDIT_PASS old_callbacks=25 added=0 existing_COM_identity=unchanged all_ribbon=exact exported_types=unchanged; QNV105_SELF_TEST_PASS plans=6000 invalid=7 renders=12 statuses=24 parity=6000 monitor=20 preview=4 ribbon=1 scroll=4 completion=6 new_checks=55; CS0618 only; not Word/print runtime."
+    },
+    "vba_build_source": {
+      "id": "1l0oSmT5bHxiP70Bcg1HhMz-9OC6Qhu1T",
+      "name": "QuangNV_V1_1.0.5_VBA_BUILD_Source_Handover.zip",
+      "bytes": 231387,
+      "sha256": "1bd70557cafe668eaf119174f4217b054d4c976694625580c42c7c1bf4500a28",
+      "entries": 16,
+      "manifest": "15/15 verified",
+      "inputs": "10 hashes: BuildVBA.vbs and 9 exact source/form files, only Module1 changed from UndoFix2",
+      "module1_sha256": "38560fd007a272cbd813d0944512f5d1f0074c1f634b7da52f44082b90126b21"
+    },
+    "vba_tool": {
+      "id": "1SGnv3vWv-2OwPL3-V1Dif60P8igNC3Ri",
+      "name": "QuangNV_V1_1.0.5_VBA_BUILD_TEST.exe",
+      "bytes": 3393536,
+      "sha256": "817bcb9f5f3883db9ed3930f188b4462a924576a39a6fe431b63025103813415",
+      "tests": "Go vet Windows 386/amd64 and crossbuild GUI386 PASS, native Windows/Word NOT_RUN",
+      "scope": "Fresh non-installed developer template; compile-only; exports six components, including form resources; checks exact input hashes; no macro invocation, no registration, no persistent security policy change, no inherited EXE/DLL/DOTM embedded; stops if access or security blocked. Unsigned."
+    },
+    "storage": {
+      "folder_id": "1lfERK6okIZcFCBXo5NJKzcS4BdRTNqzv",
+      "verified": "3/3 size/SHA-256/owner-only/parent verified"
+    },
+    "next": "Do not rerun C# build. Owner closes Word, runs VBA BUILD TEST in permitted Windows/Word environment without changing protection; return QuangNV_V1_1.0.5_VBA_KetQua.zip, including failure log if not successful. Verify ZIP, input/output hashes, six source modules/form streams and VBA project actual readback before integrating only new Home DLL and VBA project into 1.0.4 setup; native Word/print/Undo and security gates remain. No V2/AI/Analytics/OTA/release changes."
+  }
 }
