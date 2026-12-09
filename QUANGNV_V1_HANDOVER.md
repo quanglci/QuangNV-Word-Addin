@@ -907,3 +907,5 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 
 - **01 — In thông minh, dòng thống kê phụ:** chủ dự án yêu cầu bỏ chữ “Tài liệu 7 trang....” trong ảnh. Dự kiến bỏ cả khối chữ nhỏ dưới ô TỜ A4 / TIẾT KIỆM: “Tài liệu 7 trang • Chọn 7” và “1 bản • 1 trang/mặt”; giữ hình minh họa, nhãn khổ giấy, hai chỉ số và mọi tính toán/chức năng in. Căn lại khoảng trống nếu cần. Chỉ ghi yêu cầu, chưa sửa mã nguồn.
 - Chủ dự án đang tổng hợp lỗi, giữ đúng nền Full Setup TEST 1.0.5; chỉ sửa gộp khi có chỉ đạo. 1.0.6 là phiên bản dự kiến, chưa build hoặc phát hành. Không thay V2/AI/Analytics/OTA. Mốc `v1_1_0_6_pending_owner_review_20261209`.
+
+- **02 — Đổi tên In thông minh:** chủ dự án đề xuất đổi thành “in Văn bản”. Khuyến nghị cách viết “In văn bản” để thống nhất giao diện, chờ chủ dự án chốt cách viết. Dự kiến đồng bộ nhãn nút Home và tiêu đề cửa sổ chính; giữ biểu tượng máy in cam, vị trí, chức năng, callback/COM và thuật toán in, không đổi định danh nội bộ hoặc nhãn không liên quan. Chỉ ghi đề xuất, chưa sửa mã.
