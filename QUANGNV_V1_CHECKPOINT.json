@@ -6060,5 +6060,54 @@
     "decisions": "Keep original group idQ/placement anchor, label In, button NBSP one-line (Office can still collapse). Context calibration only for new printer/manual duplex orientation with no saved profile, prior P08..P02 read-only profile fallback. No standalone COM class. No change to installed version or current build pointer.",
     "limits": "Native C# compilation, COM metadata audit, native x86/x64 synthetic tests, Word loading, physical printing, actual preview/label/old function regression, security and signing not yet verified. No installable full setup yet. Cleanup old P02-P08 registrations and version-only labels/receipt alignment pending packaging gate; no registry or existing release/OTA changes.",
     "next": "After applicable security review, run build-only tool once and send QuangNV_V1_1.0.3_KetQua.zip. Verify exact input/output hashes, successful audit and selftests, then full static TEST setup with existing backup/rollback/security and exact base payloads. Keep V1 1.0.2 UndoFix2 current until native acceptance; no official release/OTA without approval."
+  },
+  "v1_1_0_3_smartprint_full_setup_test_20261209": {
+    "date": "2026-12-09",
+    "version": "1.0.3",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_COMPILER_READBACK_PASS / NOT_RUNTIME_ACCEPTED",
+    "parent": "v1_1_0_3_smartprint_integrated_source_candidate_20261209",
+    "base": "v1_1_0_2_undofix2_build_record",
+    "folder_drive_id": "1V2rz72qCsDrgugTOAv2TM1XSecBoiQxq",
+    "setup": {
+      "name": "QuangNV_Setup_1.0.3_Universal_TEST.exe",
+      "drive_id": "1JfaHSQDlnWKjZ3tEhg1u2L32y8vTtgqZ",
+      "bytes": 34243072,
+      "sha256": "f6242d4a6b643e0de08d7e72ceea2c777720645aaad6d3d9fcfb784b38dc1027",
+      "pe": "i386 Windows GUI unsigned",
+      "payloads": 38,
+      "unchanged_payloads": 37
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.3_FullSetup_Source_Handover.zip",
+      "drive_id": "1cmn5qgi-U0Ve_jLbmupjUJHp7ikPb-e-",
+      "bytes": 46147940,
+      "sha256": "b2f8218d8b5137d6f12a2d4a1acd14ec9d509ce12c3cc93e555f7902b81fa46f",
+      "entries": 134,
+      "manifest_verified": 133
+    },
+    "verification": {
+      "drive_id": "19amNaIRJdVhdKrne5rOPK4Yz0I0sqp5I",
+      "bytes": 19484,
+      "sha256": "90a992962d34a3ca8565b4c69e6686611b6b1765d7fff4709e396166621dae7c"
+    },
+    "readback": {
+      "name": "QuangNV_V1_1.0.3_KetQua(1).zip",
+      "drive_id": "11jWKcTCv8GcruMXPW1xruGFFhTxovSFE",
+      "bytes": 126496,
+      "sha256": "8882c605aeda6f27e19feb078ebaf93bb5c6c0ecce3839eea7fadaa927ccb418",
+      "entries": 8,
+      "input_hashes": 14,
+      "output_hashes": 1,
+      "home_dll": {
+        "bytes": 286720,
+        "sha256": "e6f0cff9d626b23bfe3f667707cf3480050fc09a00edd74090ad24595a5ad41d",
+        "managed": "ILONLY AnyCPU"
+      },
+      "reports": "Owner logs: HOME_AUDIT_PASS 23 old callbacks, +2, COM identity and exported types exact; QNV103_SELF_TEST_PASS x86/x64; 6000 planner +6000 parity per architecture, 7 invalid, 12 renders, 24 statuses, 20 monitor, 4 preview, 1 icon, 4 scroll. CS0618 FormattedText obsolete warning only. Duplicate first upload identical."
+    },
+    "scope": "Only Home DLL replaced (37/38 other payloads exact); original DOTM/VBA/38 templates/dedicated Ribbon, AI, Extras, OTA Center and Launcher exact. Local version metadata/manifest 1.0.3; 8/9 PE resources exact. Installer preflight read-only exact HKCU Word Addins P02-P08 both applicable views; fails before mutation if old registration remains; use separately authorized removers; existing transaction and rollback unchanged. No automatic deletion, new COM type, standalone ribbon or OTA publication.",
+    "tests": "Go test Linux incl legacy exact-scope test PASS; Windows 386/amd64 vet PASS; Windows GUI386 crossbuild PASS; all 38 embedded payloads and manifest exact; 133/133 source hashes; 4/4 owner-only Drive files verified.",
+    "limits": "Owner logs are not independent build/security attestation. No Word runtime or actual printing with integrated DLL, install/upgrade/rollback or signature/security acceptance yet. Current 1.0.2 UndoFix2 pointer unchanged. No official release or OTA, V2, AI, Analytics changes.",
+    "next": "After applicable security assessment, close Word, remove old TEST registrations using existing removal utilities if present, install exact Full Setup TEST. Verify only Home group replaced, icon and lowercase single line, dedicated tab and 38 templates, all existing functions incl Undo/Redo and AI, printer selection/status, one-side/odd/even, 1/2/4/6/8 N-up, 7-page manual duplex one reload, varying counts/multiple copies and preview right scrollbar; native Word x86/x64, upgrade/rollback/security gates before official release. Send specific symptoms and same-run logs if errors; do not repeat compile gate unnecessarily."
   }
 }
