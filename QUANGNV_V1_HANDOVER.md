@@ -795,3 +795,10 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 ## 7. Lịch sử tham chiếu
 
 [Hồ sơ V1 gốc trước mốc FIX11 R1](https://github.com/quanglci/QuangNV-Word-Addin/blob/b2284e0e5db1c19495ffe8612f1738ac362f135d/QUANGNV_V1_HANDOVER.md), [lịch sử dự án đóng băng](https://github.com/quanglci/QuangNV-Word-Addin/blob/ce3f22b4518ef7fac51fb78bde4587273c2ff96c/QUANGNV_PROJECT_STATE.md). Các gói nền và hash cũ giữ tại checkpoint; không ghi đè.
+
+
+## V1 1.0.3 — Smart Print tích hợp, ứng viên mã nguồn (09/12/2026)
+
+- Chủ dự án chốt tích hợp vào 1.0.3, giữ tất cả chức năng cũ; thay đúng nhóm Mẫu Văn bản trên Home bằng một nút `in thông minh` màu xanh mẫu 1, nhãn thường một dòng, bỏ nút Thử 7 trang và tab riêng; tab Thể thức Văn bản không đổi; xem trước thanh cuộn dọc.
+- [Kho riêng 1.0.3](https://drive.google.com/drive/folders/1UnDWQC85DTS4qT7W366eNsM_aMPJ4bNs), [công cụ BUILD TEST](https://drive.google.com/file/d/1Kd4Z3Z04SFuJeVMRuDq_Ng4nnYUkYP4O/view), [nguồn tích lũy](https://drive.google.com/file/d/13Iz-ys0sX23J51SU-yiXIITRHO3wg7Db/view), [checkpoint](https://drive.google.com/file/d/1VKru_GLoWy6_EM_7EeOfpypqjgBvVJ8x/view). 3/3 SHA/size/parent/owner-only đã xác minh. 38/38 payload nền và 516/516 nguồn V1, 26/26 nguồn P08; Home XML khớp DLL cũ, chỉ nhóm Home được thay; 38 mẫu và VBA nguyên vẹn; mô phỏng 12.000/12.000, build-tool 14/14 input, Go test/vet/crossbuild đạt. Không COM mới; giữ guard hiện có; hiệu chỉnh theo máy/hướng giấy chỉ khi thiếu profile, đọc lại P08–P02; phiên bản hiển thị thực tế do Word quyết định.
+- **Chưa có Full Setup 1.0.3, chưa cài đặt hay nghiệm thu native.** Build-only EXE chỉ biên dịch và kiểm thử, không đăng ký COM, không mở Word, không in, không sửa V1/OTA. Sau đánh giá bảo mật phù hợp, chạy một lần và gửi `QuangNV_V1_1.0.3_KetQua.zip`; xác minh DLL và audit/x86/x64 trước đóng gói TEST tĩnh, xử lý gỡ đúng các đăng ký P02–P08, sao lưu/hoàn nguyên, metadata phiên bản, hồi quy Word và bảo mật. Giữ 1.0.2 UndoFix2 hiện hành; không sửa V2, AI, Analytics hoặc phát hành OTA. Mốc `v1_1_0_3_smartprint_integrated_source_candidate_20261209`.
