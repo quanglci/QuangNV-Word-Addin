@@ -6694,4 +6694,21 @@
     "limits": "Owner-reported native compile and synthetic tests; actual Word Ribbon label/icon size and visibility, full monitor/DPI matrix, print, install/upgrade/rollback still untested. Unsigned TEST, independent security assessment not performed. Installer not executed; no inherited executable run. Full source with embedded parent too large for Drive; compact retains complete current source and parent reference.",
     "next": "Owner saves documents and closes Word, tries exact 1.0.6 TEST after ordinary security checks with protections unchanged; stop on warnings. Verify five layout changes: label removal and printer icon native size vs adjacent icons, A4/A5 cards, six inline bold labels with same font/row heights, compact width and preview pagination, 125% and other available DPI/monitor. Regress 1.0.5 normalization, Undo/Redo, Stop, A4/A5, manual duplex and templates. No actual large print solely to test 999. Keep 1.0.5 for rollback; no repeat C#/VBA build needed. No official release/OTA pending owner acceptance."
   }
+,
+  "v1_1_0_7_pending_owner_review_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.7 (planned only)",
+    "base": "v1_1_0_6_full_setup_test_20261209",
+    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "items": [
+      {
+        "id": "01",
+        "area": "Kích thước cửa sổ In văn bản",
+        "observation": "Owner screenshot of actual 1.0.6 shows very wide print dialog, 7 sheet illustrations and oversized statistic panels. Owner asks 'ô quá to, tôi đề nghi sửa nhỏ đi; bạn tổng hợp tôi sẽ yêu cầu'. Exact target dimensions and whether particular boxes also need resizing not yet specified.",
+        "requirement": "Reduce overall default dialog width/size; avoid expanding almost full monitor width merely to show more thumbnails. Keep logical font sizes, six inline bold label/control rows, buttons, A4/A5 cards, and responsive work area/DPI behavior. Show fewer thumbnails at once when necessary with existing paging; adapt within compact reasonable bounds and preserve readability and all printing logic. Final dimensions/layout to follow further owner instructions; no code changes until owner completes collection and directs implementation.",
+        "state": "PENDING_OWNER_CONSOLIDATION"
+      }
+    ],
+    "next": "Record each additional owner request in both handover and checkpoint. Do not implement/build until explicitly instructed after collection. Preserve 1.0.6 accumulated source and unrelated features; no V2/AI/Analytics/OTA changes."
+  }
 }
