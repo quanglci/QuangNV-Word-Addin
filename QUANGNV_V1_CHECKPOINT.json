@@ -6298,6 +6298,14 @@
         "approved_requirement": "Change preview window title to exactly Xem trước bản in. Preserve preview layout, controls and behavior.",
         "acceptance": "Verify exact displayed title in print preview for all supported print modes; no other UI or print algorithm changes under this item.",
         "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "04",
+        "area": "In thông minh – thông báo cuối in hai mặt thủ công",
+        "observation": "Owner reports final dialog still says 'Đã gửi lệnh in' and reiterates previously requested green-check completion notification. Exact runtime printer status not supplied. Earlier 1.0.3 FIX1 requirements distinguish confirmed completion from submission.",
+        "approved_requirement": "When both passes have successfully completed, final notification must display exactly 'Đã in tài liệu thành công' with green check, centered content, small close button and existing 10-second auto-dismiss. Preserve reminder 'Bạn nên kiểm tra lại nội dung đã in.' Do not show 'Đã gửi lệnh in' in successful completion dialog.",
+        "acceptance": "Inspect exact 1.0.4 completion status and dialog paths. Verify correct text/icon and timing after both passes on native supported printer. Preserve accurate separate pending/unknown/error/cancelled state handling; successful submission alone is not confirmed completion. Do not force success or conceal printer errors; no claim of verified physical paper output when driver cannot establish it.",
+        "state": "APPROVED_PENDING_FIX"
       }
     ],
     "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
