@@ -6281,6 +6281,15 @@
         "approved_requirement": "Accept 1–999 copies, default 1, keyboard entry, accurate A4 sheet and savings counts in every supported mode including manual duplex.",
         "acceptance": "Inspect exact 1.0.4 source and all UI/planner/submission limits; verify boundary values, invalid input, correct totals, ordering and safe handling of large jobs. No real large-volume print needed for synthetic tests.",
         "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "02",
+        "area": "Chuẩn hóa thể thức văn bản",
+        "observation": "Owner reports recurring generic 'Chuẩn hóa chưa trả về kết quả. Hãy kiểm tra văn bản trước khi tiếp tục.' Screenshot shows ordinary prose body and the Hành chính option; no visible administrative heading on displayed page. Exact run, file structure, installed hash and failure predicate unverified; prior status4/5941 and R9 evidence are historical, not proof of same cause.",
+        "approved_requirement": "Eliminate recurring generic warning at its actual cause. Proposed implementation: recognize ordinary text and apply appropriate basic formatting, skip genuinely absent/inapplicable official components; preserve full administrative/Party processing, content, layout rules, Undo/Redo and Stop. If genuine failure, provide accurate specific failure message; never hide partial failure or force success.",
+        "acceptance": "Inspect exact cumulative 1.0.4 DOTM/VBA and Home/Extras result bridge, log actual failing phase and distinguish normal missing optional elements from errors. Regress plain prose, mixed/partial headings, prior administrative/Party and merged-table/long-title samples, one-click completion/repeat, single Ctrl+Z/Y and prior history, Stop and speed. Root cause not yet diagnosed for new screenshot.",
+        "priority": "VERY_HIGH",
+        "state": "APPROVED_PENDING_FIX"
       }
     ],
     "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
