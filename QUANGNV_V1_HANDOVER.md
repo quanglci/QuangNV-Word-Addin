@@ -845,3 +845,9 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 - [Nguồn tích lũy Full Setup](https://drive.google.com/file/d/1MUz5eTgwflgDRf3DBWfPTSP1P1JrNPm9/view?usp=drivesdk), 66.758.896 byte, SHA `65158bd2d8cd0f95cc862142bfe8eeeadd85fa516ece0643d39cc04efca668d5`, 133 mục/132 hash. [Kiểm chứng](https://drive.google.com/file/d/1IKiIooHgAWj4Xa3p3qxxDzmAPDUZXfYL/view?usp=drivesdk). [Kết quả native](https://drive.google.com/file/d/1ryDUx_l-tnP3QiRNLNmdqs4xhA5f3VnN/view?usp=drivesdk). Bốn tệp đúng hash, owner-only.
 - Đóng gói thật: Go test, vet Windows x86/x64, cross-build GUI386 PASS; 38/38 payload xác minh trong EXE, 37 byte-identical với 1.0.3. Chỉ thay Home DLL và metadata phiên bản; 8/9 resource giữ nguyên; preflight, rollback, DOTM/VBA, 38 mẫu, AI, Extras, OTA Center và Launcher nguyên. Không phát hành OTA, không sửa V2/AI/Analytics; giữ mốc chính thức cũ.
 - Cài thử trên máy chủ dự án: đóng Word, giữ nguyên Kaspersky, dừng nếu cảnh báo bảo mật. Không cần gỡ bản hiện tại nếu preflight cho phép. Chưa ký số, chưa đánh giá độc lập bộ cài mới; Word runtime, DPI, in thật và upgrade/rollback chưa nghiệm thu. Giữ 1.0.3 để quay lại nếu lỗi. Mốc `v1_1_0_4_full_setup_test_20261209`.
+
+
+## V1 1.0.5 — Danh sách chờ sửa khi chủ dự án kiểm tra 1.0.4 (09/12/2026)
+
+- **01 — In thông minh, Số bản in:** chủ dự án hỏi về giới hạn 20; ảnh hiển thị 20, chưa xác minh vị trí giới hạn trong mã nguồn. Chủ dự án đồng ý nâng phạm vi 1–999, mặc định 1, nhập bằng bàn phím, tính chính xác số tờ A4/tiết kiệm cho tất cả chế độ, kể cả hai mặt thủ công. Khi sửa, kiểm tra cả UI/Planner/Send, biên, giá trị sai, tổng số tờ, thứ tự và xử lý an toàn lệnh lớn; không cần in thật số lượng lớn để kiểm thử mô phỏng.
+- Chủ dự án đang tiếp tục soát lỗi; chỉ tổng hợp yêu cầu, chưa sửa mã, chưa biên dịch/đóng gói. 1.0.5 là mốc dự kiến; giữ nguyên bản 1.0.4 TEST và toàn bộ chức năng, V2/AI/Analytics/OTA. Chỉ triển khai gộp khi có chỉ đạo. Mốc `v1_1_0_5_pending_owner_review_20261209`.
