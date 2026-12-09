@@ -815,3 +815,9 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 
 - Chủ dự án xác nhận chung Smart Print tích hợp chạy được; chưa nghiệm thu đầy đủ. Chốt sửa dropdown máy in đúng chiều rộng ô; tiêu đề Đang in lượt thứ nhất và số tờ động; thông báo hoàn thành lượt 2 căn giữa, tích xanh khi đủ căn cứ, tự đóng 10 giây, nút Đóng nhỏ; hộp lượt 2 hiển thị đủ, chữ tiêu đề nhỏ, bỏ tên cửa sổ; đổi icon Home sang mẫu 11 máy in vuông xanh và khiên tích trắng, cỡ lớn chuẩn Ribbon, nhãn thường một dòng. Giữ toàn bộ tính năng cũ và tab Thể thức Văn bản.
 - Gói nguồn nền Full Setup 1.0.3 được Drive trả về lỗi chặn tải do cảnh báo bảo mật. Chưa kết luận đúng hay nhầm; không tìm đường tải thay thế, không sửa nguồn, không tạo bộ cài FIX1. Tạm dừng phân phối/cài thêm bản bị ảnh hưởng để đánh giá bảo mật theo quy trình được phép. Chỉ tiếp tục sau khi xử lý cảnh báo và xác minh nguồn an toàn. Giữ nguyên các mốc cũ, V2, AI, Analytics, OTA. Mốc `v1_1_0_3_fix1_owner_approved_requirements_security_hold_20261209`.
+
+
+## V1 1.0.3 FIX1 — Bản vá mã nguồn tĩnh (09/12/2026)
+
+- Chủ dự án gửi lại đúng gói Full Setup nguồn 46.147.940 byte, SHA trùng gói bị Drive chặn; CRC 134/134, manifest 133/133. Đọc tĩnh, không chạy hay đóng gói lại tệp nhị phân. Cảnh báo bảo mật chưa được giải quyết.
+- [Bản vá nguồn FIX1](https://drive.google.com/file/d/1zGi_xKPOz_qwBeDfDunc7Fd7t0ld-xft/view), 36.163 byte, SHA `f23cb6d9dc3400cacaa81b357b254fb2b235a86b9ed076477b524c4ac129cd78`; 9 mục, 4 diff text và ảnh mẫu 11, VERIFY, README, manifest; owner-only verified. 4/4 diff đọc lại đúng, giữ nguyên Send, Planner, Ribbon XML, VBA và các phần khác. Hộp lượt 2 tự đo kích thước, màn hình quá nhỏ dừng an toàn; thông báo lượt 2 phân biệt đã gửi/Windows báo hoàn thành, 10 giây tự đóng trừ lỗi. Chưa biên dịch hoặc chạy native; 6 test mới mới viết. Không phải bộ cài. Không đi vòng cảnh báo; tiếp tục build sau xử lý an toàn theo quy trình được phép. Mốc `v1_1_0_3_fix1_source_patch_review_20261209`.
