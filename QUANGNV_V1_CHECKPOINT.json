@@ -6322,6 +6322,14 @@
         "approved_requirement": "All Smart Print configuration, confirmation, paper reload and result dialogs should open with complete visible controls and content, no need to manually scroll or resize, responsive to available monitor work area, resolution and Windows DPI scaling. Keep full footer/buttons visible. Preserve print preview content scrolling for multi-page documents when intrinsically needed; no unnecessary scrolling of the surrounding dialog controls. Do not use a fixed screen-independent size or force maximize; adapt layout/spacing and text wrapping for smaller supported screens.",
         "acceptance": "Inspect actual 1.0.4 WPF layout and measure content versus monitor work area in device-independent units, including taskbar and multi-monitor DPI. Test typical 1366x768, 1920x1080, 2560x1440, 3840x2160 and Windows scale 100%, 125%, 150%, 200%, feasible combinations, long printer names and variable content. All essential controls, statistics and buttons visible without scrolling at feasible work areas; no clipping, off-screen placement, overlapped buttons, or unreadably small text. For physically insufficient work areas use safe responsive reflow and, only if still unavoidable, accessible fallback rather than clipping; document any limitation. Preserve preview rendering, scroll for document navigation, printer selection, print logic and existing functions. Native tests pending.",
         "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "07",
+        "area": "In thông minh – Hướng giấy A5",
+        "observation": "Owner requests adding portrait and landscape A5 options below the existing A4 options in Hướng giấy.",
+        "approved_requirement": "Add Dọc A5 and Ngang A5 immediately below the existing A4 entries; preserve existing choices/order and default Tự động. A5 must represent actual paper size 148×210 mm, portrait/landscape respectively, not merely a label or rotation of A4.",
+        "acceptance": "Inspect exact 1.0.4 orientation/media selection, planner, preview and submission paths. Verify correct physical media size/orientation, driver capability checks, preview proportions and pagination/scaling, sheet and savings counts and paper-size labels for A5, including applicable N-up and manual duplex modes. Do not silently substitute A4 if printer lacks A5; inform user and allow supported selection. Preserve existing A4 behavior, print ordering, and all other functions. Native printer tests pending.",
+        "state": "APPROVED_PENDING_FIX"
       }
     ],
     "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
