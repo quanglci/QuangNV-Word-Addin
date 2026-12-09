@@ -6527,10 +6527,24 @@
       {
         "id": "02",
         "area": "Đổi tên In thông minh",
-        "observation": "Owner proposes renaming In thông minh to 'in Văn bản'.",
-        "requirement": "Owner asks whether removing the 'in thông minh' label permits larger orange printer. Proposed alternative: icon-only large Home button, group caption and main window title 'In văn bản', tooltip 'In văn bản'. Preserve exact orange printer art, callback, COM and print behavior. Office RibbonX large controls may ignore showLabel=false; removing label does not enlarge icon bounds. Inspect exact 1.0.5 assets and actual Word rendering; optimize transparent padding within supported large bounds, no promise of larger-than-standard icon. Pending owner confirmation of layout; no implementation yet.",
-        "state": "PROPOSED_PENDING_OWNER_CONFIRMATION",
-        "refinement": "ICON_ONLY_ALTERNATIVE_PENDING"
+        "observation": "Owner requests removal of 'in thông minh' beneath orange printer icon and optimization so its visual size matches Chuẩn hóa thể thức and Soát lỗi bằng AI.",
+        "requirement": "Use group caption, main window title and tooltip 'In văn bản'; remove 'in thông minh' beneath printer where Ribbon permits. Preserve orange printer design, maximize visible artwork within Office large-icon bounds (compare alpha bounds and native rendering with existing Normalize and AI icons, avoid clipping/blur); do not promise exceeding Ribbon limits. Preserve command/callback/COM and print logic.",
+        "state": "PENDING_CONSOLIDATED_FIX",
+        "refinement": "OWNER_REQUESTED_ICON_VISUAL_SIZE_PARITY"
+      },
+      {
+        "id": "03",
+        "area": "Hai ô thống kê số tờ in",
+        "observation": "Owner requested labels 'Số tờ A4 dự kiến in' and 'Số tờ A4 tiết kiệm', two separate balanced boxes, and automatic A4/A5 labels according to selected paper.",
+        "requirement": "Two equally sized side-by-side cards with centered bold headings and large centered numbers (blue planned sheets, green saved sheets), subtle borders; remove supplementary lines per item 01. Label exact 'Số tờ A4 dự kiến in' / 'Số tờ A4 tiết kiệm' for A4, 'Số tờ A5 dự kiến in' / 'Số tờ A5 tiết kiệm' for A5. Resolve automatic choice from actual planned output media, not orientation alone; refresh on selection, preserve computations, allow text wrapping and responsive sizing; demo is visual reference only.",
+        "state": "PENDING_CONSOLIDATED_FIX"
+      },
+      {
+        "id": "04",
+        "area": "Thứ tự và nhãn ô cài đặt in",
+        "observation": "Owner requests rename Số bản, reorder six rows and bold labels.",
+        "requirement": "Exact top-to-bottom labels, all bold: Máy in; Hướng giấy; Trang/mặt; Chế độ in; Số bản cần in; Trang cần in. Align inputs and reserve sufficient label width to avoid clipping. Keep controls, values, bindings, dependencies, validation, tab order matching layout, and responsive/DPI behavior; no print algorithm change.",
+        "state": "PENDING_CONSOLIDATED_FIX"
       }
     ],
     "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
