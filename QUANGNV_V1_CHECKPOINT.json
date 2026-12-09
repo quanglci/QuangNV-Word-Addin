@@ -6155,5 +6155,26 @@
     },
     "review": "4/4 text patches readback; Send exact; pass2 send once; original pass1 decision exact; unchanged Ribbon XML, planner, status reader, original components. New completion monitor read-only; positive confirmation only when reported printed with exact counts; unknown => submitted, errors remain visible; 10s result dismiss. Responsive reload layout measures text; exceptionally small screen stops continuation without second send rather than clipping. Native tests including six new assertions pending.",
     "next": "No executable build, application, distribution or OTA until authorized resolution of provider warning and safe inputs. Retain source-only review; verify native compilation, x86/x64, UI/DPI and full regression after cleared. Original build pointers, V2, AI, Analytics unchanged."
+  },
+  "v1_1_0_4_owner_version_change_source_review_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.4",
+    "status": "OWNER_VERSION_CHANGE / STATIC_SOURCE_PATCH_REVIEW / NO_NATIVE_BUILD_OR_SETUP",
+    "parent": "v1_1_0_3_fix1_source_patch_review_20261209",
+    "authorization": "Owner renames the requested small UI patch from 1.0.3 FIX1 to 1.0.4 and requests Full Setup. No additional feature authorized.",
+    "base_sha256": "b2f8218d8b5137d6f12a2d4a1acd14ec9d509ce12c3cc93e555f7902b81fa46f",
+    "archive": {
+      "name": "QuangNV_V1_1.0.4_Source_PATCH_REVIEW.zip",
+      "drive_id": "175FNsgJrF-OZqkxWxrDa0tX4HAdpFRLz",
+      "folder_drive_id": "1Rj_pp7SOqe_7t7H8ebfQS5YoxK0jb90J",
+      "bytes": 37220,
+      "sha256": "9ba9a45accc95185c2693899ebadd360d016dd9f1341196ffb5c86e61d23d29a",
+      "entries": 10,
+      "manifest_verified": 9,
+      "owner_only": true
+    },
+    "scope": "Four original C# patch files and two PNG icon assets byte-identical to FIX1 review. New release_version.go.patch changes only local version constant to 1.0.4, isolated text application passed. Installer manifest and PE metadata remain pending actual validated DLL/build; no fabricated binary or digest. No changes to print algorithm or existing other features.",
+    "blockers": "Linux environment has no native C# .NET Framework/WPF compiler or Word runtime. Prior Drive security warning on exact parent archive is unresolved. UI-only scope does not establish safety. No full installer, DLL, native tests or OTA produced.",
+    "next": "Resume authorized safe-input verification and native build/test process; after verified DLL, update installer manifest and PE version metadata to 1.0.4, preserve unaffected payloads, verify actual full setup before delivery. Retain original checkpoints and existing release pointers; no V2, AI, Analytics or OTA changes."
   }
 }
