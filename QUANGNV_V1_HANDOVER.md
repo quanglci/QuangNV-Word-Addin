@@ -909,3 +909,5 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 - Chủ dự án đang tổng hợp lỗi, giữ đúng nền Full Setup TEST 1.0.5; chỉ sửa gộp khi có chỉ đạo. 1.0.6 là phiên bản dự kiến, chưa build hoặc phát hành. Không thay V2/AI/Analytics/OTA. Mốc `v1_1_0_6_pending_owner_review_20261209`.
 
 - **02 — Đổi tên In thông minh:** chủ dự án đề xuất đổi thành “in Văn bản”. Khuyến nghị cách viết “In văn bản” để thống nhất giao diện, chờ chủ dự án chốt cách viết. Dự kiến đồng bộ nhãn nút Home và tiêu đề cửa sổ chính; giữ biểu tượng máy in cam, vị trí, chức năng, callback/COM và thuật toán in, không đổi định danh nội bộ hoặc nhãn không liên quan. Chỉ ghi đề xuất, chưa sửa mã.
+
+- **02 — Phương án bổ sung (chưa chốt):** chủ dự án hỏi bỏ chữ dưới icon máy in để tăng kích thước. Đề xuất chỉ hiện icon cam đậm trên Home, tên nhóm/cửa sổ và tooltip “In văn bản”; giữ đúng hình máy in cũ, tối ưu vùng trong suốt. RibbonX nút large có thể không áp dụng showLabel=false, bỏ chữ không tự tăng giới hạn kích thước icon. Cần kiểm tra Word thực tế, không cam kết vượt kích thước chuẩn Ribbon. Không thay callback/COM hay thuật toán in. Chờ chốt, chưa sửa mã.
