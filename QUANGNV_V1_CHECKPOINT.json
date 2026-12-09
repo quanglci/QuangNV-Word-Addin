@@ -6130,5 +6130,30 @@
     ],
     "blocker": "Drive returned HTTP 403 cannotDownloadAbusiveFile for the exact parent source archive. Metadata matched previously recorded SHA/size. No determination of true/false positive. No alternate retrieval, new build, installer, security bypass, or source modification attempted after this block.",
     "next": "Suspend distribution and further installation of affected build pending authorized security review. Resume only after security issue is resolved and source integrity and safe build inputs verified through approved process. Preserve existing archives and pointers; no release or OTA."
+  },
+  "v1_1_0_3_fix1_source_patch_review_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.3 FIX1",
+    "status": "OWNER_RESUPPLIED_EXACT_BASE / STATIC_TEXT_PATCH_REVIEW / SECURITY_HOLD_REMAINS / NO_BUILD",
+    "parent": "v1_1_0_3_fix1_owner_approved_requirements_security_hold_20261209",
+    "base": {
+      "name": "QuangNV_V1_1.0.3_FullSetup_Source_Handover.zip",
+      "bytes": 46147940,
+      "sha256": "b2f8218d8b5137d6f12a2d4a1acd14ec9d509ce12c3cc93e555f7902b81fa46f",
+      "crc": "134/134",
+      "manifest": "133/133",
+      "security": "Exact same digest as provider-blocked archive; owner resubmission and integrity are not clearance. Read static text only; no existing binary executed or repackaged."
+    },
+    "patch": {
+      "name": "QuangNV_V1_1.0.3_FIX1_Source_PATCH_REVIEW.zip",
+      "drive_id": "1zGi_xKPOz_qwBeDfDunc7Fd7t0ld-xft",
+      "folder_drive_id": "1_1mNRyIna_V-SrkJSQCZGqU2jHVAOKmh",
+      "bytes": 36163,
+      "sha256": "f23cb6d9dc3400cacaa81b357b254fb2b235a86b9ed076477b524c4ac129cd78",
+      "entries": 9,
+      "scope": "Four text diffs for SmartPrint.cs, DuplexUi.cs, RibbonIcon.cs, SelfTest.cs; approved model11 icon PNGs; README, VERIFY, manifest. No executable/DLL/macro/parent archive."
+    },
+    "review": "4/4 text patches readback; Send exact; pass2 send once; original pass1 decision exact; unchanged Ribbon XML, planner, status reader, original components. New completion monitor read-only; positive confirmation only when reported printed with exact counts; unknown => submitted, errors remain visible; 10s result dismiss. Responsive reload layout measures text; exceptionally small screen stops continuation without second send rather than clipping. Native tests including six new assertions pending.",
+    "next": "No executable build, application, distribution or OTA until authorized resolution of provider warning and safe inputs. Retain source-only review; verify native compilation, x86/x64, UI/DPI and full regression after cleared. Original build pointers, V2, AI, Analytics unchanged."
   }
 }
