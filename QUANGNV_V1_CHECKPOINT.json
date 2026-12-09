@@ -6370,4 +6370,50 @@
     "access": "Second ordinary Drive download attempt for exact source returned HTTP 403 cannotDownloadAbusiveFile. Owner scan report does not independently resolve provider warning. No override or alternate download attempted.",
     "next": "Continue seven approved fixes when trusted source-only C#/VBA/Go/resources/configuration files from exact 1.0.4 are available through permitted access; inspect source and verify manifest/provenance. No need to repeat owner scan or reapprove requirements. No execution of flagged archive or disabling protections. Keep all earlier versions and OTA/V2/AI/Analytics unchanged."
   }
+,
+  "v1_1_0_5_source_candidate_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.5",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "requirements": "v1_1_0_5_pending_owner_review_20261209",
+    "status": "SOURCE_PATCH_CANDIDATE_AND_CSHARP_BUILD_TOOL_READY / NATIVE_CSHARP_VBA_PENDING / NO_FULL_SETUP",
+    "source_input": {
+      "name": "QuangNV_V1_1.0.4_FullSetup_Source_Handover.zip",
+      "received": "direct owner upload",
+      "bytes": 66758896,
+      "sha256": "65158bd2d8cd0f95cc862142bfe8eeeadd85fa516ece0643d39cc04efca668d5",
+      "verified": "exact SHA and ZIP CRC, 132/132 manifest entries; no inherited executable/DLL executed"
+    },
+    "source": {
+      "id": "1r3H-l2dDiXRZFd03t68cdtSEoJAv-lzO",
+      "name": "QuangNV_V1_1.0.5_Source_PATCH_REVIEW.zip",
+      "bytes": 573347,
+      "sha256": "52688086c8db3a695a5aad3ca3ed2af1cd32cb4cf9de08f8a66d09c8c9130dff",
+      "manifest": "46/46 SHA, 47 ZIP entries, source/data only",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1r3H-l2dDiXRZFd03t68cdtSEoJAv-lzO/view"
+    },
+    "build_tool": {
+      "id": "1Z9-LfdloCWSyBvzxbrCfSPHOureH5l3v",
+      "name": "QuangNV_V1_1.0.5_CSharp_BUILD_TEST.exe",
+      "bytes": 2686976,
+      "sha256": "92e486045db0ad5951e49598a27f3f441701581093deaff4f9e8935b5d5b3e31",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1Z9-LfdloCWSyBvzxbrCfSPHOureH5l3v/view",
+      "scope": "Windows GUI386 Go compiler helper: compiles exact baseline source and candidate, COM/Ribbon audit and synthetic tests x86/x64; no install, no Word, no registry registration, no printing or OTA; no old binaries embedded; unsigned, Windows execution not tested"
+    },
+    "folder_drive_id": "1lfERK6okIZcFCBXo5NJKzcS4BdRTNqzv",
+    "changes": [
+      "1–999 copies lazy planner, manual duplex batches <=50 sheets confirmed sequentially; source page limit 1000 unchanged",
+      "Conservative plain-prose branch with basic formatting inside existing Undo owner, specific error reasons; no fabricated header, existing complex paths retained",
+      "Xem trước bản in title",
+      "Manual duplex success only reported/owner-confirmed, green check, exact label, 10s close",
+      "Original printer art orange, shield/check removed; obscured region reconstructed by symmetry; 32px large Ribbon bounds",
+      "Responsive main and result dialogs; fallback when available work area insufficient; native DPI pending",
+      "Actual A5 portrait/landscape media, preview, sheet count and calibration selection; no silent A4 fallback"
+    ],
+    "verification": "11 C# lexical balance (not compiler); 2 XML byte-identical; 724 old VBA procedures, 722 exact, two changed, two added. Independent Python model comparison 6000 plans, 6000 parity, 400 batch cases; not native execution. Go vet 386/amd64 and Windows GUI386 crossbuild PASS. Drive both files SHA/size/parent/owner-only confirmed. Native C#/VBA/Word/DPI/physical printer/rollback NOT_RUN. No Full Setup or release.",
+    "limitations": "Plain recognition conservative (no complex objects, ambiguous cases stay original path); screenshot runtime not reproduced. Success distinction includes explicit operator confirmation for driver uncertainty. Very small screens may need accessible fallback. User-reported Kaspersky scan clean, provider warning not independently resolved; direct upload verified and static source review only. No old binary execution. No V2/AI/Analytics/OTA changes.",
+    "next": "Run CSharp_BUILD_TEST.exe on permitted Windows with unchanged protections, return QuangNV_V1_1.0.5_CSharp_KetQua.zip even on failure. VBA Module1 requires native compile/readback on separate trusted exact baseline DOTM copy SHA 6d37308d9a6f869efab5ab0f3857af5abfa827bbf88e8d47b65310ff4a978dc4, no change to installed Word/permissions. Native VBA helper not supplied in this milestone. After verified native readback, package Full Setup 1.0.5 TEST preserving unaffected payloads, verify 38 templates/Undo/Redo/Stop/print/A5/DPI and existing security gates."
+  }
 }
