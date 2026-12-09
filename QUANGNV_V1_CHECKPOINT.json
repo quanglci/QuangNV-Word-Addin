@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves documents and closes Word, tries exact 1.0.6 TEST after ordinary security checks with protections unchanged; stop on warnings. Verify five layout changes: label removal and printer icon native size vs adjacent icons, A4/A5 cards, six inline bold labels with same font/row heights, compact width and preview pagination, 125% and other available DPI/monitor. Regress 1.0.5 normalization, Undo/Redo, Stop, A4/A5, manual duplex and templates. No actual large print solely to test 999. Keep 1.0.5 for rollback; no repeat C#/VBA build needed. No official release/OTA pending owner acceptance.",
-  "last_completed": "Full Setup 1.0.6 TEST packaged after native CSharp x86/x64 readback; 37/38 payloads unchanged including DOTM/VBA; verified and archived compact complete current source. Owner Word runtime acceptance pending.",
+  "next": "Obtain complete trusted V1 1.0.6 build tree from permitted clean development source; verify exact provenance/manifest. Compile candidate C# x86/x64 and inspect readback/native tests; no VBA rebuild. Package Full Setup TEST only after prerequisites met; test actual Word/UI/print/upgrade/rollback. No repeat approval of 9 requirements.",
+  "last_completed": "V1 1.0.7 source-only candidate for nine authorized requirements saved and verified; native build and Full Setup blocked by inaccessible cumulative archive; 1.0.6 latest compiled TEST.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -6693,78 +6693,119 @@
     "scope": "Five approved UI changes compiled. Only Home DLL and version metadata changed in setup relative to 1.0.5. Entire DOTM/VBA unchanged. No V2, AI engine, Analytics, OTA feed or official release changes.",
     "limits": "Owner-reported native compile and synthetic tests; actual Word Ribbon label/icon size and visibility, full monitor/DPI matrix, print, install/upgrade/rollback still untested. Unsigned TEST, independent security assessment not performed. Installer not executed; no inherited executable run. Full source with embedded parent too large for Drive; compact retains complete current source and parent reference.",
     "next": "Owner saves documents and closes Word, tries exact 1.0.6 TEST after ordinary security checks with protections unchanged; stop on warnings. Verify five layout changes: label removal and printer icon native size vs adjacent icons, A4/A5 cards, six inline bold labels with same font/row heights, compact width and preview pagination, 125% and other available DPI/monitor. Regress 1.0.5 normalization, Undo/Redo, Stop, A4/A5, manual duplex and templates. No actual large print solely to test 999. Keep 1.0.5 for rollback; no repeat C#/VBA build needed. No official release/OTA pending owner acceptance."
-  }
-,
+  },
   "v1_1_0_7_pending_owner_review_20261209": {
     "date": "2026-12-09",
     "target": "1.0.7 (planned only)",
     "base": "v1_1_0_6_full_setup_test_20261209",
-    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "status": "OWNER_AUTHORIZED / SOURCE_PATCH_CANDIDATE_SAVED / NATIVE_BUILD_PENDING",
     "items": [
       {
         "id": "01",
         "area": "Kích thước cửa sổ In văn bản",
         "observation": "Owner screenshot of actual 1.0.6 shows very wide print dialog, 7 sheet illustrations and oversized statistic panels. Owner asks 'ô quá to, tôi đề nghi sửa nhỏ đi; bạn tổng hợp tôi sẽ yêu cầu'. Exact target dimensions and whether particular boxes also need resizing not yet specified.",
         "requirement": "Reduce overall default dialog width/size; avoid expanding almost full monitor width merely to show more thumbnails. Keep logical font sizes, six inline bold label/control rows, buttons, A4/A5 cards, and responsive work area/DPI behavior. Show fewer thumbnails at once when necessary with existing paging; adapt within compact reasonable bounds and preserve readability and all printing logic. Final dimensions/layout to follow further owner instructions; no code changes until owner completes collection and directs implementation.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "02",
         "area": "Thu hẹp cột cài đặt thêm 20%",
         "observation": "Owner asks to shrink horizontal width of the existing left settings panel by another 20% while retaining layout and font size.",
         "requirement": "Target about 80% of the actual 1.0.6 left panel width at comparable DPI, preserve six inline bold label/control rows, logical fonts, row heights and spacing. Narrow controls rather than shrink text; keep readable minimum widths, full dropdown/tooltip for long printer names; no change to functionality or increase in height solely to shrink width.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "03",
         "area": "Thu gọn vùng minh họa và xem trước nội dung thật",
         "observation": "Owner reference screenshot shows compact illustration pane with three sheets (Tờ 1, Tờ 2, Tờ 3), previous/next arrows, A4 dọc • Tờ 1–3 / 7, and two balanced statistics cards. Owner wants the pane only this compact and, if possible, actual document content on the numbered page thumbnails.",
         "requirement": "Keep right preview/statistics area compact like the owner reference, normally up to 3 sheets per group, fewer when available space requires; avoid widening window to display additional sheets. Preserve paired front/back in duplex, navigation, dynamic A4/A5 labels, sheet/savings arithmetic. Investigate reuse of existing local Word print-preview rendering to generate accurate miniature actual page/sheet images including text, tables, images, orientation, N-up, selection, blank sides and current print-plan order. Prefer lazy rendering only visible group, cache and invalidate on document/print-plan changes, avoid modifying source document, sending data outside machine or printing; keep UI responsive. Preserve useful page/sheet numbering and existing full-size preview. If actual rendering is unavailable or unsupported, show clear numbered illustration fallback rather than inaccurate simulated document content. Feasibility and native performance/accuracy require source review and Word testing; no guarantee or implementation yet.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "04",
         "area": "Căn sát ô chọn/nhập sau nhãn dài nhất",
         "observation": "Owner asks to move the six controls close to the end of the longest label to save horizontal space; screenshot shows longest label 'Số bản cần in'.",
         "requirement": "Measure widest rendered label at current font and DPI; align all six control left edges at a single X immediately after the measured width plus a small readable gap. Remove surplus horizontal whitespace, preserve label/control order, fonts, row heights, vertical spacing, readable minimum control widths and printer status/dropdown. Exact gap subject to native layout testing. No printing logic changes.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "05",
         "area": "Giảm chiều ngang tổng thể cửa sổ In văn bản 50–60% hoặc hơn",
         "observation": "Owner states 'tổng thể của in này phải giảm chiều ngang ít nhất 50-trên 60%'.",
         "requirement": "Quantifies item 01: target reduction of at least 50%, preferably 60% or more where feasible, relative to actual 1.0.6 overall window width on the same monitor, work area and DPI. Thus target remaining width is about 40–50% of original or less, not a 50–60% remaining width. Preserve existing logical fonts, six inline bold label/control rows, row heights, functions, three bottom buttons, A4/A5 counters, compact preview and navigation. Reclaim gaps and resize columns/preview; reduce visible sheets if necessary instead of increasing width just to show more thumbnails. Maintain responsive DPI layout, readable minimum control widths, no clipping, no needless scrolling or height increase. If constraints prevent requested target at a particular DPI, report measured actual width and tradeoff rather than claim compliance or silently change fonts/required layout. Native Word verification pending. No code/build until owner completes collection.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "06",
         "area": "Căn đáy Trang cần in và hai ô thống kê A4/A5",
         "observation": "Owner screenshot of the compact interactive demo (not native Word) shows the bottom edge of Trang cần in above the bottom edges of the two sheet-count/savings cards. Owner requires all three bottom edges to align without increasing overall window height.",
         "requirement": "Align bottom edges of the Trang cần in control and both sheet-count/savings cards on one horizontal baseline; keep the two cards equal and balanced. Preserve existing six setting rows, font sizes, control heights, vertical order, compact overall width, functions, navigation and three action buttons. Do not move the last left row down or extend overall window height to achieve alignment. Reclaim unused vertical space on the right by tightening preview-to-card gaps and card padding; where necessary reduce only illustration height or relocate redundant preview-help text to a tooltip, while keeping legibility and full preview access. Treat these as implementation options rather than fixed owner-approved pixel sizes. Layout should use measured bounds and DPI-aware constraints, remain aligned with A4/A5, single/duplex and N-up modes; if preview height cannot fit, use compact front/back layout or fewer thumbnails rather than expand window or cut controls. Verify actual native layout and no height increase compared with prior compact baseline at same DPI/work area. No code/build or official release authorized yet.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "07",
         "area": "Hiển thị trạng thái máy in bên trong ô chọn",
         "observation": "Owner requires printer status text such as 'Sẵn sàng' and 'Ngoại tuyến' to appear only inside the printer selection field, never as a separate line or label outside it.",
         "requirement": "Render the selected printer name, its current status, and dropdown arrow within the same printer selection control boundary. No separate status label below, above or beside that field; preserve six-row inline alignment and compact height, including bottom-edge alignment in item 06. Proposed layout: printer name on left, status on right before dropdown arrow, with existing meaningful status colors (green ready, red offline) if supported. For long names use ellipsis with the full name accessible via dropdown/tooltip; do not truncate status into misleading text, overlap contents, change font size, increase row height or invent a printer status. Preserve actual printer status detection, updates, other status values, accessibility, selection and printing behavior. Verify native control layout at comparable DPI and compact widths; report constraints rather than silently enlarging the window. Requirements only; no code/build until explicit owner instruction.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "08",
         "area": "Ribbon Home — bỏ nhãn dưới biểu tượng máy in, đổi tên nhóm thành in Văn bản",
         "observation": "Owner screenshot shows the orange printer icon in Home, with a two-line 'In văn bản' button caption directly below the icon and a separate bottom group caption 'In văn bản'. Owner requests removal of the former and exact replacement of the latter with 'in Văn bản' (case preserved).",
         "requirement": "On the Home Ribbon only, retain the existing orange printer icon and its click action. Remove visible button caption directly below the icon (not the group caption); set the bottom group caption exactly to 'in Văn bản' with lowercase i and uppercase V. Keep useful tooltip/accessibility name and original print callback, COM identity, functionality, other controls and tabs unchanged. Verify in native Word that the visible duplicate caption actually disappears; inspect RibbonX constraints and existing label/showLabel fallback because screenshot shows caption in current build. Prefer supported icon-only presentation; do not claim success or silently change icon size or unrelated controls if native Word cannot support the requested layout. No changes to dialog title unless separately instructed. Requirements only; no code/build until explicit owner instruction.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       },
       {
         "id": "09",
         "area": "Khắc phục nhấp nháy khi nhập Số bản cần in",
         "observation": "Owner reports that part of the print dialog flickers when entering the number of copies and requires the dialog not to flicker. Exact affected control and root cause have not yet been verified in the source or native Word.",
         "requirement": "Eliminate visible flicker of the print dialog during editing the copy count, including typing, deleting digits, holding spinner buttons and rapid changes. Preserve focus, caret, current input, correct validation, sheet counts, savings, preview and navigation; retain existing print logic and compact layout. Investigate change-event handlers, unnecessary layout/repaint and control/image recreation; proposed options are reusing controls, updating only changed values and necessary preview portions, double buffering the relevant custom-painted surfaces and coalescing redundant updates without perceptible lag or stale print data. Do not suppress necessary painting globally or mask errors. Validate against exact 1.0.6 source and verify in native Word/Windows at representative DPI, including rapid input, valid and invalid values and preview/count consistency. No code/build until explicit owner instruction.",
-        "state": "PENDING_OWNER_CONSOLIDATION"
+        "state": "SOURCE_CANDIDATE / NATIVE_ACCEPTANCE_PENDING"
       }
     ],
-    "next": "Record each additional owner request in both handover and checkpoint. Do not implement/build until explicitly instructed after collection. Preserve 1.0.6 accumulated source and unrelated features; no V2/AI/Analytics/OTA changes."
+    "next": "Obtain complete trusted V1 1.0.6 build tree from permitted clean development source; verify exact provenance/manifest. Compile candidate C# x86/x64 and inspect readback/native tests; no VBA rebuild. Package Full Setup TEST only after prerequisites met; test actual Word/UI/print/upgrade/rollback. No repeat approval of 9 requirements.",
+    "implementation_record": "v1_1_0_7_source_candidate_20261209"
+  },
+  "v1_1_0_7_source_candidate_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.7",
+    "base": "v1_1_0_6_full_setup_test_20261209",
+    "requirements": "v1_1_0_7_pending_owner_review_20261209",
+    "authorization": "Owner: 'ok, bạn sửa đi, để tôi cài lại thử'",
+    "status": "SOURCE_PATCH_CANDIDATE_SAVED / FULL_SOURCE_DOWNLOAD_BLOCKED / NATIVE_COMPILE_NOT_RUN / NO_NEW_SETUP",
+    "source_only_input": {
+      "id": "1OFwci1LddGdIEypn3CvXgxFhLh-tFMAY",
+      "name": "QuangNV_V1_1.0.6_Source_PATCH_REVIEW.zip",
+      "bytes": 402259,
+      "sha256": "78335c8c152626519cebfabc577ef4ada2b5b8d87bb65dd04b6f29901ced1ae9",
+      "manifest_verified": 44
+    },
+    "blocked_full_source": {
+      "id": "1fWdqyUZULBBXTqKH0-s9n98o_ua6GhzE",
+      "sha256_metadata": "587ff4472a11caf9e212cc1d9d791f30f5e6fb6c24c15635b1ce41aa61d4e7b6",
+      "error": "Google Drive HTTP 403 cannotDownloadAbusiveFile; no alternate recovery or override"
+    },
+    "source_candidate": {
+      "id": "1_axqA4fCo7EtOI_Hkmpw3PR99fh7JUwa",
+      "url": "https://drive.google.com/file/d/1_axqA4fCo7EtOI_Hkmpw3PR99fh7JUwa/view",
+      "name": "QuangNV_V1_1.0.7_Source_PATCH_REVIEW.zip",
+      "bytes": 493088,
+      "sha256": "24fd66b79d702ce910d2abd843279311ccaec2fc4c972d3131ee47e47b0dd96a",
+      "entries": 50,
+      "manifest_verified": 49,
+      "folder_id": "1rhIxCepF7GTDw1fMFg-CoeOXSViC-B1H",
+      "owner_only": true
+    },
+    "changes": [
+      "Compact width target 40% of 1.0.6 subject to readable minimum; left column 80% target, measured label width.",
+      "Three visible sheets max; reuse existing XPS Renderer, lazy 36 DPI bitmap queue, cache <=12, numbered fallback, UI thread.",
+      "Right cards bottom aligned with range control; fixed compact warning area with full tooltip/accessibility.",
+      "Printer status drawn inside selector; exact Home group 'in Văn bản', omit button label and preserve icon/callback.",
+      "Copy input coalesced, no FitMain on copy path; diff-only stats and visible diagram invalidation, buffered paint."
+    ],
+    "verification": "Source input CRC/44 hashes, candidate CRC/49 hashes, 7 business C# files unchanged, Connect/Renderer and Print/send tail exact, only approved Ribbon XML/bridge changes. Static lexical and independent model 16 width + 320 capacity + 243 navigation + 200 count cases. Native compile/test fixtures (23 hashed inputs, source only) NOT RUN. Width model not actual measurement; Word large-button caption behavior, bottom alignment, flicker, DPI and XPS latency require native verification.",
+    "limits": "No full integrated source available; no compiled DLL/EXE or installer. No VBA/DOTM, V2, AI, Analytics or OTA changes. No override of provider warning. 1.0.6 remains latest packaged TEST.",
+    "next": "Obtain complete trusted V1 1.0.6 build tree from permitted clean development source; verify exact provenance/manifest. Compile candidate C# x86/x64 and inspect readback/native tests; no VBA rebuild. Package Full Setup TEST only after prerequisites met; test actual Word/UI/print/upgrade/rollback. No repeat approval of 9 requirements."
   }
 }
