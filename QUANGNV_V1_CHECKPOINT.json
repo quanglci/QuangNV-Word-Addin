@@ -6545,6 +6545,13 @@
         "observation": "Owner requests rename Số bản, reorder six rows and bold labels.",
         "requirement": "Exact top-to-bottom labels, all bold: Máy in; Hướng giấy; Trang/mặt; Chế độ in; Số bản cần in; Trang cần in. Align inputs and reserve sufficient label width to avoid clipping. Keep controls, values, bindings, dependencies, validation, tab order matching layout, and responsive/DPI behavior; no print algorithm change.",
         "state": "PENDING_CONSOLIDATED_FIX"
+      },
+      {
+        "id": "05",
+        "area": "Thu hẹp vùng cài đặt và mở rộng minh họa",
+        "observation": "Owner requests left settings panel about half its current width, allowing more print illustration space and more pages where possible.",
+        "requirement": "Aim for about half the old settings width at the same normal window size, approximately 30–35% settings and 65–70% illustration/statistics; use responsive minimum widths, preserve six bold labels/order from 04 and all input controls, show long printer name in tooltip/full dropdown where necessary. Prefer several sheet thumbnails (initial target 3–4 sheets if space and plan permit), use actual print-plan page/side order, blanks, N-up and orientation; show front/back as pairs in duplex, use clear sheet/page numbers, optional previous/next paging for further sheets without creating all thumbnails for 999 copies. Preserve two dynamic A4/A5 statistic cards, preview command and print calculations. No unnecessary scrolling of settings or footer; adapt number of thumbnails to work area/DPI; no claim of fixed ratio or count on every display.",
+        "state": "PENDING_CONSOLIDATED_FIX"
       }
     ],
     "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
