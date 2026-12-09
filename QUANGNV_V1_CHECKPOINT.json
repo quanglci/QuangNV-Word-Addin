@@ -6267,4 +6267,22 @@
     "limits": "Native compiler and synthetic tests reported by owner; 1.0.4 Word runtime, physical print, DPI/layout, installation/upgrade/rollback and all-feature regression pending. Completion distinguishes Windows print status from actual paper. Original release pointer unchanged.",
     "next": "Close Word, retain Kaspersky. Run exact 1.0.4 Full Setup TEST on owner machine after ordinary security checks; stop on any security warning. Existing legacy P02-P08 registration check retained; no removal needed if absent. Check six approved UI changes, Word Ribbon, 7-page manual duplex one reload, printer state, actual counts, 38 templates, all existing functions; report symptoms/logs. Keep prior 1.0.3 setup for rollback. No OTA/official release until owner acceptance and applicable checks."
   }
+,
+  "v1_1_0_5_pending_owner_review_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.5 (planned only)",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "items": [
+      {
+        "id": "01",
+        "area": "Smart Print – Số bản in",
+        "observation": "Owner reports apparent maximum of 20 copies; screenshot shows 20. Source limit and precise enforcement not yet verified.",
+        "approved_requirement": "Accept 1–999 copies, default 1, keyboard entry, accurate A4 sheet and savings counts in every supported mode including manual duplex.",
+        "acceptance": "Inspect exact 1.0.4 source and all UI/planner/submission limits; verify boundary values, invalid input, correct totals, ordering and safe handling of large jobs. No real large-volume print needed for synthetic tests.",
+        "state": "APPROVED_PENDING_FIX"
+      }
+    ],
+    "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
+  }
 }
