@@ -6290,6 +6290,14 @@
         "acceptance": "Inspect exact cumulative 1.0.4 DOTM/VBA and Home/Extras result bridge, log actual failing phase and distinguish normal missing optional elements from errors. Regress plain prose, mixed/partial headings, prior administrative/Party and merged-table/long-title samples, one-click completion/repeat, single Ctrl+Z/Y and prior history, Stop and speed. Root cause not yet diagnosed for new screenshot.",
         "priority": "VERY_HIGH",
         "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "03",
+        "area": "In thông minh – tiêu đề cửa sổ xem trước",
+        "observation": "Owner screenshot shows title QuangNV — Xem trước.",
+        "approved_requirement": "Change preview window title to exactly Xem trước bản in. Preserve preview layout, controls and behavior.",
+        "acceptance": "Verify exact displayed title in print preview for all supported print modes; no other UI or print algorithm changes under this item.",
+        "state": "APPROVED_PENDING_FIX"
       }
     ],
     "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
