@@ -6306,6 +6306,14 @@
         "approved_requirement": "When both passes have successfully completed, final notification must display exactly 'Đã in tài liệu thành công' with green check, centered content, small close button and existing 10-second auto-dismiss. Preserve reminder 'Bạn nên kiểm tra lại nội dung đã in.' Do not show 'Đã gửi lệnh in' in successful completion dialog.",
         "acceptance": "Inspect exact 1.0.4 completion status and dialog paths. Verify correct text/icon and timing after both passes on native supported printer. Preserve accurate separate pending/unknown/error/cancelled state handling; successful submission alone is not confirmed completion. Do not force success or conceal printer errors; no claim of verified physical paper output when driver cannot establish it.",
         "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "05",
+        "area": "In thông minh – biểu tượng trên tab Home",
+        "observation": "Owner screenshot shows visible blue printer/check icon smaller than Chuẩn hóa thể thức and Soát lỗi bằng AI icons. Exact bitmap bounds, DPI and Ribbon scaling not yet inspected.",
+        "approved_requirement": "Enlarge visible printer icon to balance adjacent normalization and AI proofreading large Ribbon icons; change printer artwork from blue to dark orange. Preserve selected printer/shield/check motif, white check, existing single-line lowercase label and Home group location; no functional changes.",
+        "acceptance": "Inspect actual 1.0.4 Ribbon large-control configuration, image asset dimensions, transparent margins and DPI handling. Adjust artwork/bounds to match adjacent icons within supported Word Ribbon size, without clipping or changing other icons. Verify visual balance and dark orange in native Word at normal and increased DPI, preserve callback and existing behavior.",
+        "state": "APPROVED_PENDING_FIX"
       }
     ],
     "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
