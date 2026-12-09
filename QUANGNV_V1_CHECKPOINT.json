@@ -6360,4 +6360,14 @@
     "limits": "No source files read or changed; no code, patch, installer, compilation, runtime tests or release created. Existing 1.0.4 not independently security-cleared. Preserve all versions; no V2, AI, Analytics, OTA changes.",
     "next": "Resolve provider warning through authorized security review and verify clean trusted source inputs before continuing. Do not circumvent provider protections or disable AV. Owner implementation authorization recorded; no duplicate approval needed for seven items once safe inputs are available."
   }
+,
+  "v1_1_0_5_owner_source_scan_report_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.5",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "status": "OWNER_REPORTED_KASPERSKY_CLEAN_SCAN / SOURCE_BYTES_UNAVAILABLE / NO_CODE_OR_BUILD",
+    "evidence": "Owner states they scanned the cumulative 1.0.4 source archive and supplies Kaspersky Plus screenshot: 180 objects scanned, duration 6 seconds, no threats detected. Filename shown partially; scan-target hash and archive bytes not independently verified. Only non-sensitive result summary recorded.",
+    "access": "Second ordinary Drive download attempt for exact source returned HTTP 403 cannotDownloadAbusiveFile. Owner scan report does not independently resolve provider warning. No override or alternate download attempted.",
+    "next": "Continue seven approved fixes when trusted source-only C#/VBA/Go/resources/configuration files from exact 1.0.4 are available through permitted access; inspect source and verify manifest/provenance. No need to repeat owner scan or reapprove requirements. No execution of flagged archive or disabling protections. Keep all earlier versions and OTA/V2/AI/Analytics unchanged."
+  }
 }
