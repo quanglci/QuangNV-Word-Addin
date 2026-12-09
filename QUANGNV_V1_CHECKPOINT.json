@@ -6272,7 +6272,7 @@
     "date": "2026-12-09",
     "target": "1.0.5 (planned only)",
     "base": "v1_1_0_4_full_setup_test_20261209",
-    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "status": "OWNER_AUTHORIZED / BLOCKED_ON_SOURCE_SECURITY_REVIEW / NO_CODE_OR_BUILD",
     "items": [
       {
         "id": "01",
@@ -6332,6 +6332,32 @@
         "state": "APPROVED_PENDING_FIX"
       }
     ],
-    "next": "Collect additional owner findings; wait for explicit instruction to implement consolidated fixes. Preserve 1.0.4 and all other functions. No source/build/OTA/V2/AI/Analytics changes. Existing runtime and security gates remain."
+    "next": "Implement the seven approved items together only after authorized resolution of exact 1.0.4 source security warning and safe input verification. See v1_1_0_5_owner_authorized_security_hold_20261209. Preserve all existing features and security gates."
+  },
+  "v1_1_0_5_owner_authorized_security_hold_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.5",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "requirements": "v1_1_0_5_pending_owner_review_20261209",
+    "authorization": "Owner completed field issue collection and explicitly requested implementation of all seven recorded items together.",
+    "status": "OWNER_AUTHORIZED / EXACT_SOURCE_PROVIDER_SECURITY_BLOCK / NO_PATCH_OR_BUILD",
+    "source_metadata_verified": {
+      "name": "QuangNV_V1_1.0.4_FullSetup_Source_Handover.zip",
+      "drive_id": "1MUz5eTgwflgDRf3DBWfPTSP1P1JrNPm9",
+      "bytes": 66758896,
+      "sha256": "65158bd2d8cd0f95cc862142bfe8eeeadd85fa516ece0643d39cc04efca668d5",
+      "owner_only": true,
+      "scope": "Drive metadata matches checkpoint, actual archive bytes not obtained or examined in this session."
+    },
+    "blocker": "Authorized ordinary Drive raw download of exact 1.0.4 cumulative source returned HTTP 403 cannotDownloadAbusiveFile (identified as malware or spam). No determination of true/false positive. No alternate download, source substitution, execution, or security override attempted.",
+    "implementation_order": [
+      "After authorized resolution of source security issue and safe verified input access, verify actual source SHA and manifest; inspect exact cumulative source and build environment.",
+      "Diagnose item 02 normalization root cause, retain Undo/Redo/Stop and genuine error reporting; inspect both ribbon result paths.",
+      "Implement item 01 end-to-end copy limit and item 07 actual A5 media through planner/preview/driver; test counts, ordering, unsupported media and large jobs synthetically.",
+      "Implement items 03/04/05/06 as scoped: exact preview title, completion only with sufficient confirmation, original printer shape in dark orange without shield/check, responsive dialog layout.",
+      "Verify static diffs, native compiler readback, regression tests, embedded payloads and metadata; only then package version 1.0.5 TEST subject to existing security gates."
+    ],
+    "limits": "No source files read or changed; no code, patch, installer, compilation, runtime tests or release created. Existing 1.0.4 not independently security-cleared. Preserve all versions; no V2, AI, Analytics, OTA changes.",
+    "next": "Resolve provider warning through authorized security review and verify clean trusted source inputs before continuing. Do not circumvent provider protections or disable AV. Owner implementation authorization recorded; no duplicate approval needed for seven items once safe inputs are available."
   }
 }
