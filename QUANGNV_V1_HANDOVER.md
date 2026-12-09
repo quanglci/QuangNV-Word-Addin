@@ -821,3 +821,9 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 
 - Chủ dự án gửi lại đúng gói Full Setup nguồn 46.147.940 byte, SHA trùng gói bị Drive chặn; CRC 134/134, manifest 133/133. Đọc tĩnh, không chạy hay đóng gói lại tệp nhị phân. Cảnh báo bảo mật chưa được giải quyết.
 - [Bản vá nguồn FIX1](https://drive.google.com/file/d/1zGi_xKPOz_qwBeDfDunc7Fd7t0ld-xft/view), 36.163 byte, SHA `f23cb6d9dc3400cacaa81b357b254fb2b235a86b9ed076477b524c4ac129cd78`; 9 mục, 4 diff text và ảnh mẫu 11, VERIFY, README, manifest; owner-only verified. 4/4 diff đọc lại đúng, giữ nguyên Send, Planner, Ribbon XML, VBA và các phần khác. Hộp lượt 2 tự đo kích thước, màn hình quá nhỏ dừng an toàn; thông báo lượt 2 phân biệt đã gửi/Windows báo hoàn thành, 10 giây tự đóng trừ lỗi. Chưa biên dịch hoặc chạy native; 6 test mới mới viết. Không phải bộ cài. Không đi vòng cảnh báo; tiếp tục build sau xử lý an toàn theo quy trình được phép. Mốc `v1_1_0_3_fix1_source_patch_review_20261209`.
+
+
+## V1 1.0.4 — Đổi mốc bản vá theo chủ dự án (09/12/2026)
+
+- Chủ dự án yêu cầu đổi 1.0.3 FIX1 thành 1.0.4 và Full Setup. Giữ nguyên phạm vi chỉnh giao diện Smart Print và icon mẫu 11, không bổ sung tính năng. Bốn diff C# và hai PNG khớp byte gói FIX1.
+- [Gói rà soát mã nguồn 1.0.4](https://drive.google.com/file/d/175FNsgJrF-OZqkxWxrDa0tX4HAdpFRLz/view), 37.220 byte, SHA-256 `9ba9a45accc95185c2693899ebadd360d016dd9f1341196ffb5c86e61d23d29a`; 10 mục, manifest 9/9, owner-only verified. Thêm diff `release_version.go.patch` đổi hằng 1.0.3 thành 1.0.4; thử trên văn bản độc lập PASS. Chưa sửa manifest/PE vì chưa có DLL mới hợp lệ. Không có bộ cài EXE hay kết quả chạy Word. Cảnh báo gói nguồn nền chưa giải quyết, môi trường thiếu compiler Windows/.NET Framework WPF. Giữ nguyên bản hiện hành, V2, AI, Analytics và OTA. Mốc `v1_1_0_4_owner_version_change_source_review_20261209`.
