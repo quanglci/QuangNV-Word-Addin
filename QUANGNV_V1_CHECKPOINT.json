@@ -6721,6 +6721,20 @@
         "observation": "Owner reference screenshot shows compact illustration pane with three sheets (Tờ 1, Tờ 2, Tờ 3), previous/next arrows, A4 dọc • Tờ 1–3 / 7, and two balanced statistics cards. Owner wants the pane only this compact and, if possible, actual document content on the numbered page thumbnails.",
         "requirement": "Keep right preview/statistics area compact like the owner reference, normally up to 3 sheets per group, fewer when available space requires; avoid widening window to display additional sheets. Preserve paired front/back in duplex, navigation, dynamic A4/A5 labels, sheet/savings arithmetic. Investigate reuse of existing local Word print-preview rendering to generate accurate miniature actual page/sheet images including text, tables, images, orientation, N-up, selection, blank sides and current print-plan order. Prefer lazy rendering only visible group, cache and invalidate on document/print-plan changes, avoid modifying source document, sending data outside machine or printing; keep UI responsive. Preserve useful page/sheet numbering and existing full-size preview. If actual rendering is unavailable or unsupported, show clear numbered illustration fallback rather than inaccurate simulated document content. Feasibility and native performance/accuracy require source review and Word testing; no guarantee or implementation yet.",
         "state": "PENDING_OWNER_CONSOLIDATION"
+      },
+      {
+        "id": "04",
+        "area": "Căn sát ô chọn/nhập sau nhãn dài nhất",
+        "observation": "Owner asks to move the six controls close to the end of the longest label to save horizontal space; screenshot shows longest label 'Số bản cần in'.",
+        "requirement": "Measure widest rendered label at current font and DPI; align all six control left edges at a single X immediately after the measured width plus a small readable gap. Remove surplus horizontal whitespace, preserve label/control order, fonts, row heights, vertical spacing, readable minimum control widths and printer status/dropdown. Exact gap subject to native layout testing. No printing logic changes.",
+        "state": "PENDING_OWNER_CONSOLIDATION"
+      },
+      {
+        "id": "05",
+        "area": "Giảm chiều ngang tổng thể cửa sổ In văn bản 50–60% hoặc hơn",
+        "observation": "Owner states 'tổng thể của in này phải giảm chiều ngang ít nhất 50-trên 60%'.",
+        "requirement": "Quantifies item 01: target reduction of at least 50%, preferably 60% or more where feasible, relative to actual 1.0.6 overall window width on the same monitor, work area and DPI. Thus target remaining width is about 40–50% of original or less, not a 50–60% remaining width. Preserve existing logical fonts, six inline bold label/control rows, row heights, functions, three bottom buttons, A4/A5 counters, compact preview and navigation. Reclaim gaps and resize columns/preview; reduce visible sheets if necessary instead of increasing width just to show more thumbnails. Maintain responsive DPI layout, readable minimum control widths, no clipping, no needless scrolling or height increase. If constraints prevent requested target at a particular DPI, report measured actual width and tradeoff rather than claim compliance or silently change fonts/required layout. Native Word verification pending. No code/build until owner completes collection.",
+        "state": "PENDING_OWNER_CONSOLIDATION"
       }
     ],
     "next": "Record each additional owner request in both handover and checkpoint. Do not implement/build until explicitly instructed after collection. Preserve 1.0.6 accumulated source and unrelated features; no V2/AI/Analytics/OTA changes."
