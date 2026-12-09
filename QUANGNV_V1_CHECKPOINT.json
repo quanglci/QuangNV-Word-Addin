@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-08",
+  "updated_date": "2026-12-09",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -54,12 +54,12 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_FIX15_R4_BUILD_VBA.zip",
-    "drive_id": "1HeCLDrk82_opNowYuvBMZHimVtcPZ1wH",
-    "bytes": 261761,
-    "sha256": "d7dd04910d0c39ce32708c01315afeef7e1fc49ae49a4649abefff662760eded",
-    "module1_sha256": "177b2f11ae072e2b2974c7b41aeaeb3c5afe659cba677159a6d5ee338a2f19d7",
-    "role": "FIX15 R4 verified native VBA compile inputs; exact parent R3 retained",
+    "name": "QuangNV_V1_1.0.5_FullSetup_Source_Handover.zip",
+    "drive_id": "1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb",
+    "bytes": 87518541,
+    "sha256": "4513f8577760c38e4dc97f231e427f1e3f4099f1a24c2b7b747e6fb0a1dc5291",
+    "module1_sha256": "38560fd007a272cbd813d0944512f5d1f0074c1f634b7da52f44082b90126b21",
+    "role": "1.0.5 cumulative Full Setup TEST source; exact 1.0.4 parent archived",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Await further owner testing of UndoFix2 TEST; retain all existing runtime and security gates. No new development or release without owner direction.",
-  "last_completed": "Owner reports UndoFix2 basically OK in preliminary testing; further owner testing pending. Existing TEST preserved; no full acceptance or release.",
+  "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance.",
+  "last_completed": "Full Setup 1.0.5 TEST packaged after owner CSharp and VBA native compile readback; verified embedded payloads and archived cumulative source. Word runtime and owner acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -130,96 +130,76 @@
     "limitations": "Source and static checks plus verified owner build readback and Full Setup assembly; no runtime Word, performance, callback identity, installer/rollback acceptance or security clearance. Original screenshot showed LCI 2.0 TEST; V1 attribution not independently confirmed. 289 Word cases NOT_RUN."
   },
   "latest_v1_build_record": {
-    "date": "2026-12-08",
-    "version": "1.0.2 UndoFix2",
-    "status": "FULL_SETUP_TEST / COMPILER_READBACK_AND_EMBEDDED_PAYLOADS_VERIFIED / NOT_RUNTIME_ACCEPTED",
-    "parent": "v1_1_0_2_undoreview_build_record",
-    "source_candidate": "v1_1_0_2_undofix2_source_candidate",
-    "requirement": "V1-YC17",
-    "owner_readback": {
-      "name": "QuangNV_V1_1.0.2_UndoFix2_KetQua.zip",
-      "drive_id": "1lfvHG53ND63O3iUIHcicBe7rMpH-rElx",
-      "bytes": 1421170,
-      "sha256": "68c206d03f163c22bdd89911a94d424c7390a83c45f1cfa7110d0c73bba76f24",
-      "crc": "5/5 PASS",
-      "input_hash_matches": 12,
-      "output_hash_matches": 1,
-      "log": "VBA EXIT 0; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE (reported)",
-      "source_matches": 6,
-      "form_stream_matches": 12,
+    "date": "2026-12-09",
+    "version": "1.0.5",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_CSHARP_VBA_READBACK_VERIFIED / WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_5_csharp_readback_vba_build_ready_20261209",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "requirements": "v1_1_0_5_pending_owner_review_20261209",
+    "folder_drive_id": "16ynB1ZZy0zNz-ObfYzdcUWkmykRai_hp",
+    "setup": {
+      "id": "1mJhsjhSrSeKwOxofxZkz8SerbjzgbT4H",
+      "name": "QuangNV_Setup_1.0.5_Universal_TEST.exe",
+      "bytes": 34267136,
+      "sha256": "6ec662ce2bb1d58886b9768118b3a0500205de535af2d1d16843dac6139f4066",
+      "url": "https://drive.google.com/file/d/1mJhsjhSrSeKwOxofxZkz8SerbjzgbT4H/view",
+      "verified": true,
+      "pe": "i386 Windows GUI unsigned",
+      "payloads": 38,
+      "unchanged_payloads": 36
+    },
+    "source": {
+      "id": "1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb",
+      "name": "QuangNV_V1_1.0.5_FullSetup_Source_Handover.zip",
+      "bytes": 87518541,
+      "sha256": "4513f8577760c38e4dc97f231e427f1e3f4099f1a24c2b7b747e6fb0a1dc5291",
+      "url": "https://drive.google.com/file/d/1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb/view",
+      "entries": 149,
+      "manifest_verified": 148,
+      "verified": true
+    },
+    "verification": {
+      "id": "1b8Fg08j4Yw4LvMWaG6dggKwey644Xh3y",
+      "name": "QuangNV_V1_1.0.5_FullSetup_Verification.json",
+      "bytes": 19999,
+      "sha256": "9dfaa37c737b01a597e17a8777d84230dce859388b7b9ce7c89f4dd0e0501773",
+      "url": "https://drive.google.com/file/d/1b8Fg08j4Yw4LvMWaG6dggKwey644Xh3y/view",
+      "verified": true
+    },
+    "vba_readback": {
+      "id": "140Kq_7ySheWo9L3t4uEAs2yR3RhK1xMF",
+      "name": "QuangNV_V1_1.0.5_VBA_KetQua.zip",
+      "bytes": 1661193,
+      "sha256": "3580758f69c96e210562ecedf4cac20a8c06db4249a66a069484393d2391a92b",
+      "url": "https://drive.google.com/file/d/140Kq_7ySheWo9L3t4uEAs2yR3RhK1xMF/view",
+      "entries": 13,
+      "input_hashes": 10,
+      "output_hashes": 10,
+      "log": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE / QNV105_VBA_BUILD_PASS",
+      "source_modules": 6,
+      "form_streams_identical": 12,
       "this_document": "attributes only",
-      "readback_dotm_bytes": 1428154,
-      "readback_dotm_sha256": "e0e9818a6f4d6ac48b28343dbb940c8a5de549a4716d413aa1b906f53a962c09"
+      "normalization": "identifier casing, blank lines, VB_VarHelpID, form VB_Base GUID and stream-only VB_TemplateDerived=False/VB_Customizable=False. Literal strings otherwise unchanged.",
+      "verified": true
     },
     "dotm": {
-      "bytes": 1461760,
-      "sha256": "6d37308d9a6f869efab5ab0f3857af5abfa827bbf88e8d47b65310ff4a978dc4",
-      "vba_project_sha256": "b47fd938cd4f21fda4976fe3d656ac2b6e75cabc377ea2d867a5b648eb579287",
-      "opc_parts": 41,
-      "unchanged_parts": 40,
+      "bytes": 1469779,
+      "sha256": "a871463d8051f7dd7304b29df3c706610529cdef098b2abb66f3c4de31bc6182",
+      "vba_project_sha256": "392ac85e019c91c6c0dfb767f1081d08e5bf661276b6023baa83f1d3ea1a3b7a",
       "changed_parts": [
         "word/vbaProject.bin"
       ],
-      "ribbon_xml_unchanged": 2
+      "unchanged_parts": 40
     },
-    "home": {
-      "sha256": "05f919dfbcfa4bfdd4af576aea3c254c7fb5c84988e8d0d63c98422b639812fb",
-      "bytes": 225280,
-      "checks": "Exact bytes retained from UndoReview"
+    "home_dll": {
+      "bytes": 303104,
+      "sha256": "d18d9105df2f4dd0cec8d29579a48ab37a08fe5c5bbaa9b1af0256d8a0959459"
     },
-    "extras": {
-      "sha256": "cc4c6bd1ed271280c19574c1b0c6747b91cb77a1f5bf43be6e72780ed2a3a8a8",
-      "bytes": 179200,
-      "checks": "Exact bytes retained from UndoReview; no rebuild"
-    },
-    "setup": {
-      "name": "QuangNV_Setup_1.0.2_UndoFix2_Universal_TEST.exe",
-      "drive_id": "1DUQdndvPYPWYRxwBLT6-dfPIYsPkOA_U",
-      "bytes": 34179072,
-      "sha256": "570d756bc8d2e5b6937aed46a4f2ea0d1b3fb0fc408f881978de8486ecf3e4c3",
-      "embedded_payloads_verified": 38,
-      "unchanged_payloads_undoreview": 37,
-      "changed_payloads": [
-        "word_startup/QuangNV.dotm"
-      ],
-      "manifest_sha256": "b1eefc01b1ea8113a9bdf9ec3dbc7b547c43f85049e624e11a635b3f3dd9832a",
-      "manifest_version": "1.0.2",
-      "manifest_identity_version": "1.0.2.0",
-      "resource_count": 9,
-      "unchanged_resources": 9,
-      "authenticode_present": false,
-      "pe_machine": "i386",
-      "gui": true
-    },
-    "source_handover": {
-      "name": "QuangNV_V1_1.0.2_UndoFix2_FullSetup_Source_Handover.zip",
-      "drive_id": "1c3Et7sFHc7mFfj8QMjvCZkWwwLSTC5RP",
-      "bytes": 14956316,
-      "sha256": "3627b53aa16dc079fcd412a409c71f377c16611ea27aa17f42175cc47245ccd7",
-      "entries": 517,
-      "manifest_verified": 516,
-      "crc": "PASS"
-    },
-    "verification": {
-      "name": "QuangNV_V1_1.0.2_UndoFix2_FullSetup_Verification.json",
-      "drive_id": "1sk9b3WqbvmK5iYZP9eVOQsgSqojrmjpo",
-      "bytes": 16604,
-      "sha256": "df8cd195275fde047179799f27cf2a2e52c95fa01944683a843529f4b776a6a2"
-    },
-    "folder_drive_id": "1MHLS35T9THav845udmlYlacExDrb4UV1",
-    "drive_verification": "4/4 SHA-256, bytes, parent and owner-only verified; original source candidate and earlier builds retained.",
-    "tests": {
-      "go_test_linux": "PASS",
-      "go_vet_windows_386": "PASS",
-      "go_vet_windows_amd64": "PASS",
-      "go_crossbuild_windows_386": "PASS",
-      "native_word": "NOT_RUN",
-      "install_upgrade_rollback": "NOT_RUN",
-      "AV_final_EXE": "NOT_RUN",
-      "signing": "NOT_SIGNED"
-    },
-    "limits": "Native compiler log and normalized source readback, static packaging verification, not p-code equivalence. FG synthetic probe passed; integrated single-step Undo/Redo, prior history, guard behavior including complex anchor restrictions, layout, performance, flicker, Stop and other commands not accepted. Party and other old drawing paths unchanged. Windows x86/x64 install/upgrade/rollback, final AV/security clearance and signing unverified. No release/OTA/V2/AI changes. R9 original remains designated development base.",
-    "next": "After applicable security assessment, in authorized Windows/Word environment trial this exact UndoFix2 TEST on copies: 1111 before Arial/0 lines -> normalize Times New Roman/3 black lines -> one Ctrl+Z restores Arial/0 lines -> one Ctrl+Y restores full normalization. Verify prior history, replace old rules, repeat, long summary/table, dispatch, Party, both ribbons, Stop, other commands, speed/flicker. Stop on warnings/errors, preserve protections. If failure return same-run progress.log and saved copies if needed; no duplicate independent probe or recompile required. No official release/OTA before runtime and security gates."
+    "manifest_sha256": "4fbcdbe446faf2a978647ba4adc7ef0780cee1979eac4e67f6132933db011fd5",
+    "verification_summary": "Exact archived base 132/132, patch 46/46, VBA kit 15/15, native CSharp receipt 22 input hashes and native VBA 10 input/10 output hashes. Embedded payloads 38/38 exact, 36 unchanged. DOTM 40/41 parts exact. PE resources 8/9 match cross-built exact 1.0.4 source; assembly manifest version only changed. Go test Linux, vet Windows 386/amd64, crossbuild GUI386 PASS. Four files verified SHA/size/parent/owner-only.",
+    "scope": "All seven approved fixes incorporated as compiled candidate. Only Home DLL, VBA project and version metadata changed relative to 1.0.4 packaging source. Preserve existing ribbons, other payloads, templates, preflight, rollback and V2/AI engine/Analytics/OTA. No official release.",
+    "limits": "No Word runtime, DPI, physical printer or installation/upgrade/rollback acceptance. VBA form re-import GUIDs differ, source and form streams verified after limited normalization, no p-code equivalence claim. Unsigned TEST, no independent security assessment of new EXE. No inherited binaries executed in packaging.",
+    "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -767,21 +747,21 @@
     "limits": "Single Undo/Redo, XML import, styles, page layout, original content/objects and all 608 Word cases NOT_RUN. MSXML 6.0 and Flat OPC insertion require Word validation; unsupported positions should be refused without mutation. No installer runtime, AV clearance, signing, OTA or V2 change."
   },
   "latest_v1_source_handover": {
-    "date": "2026-12-08",
-    "version": "1.0.2 UndoFix2",
+    "date": "2026-12-09",
+    "version": "1.0.5",
     "status": "CUMULATIVE_FULL_SETUP_TEST_SOURCE_HANDOVER_ARCHIVED",
-    "folder_drive_id": "1MHLS35T9THav845udmlYlacExDrb4UV1",
+    "folder_drive_id": "16ynB1ZZy0zNz-ObfYzdcUWkmykRai_hp",
     "archive": {
-      "name": "QuangNV_V1_1.0.2_UndoFix2_FullSetup_Source_Handover.zip",
-      "drive_id": "1c3Et7sFHc7mFfj8QMjvCZkWwwLSTC5RP",
-      "bytes": 14956316,
-      "sha256": "3627b53aa16dc079fcd412a409c71f377c16611ea27aa17f42175cc47245ccd7",
-      "entries": 517,
-      "manifest_verified": 516,
+      "name": "QuangNV_V1_1.0.5_FullSetup_Source_Handover.zip",
+      "drive_id": "1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb",
+      "bytes": 87518541,
+      "sha256": "4513f8577760c38e4dc97f231e427f1e3f4099f1a24c2b7b747e6fb0a1dc5291",
+      "entries": 149,
+      "manifest_verified": 148,
       "crc": "PASS"
     },
-    "drive_verification": "4/4 SHA-256, bytes, parent and owner-only verified; original source candidate and earlier builds retained.",
-    "limits": "Native compiler log and normalized source readback, static packaging verification, not p-code equivalence. FG synthetic probe passed; integrated single-step Undo/Redo, prior history, guard behavior including complex anchor restrictions, layout, performance, flicker, Stop and other commands not accepted. Party and other old drawing paths unchanged. Windows x86/x64 install/upgrade/rollback, final AV/security clearance and signing unverified. No release/OTA/V2/AI changes. R9 original remains designated development base."
+    "drive_verification": "4/4 SHA-256, bytes, parent and owner-only verified",
+    "limits": "No Word runtime, DPI, physical printer or installation/upgrade/rollback acceptance. VBA form re-import GUIDs differ, source and form streams verified after limited normalization, no p-code equivalence claim. Unsigned TEST, no independent security assessment of new EXE. No inherited binaries executed in packaging."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -830,7 +810,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_2_undofix2_build_record",
+  "latest_v1_pending_source_review": "v1_1_0_5_full_setup_test_20261209",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4033,7 +4013,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_2_undofix2_build_record",
+  "latest_compiled_test_history": "v1_1_0_5_full_setup_test_20261209",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -6266,13 +6246,12 @@
     "security": "Owner reports Kaspersky clean scan of exact 1.0.3 source and supplies screenshot. This is not independent attestation; 1.0.4 unsigned and not independently scanned. No security setting disabled or bypassed.",
     "limits": "Native compiler and synthetic tests reported by owner; 1.0.4 Word runtime, physical print, DPI/layout, installation/upgrade/rollback and all-feature regression pending. Completion distinguishes Windows print status from actual paper. Original release pointer unchanged.",
     "next": "Close Word, retain Kaspersky. Run exact 1.0.4 Full Setup TEST on owner machine after ordinary security checks; stop on any security warning. Existing legacy P02-P08 registration check retained; no removal needed if absent. Check six approved UI changes, Word Ribbon, 7-page manual duplex one reload, printer state, actual counts, 38 templates, all existing functions; report symptoms/logs. Keep prior 1.0.3 setup for rollback. No OTA/official release until owner acceptance and applicable checks."
-  }
-,
+  },
   "v1_1_0_5_pending_owner_review_20261209": {
     "date": "2026-12-09",
     "target": "1.0.5 (planned only)",
     "base": "v1_1_0_4_full_setup_test_20261209",
-    "status": "OWNER_AUTHORIZED / BLOCKED_ON_SOURCE_SECURITY_REVIEW / NO_CODE_OR_BUILD",
+    "status": "ALL_SEVEN_SOURCE_CHANGES_COMPILED_IN_FULL_SETUP_TEST / OWNER_RUNTIME_ACCEPTANCE_PENDING",
     "items": [
       {
         "id": "01",
@@ -6332,7 +6311,8 @@
         "state": "APPROVED_PENDING_FIX"
       }
     ],
-    "next": "Implement the seven approved items together only after authorized resolution of exact 1.0.4 source security warning and safe input verification. See v1_1_0_5_owner_authorized_security_hold_20261209. Preserve all existing features and security gates."
+    "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance.",
+    "implementation_record": "v1_1_0_5_full_setup_test_20261209"
   },
   "v1_1_0_5_owner_authorized_security_hold_20261209": {
     "date": "2026-12-09",
@@ -6359,8 +6339,7 @@
     ],
     "limits": "No source files read or changed; no code, patch, installer, compilation, runtime tests or release created. Existing 1.0.4 not independently security-cleared. Preserve all versions; no V2, AI, Analytics, OTA changes.",
     "next": "Resolve provider warning through authorized security review and verify clean trusted source inputs before continuing. Do not circumvent provider protections or disable AV. Owner implementation authorization recorded; no duplicate approval needed for seven items once safe inputs are available."
-  }
-,
+  },
   "v1_1_0_5_owner_source_scan_report_20261209": {
     "date": "2026-12-09",
     "target": "1.0.5",
@@ -6369,8 +6348,7 @@
     "evidence": "Owner states they scanned the cumulative 1.0.4 source archive and supplies Kaspersky Plus screenshot: 180 objects scanned, duration 6 seconds, no threats detected. Filename shown partially; scan-target hash and archive bytes not independently verified. Only non-sensitive result summary recorded.",
     "access": "Second ordinary Drive download attempt for exact source returned HTTP 403 cannotDownloadAbusiveFile. Owner scan report does not independently resolve provider warning. No override or alternate download attempted.",
     "next": "Continue seven approved fixes when trusted source-only C#/VBA/Go/resources/configuration files from exact 1.0.4 are available through permitted access; inspect source and verify manifest/provenance. No need to repeat owner scan or reapprove requirements. No execution of flagged archive or disabling protections. Keep all earlier versions and OTA/V2/AI/Analytics unchanged."
-  }
-,
+  },
   "v1_1_0_5_source_candidate_20261209": {
     "date": "2026-12-09",
     "target": "1.0.5",
@@ -6415,8 +6393,7 @@
     "verification": "11 C# lexical balance (not compiler); 2 XML byte-identical; 724 old VBA procedures, 722 exact, two changed, two added. Independent Python model comparison 6000 plans, 6000 parity, 400 batch cases; not native execution. Go vet 386/amd64 and Windows GUI386 crossbuild PASS. Drive both files SHA/size/parent/owner-only confirmed. Native C#/VBA/Word/DPI/physical printer/rollback NOT_RUN. No Full Setup or release.",
     "limitations": "Plain recognition conservative (no complex objects, ambiguous cases stay original path); screenshot runtime not reproduced. Success distinction includes explicit operator confirmation for driver uncertainty. Very small screens may need accessible fallback. User-reported Kaspersky scan clean, provider warning not independently resolved; direct upload verified and static source review only. No old binary execution. No V2/AI/Analytics/OTA changes.",
     "next": "Run CSharp_BUILD_TEST.exe on permitted Windows with unchanged protections, return QuangNV_V1_1.0.5_CSharp_KetQua.zip even on failure. VBA Module1 requires native compile/readback on separate trusted exact baseline DOTM copy SHA 6d37308d9a6f869efab5ab0f3857af5abfa827bbf88e8d47b65310ff4a978dc4, no change to installed Word/permissions. Native VBA helper not supplied in this milestone. After verified native readback, package Full Setup 1.0.5 TEST preserving unaffected payloads, verify 38 templates/Undo/Redo/Stop/print/A5/DPI and existing security gates."
-  }
-,
+  },
   "v1_1_0_5_csharp_readback_vba_build_ready_20261209": {
     "date": "2026-12-09",
     "target": "1.0.5",
@@ -6460,5 +6437,77 @@
       "verified": "3/3 size/SHA-256/owner-only/parent verified"
     },
     "next": "Do not rerun C# build. Owner closes Word, runs VBA BUILD TEST in permitted Windows/Word environment without changing protection; return QuangNV_V1_1.0.5_VBA_KetQua.zip, including failure log if not successful. Verify ZIP, input/output hashes, six source modules/form streams and VBA project actual readback before integrating only new Home DLL and VBA project into 1.0.4 setup; native Word/print/Undo and security gates remain. No V2/AI/Analytics/OTA/release changes."
+  },
+  "v1_1_0_5_full_setup_test_20261209": {
+    "date": "2026-12-09",
+    "version": "1.0.5",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_CSHARP_VBA_READBACK_VERIFIED / WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_5_csharp_readback_vba_build_ready_20261209",
+    "base": "v1_1_0_4_full_setup_test_20261209",
+    "requirements": "v1_1_0_5_pending_owner_review_20261209",
+    "folder_drive_id": "16ynB1ZZy0zNz-ObfYzdcUWkmykRai_hp",
+    "setup": {
+      "id": "1mJhsjhSrSeKwOxofxZkz8SerbjzgbT4H",
+      "name": "QuangNV_Setup_1.0.5_Universal_TEST.exe",
+      "bytes": 34267136,
+      "sha256": "6ec662ce2bb1d58886b9768118b3a0500205de535af2d1d16843dac6139f4066",
+      "url": "https://drive.google.com/file/d/1mJhsjhSrSeKwOxofxZkz8SerbjzgbT4H/view",
+      "verified": true,
+      "pe": "i386 Windows GUI unsigned",
+      "payloads": 38,
+      "unchanged_payloads": 36
+    },
+    "source": {
+      "id": "1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb",
+      "name": "QuangNV_V1_1.0.5_FullSetup_Source_Handover.zip",
+      "bytes": 87518541,
+      "sha256": "4513f8577760c38e4dc97f231e427f1e3f4099f1a24c2b7b747e6fb0a1dc5291",
+      "url": "https://drive.google.com/file/d/1N_q5YFgWiFGRI9BKgEe6FFwYiw7xBGdb/view",
+      "entries": 149,
+      "manifest_verified": 148,
+      "verified": true
+    },
+    "verification": {
+      "id": "1b8Fg08j4Yw4LvMWaG6dggKwey644Xh3y",
+      "name": "QuangNV_V1_1.0.5_FullSetup_Verification.json",
+      "bytes": 19999,
+      "sha256": "9dfaa37c737b01a597e17a8777d84230dce859388b7b9ce7c89f4dd0e0501773",
+      "url": "https://drive.google.com/file/d/1b8Fg08j4Yw4LvMWaG6dggKwey644Xh3y/view",
+      "verified": true
+    },
+    "vba_readback": {
+      "id": "140Kq_7ySheWo9L3t4uEAs2yR3RhK1xMF",
+      "name": "QuangNV_V1_1.0.5_VBA_KetQua.zip",
+      "bytes": 1661193,
+      "sha256": "3580758f69c96e210562ecedf4cac20a8c06db4249a66a069484393d2391a92b",
+      "url": "https://drive.google.com/file/d/140Kq_7ySheWo9L3t4uEAs2yR3RhK1xMF/view",
+      "entries": 13,
+      "input_hashes": 10,
+      "output_hashes": 10,
+      "log": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE / QNV105_VBA_BUILD_PASS",
+      "source_modules": 6,
+      "form_streams_identical": 12,
+      "this_document": "attributes only",
+      "normalization": "identifier casing, blank lines, VB_VarHelpID, form VB_Base GUID and stream-only VB_TemplateDerived=False/VB_Customizable=False. Literal strings otherwise unchanged.",
+      "verified": true
+    },
+    "dotm": {
+      "bytes": 1469779,
+      "sha256": "a871463d8051f7dd7304b29df3c706610529cdef098b2abb66f3c4de31bc6182",
+      "vba_project_sha256": "392ac85e019c91c6c0dfb767f1081d08e5bf661276b6023baa83f1d3ea1a3b7a",
+      "changed_parts": [
+        "word/vbaProject.bin"
+      ],
+      "unchanged_parts": 40
+    },
+    "home_dll": {
+      "bytes": 303104,
+      "sha256": "d18d9105df2f4dd0cec8d29579a48ab37a08fe5c5bbaa9b1af0256d8a0959459"
+    },
+    "manifest_sha256": "4fbcdbe446faf2a978647ba4adc7ef0780cee1979eac4e67f6132933db011fd5",
+    "verification_summary": "Exact archived base 132/132, patch 46/46, VBA kit 15/15, native CSharp receipt 22 input hashes and native VBA 10 input/10 output hashes. Embedded payloads 38/38 exact, 36 unchanged. DOTM 40/41 parts exact. PE resources 8/9 match cross-built exact 1.0.4 source; assembly manifest version only changed. Go test Linux, vet Windows 386/amd64, crossbuild GUI386 PASS. Four files verified SHA/size/parent/owner-only.",
+    "scope": "All seven approved fixes incorporated as compiled candidate. Only Home DLL, VBA project and version metadata changed relative to 1.0.4 packaging source. Preserve existing ribbons, other payloads, templates, preflight, rollback and V2/AI engine/Analytics/OTA. No official release.",
+    "limits": "No Word runtime, DPI, physical printer or installation/upgrade/rollback acceptance. VBA form re-import GUIDs differ, source and form streams verified after limited normalization, no p-code equivalence claim. Unsigned TEST, no independent security assessment of new EXE. No inherited binaries executed in packaging.",
+    "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance."
   }
 }
