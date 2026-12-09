@@ -6707,6 +6707,20 @@
         "observation": "Owner screenshot of actual 1.0.6 shows very wide print dialog, 7 sheet illustrations and oversized statistic panels. Owner asks 'ô quá to, tôi đề nghi sửa nhỏ đi; bạn tổng hợp tôi sẽ yêu cầu'. Exact target dimensions and whether particular boxes also need resizing not yet specified.",
         "requirement": "Reduce overall default dialog width/size; avoid expanding almost full monitor width merely to show more thumbnails. Keep logical font sizes, six inline bold label/control rows, buttons, A4/A5 cards, and responsive work area/DPI behavior. Show fewer thumbnails at once when necessary with existing paging; adapt within compact reasonable bounds and preserve readability and all printing logic. Final dimensions/layout to follow further owner instructions; no code changes until owner completes collection and directs implementation.",
         "state": "PENDING_OWNER_CONSOLIDATION"
+      },
+      {
+        "id": "02",
+        "area": "Thu hẹp cột cài đặt thêm 20%",
+        "observation": "Owner asks to shrink horizontal width of the existing left settings panel by another 20% while retaining layout and font size.",
+        "requirement": "Target about 80% of the actual 1.0.6 left panel width at comparable DPI, preserve six inline bold label/control rows, logical fonts, row heights and spacing. Narrow controls rather than shrink text; keep readable minimum widths, full dropdown/tooltip for long printer names; no change to functionality or increase in height solely to shrink width.",
+        "state": "PENDING_OWNER_CONSOLIDATION"
+      },
+      {
+        "id": "03",
+        "area": "Thu gọn vùng minh họa và xem trước nội dung thật",
+        "observation": "Owner reference screenshot shows compact illustration pane with three sheets (Tờ 1, Tờ 2, Tờ 3), previous/next arrows, A4 dọc • Tờ 1–3 / 7, and two balanced statistics cards. Owner wants the pane only this compact and, if possible, actual document content on the numbered page thumbnails.",
+        "requirement": "Keep right preview/statistics area compact like the owner reference, normally up to 3 sheets per group, fewer when available space requires; avoid widening window to display additional sheets. Preserve paired front/back in duplex, navigation, dynamic A4/A5 labels, sheet/savings arithmetic. Investigate reuse of existing local Word print-preview rendering to generate accurate miniature actual page/sheet images including text, tables, images, orientation, N-up, selection, blank sides and current print-plan order. Prefer lazy rendering only visible group, cache and invalidate on document/print-plan changes, avoid modifying source document, sending data outside machine or printing; keep UI responsive. Preserve useful page/sheet numbering and existing full-size preview. If actual rendering is unavailable or unsupported, show clear numbered illustration fallback rather than inaccurate simulated document content. Feasibility and native performance/accuracy require source review and Word testing; no guarantee or implementation yet.",
+        "state": "PENDING_OWNER_CONSOLIDATION"
       }
     ],
     "next": "Record each additional owner request in both handover and checkpoint. Do not implement/build until explicitly instructed after collection. Preserve 1.0.6 accumulated source and unrelated features; no V2/AI/Analytics/OTA changes."
