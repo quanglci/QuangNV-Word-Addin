@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use the compile-only tool in an authorized Windows environment with protections unchanged; obtain QuangNV_V1_1.0.7_CSharp_KetQua.zip, including failure logs. In parallel obtain the complete trusted 1.0.6 development build tree with provenance and matching manifests through permitted access; screenshot is not the ZIP. After native C# readback and complete tree verification, package Full Setup TEST; no VBA rebuild or repeat requirement approval.",
-  "last_completed": "V1 1.0.7 source-only nine-item candidate and C# Windows compile helper archived; Go cross-build/vet and inputs verified; C# native tests and Full Setup tree still pending. 1.0.6 latest compiled setup.",
+  "next": "Run R1 compile helper under permitted Windows protections; return QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip even if failed; inspect QNV107_R1_BOTTOM coordinates and 31 native checks. Obtain complete trusted 1.0.6 build tree through permitted access; verify source manifest and readback prior to Full Setup TEST. Keep 1.0.6 as current installer; no VBA rebuild.",
+  "last_completed": "V1 1.0.7 owner C# compile passed, x86 bottom alignment assertion failed; R1 source and compile-only helper archived, native R1 pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -6827,5 +6827,40 @@
     },
     "limits": "Compile-only helper from separate permitted source; no Word activation, install, registration, actual print or OTA changes intended. Native synthetic tests and C# result not yet obtained. Full Setup tree still missing; 1.0.6 latest installable TEST. No changes to VBA/DOTM or V2/AI/Analytics/OTA.",
     "next": "Use the compile-only tool in an authorized Windows environment with protections unchanged; obtain QuangNV_V1_1.0.7_CSharp_KetQua.zip, including failure logs. In parallel obtain the complete trusted 1.0.6 development build tree with provenance and matching manifests through permitted access; screenshot is not the ZIP. After native C# readback and complete tree verification, package Full Setup TEST; no VBA rebuild or repeat requirement approval."
+  },
+  "v1_1_0_7_r1_bottom_alignment_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.7 R1",
+    "parent": "v1_1_0_7_build_tool_ready_20261209",
+    "status": "R1_SOURCE_FIX_AND_COMPILE_HELPER_SAVED / NATIVE_R1_PENDING / NO_FULL_SETUP",
+    "owner_readback": {
+      "id": "1ayepDVKpwuiVCplOb67TLbiibzbcBDxB",
+      "name": "QuangNV_V1_1.0.7_CSharp_KetQua.zip",
+      "bytes": 2747,
+      "sha256": "8bea5dd9561f4f95785c736843eeb917f91eb1884bf1d221c6ed582737a3993a",
+      "crc": "4/4",
+      "input_hashes": "23/23 exact match",
+      "log": "C# baseline and candidate compile pass; HOME_AUDIT_PASS x86 25 callbacks; QNV107_SELF_TEST_FAIL System.Exception: LAYOUT three bottom edges aligned at PrintForm.VerifyInlineLayout. x64 not reached, no DLL output. Log temp folder differs from screenshot; exact source hashes verified."
+    },
+    "diagnosis": "Prior assertion adds outer card Height to PointToScreen client origin, ignoring FixedSingle border; prior log lacks coordinates, so cannot prove only cause. R1 uses outer bounds in parent coordinates and explicit layout of preview and both cards with shared baseline; left rows unchanged. Four extra assertions, native layout count 31, actual and legacy coordinates logged for initial/copies/A5 duplex. No disabled checks or changes to business print path.",
+    "source": {
+      "id": "18fc3qLE4abcBBT0p9zmLKymuucA-NIvQ",
+      "name": "QuangNV_V1_1.0.7_R1_Source_PATCH_REVIEW.zip",
+      "bytes": 500849,
+      "sha256": "846609f0ab8587bcf465f5bb91030898e58a45d6fd861fa1b139abc12d5216fc",
+      "entries": 51,
+      "manifest_verified": 50,
+      "unchanged_parent_entries": 42
+    },
+    "build_tool": {
+      "id": "1K29v6T05P-PxK4REvHBgEW-TL1mQOAWW",
+      "name": "QuangNV_V1_1.0.7_R1_CSharp_BUILD_TEST.exe",
+      "bytes": 2721280,
+      "sha256": "d794155a06bee8ca106658498068b65f6c35430e2bc2e7437d07eaafa05dfff5",
+      "verification": "Go vet Windows 386/amd64 PASS, GUI386 crossbuild PASS, 23/23 compile inputs, lexer balanced; native R1 NOT_RUN."
+    },
+    "verification": "120 independent rectangle geometry cases PASS (not WinForms). All three files SHA/byte/parent/owner-only verified on Drive. 7 existing files in source package changed (SmartPrint duplicated, build wrapper, manifests, readme, QA); 42 unchanged, one new R1 diff. Original source and owner result preserved.",
+    "limits": "Native R1 build, x86/x64 self-tests, actual Word alignment/DPI/flicker/printing remain pending. Still no full setup source, no new Add-in DLL or installer. No changes to V2/AI/Analytics/OTA/VBA/DOTM; no bypass of prior provider warning.",
+    "next": "Run R1 compile helper under permitted Windows protections; return QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip even if failed; inspect QNV107_R1_BOTTOM coordinates and 31 native checks. Obtain complete trusted 1.0.6 build tree through permitted access; verify source manifest and readback prior to Full Setup TEST. Keep 1.0.6 as current installer; no VBA rebuild."
   }
 }
