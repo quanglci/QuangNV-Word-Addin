@@ -6027,5 +6027,38 @@
     "scope_details": "Bounded memory queue and dedup, single-flight reference transport, strict ACK, retry/backoff/timeout, consent default off, independent manual support with stable ID and fresh approval before retry, 21 feature groups/38 templates, period filters, support ticket workflow in session, aggregate CSV formula neutralization. A02 core/catalog unchanged. No network or COM in local demo; no real data, no persistent tickets or native IDs/receipts; timing limits proposed, no native performance proof.",
     "limits": "No real Apps Script result, public endpoint, native Windows worker/credential persistence, full terminal callback mapping, Word/Windows/Undo/security acceptance, visual browser QA. RAM queue drops on close, stale or overflow; cross-process dedup and actual machine count not guaranteed. No integration or release. Do not bypass security.",
     "next": "After applicable security review, run the existing A03 runA03PrivatePilot in exact private Google Sheet; no Deploy and stop on unexpected permissions/security warning. Verify report, then separate native adapter, pilot HTTPS and Word gates; preserve UndoFix2, V2, AI, OTA."
+  },
+  "v1_1_0_3_smartprint_integrated_source_candidate_20261209": {
+    "date": "2026-12-09",
+    "target_version": "1.0.3",
+    "status": "INTEGRATED_SOURCE_CANDIDATE / BUILD_TOOL_CROSSBUILD_PASS / NATIVE_DLL_AND_FULL_SETUP_PENDING / NOT_INSTALLED",
+    "parent": "v1_1_0_2_undofix2_build_record",
+    "smartprint_parent": "P08 source sha256 74e8cf312c49f50ad7b76a980ae89abc7624f619e3d5efc68cdde3a8c3d94d83",
+    "owner_scope": "Explicit owner approval: integrated Home only, remove duplicated Home templates, replace with one large blue printer icon #1, lowercase one-line 'in thông minh', no standalone tabs or test button, preserve dedicated tab and all existing features. Preview right scroll.",
+    "folder_drive_id": "1UnDWQC85DTS4qT7W366eNsM_aMPJ4bNs",
+    "build_tool": {
+      "name": "QuangNV_V1_1.0.3_BUILD_TEST.exe",
+      "drive_id": "1Kd4Z3Z04SFuJeVMRuDq_Ng4nnYUkYP4O",
+      "bytes": 2758144,
+      "sha256": "c3d5a6076e34b1f200e373d123df73a613a8823ebd9d6e2478aa710fb003009c",
+      "scope": "compile-only; no installation, Word launch, registry, printing or OTA"
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.3_SmartPrint_Source_REVIEW.zip",
+      "drive_id": "13Iz-ys0sX23J51SU-yiXIITRHO3wg7Db",
+      "bytes": 27984248,
+      "sha256": "1a3f6d60adfb81888cff2fc2a1da52e6dd034fd51c4c52d6affa19341fed8134",
+      "entries": 39,
+      "manifest_verified": 38
+    },
+    "checkpoint": {
+      "drive_id": "1VKru_GLoWy6_EM_7EeOfpypqjgBvVJ8x",
+      "bytes": 5128,
+      "sha256": "48b03274f5b45e8a06c7e51aff4b3337066507effa9bb47617f501d1088c0cc2"
+    },
+    "verified": "Parent V1 516/516 and P08 26/26; 38/38 parent embedded payload hashes; Home source XML exactly in old DLL. One Home group changed, all other ribbon nodes exact; 38 templates remain in unchanged DOTM. New internal engine, 2 callbacks share existing operation guard. Original Progress source exact; existing bridge functions unchanged. Planner/PrinterStatus/Renderer/Send and pass2 code preserved (job/title identity-only for Send/DuplexUi). P01 and parity models 12,000/12,000, Go baseline tests, Windows 386/amd64 vet, GUI386 compiler tool crossbuild and 14/14 embedded source hashes, 3/3 private Drive files verified.",
+    "decisions": "Keep original group idQ/placement anchor, label In, button NBSP one-line (Office can still collapse). Context calibration only for new printer/manual duplex orientation with no saved profile, prior P08..P02 read-only profile fallback. No standalone COM class. No change to installed version or current build pointer.",
+    "limits": "Native C# compilation, COM metadata audit, native x86/x64 synthetic tests, Word loading, physical printing, actual preview/label/old function regression, security and signing not yet verified. No installable full setup yet. Cleanup old P02-P08 registrations and version-only labels/receipt alignment pending packaging gate; no registry or existing release/OTA changes.",
+    "next": "After applicable security review, run build-only tool once and send QuangNV_V1_1.0.3_KetQua.zip. Verify exact input/output hashes, successful audit and selftests, then full static TEST setup with existing backup/rollback/security and exact base payloads. Keep V1 1.0.2 UndoFix2 current until native acceptance; no official release/OTA without approval."
   }
 }
