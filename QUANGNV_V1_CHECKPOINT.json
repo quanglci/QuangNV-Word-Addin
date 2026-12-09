@@ -6311,8 +6311,16 @@
         "id": "05",
         "area": "In thông minh – biểu tượng trên tab Home",
         "observation": "Owner screenshot shows visible blue printer/check icon smaller than Chuẩn hóa thể thức and Soát lỗi bằng AI icons. Exact bitmap bounds, DPI and Ribbon scaling not yet inspected.",
-        "approved_requirement": "Enlarge visible printer icon to balance adjacent normalization and AI proofreading large Ribbon icons; change printer artwork from blue to dark orange. Preserve selected printer/shield/check motif, white check, existing single-line lowercase label and Home group location; no functional changes.",
-        "acceptance": "Inspect actual 1.0.4 Ribbon large-control configuration, image asset dimensions, transparent margins and DPI handling. Adjust artwork/bounds to match adjacent icons within supported Word Ribbon size, without clipping or changing other icons. Verify visual balance and dark orange in native Word at normal and increased DPI, preserve callback and existing behavior.",
+        "approved_requirement": "Latest owner correction supersedes shield/check retention: keep exact existing printer artwork/design and shape, recolor blue to dark orange, remove shield and check overlay entirely, enlarge visible printer within supported large Ribbon bounds for balance with normalization and AI icons. Preserve label, position, callbacks and all other icons. No new motif.",
+        "acceptance": "Inspect exact existing asset, transparent bounds and Ribbon/DPI scaling; preserve printer geometry, remove shield/check without replacing printer design, recolor dark orange, optimize visible bounds without clipping. Verify native Word at normal and increased DPI. The separate green success check in item 04 remains.",
+        "state": "APPROVED_PENDING_FIX"
+      },
+      {
+        "id": "06",
+        "area": "In thông minh – tự thích ứng kích thước cửa sổ theo màn hình",
+        "observation": "Owner screenshot of main Smart Print dialog still shows vertical scrollbar; user reports window does not display all content without scrolling. Exact work area, effective DPI and clipping cause not yet verified.",
+        "approved_requirement": "All Smart Print configuration, confirmation, paper reload and result dialogs should open with complete visible controls and content, no need to manually scroll or resize, responsive to available monitor work area, resolution and Windows DPI scaling. Keep full footer/buttons visible. Preserve print preview content scrolling for multi-page documents when intrinsically needed; no unnecessary scrolling of the surrounding dialog controls. Do not use a fixed screen-independent size or force maximize; adapt layout/spacing and text wrapping for smaller supported screens.",
+        "acceptance": "Inspect actual 1.0.4 WPF layout and measure content versus monitor work area in device-independent units, including taskbar and multi-monitor DPI. Test typical 1366x768, 1920x1080, 2560x1440, 3840x2160 and Windows scale 100%, 125%, 150%, 200%, feasible combinations, long printer names and variable content. All essential controls, statistics and buttons visible without scrolling at feasible work areas; no clipping, off-screen placement, overlapped buttons, or unreadably small text. For physically insufficient work areas use safe responsive reflow and, only if still unavoidable, accessible fallback rather than clipping; document any limitation. Preserve preview rendering, scroll for document navigation, printer selection, print logic and existing functions. Native tests pending.",
         "state": "APPROVED_PENDING_FIX"
       }
     ],
