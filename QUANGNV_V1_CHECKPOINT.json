@@ -6109,5 +6109,26 @@
     "tests": "Go test Linux incl legacy exact-scope test PASS; Windows 386/amd64 vet PASS; Windows GUI386 crossbuild PASS; all 38 embedded payloads and manifest exact; 133/133 source hashes; 4/4 owner-only Drive files verified.",
     "limits": "Owner logs are not independent build/security attestation. No Word runtime or actual printing with integrated DLL, install/upgrade/rollback or signature/security acceptance yet. Current 1.0.2 UndoFix2 pointer unchanged. No official release or OTA, V2, AI, Analytics changes.",
     "next": "After applicable security assessment, close Word, remove old TEST registrations using existing removal utilities if present, install exact Full Setup TEST. Verify only Home group replaced, icon and lowercase single line, dedicated tab and 38 templates, all existing functions incl Undo/Redo and AI, printer selection/status, one-side/odd/even, 1/2/4/6/8 N-up, 7-page manual duplex one reload, varying counts/multiple copies and preview right scrollbar; native Word x86/x64, upgrade/rollback/security gates before official release. Send specific symptoms and same-run logs if errors; do not repeat compile gate unnecessarily."
+  },
+  "v1_1_0_3_fix1_owner_approved_requirements_security_hold_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.3 FIX1",
+    "status": "OWNER_APPROVED_REQUIREMENTS / PROVIDER_SECURITY_DOWNLOAD_BLOCK / NO_SOURCE_CHANGE_OR_BUILD",
+    "parent": "v1_1_0_3_smartprint_full_setup_test_20261209",
+    "owner_field_feedback": {
+      "report": "in ok rồi, add mới chạy ok",
+      "scope": "General owner-reported successful operation of integrated Smart Print; not full regression or security clearance."
+    },
+    "requirements": [
+      "Dropdown width exactly matches printer selection control; preserve actual printer identity and automatic status; remove excessive popup width.",
+      "Pass 1 heading: Đang in lượt thứ nhất. Show actual planned/submitted sheet count dynamically; do not imply verified physical progress when unavailable.",
+      "After pass 2, show centered completion notification with green check only when completion supported; otherwise distinguish submitted command from verified physical completion. Text: Đã in xong tài liệu. Bạn nên kiểm tra lại nội dung đã in. Auto-dismiss after 10 seconds, small manual close button.",
+      "Center notification content with balanced left/right margins.",
+      "Pass 2 reload dialog fully visible without manual resize/scroll at supported display sizes; reduce title font and remove window title QuangNV — Chuẩn bị lượt 2; preserve existing instructions, accurate counts, large continue and smaller cancel.",
+      "Replace Home printer icon with owner-selected square-corner blue printer and shield/check design #11, maximum standard Ribbon size, lowercase single-line label in thông minh. No other Ribbon changes.",
+      "Preserve all existing features and exact base; no V2, AI, Analytics, OTA or official release changes."
+    ],
+    "blocker": "Drive returned HTTP 403 cannotDownloadAbusiveFile for the exact parent source archive. Metadata matched previously recorded SHA/size. No determination of true/false positive. No alternate retrieval, new build, installer, security bypass, or source modification attempted after this block.",
+    "next": "Suspend distribution and further installation of affected build pending authorized security review. Resume only after security issue is resolved and source integrity and safe build inputs verified through approved process. Preserve existing archives and pointers; no release or OTA."
   }
 }
