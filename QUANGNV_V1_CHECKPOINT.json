@@ -6523,6 +6523,13 @@
         "observation": "Owner asks 'bỏ chữ tài liệu 7 trang....'; screenshot shows lower-right summary 'Tài liệu 7 trang • Chọn 7' and '1 bản • 1 trang/mặt' below TỜ A4 / TIẾT KIỆM.",
         "requirement": "Remove the supplemental summary text block below the sheet/savings counters (interpretation: both lines of the displayed block); preserve the preview illustration, paper-size label, sheet/savings counters, internal calculations and all printing controls. Reflow spacing if needed.",
         "state": "PENDING_CONSOLIDATED_FIX"
+      },
+      {
+        "id": "02",
+        "area": "Đổi tên In thông minh",
+        "observation": "Owner proposes renaming In thông minh to 'in Văn bản'.",
+        "requirement": "Proposed display name: 'in Văn bản' as typed by owner; recommend conventional Vietnamese capitalization 'In văn bản' for consistent UI, pending owner preference. Apply consistently to Home Ribbon button and main window title (replace In thông minh text); keep printer icon, position, all commands, callbacks and print algorithms unchanged. Do not change internal identifiers/COM or unrelated labels.",
+        "state": "PROPOSED_PENDING_OWNER_CONFIRMATION"
       }
     ],
     "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
