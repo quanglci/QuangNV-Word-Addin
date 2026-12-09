@@ -6207,5 +6207,64 @@
     "input_manifest_sha256": "7ea6fb5814ee2f512cc58a48a5bd0545a9d40737ffbb8a5267126ba65676053e",
     "tests": "133/133 base, 9/9 approved patch, 38/38 prior build kit manifest verified. Four exact patch applications. Go Windows 386/amd64 vet and Windows GUI386 cross-build PASS. Native compilation and x86/x64 self-tests pending.",
     "next": "Owner runs exact BUILD_TEST.exe on authorized Windows with normal security checks enabled, accepts build-only confirmation, sends QuangNV_V1_1.0.4_KetQua.zip. Do not install from build kit. Verify native results, exact input manifest and output hashes, COM audit and x86/x64 self-tests. Then package Full Setup TEST with only Home DLL replacement and required local version metadata. No OTA or official release until authorized; existing release pointer unchanged."
+  },
+  "v1_1_0_4_full_setup_test_20261209": {
+    "date": "2026-12-09",
+    "version": "1.0.4",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_COMPILER_READBACK_PASS / NOT_RUNTIME_ACCEPTED",
+    "parent": "v1_1_0_4_native_build_tool_ready_20261209",
+    "base": "v1_1_0_3_smartprint_full_setup_test_20261209",
+    "folder_drive_id": "1KOPOs6rWEwhqM3zLiV8H3iMw1Ze-bxEl",
+    "setup": {
+      "id": "1W_cdJK_3rKPahZdala9tchIEaQUCbFOo",
+      "name": "QuangNV_Setup_1.0.4_Universal_TEST.exe",
+      "bytes": 34248192,
+      "sha256": "14a9cf383acca8999f0995273e7e24a784c0250f90eab2f78e86e231e7714396",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1W_cdJK_3rKPahZdala9tchIEaQUCbFOo/view?usp=drivesdk",
+      "pe": "i386 Windows GUI unsigned",
+      "payloads": 38,
+      "unchanged_payloads": 37
+    },
+    "source": {
+      "id": "1MUz5eTgwflgDRf3DBWfPTSP1P1JrNPm9",
+      "name": "QuangNV_V1_1.0.4_FullSetup_Source_Handover.zip",
+      "bytes": 66758896,
+      "sha256": "65158bd2d8cd0f95cc862142bfe8eeeadd85fa516ece0643d39cc04efca668d5",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1MUz5eTgwflgDRf3DBWfPTSP1P1JrNPm9/view?usp=drivesdk",
+      "entries": 133,
+      "manifest_verified": 132
+    },
+    "verification": {
+      "id": "1IKiIooHgAWj4Xa3p3qxxDzmAPDUZXfYL",
+      "name": "QuangNV_V1_1.0.4_FullSetup_Verification.json",
+      "bytes": 18793,
+      "sha256": "491fb1b67d31b8cd6763b8e1eba4d9685c593ebecd8a2435668a3198d2314a4c",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1IKiIooHgAWj4Xa3p3qxxDzmAPDUZXfYL/view?usp=drivesdk"
+    },
+    "readback": {
+      "id": "1ryDUx_l-tnP3QiRNLNmdqs4xhA5f3VnN",
+      "name": "QuangNV_V1_1.0.4_KetQua(1).zip",
+      "bytes": 128577,
+      "sha256": "24359470802edf5f782a56a74886c9fda81f416f52b28c123412a003a465a740",
+      "verified": true,
+      "url": "https://drive.google.com/file/d/1ryDUx_l-tnP3QiRNLNmdqs4xhA5f3VnN/view?usp=drivesdk",
+      "entries": 8,
+      "input_hashes": 14,
+      "output_hashes": 1,
+      "home_dll": {
+        "bytes": 292352,
+        "sha256": "8e84ad2487f852ac4e91fda72ec8ae77a24a2497060d8be056af340bfc69c1ed",
+        "managed": "ILONLY AnyCPU"
+      },
+      "reports": "Owner native logs HOME_AUDIT_PASS on x86/x64: 23 old callbacks +2 unchanged COM identity and exported types; QNV104_SELF_TEST_PASS both: 6000 planner,6000 parity,7 invalid,12 renders,24 statuses,20 monitor,4 preview,1 ribbon,4 scroll,6 completion per architecture. CS0618 warning only. Both result uploads SHA identical."
+    },
+    "scope": "Only Home DLL replaced; 37/38 other payloads exact. Installer metadata version 1.0.4; same 8/9 PE resources, only assembly manifest version changed. All 38 embedded payloads and manifest matched. C# inputs 10/14 unchanged; exactly four approved UI/test diffs. DOTM/VBA/38 templates/dedicated tab, AI, Extras, OTA Center/Launcher unchanged; existing read-only legacy preflight and rollback retained. No official release or OTA, V2, AI, Analytics changes.",
+    "tests": "Go test Linux, Windows vet 386/amd64, Windows GUI386 cross-build PASS. Base 133/133, build source 25/25, new cumulative source 132/132 manifests. Four private files verified exact hashes/owner-only.",
+    "security": "Owner reports Kaspersky clean scan of exact 1.0.3 source and supplies screenshot. This is not independent attestation; 1.0.4 unsigned and not independently scanned. No security setting disabled or bypassed.",
+    "limits": "Native compiler and synthetic tests reported by owner; 1.0.4 Word runtime, physical print, DPI/layout, installation/upgrade/rollback and all-feature regression pending. Completion distinguishes Windows print status from actual paper. Original release pointer unchanged.",
+    "next": "Close Word, retain Kaspersky. Run exact 1.0.4 Full Setup TEST on owner machine after ordinary security checks; stop on any security warning. Existing legacy P02-P08 registration check retained; no removal needed if absent. Check six approved UI changes, Word Ribbon, 7-page manual duplex one reload, printer state, actual counts, 38 templates, all existing functions; report symptoms/logs. Keep prior 1.0.3 setup for rollback. No OTA/official release until owner acceptance and applicable checks."
   }
 }
