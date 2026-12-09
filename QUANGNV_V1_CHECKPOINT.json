@@ -810,7 +810,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_5_full_setup_test_20261209",
+  "latest_v1_pending_source_review": "v1_1_0_6_source_candidate_20261209",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -6509,27 +6509,26 @@
     "scope": "All seven approved fixes incorporated as compiled candidate. Only Home DLL, VBA project and version metadata changed relative to 1.0.4 packaging source. Preserve existing ribbons, other payloads, templates, preflight, rollback and V2/AI engine/Analytics/OTA. No official release.",
     "limits": "No Word runtime, DPI, physical printer or installation/upgrade/rollback acceptance. VBA form re-import GUIDs differ, source and form streams verified after limited normalization, no p-code equivalence claim. Unsigned TEST, no independent security assessment of new EXE. No inherited binaries executed in packaging.",
     "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance."
-  }
-,
+  },
   "v1_1_0_6_pending_owner_review_20261209": {
     "date": "2026-12-09",
     "target": "1.0.6 (planned only)",
     "base": "v1_1_0_5_full_setup_test_20261209",
-    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "status": "OWNER_AUTHORIZED / SOURCE_PATCH_CANDIDATE_READY / NATIVE_CSHARP_PENDING",
     "items": [
       {
         "id": "01",
         "area": "In thông minh – dòng thống kê phụ",
         "observation": "Owner asks 'bỏ chữ tài liệu 7 trang....'; screenshot shows lower-right summary 'Tài liệu 7 trang • Chọn 7' and '1 bản • 1 trang/mặt' below TỜ A4 / TIẾT KIỆM.",
         "requirement": "Remove the supplemental summary text block below the sheet/savings counters (interpretation: both lines of the displayed block); preserve the preview illustration, paper-size label, sheet/savings counters, internal calculations and all printing controls. Reflow spacing if needed.",
-        "state": "PENDING_CONSOLIDATED_FIX"
+        "state": "SOURCE_IMPLEMENTED_NATIVE_VALIDATION_PENDING"
       },
       {
         "id": "02",
         "area": "Đổi tên In thông minh",
         "observation": "Owner requests removal of 'in thông minh' beneath orange printer icon and optimization so its visual size matches Chuẩn hóa thể thức and Soát lỗi bằng AI.",
         "requirement": "Use group caption, main window title and tooltip 'In văn bản'; remove 'in thông minh' beneath printer where Ribbon permits. Preserve orange printer design, maximize visible artwork within Office large-icon bounds (compare alpha bounds and native rendering with existing Normalize and AI icons, avoid clipping/blur); do not promise exceeding Ribbon limits. Preserve command/callback/COM and print logic.",
-        "state": "PENDING_CONSOLIDATED_FIX",
+        "state": "SOURCE_IMPLEMENTED_NATIVE_VALIDATION_PENDING",
         "refinement": "OWNER_REQUESTED_ICON_VISUAL_SIZE_PARITY"
       },
       {
@@ -6537,25 +6536,84 @@
         "area": "Hai ô thống kê số tờ in",
         "observation": "Owner requested labels 'Số tờ A4 dự kiến in' and 'Số tờ A4 tiết kiệm', two separate balanced boxes, and automatic A4/A5 labels according to selected paper.",
         "requirement": "Two equally sized side-by-side cards with centered bold headings and large centered numbers (blue planned sheets, green saved sheets), subtle borders; remove supplementary lines per item 01. Label exact 'Số tờ A4 dự kiến in' / 'Số tờ A4 tiết kiệm' for A4, 'Số tờ A5 dự kiến in' / 'Số tờ A5 tiết kiệm' for A5. Resolve automatic choice from actual planned output media, not orientation alone; refresh on selection, preserve computations, allow text wrapping and responsive sizing; demo is visual reference only.",
-        "state": "PENDING_CONSOLIDATED_FIX"
+        "state": "SOURCE_IMPLEMENTED_NATIVE_VALIDATION_PENDING"
       },
       {
         "id": "04",
         "area": "Thứ tự và nhãn ô cài đặt in",
         "observation": "Owner requests rename Số bản, reorder six rows and bold labels.",
         "requirement": "Exact top-to-bottom labels, all bold: Máy in; Hướng giấy; Trang/mặt; Chế độ in; Số bản cần in; Trang cần in. Align inputs and reserve sufficient label width to avoid clipping. Keep controls, values, bindings, dependencies, validation, tab order matching layout, and responsive/DPI behavior; no print algorithm change. Keep each bold label at left and its control at right in the same horizontal row; exactly six rows, not stacked label above control.",
-        "state": "PENDING_CONSOLIDATED_FIX"
+        "state": "SOURCE_IMPLEMENTED_NATIVE_VALIDATION_PENDING"
       },
       {
         "id": "05",
         "area": "Thu hẹp vùng cài đặt và mở rộng minh họa",
         "observation": "Owner requests left settings panel about half its current width, allowing more print illustration space and more pages where possible.",
         "requirement": "Aim for about half the old settings width at the same normal window size, approximately 30–35% settings and 65–70% illustration/statistics; use responsive minimum widths, preserve six bold labels/order from 04 and all input controls, show long printer name in tooltip/full dropdown where necessary. Prefer several sheet thumbnails (initial target 3–4 sheets if space and plan permit), use actual print-plan page/side order, blanks, N-up and orientation; show front/back as pairs in duplex, use clear sheet/page numbers, optional previous/next paging for further sheets without creating all thumbnails for 999 copies. Preserve two dynamic A4/A5 statistic cards, preview command and print calculations. No unnecessary scrolling of settings or footer; adapt number of thumbnails to work area/DPI; no claim of fixed ratio or count on every display. Owner explicitly rejects stacked label-above-input mockup. Preserve original horizontal label/control structure and normal row height, spacing and overall dialog height; only reduce settings panel width. Prioritize legible label/control minimum widths over exact 50% reduction; no unnecessary added vertical space. Native layout/DPI acceptance pending. Owner confirms automatic shrinking/enlarging with display resolution. Use current monitor available work area in DPI-aware logical units (including Windows scaling), not raw resolution alone; constrain dialog to usable bounds without forced maximization. Responsive settings/preview widths and thumbnail count, retain inline 6-row layout and logical font sizes/normal row heights; preserve minimum readable control widths. Keep both dynamic statistic cards and three footer buttons visible and balanced. On insufficient area reduce number of sheet illustrations first, with paging; permit accessible fallback only where physical limits require. Test 1366x768, 1920x1080, 2560x1440, 3840x2160 at 100/125/150/200% where feasible and monitor transitions. Mockup is illustrative, no guaranteed thumbnail count. No code changes yet.",
-        "state": "PENDING_CONSOLIDATED_FIX",
+        "state": "SOURCE_IMPLEMENTED_NATIVE_VALIDATION_PENDING",
         "layout_refinement": "KEEP_INLINE_LABEL_INPUT_SIX_ROWS",
         "responsive_refinement": "AUTO_WORK_AREA_DPI_KEEP_FONT"
       }
     ],
-    "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
+    "next": "Run exact CSharp_BUILD_TEST.exe on permitted Windows with protections unchanged; return QuangNV_V1_1.0.6_CSharp_KetQua.zip even on failure. Verify 23 hashes, native logs including QNV106_INLINE_LAYOUT_PASS and QNV106_SELF_TEST_PASS ui_checks=138 native_layout=21, output DLL and COM audit. On pass package Full Setup 1.0.6 TEST replacing only Home DLL and version metadata in exact 1.0.5 source; preserve 37/38 payloads including DOTM/VBA and all other functionality. No BUILD VBA needed. No release/OTA/V2/AI/Analytics change without owner instruction.",
+    "implementation_record": "v1_1_0_6_source_candidate_20261209"
+  },
+  "v1_1_0_6_source_candidate_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.6",
+    "base": "v1_1_0_5_full_setup_test_20261209",
+    "requirements": "v1_1_0_6_pending_owner_review_20261209",
+    "authorization": "Owner: 'ok, tôi đã tổng hợp xong, bạn sửa luôn hộ tôi'",
+    "status": "SOURCE_PATCH_CANDIDATE_AND_CSHARP_BUILD_TOOL_READY / NATIVE_CSHARP_PENDING / VBA_UNCHANGED / NO_FULL_SETUP",
+    "source_base": {
+      "name": "QuangNV_V1_1.0.5_FullSetup_Source_Handover.zip",
+      "bytes": 87518541,
+      "sha256": "4513f8577760c38e4dc97f231e427f1e3f4099f1a24c2b7b747e6fb0a1dc5291",
+      "verified": "exact SHA; ZIP CRC; 148/148 manifest"
+    },
+    "folder_drive_id": "145pn1r4OR7gM4rxxy6fciSorYbb3AHlr",
+    "source": {
+      "id": "1OFwci1LddGdIEypn3CvXgxFhLh-tFMAY",
+      "name": "QuangNV_V1_1.0.6_Source_PATCH_REVIEW.zip",
+      "url": "https://drive.google.com/file/d/1OFwci1LddGdIEypn3CvXgxFhLh-tFMAY/view",
+      "bytes": 402259,
+      "sha256": "78335c8c152626519cebfabc577ef4ada2b5b8d87bb65dd04b6f29901ced1ae9",
+      "entries": 45,
+      "manifest_verified": 44,
+      "verified": true
+    },
+    "build_tool": {
+      "id": "1DiNwo30tuswbPb5Dx9O9CrMSqfVlV2cv",
+      "name": "QuangNV_V1_1.0.6_CSharp_BUILD_TEST.exe",
+      "url": "https://drive.google.com/file/d/1DiNwo30tuswbPb5Dx9O9CrMSqfVlV2cv/view",
+      "bytes": 2735616,
+      "sha256": "3d68fcfdc37ec94067ba1ec74af8643aaba9a4ef1afec2fbdfc944f9e3ffec6f",
+      "verified": true,
+      "scope": "Windows GUI i386 compile-only helper derived from verified 1.0.5 source; compile baseline and candidate, audit 25 public COM callbacks and exact Ribbon after reversing only approved print display attributes; self-tests 1.0.5 regressions plus 138 UI-model and 21 WinForms synthetic fixture assertions per architecture. Expected 23 input hashes. No install, registration, Word automation, actual printer enumeration in fixture, print submission, registry writes or OTA changes; unsigned and not yet native executed."
+    },
+    "changes": [
+      "01 Remove summary block; keep error/status and calculations.",
+      "02 Group/title/tooltip In văn bản, showLabel=false with fallback display label In văn bản; original orange art from exact 1.0.5 patch source now 128x128, alpha bounds (2,5,126,123). Adjacent icons already 128x128, visible printer area already near maximum. Word may ignore showLabel on large buttons or downscale, no guarantee of larger physical icon.",
+      "03 Equal centered metrics cards, headings update A4/A5 using actual existing media logic; auto remains A4 as before; blue/green counts unchanged.",
+      "04 Six bold 10pt inline rows in requested order, Số bản cần in, preserve input sizes and row spacing; tab order matches.",
+      "05 Aim 34% left with measured minimum width, responsive work area and DPI; bounded 1–8 sheets using lazy Planner, duplex grouped pairs, blanks/N-up and numbering, nonoverlapping paging. No forced maximization, fallback scrolling on physically insufficient area; actual dialog height and DPI behavior pending native acceptance."
+    ],
+    "verification": {
+      "unchanged_home_files": [
+        "AllSheetsPreview.cs",
+        "HomeRibbon.before.xml",
+        "Planner.cs",
+        "PrinterStatus.cs",
+        "QuangNV.Progress.cs"
+      ],
+      "duplex_ui": "only window title changed",
+      "print_logic": "Print method onward exact; Plan, paper/media/driver selection and calibration logic preserved; no change to VBA or other payloads",
+      "ribbon": "XML valid; exact after reversing approved four attributes; UnifiedBridge exact except embedded XML",
+      "lexical": "11 files delimiter balance; 9 pre-existing Pygments flags only in byte-identical Progress.cs; not C# compiler",
+      "independent_model": "1608 navigation cases, 16 screen/DPI width cases PASS, not native rendering",
+      "helper": "Go vet Windows 386 and amd64 PASS; Windows GUI386 crossbuild PASS; input hashes 23; patch ZIP 44/44; Drive both size/SHA/parent/owner-only verified"
+    },
+    "limits": "No native C# compilation or synthetic fixture execution yet. No Word runtime, actual Ribbon icon visibility/size, physical print, all monitor/DPI, upgrade/rollback acceptance. No independent security assessment of new EXE; no inherited binary executed. Do not use as full setup.",
+    "next": "Run exact CSharp_BUILD_TEST.exe on permitted Windows with protections unchanged; return QuangNV_V1_1.0.6_CSharp_KetQua.zip even on failure. Verify 23 hashes, native logs including QNV106_INLINE_LAYOUT_PASS and QNV106_SELF_TEST_PASS ui_checks=138 native_layout=21, output DLL and COM audit. On pass package Full Setup 1.0.6 TEST replacing only Home DLL and version metadata in exact 1.0.5 source; preserve 37/38 payloads including DOTM/VBA and all other functionality. No BUILD VBA needed. No release/OTA/V2/AI/Analytics change without owner instruction."
   }
 }
