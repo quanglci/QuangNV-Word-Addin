@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Obtain complete trusted V1 1.0.6 build tree from permitted clean development source; verify exact provenance/manifest. Compile candidate C# x86/x64 and inspect readback/native tests; no VBA rebuild. Package Full Setup TEST only after prerequisites met; test actual Word/UI/print/upgrade/rollback. No repeat approval of 9 requirements.",
-  "last_completed": "V1 1.0.7 source-only candidate for nine authorized requirements saved and verified; native build and Full Setup blocked by inaccessible cumulative archive; 1.0.6 latest compiled TEST.",
+  "next": "Use the compile-only tool in an authorized Windows environment with protections unchanged; obtain QuangNV_V1_1.0.7_CSharp_KetQua.zip, including failure logs. In parallel obtain the complete trusted 1.0.6 development build tree with provenance and matching manifests through permitted access; screenshot is not the ZIP. After native C# readback and complete tree verification, package Full Setup TEST; no VBA rebuild or repeat requirement approval.",
+  "last_completed": "V1 1.0.7 source-only nine-item candidate and C# Windows compile helper archived; Go cross-build/vet and inputs verified; C# native tests and Full Setup tree still pending. 1.0.6 latest compiled setup.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -6807,5 +6807,25 @@
     "verification": "Source input CRC/44 hashes, candidate CRC/49 hashes, 7 business C# files unchanged, Connect/Renderer and Print/send tail exact, only approved Ribbon XML/bridge changes. Static lexical and independent model 16 width + 320 capacity + 243 navigation + 200 count cases. Native compile/test fixtures (23 hashed inputs, source only) NOT RUN. Width model not actual measurement; Word large-button caption behavior, bottom alignment, flicker, DPI and XPS latency require native verification.",
     "limits": "No full integrated source available; no compiled DLL/EXE or installer. No VBA/DOTM, V2, AI, Analytics or OTA changes. No override of provider warning. 1.0.6 remains latest packaged TEST.",
     "next": "Obtain complete trusted V1 1.0.6 build tree from permitted clean development source; verify exact provenance/manifest. Compile candidate C# x86/x64 and inspect readback/native tests; no VBA rebuild. Package Full Setup TEST only after prerequisites met; test actual Word/UI/print/upgrade/rollback. No repeat approval of 9 requirements."
+  },
+  "v1_1_0_7_build_tool_ready_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.7",
+    "parent": "v1_1_0_7_source_candidate_20261209",
+    "status": "CSHARP_BUILD_TOOL_CROSSBUILT / WINDOWS_NATIVE_COMPILE_PENDING / FULL_SETUP_INPUT_UNAVAILABLE",
+    "owner_report": "Kaspersky Plus screenshot: 267 objects scanned, 11 seconds, no threats detected. Owner believes Google warning is erroneous. Screenshot alone cannot verify scanned archive SHA or establish independent clearance; complete archive bytes not received. No attempt to bypass Drive refusal.",
+    "verified_source": "Exact 1.0.7 source candidate ZIP SHA 24fd66b79d702ce910d2abd843279311ccaec2fc4c972d3131ee47e47b0dd96a; CRC, 49/49 manifest, 23/23 compiler inputs verified. Cross-built only the independent source-only Go compile helper, no previously blocked archive or inherited binary used.",
+    "build_tool": {
+      "id": "1aVM3G8mXddHolpuixyfiKgMoUHRG5YBF",
+      "name": "QuangNV_V1_1.0.7_CSharp_BUILD_TEST.exe",
+      "url": "https://drive.google.com/file/d/1aVM3G8mXddHolpuixyfiKgMoUHRG5YBF/view",
+      "bytes": 2717696,
+      "sha256": "dc70dede2887fbc28f7c83ce0a2b904012701115f704c81f1980e5c9179c8abb",
+      "folder_id": "1rhIxCepF7GTDw1fMFg-CoeOXSViC-B1H",
+      "owner_only": true,
+      "verification": "Go vet Windows 386 and amd64 PASS; GUI i386 cross-build PASS; local SHA/size equal Drive metadata; unsigned; Windows execution and C# compiler/self-tests NOT_RUN."
+    },
+    "limits": "Compile-only helper from separate permitted source; no Word activation, install, registration, actual print or OTA changes intended. Native synthetic tests and C# result not yet obtained. Full Setup tree still missing; 1.0.6 latest installable TEST. No changes to VBA/DOTM or V2/AI/Analytics/OTA.",
+    "next": "Use the compile-only tool in an authorized Windows environment with protections unchanged; obtain QuangNV_V1_1.0.7_CSharp_KetQua.zip, including failure logs. In parallel obtain the complete trusted 1.0.6 development build tree with provenance and matching manifests through permitted access; screenshot is not the ZIP. After native C# readback and complete tree verification, package Full Setup TEST; no VBA rebuild or repeat requirement approval."
   }
 }
