@@ -6510,4 +6510,21 @@
     "limits": "No Word runtime, DPI, physical printer or installation/upgrade/rollback acceptance. VBA form re-import GUIDs differ, source and form streams verified after limited normalization, no p-code equivalence claim. Unsigned TEST, no independent security assessment of new EXE. No inherited binaries executed in packaging.",
     "next": "Owner saves work and closes Word, installs exact TEST after ordinary security checks with protections unchanged; stop on warning. Verify all seven items including previously failing prose/admin/Party samples, Ctrl+Z/Y/Stop, old templates/functions, A4/A5 and manual duplex, printer status, resolution/DPI. Do not send actual large print job merely to check 999 limit; use preview counts. Preserve 1.0.4 rollback. No repeat C# or VBA compile needed for this build. No official release/OTA until owner acceptance."
   }
+,
+  "v1_1_0_6_pending_owner_review_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.6 (planned only)",
+    "base": "v1_1_0_5_full_setup_test_20261209",
+    "status": "OWNER_COLLECTING_FIELD_ISSUES / REQUIREMENTS_ONLY / NO_CODE_OR_BUILD",
+    "items": [
+      {
+        "id": "01",
+        "area": "In thông minh – dòng thống kê phụ",
+        "observation": "Owner asks 'bỏ chữ tài liệu 7 trang....'; screenshot shows lower-right summary 'Tài liệu 7 trang • Chọn 7' and '1 bản • 1 trang/mặt' below TỜ A4 / TIẾT KIỆM.",
+        "requirement": "Remove the supplemental summary text block below the sheet/savings counters (interpretation: both lines of the displayed block); preserve the preview illustration, paper-size label, sheet/savings counters, internal calculations and all printing controls. Reflow spacing if needed.",
+        "state": "PENDING_CONSOLIDATED_FIX"
+      }
+    ],
+    "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
+  }
 }
