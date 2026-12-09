@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Run R1 compile helper under permitted Windows protections; return QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip even if failed; inspect QNV107_R1_BOTTOM coordinates and 31 native checks. Obtain complete trusted 1.0.6 build tree through permitted access; verify source manifest and readback prior to Full Setup TEST. Keep 1.0.6 as current installer; no VBA rebuild.",
-  "last_completed": "V1 1.0.7 owner C# compile passed, x86 bottom alignment assertion failed; R1 source and compile-only helper archived, native R1 pending.",
+  "next": "No further C# or VBA rebuild required for unchanged R1. Obtain complete trusted 1.0.6 development build tree through permitted clean source access, reconcile manifest and retained components, integrate verified R1 Home DLL and version metadata, verify all payloads and packaging before Full Setup TEST. If unavailable, report blocker. Owner then tests actual Word UI, preview, copy entry flicker, A4/A5 and printing.",
+  "last_completed": "V1 1.0.7 R1 owner native C# x86/x64 compile and synthetic tests PASS, 23 input hashes and DLL readback verified, alignment Y=772, 722x435 at DPI125; archived private result. Full Setup tree pending, 1.0.6 latest installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -6862,5 +6862,44 @@
     "verification": "120 independent rectangle geometry cases PASS (not WinForms). All three files SHA/byte/parent/owner-only verified on Drive. 7 existing files in source package changed (SmartPrint duplicated, build wrapper, manifests, readme, QA); 42 unchanged, one new R1 diff. Original source and owner result preserved.",
     "limits": "Native R1 build, x86/x64 self-tests, actual Word alignment/DPI/flicker/printing remain pending. Still no full setup source, no new Add-in DLL or installer. No changes to V2/AI/Analytics/OTA/VBA/DOTM; no bypass of prior provider warning.",
     "next": "Run R1 compile helper under permitted Windows protections; return QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip even if failed; inspect QNV107_R1_BOTTOM coordinates and 31 native checks. Obtain complete trusted 1.0.6 build tree through permitted access; verify source manifest and readback prior to Full Setup TEST. Keep 1.0.6 as current installer; no VBA rebuild."
+  },
+  "v1_1_0_7_r1_csharp_readback_pass_20261209": {
+    "date": "2026-12-09",
+    "target": "1.0.7 R1",
+    "parent": "v1_1_0_7_r1_bottom_alignment_20261209",
+    "status": "NATIVE_CSHARP_X86_X64_COMPILE_SYNTHETIC_TESTS_PASS / READBACK_VERIFIED / FULL_SETUP_PENDING",
+    "owner_readback": {
+      "id": "1Q8Vsly7w4UvQqmxWcMj_L-h-ckUGAVcW",
+      "name": "QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip",
+      "bytes": 173084,
+      "sha256": "f4d3c9e45ca759fb8dfb86927071676e36d161fcdfe8a6829ca0d3d0cbe004ba",
+      "crc": "8/8 PASS",
+      "source_manifest": "50/50",
+      "input_hashes": "23/23 exact against R1 compiler inputs",
+      "folder_id": "1rhIxCepF7GTDw1fMFg-CoeOXSViC-B1H",
+      "owner_only": true
+    },
+    "home_dll": {
+      "name": "QuangNV.Home.dll",
+      "bytes": 377856,
+      "sha256": "9bfb08a5147565d7b8979d20524e60f2716c4e87ce8799e12ca0be23c81dd920",
+      "pe": "PE32 i386 CLI ILONLY AnyCPU (flags 0x1)",
+      "ribbon": "Exact R1 XML UTF-16LE present",
+      "verified": "Matches BuildResults.json; static byte inspection, not execution here"
+    },
+    "native_tests": {
+      "architectures": [
+        "x86",
+        "x64"
+      ],
+      "log_time": "2026-12-09T22:23:38+07:00",
+      "home_audit": "Both PASS, 25 existing callbacks, no additions, COM identity/exported types unchanged; ribbon print labels only.",
+      "each_arch": "QNV107_SELF_TEST_PASS plans=6000 invalid=7 renders=13 statuses=24 parity=6000 monitor=20 preview=4 ribbon=1 scroll=4 completion=6 new_checks=55 ui_checks=154 native_layout=31",
+      "alignment": "Initial, copy count change, A5 duplex: range=772, sheet=772, saved=772; legacy card bottoms 773. QNV107_INLINE_LAYOUT_R1_PASS checks=31.",
+      "size_at_dpi_125": "R1 722x435, left=351, right=337; 1.0.6 prior fixture 1779x481. Measured width reduction 59.4%, height -46px; comparison of fixture results, not native Word window acceptance.",
+      "warnings": "CS0618 FormattedText obsolete warning in baseline and candidate. PASS COMPILE_AND_SYNTHETIC_TESTS_ONLY"
+    },
+    "limits": "No actual Word runtime, printing, visual Ribbon verification, XPS content render, flicker observation or install/upgrade/rollback acceptance. No security assessment. Full cumulative setup tree 1.0.6 remains unavailable following provider refusal recorded earlier; do not bypass warning. No new installer, VBA/DOTM changes, V2/AI/Analytics/OTA changes. Keep 1.0.6 as current installable TEST.",
+    "next": "No further C# or VBA rebuild required for unchanged R1. Obtain complete trusted 1.0.6 development build tree through permitted clean source access, reconcile manifest and retained components, integrate verified R1 Home DLL and version metadata, verify all payloads and packaging before Full Setup TEST. If unavailable, report blocker. Owner then tests actual Word UI, preview, copy entry flicker, A4/A5 and printing."
   }
 }
