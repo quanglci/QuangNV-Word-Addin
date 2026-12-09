@@ -6528,8 +6528,9 @@
         "id": "02",
         "area": "Đổi tên In thông minh",
         "observation": "Owner proposes renaming In thông minh to 'in Văn bản'.",
-        "requirement": "Proposed display name: 'in Văn bản' as typed by owner; recommend conventional Vietnamese capitalization 'In văn bản' for consistent UI, pending owner preference. Apply consistently to Home Ribbon button and main window title (replace In thông minh text); keep printer icon, position, all commands, callbacks and print algorithms unchanged. Do not change internal identifiers/COM or unrelated labels.",
-        "state": "PROPOSED_PENDING_OWNER_CONFIRMATION"
+        "requirement": "Owner asks whether removing the 'in thông minh' label permits larger orange printer. Proposed alternative: icon-only large Home button, group caption and main window title 'In văn bản', tooltip 'In văn bản'. Preserve exact orange printer art, callback, COM and print behavior. Office RibbonX large controls may ignore showLabel=false; removing label does not enlarge icon bounds. Inspect exact 1.0.5 assets and actual Word rendering; optimize transparent padding within supported large bounds, no promise of larger-than-standard icon. Pending owner confirmation of layout; no implementation yet.",
+        "state": "PROPOSED_PENDING_OWNER_CONFIRMATION",
+        "refinement": "ICON_ONLY_ALTERNATIVE_PENDING"
       }
     ],
     "next": "Collect further owner requests; implement together only when owner instructs. Preserve exact 1.0.5 and all unrelated functions, no V2/AI/Analytics/OTA changes."
