@@ -827,3 +827,12 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 
 - Chủ dự án yêu cầu đổi 1.0.3 FIX1 thành 1.0.4 và Full Setup. Giữ nguyên phạm vi chỉnh giao diện Smart Print và icon mẫu 11, không bổ sung tính năng. Bốn diff C# và hai PNG khớp byte gói FIX1.
 - [Gói rà soát mã nguồn 1.0.4](https://drive.google.com/file/d/175FNsgJrF-OZqkxWxrDa0tX4HAdpFRLz/view), 37.220 byte, SHA-256 `9ba9a45accc95185c2693899ebadd360d016dd9f1341196ffb5c86e61d23d29a`; 10 mục, manifest 9/9, owner-only verified. Thêm diff `release_version.go.patch` đổi hằng 1.0.3 thành 1.0.4; thử trên văn bản độc lập PASS. Chưa sửa manifest/PE vì chưa có DLL mới hợp lệ. Không có bộ cài EXE hay kết quả chạy Word. Cảnh báo gói nguồn nền chưa giải quyết, môi trường thiếu compiler Windows/.NET Framework WPF. Giữ nguyên bản hiện hành, V2, AI, Analytics và OTA. Mốc `v1_1_0_4_owner_version_change_source_review_20261209`.
+
+
+## V1 1.0.4 — Công cụ BUILD TEST (09/12/2026)
+
+- Chủ dự án báo Kaspersky quét gói nguồn gửi lại không phát hiện mã độc, kèm ảnh. Đây là kết quả kiểm tra phía chủ dự án, không phải chứng nhận độc lập hay kết luận Google nhận diện nhầm. Giữ nguyên bảo vệ, công cụ mới chưa được quét độc lập và chưa ký.
+- Xác minh 133/133 nguồn nền, 9/9 gói vá, 38/38 bộ build trước; áp dụng đúng bốn diff đã chốt. 10/14 đầu vào giữ nguyên, hàm Send và kiểm tra COM giữ nguyên, marker QNV104 có completion=6. Go Windows vet 386/amd64 và cross-build GUI386 PASS. Chưa chạy biên dịch C# hoặc Word.
+- [BUILD TEST 1.0.4](https://drive.google.com/file/d/1KK2hey1WfrUOMkOHu8mjTo0Oc6O9O-h_/view), 3.887.616 byte, SHA `8e255bf1bd99e0dd072e6f018b5d4fe781a43060c291561b2b9c20193938f719`.
+- [Nguồn bàn giao bộ BUILD](https://drive.google.com/file/d/1uXPIBMLm6mGjkPHyed4q7SRhwUBxUBCM/view), 2.482.838 byte, SHA `a0b8d463c4fd3b6efb28930512d15ce4bd4bd17a7400ad87074ebd99edb4dabe`, 26 mục, manifest 25/25. Hai tệp xác minh riêng tư owner-only. Input manifest SHA `7ea6fb5814ee2f512cc58a48a5bd0545a9d40737ffbb8a5267126ba65676053e`.
+- Tiếp theo: chạy công cụ BUILD trên Windows, giữ nguyên bảo mật, gửi `QuangNV_V1_1.0.4_KetQua.zip`. Kiểm tra kết quả native, rồi mới đóng gói Full Setup TEST thay Home DLL và cập nhật metadata phiên bản. Chưa có bộ cài, không đổi bản đang dùng hay OTA. Mốc `v1_1_0_4_native_build_tool_ready_20261209`.
