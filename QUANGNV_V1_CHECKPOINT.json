@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner tests exact R5 Full Setup TEST under normal protections; no additional BUILD unless code corrections. Test copies of both failed DOCX, generic same/different types and Plan+Plan, optional number/date, page starts, scoped old borders and new rules, full formatting equivalence to single document, preserved text/tables/anchors/sections, repeat/Undo/Redo/Stop and ordinary-document regression. If failure return same-run progress.log and dialog incl TT113 region/phase. Test actual print dialog against approved demo, width target and DPI, print/calibration/manual duplex, install/upgrade/rollback. Retain unmet 15–20% target unless owner accepts actual visual result. Preserve R4 rollback; no release/OTA before acceptance.",
-  "last_completed": "R5 private Full Setup TEST packaged on exact R4, native compiler/readback verified, 38/38 embedded payloads, 36 unchanged, 197/197 cumulative manifest, Drive 3/3 verified. 125% DPI fixture width reduction 3.33%, requested 15–20% NOT met, right pane +27.66%, same window; native runtime and actual print acceptance pending. No official OTA or release.",
+  "next": "Inspect same-run progress.log if available, fix R5 diagnostic trace contract in next authorized V1 correction, then localize actual failure and verify both fixtures in Word. Keep all previous requirements and R4/R5 rollback; no release/OTA.",
+  "last_completed": "R5 owner reports same normalization failure. Exact DOCX byte-identical to earlier input; checked exact R5 cumulative source. Confirmed trace contract mismatch can suppress failure-phase diagnostics; actual normalization root cause unconfirmed pending log. No source/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8351,5 +8351,26 @@
     "drive_verification": "3/3 SHA/size/parent/owner-only confirmed",
     "limits": "Unsigned private TEST only. No Word native runtime/full formatting parity, line/page cleanup, repeat/Undo/Redo/Stop, single-document regression, real DPI/printing or install/upgrade/rollback verified. R5 expanded verified one-row two-cell header with recognizable caption/body; unsupported/ambiguous structures may stop. Fixture at 125% DPI measured input width 180->174 px (-3.33%), does NOT meet target 15–20%; right pane 282->360 (+27.66%), preview height 183->200, same 722x392 window. Live Word visual target remains pending. No independent security assessment; normal protections remain. No official release, OTA, V2, AI or Analytics changes. Preserve R4 rollback.",
     "next": "Owner tests exact R5 Full Setup TEST under normal protections; no additional BUILD unless code corrections. Test copies of both failed DOCX, generic same/different types and Plan+Plan, optional number/date, page starts, scoped old borders and new rules, full formatting equivalence to single document, preserved text/tables/anchors/sections, repeat/Undo/Redo/Stop and ordinary-document regression. If failure return same-run progress.log and dialog incl TT113 region/phase. Test actual print dialog against approved demo, width target and DPI, print/calibration/manual duplex, install/upgrade/rollback. Retain unmet 15–20% target unless owner accepts actual visual result. Preserve R4 rollback; no release/OTA before acceptance."
+  },
+  "v1_1_0_8_r5_owner_normalize_failure_trace_filter_defect_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_REPORT_R5_RUNTIME_FAILURE / CONFIRMED_DIAGNOSTIC_TRACE_FILTER_DEFECT / NORMALIZATION_ROOT_CAUSE_UNCONFIRMED",
+    "parent": "v1_1_0_8_r5_generic_optional_metadata_compact_print_full_setup_test_20261210",
+    "owner_quote": "vẫn lỗi",
+    "evidence": {
+      "dialog": "Không hoàn tất bước xác nhận định dạng. Hãy kiểm tra nội dung và lịch sử Undo. Chi tiết trạng thái được lưu trong progress.log.",
+      "fixture_sha256": "7a7a75b9fe27ec3f2a7140cefe2dbbee2f3588d2f8b3f73fb0f5d52a1e0554ba",
+      "bytes": 51697,
+      "comparison": "New upload byte-identical to prior R4 input, all ZIP parts identical, CRC PASS; 146 body children including sectPr, 142 top-level paragraphs, 3 tables, 5 anchors, 0 direct paragraph bottom borders. No persisted post-run differences; screenshot alone cannot establish exact failing stage or whether unsaved changes occurred. Do not upload source document or contents to public GitHub."
+    },
+    "source": {
+      "archive_sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "confirmed_diagnostic_defect": "TT113_Trace appends tags with spaces and '=' to mQNV16NUndoTrace (TT113_PLAN region=1 role=MAIN etc.). QuangNV.Progress.cs accepts only regex \\A[A-Za-z0-9_:;]*\\z before writing NORMALIZE UNDO; a test of representative R5 trace fails regex, so entire trace including r5multi_fail phase can be silently omitted even though status still parsed. TT_DebugLog is separately conditional on HOME/debug marker. Generic dialog is not specific to final region verification; status 4 fallback covers multiple failures. Diagnostic defect confirmed statically, not established as cause of formatting failure."
+    },
+    "next": [
+      "Obtain existing same-run progress.log at %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log; no need to rerun or resend document. Inspect status/version/trace presence. If diagnostic trace omitted, next authorized correction should emit structured ASCII-only tags compatible with existing strict filter (avoid logging document content), preserve status and Undo safeguards; add substep codes and test full VBA->C# logging contract before packaging. Do not merely suppress error or claim success. Investigate native failure from evidence rather than guessing."
+    ],
+    "limits": "No native runtime or same-run log available; no product source edit, build or installer generated in this report. R5 remains private TEST, acceptance failed for reported case. Keep R4 rollback and all previous requirements incl input-width shortfall; V2/AI/Analytics/OTA unchanged."
   }
 }
