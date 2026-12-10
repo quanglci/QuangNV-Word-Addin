@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Do not send another speculative macro-call script or change protections. Keep exact compiled R9 project and R8 packaged baseline. For end-to-end testing, use an authorized development Word environment where the exact R9 template can execute normally (approved/signed where required), or propose owner-approved controlled R9 QA installation using actual existing Ribbon callback on disposable copies, explicitly changing the prior pre-packaging runtime gate for TEST only. Do not create/install R9 TEST until owner authorizes changed gate. Require actual normalization, 2/3/N page starts, formatting, text/table integrity, one Undo/Redo, Party and single regression; no production release/OTA until accepted.",
+  "next": "Do not package original compiled R9 as fully covering Party; the updated Module1 must be compiled/read back in approved environment before any new build. Combine this patch with exact R9 candidate; no repeated external Application.Run harness. Owner may authorize controlled QA TEST using actual Ribbon on disposable copies after compile, or use approved native development environment. Verify both Party fixtures (with and without prior line, 3 cells) and multi-document 2/3/N with complete formatting, correct page starts and one Undo/Redo; preserve unrelated functions. New screenshot alone cannot prove runtime stage; obtain same-run log if needed, no need to resend docs. No installer or release/OTA/V2/AI/Analytics change.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9334,5 +9334,47 @@
     "review": "Read exact retest VBS and R9 Module1.bas: TT_QNV_PrepareNormalize is Public Function with no parameters, exists in source. The script attaches hash-verified template and checks project and document baseline, then calls Application.Run with quoted filename!Module1.TT_QNV_PrepareNormalize. Microsoft documents this qualifier for current context; not proof of successful macro resolution. The existing production Ribbon callback in R8 QuangNV.Progress.cs calls word.Run(\"TT_QNV_PrepareNormalize\") synchronously on the Word callback thread, which is different from this external automation harness. No proven source fix from this log.",
     "next": "Do not send another speculative macro-call script or change protections. Keep exact compiled R9 project and R8 packaged baseline. For end-to-end testing, use an authorized development Word environment where the exact R9 template can execute normally (approved/signed where required), or propose owner-approved controlled R9 QA installation using actual existing Ribbon callback on disposable copies, explicitly changing the prior pre-packaging runtime gate for TEST only. Do not create/install R9 TEST until owner authorizes changed gate. Require actual normalization, 2/3/N page starts, formatting, text/table integrity, one Undo/Redo, Party and single regression; no production release/OTA until accepted.",
     "limits": "No new code, compile or setup. No raw business document/log uploaded. R8 remains latest packaged TEST; R9 compilation/readback and row-marker evidence remain valid, runtime pending. No V2/AI/Analytics/OTA changes."
+  },
+  "v1_1_0_8_r9_party_three_cell_row_source_patch_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9",
+    "status": "OWNER_PARTY_FAILURE_REPORTED / THREE_CELL_HEADER_SOURCE_DEFECT_CORRECTED_IN_UNCOMPILED_PATCH / NATIVE_RUNTIME_PENDING / NO_SETUP",
+    "parent": "v1_1_0_8_r9_context_retest_failed_20261210",
+    "evidence": {
+      "fixture": {
+        "name": "QuangNV_TT_Demo_Dang_R1(1).docx",
+        "bytes": 30443,
+        "sha256": "de40a16a4a09cc5e06e795b61a2f01082c66a4c8377817720ab75fb48e777510",
+        "crc": "PASS",
+        "tables": 1,
+        "rows": 1,
+        "cells": 3,
+        "paragraphs_per_cell": [
+          4,
+          1,
+          2
+        ],
+        "paragraph_borders": 0,
+        "anchored_shapes": 0,
+        "sections": 1
+      },
+      "comparison": "Earlier Party fixture has same three-cell header and text, one anchored line. New fixture contains no legacy border or anchored line. Screenshot generic format verification failure; no new same-run log, installed version not independently verified. R8 still latest packaged TEST.",
+      "source_defect": "R9 TT117_RowDelimiter explicitly requires t.Columns.Count=2 and rr.Cells.Count=2 and selects rr.Cells(2). Party header has 3 physical cells; the middle is genuinely empty. Therefore R9 candidate cannot accept the distinct end-of-row marker of that geometry through this helper, if encountered; not proven that this is exact runtime cause of the new screenshot."
+    },
+    "patch": {
+      "name": "QuangNV_V1_R9_PartyRow_SourcePatch.zip",
+      "bytes": 242146,
+      "sha256": "959052d8a5adab9dd83213c5ee653eddbd13cbf2da83523fbe21fc5f38ebcba0",
+      "drive_id": "13ncbNAiBTms6YJq5Vsfg6MZD47bT4HXE",
+      "folder_id": "1JraG8JszbckeXvphj0yCSU5CQUX_EoS2",
+      "url": "https://drive.google.com/file/d/13ncbNAiBTms6YJq5Vsfg6MZD47bT4HXE/view?usp=drivesdk",
+      "verified": "2/2 manifest, ZIP CRC; exact Drive size/hash/parent/owner-only",
+      "base_candidate_sha256": "b645bfc2507b22a9d735b76cccc002faad84d2aec820a4254718613862ed8afb",
+      "base_module_sha256": "fa0eed263d8e6de1123198a504858255fe90b8309ec9d2e1c734cefe31cb4220",
+      "module1_sha256": "d44eb0426b370cfe366df2b8d8f27dba91582cef79313d6e966baa196647f7f0",
+      "scope": "Three lines in TT117_RowDelimiter only: remove fixed column-count, require nonempty row Cells and exact row end, use rr.Cells(rr.Cells.Count). Retain raw marker/span/main story/IsEndOfRowMark/exact table+last-cell endpoints/top-level single-row restrictions. Never classify a real empty cell as row marker solely by text. Restore-old-function byte comparison exact, 15/15 original R9 manifest verified; 16/16 reference predicate cases, not native VBA. All other bytes and R8 DLL unchanged."
+    },
+    "next": "Do not package original compiled R9 as fully covering Party; the updated Module1 must be compiled/read back in approved environment before any new build. Combine this patch with exact R9 candidate; no repeated external Application.Run harness. Owner may authorize controlled QA TEST using actual Ribbon on disposable copies after compile, or use approved native development environment. Verify both Party fixtures (with and without prior line, 3 cells) and multi-document 2/3/N with complete formatting, correct page starts and one Undo/Redo; preserve unrelated functions. New screenshot alone cannot prove runtime stage; obtain same-run log if needed, no need to resend docs. No installer or release/OTA/V2/AI/Analytics change.",
+    "limits": "No native compilation or runtime of new patch; original R9 compiler PASS applies to prior Module1 only. No user DOCX/raw log uploaded. R8 latest packaged TEST, R9 candidate and patch both retained, no overwritten artifacts."
   }
 }
