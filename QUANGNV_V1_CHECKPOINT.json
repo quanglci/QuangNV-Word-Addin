@@ -9788,5 +9788,50 @@
     "verification_summary": "Parent manifest 325/325, candidate 15/15, owner build CRC 23/23; 9/9 inputs and script exact. Native exported and embedded source normalized matches 6/6, literal text preserved; 39 stream inventory and 12/12 UserForm streams unchanged versus R10, ThisDocument attributes only. DOTM 40/41 parts identical; 38/38 embedded payloads and manifest verified against actual R10 and R10A EXEs, 37/38 payload bytes identical, 9/9 PE resources identical. Only Module1.bas, DOTM and manifest changed in 133 current files. Go Linux tests, Windows 386/amd64 vet, Windows 386 crossbuild pass, no network dependencies. Drive 5/5 SHA/size/parent/owner-only metadata match. Home DLL unchanged.",
     "limits": "Unsigned private QA TEST, no native Word normalization or install/upgrade/rollback, no independent malware assessment or p-code equivalence. Earlier reported Kaspersky scan concerns R9B, not new EXE; prior Google warning not independently resolved. Keep normal protections. No official release, OTA, V2, AI or Analytics changes.",
     "next": "Test R10A via Ribbon on copy of original two-document fixture, specifically prior HEADER_1, four legacy connector rules, complete normalization of both regions, page starts, preserve contents, sections, tables, bookmarks, single Undo/Redo, repeat/save/reopen, then single/2/3/N/Party regression. If failed, provide same-run progress.log with TT120_HEADER/HEADSAFE/LEGACY and later trace. R10 rollback. No further build required unless new source changes."
+  },
+  "v1_1_0_8_r10b_caption_rule_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10a_legacy_header_full_setup_test_20261210",
+    "status": "R10A_OWNER_RUNTIME_CAPTION_1_FAILURE / R10B_SOURCE_CANDIDATE_STATIC_PASS / NATIVE_BUILD_PENDING",
+    "evidence": {
+      "latest_runs": [
+        "21:03:43",
+        "21:04:04",
+        "21:04:22",
+        "21:04:29",
+        "21:05:04"
+      ],
+      "trace": "TT113_PLAN two MAIN regions; TT118_MULTI_BEGIN_2; TT115_MULTI_BEGIN; r7multi_fail:CAPTION_1; r7multi_err:0; NORMALIZE STATUS 4; text8:OK; end:CLOSED",
+      "interpretation": "HEADER_1 preflight no longer blocks; CAPTION_1 fails before mutation stage. Both fixtures contain six legacy free-line shapes: four in header tables, two in blank paragraphs immediately after centered final summaries. R10A guard admits only header lines; caption lines are excluded. Separate code review found TT112_ClearParagraphRules called HeadSafe without validated header context, even when outer guard passed. Native individual predicates and full runtime still unverified."
+    },
+    "fixtures": [
+      {
+        "kind": "original",
+        "bytes": 47058,
+        "sha256": "2e6772eb5cd9d86ef104723070d921cfc166ef5d052225214f953750e6291282",
+        "sections": 2,
+        "tables": 5,
+        "bookmarks": 3
+      },
+      {
+        "kind": "latest",
+        "bytes": 39923,
+        "sha256": "44877a9f9e424ea8a371abe4006651a26a89e439c73bf242e40fe44ead844e33",
+        "sections": 1,
+        "tables": 5,
+        "bookmarks": 3
+      }
+    ],
+    "source": {
+      "id": "1N1EEqex70n8R27zCSUYKZUdLzGUQJeru",
+      "name": "QuangNV_V1_1.0.8_R10B_CaptionRule_Source_Build_TEST.zip",
+      "bytes": 265395,
+      "sha256": "54c8ed442d891c20207f62e88660a84078b1d4be9d9ef6d8ee36b5775b731735",
+      "module1_sha256": "f911c6d01689023959473c73770594c293583477a188a865b2d2f65b9417428b",
+      "url": "https://drive.google.com/file/d/1N1EEqex70n8R27zCSUYKZUdLzGUQJeru/view",
+      "verification": "84/84 static/XML/reference-model checks; 15/15 manifest, CRC, 817/825 existing procedures and eight other VBA inputs byte-identical; eight modified and three new procedures. Owner-only Drive metadata hash, size, parent verified."
+    },
+    "implementation": "TT121_CaptionManualRule recognizes only narrow default-name horizontal free-line under verified independent national document summary, directly anchored or immediately following blank, exact role, same section, preflight geometry; retain oldRules identity and staged replacement. Propagate validated header/caption context through clear and compact guards. TT111_Inspect records independent read-only checks across all regions and rejects before edits on any failure. Preserve final Party path, C#/DLL, printing, Style, AI, V2, Analytics, OTA. Both fixtures reviewed for six line geometry, table layout, recipient/footer and literal tabs; no native Word execution.",
+    "next": "Review source and compile with Build_R10B.cmd in authorized Word development environment without changing protection. Return QuangNV_V1_1.0.8_R10B_BUILD_KetQua.zip; expect QNV121_VBA_BUILD_PASS and QNV121_COMPILE_READBACK_COMPLETE. After verified compile/readback package test only. Word runtime acceptance both fixtures and all existing functions remains pending; if failure use all TT121_PREFLIGHT/TT121_CAPTION traces. R10A remains latest packaged QA TEST but owner trial failed; R10 rollback. Do not upload original DOCX/log or release/OTA."
   }
 }
