@@ -9562,5 +9562,42 @@
       "verified": "metadata SHA-256/size/parent/owner-only; no EXE/DLL/DOTM or original DOCX"
     },
     "next": "Review source and security warnings; compile only with Build_R10.cmd in permitted Word development environment; do not bypass warnings. Return QuangNV_V1_1.0.8_R10_BUILD_KetQua.zip or log; QNV119_VBA_BUILD_PASS and QNV119_COMPILE_READBACK_COMPLETE. Verify native readback and approved baseline before any QA packaging. Actual fixture two regions, page starts, caption/receiver/footer, exact content/tables/section/bookmarks, Undo/Redo, save/reopen and regressions 2/3/N/single/Party. R9B remains latest packaged QA TEST, R8 rollback, no OTA/release/V2/AI/Analytics changes."
+  },
+  "v1_1_0_8_r10_native_compile_readback_verified_20261210": {
+    "date": "2026-12-10",
+    "target": "V1 1.0.8 R10",
+    "parent": "v1_1_0_8_r10_adaptive_multiro_row_source_candidate_20261210",
+    "status": "OWNER_NATIVE_VBA_COMPILE_PASS / SOURCE_READBACK_VERIFIED / PRIVATE_ARCHIVE_VERIFIED / FULLSETUP_BASE_BLOCKED / WORD_RUNTIME_PENDING",
+    "build_result": {
+      "name": "QuangNV_V1_1.0.8_R10_BUILD_KetQua.zip",
+      "bytes": 2137014,
+      "sha256": "44a8f1aa621bc02b67b90878741e829f0d97c4ba88736c1f632f35086518d8c8",
+      "entries": 23,
+      "crc": "PASS",
+      "drive_id": "1w6Er7Dys8IXXWRHRDdATwPs8kozMw5Eg",
+      "manifest": "15/15 source kit and returned manifest; 9/9 VBA inputs and VBS exact",
+      "compiler": "WORD_COMPILE_EXIT=0; QNV119_VBA_BUILD_PASS; QNV119_COMPILE_READBACK_COMPLETE; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE"
+    },
+    "readback": {
+      "dotm_bytes": 1627404,
+      "dotm_sha256": "059409be2477048b0fcd6031f8a73f933d3fbde8361685bac96843a7a84a05b5",
+      "vba_project_bytes": 4798976,
+      "vba_project_sha256": "881c2632343fc4ce80137aa956b32fca0bc2ec7b1e5a2ba64b4ecc50fe2931c7",
+      "module1_source_stream_sha256": "c904fc3614a2211a3d39989d99cc01db90e401343f2cb627db73fcebd45a76a4",
+      "streams": 39,
+      "comparison": "6/6 exported and embedded code streams match under identifier case/blank-line and compiler-generated attribute normalization; literal text preserved; ThisDocument attributes only. Exported FRX 3/3 OLE streams each equal source, embedded f/o equal; embedded CompObj differs from exported metadata, VBFrame no direct FRX equivalent. No assertion of 12/12 prior-project form stream parity."
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R10_Build_Readback_Verification.json",
+      "bytes": 3952,
+      "sha256": "95774bed9baf21405fdd56f9ea1ec0bd850c5cbbaeac5a63bc41e8113764f7ae",
+      "drive_id": "1bHbpwoe9lPXnwfLmV5mbmWNIzlsKLQnO"
+    },
+    "archive": {
+      "folder_id": "1eybsCfxxkdlQxW_eKVvkyx2UFWYTsNnO",
+      "verification": "2/2 newly archived metadata SHA-256/size/parent/owner-only match"
+    },
+    "next": "No rebuild necessary. R9B cumulative FullSetup archive previously returned provider 403 cannotDownloadAbusiveFile; do not attempt to bypass, retrieve blocked bytes or replace protections. Need an approved accessible verified installer baseline and assessment of provider warning before packaging. R10 not packaged; R9B remains latest packaged QA TEST, R8 rollback. Actual Word Ribbon normalization, two-region fixture, pages, content/tables, Party, Undo/Redo, save/reopen and existing functions still pending. No release/OTA/V2/AI/Analytics changes.",
+    "limits": "No executable or macro run by assistant, no p-code equivalence or independent security determination, no native Word runtime acceptance."
   }
 }
