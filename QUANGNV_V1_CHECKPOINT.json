@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Retain exact 1.0.7 R1 Full Setup TEST and cumulative source as current trial baseline. Record any further owner feedback, do not change code or release OTA without explicit instructions. Detailed Word/printing/regression acceptance remains open.",
-  "last_completed": "1.0.7 R1 Full Setup TEST packaged and archived; owner reports initial feedback 'cơ bản ok' on 2026-12-10. Detailed acceptance and official release remain open.",
+  "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA.",
+  "last_completed": "V1 1.0.7 R1 remains current TEST with initial owner feedback basic OK. Owner reports persistent V1-YC05 post-signature appendix page grouping; exact current VBA reviewed, requirement recorded, no code change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7015,5 +7015,31 @@
     "owner_quote": "cơ bản ok,",
     "interpretation": "Positive preliminary feedback in the immediate Full Setup TEST trial context. No individual test results, installed hash, full regression acceptance or release approval supplied.",
     "next": "Retain exact 1.0.7 R1 Full Setup TEST and cumulative source as current trial baseline. Record any further owner feedback, do not change code or release OTA without explicit instructions. Detailed Word/printing/regression acceptance remains open."
+  },
+  "v1_post_signature_appendix_requirement_20261210": {
+    "date": "2026-12-10",
+    "base": "v1_1_0_7_r1_full_setup_test_20261209",
+    "prior_requirement": "V1-YC05 / TT-FIX10-R2 LINE REBUILD / APPENDIX PAGE GROUP",
+    "status": "OWNER_REPORTED_PERSISTENT_REGRESSION / EXACT_SOURCE_READ_ONLY_REVIEW / NO_PATCH_OR_BUILD",
+    "owner_quote": "tất cả bảng, phụ lục dưới chữ ký thì chuyển cả tên bảng, tên phụ lục và bảng sang đầu trang mới",
+    "requirement": "In V1 Chuẩn hóa thể thức, ensure all actual post-signature table/appendix groups start on a new page, moving the entire associated title/caption (including multiple paragraphs or lines), attached note and corresponding table together, not leaving title or note beneath the signature. Do not affect tables in the main body or the signature/receiver block. Treat each independently titled table/appendix as a group; keep tables belonging to a single appendix together logically, permit normal continuation of long tables over pages, do not force all rows onto one page. Preserve order, text, table contents/format, signature/stamp, page orientation and sections. If already starts correctly, do not insert another break or blank page; repeated normalization should remain stable. Preserve single-step Undo/Redo and Stop behavior. Grouping details are proposed technical implementation, not authorization to redesign other formatting.",
+    "evidence": "Owner supplied a pre-normalization DOCX example. Local ZIP/XML inspection and parsed page text show a 2-page document with a one-row two-column receiver/signature table, then a blank paragraph, a list heading, its title and accompanying-document note, another blank paragraph, and an eight-row five-column data table. No explicit pageBreakBefore or break between signature and title. Original file not modified or uploaded to public GitHub; no personal names, document body or file contents recorded. This is a reproduction input, not proof of the exact failed post-normalization branch.",
+    "source_review": {
+      "archive": "Exact 1.0.7 R1 cumulative archive SHA e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d verified locally",
+      "module": "01_CURRENT/VBA/Module1.bas",
+      "functions": [
+        "TT_QNV_A05_AppendixBreak (lines 18899–18922): scans only outer tables of <=4 rows and 2–5 columns with recognized signature AND recipient; no general non-table signature path.",
+        "TT10R2_AppendixGroup (lines 21030–21114): first following top-level table only; caption heuristic and bounded gaps, verifies page numbers, exits after first candidate; not comprehensive for subsequent groups or varied layouts.",
+        "TT_QNV_A08_UnlabelledAppendix (lines 19168–19200): only first eligible table with whitespace-only gap; existing safeguards and rollback.",
+        "Normalize stage 6 lines 9211–9217 calls existing routine before later final checks."
+      ],
+      "qualification": "These scope limitations are confirmed in source. Exact reason for this reported case still requires native Word reproduction or after-normalization evidence; do not claim root cause proven."
+    },
+    "acceptance": [
+      "Supplied anonymized structural equivalent: signature on page N, title+subtitle+note+first data row start on page N+1 after one normalization; full table follows, not just table moved.",
+      "Post-signature title with multiple paragraphs/soft breaks, multiple independent appendices/tables, one appendix with multiple tables, appendix without table, unlabelled table, already separated, table spanning pages, signature in normal paragraphs or table, portrait/landscape section boundaries.",
+      "No accidental changes to body tables, recipient/signature block, text, bookmarks/fields, section layout, no extra blank page, second run idempotent, native Ctrl+Z/Y and Stop."
+    ],
+    "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA."
   }
 }
