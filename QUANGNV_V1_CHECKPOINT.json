@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves files and closes Word, checks exact R2 test installer under normal protections, tests on copies of previously supplied documents including text-only attachment, secondary header, genuine combined documents, both administrative and Party variants, repeat/Undo/Redo/Stop, Home-only print and In theo yêu cầu. Report failed stage and logs if needed. No additional compile necessary unless code changes; no official OTA before owner acceptance. Preserve original 1.0.8 for rollback. Archive generated cumulative source privately when available.",
-  "last_completed": "V1 1.0.8 R2 private Full Setup TEST packaged from exact owner result ZIP; native compiler readbacks verified, 38/38 embedded payloads, 36 unchanged. Word runtime and issue 02 full structural parity pending. No official release or OTA.",
+  "next": "Treat R2 issue 02 as failed, not a completed feature. Do not repeat the basic-only engine or merely suppress warnings. Derive a region-aware full normalization pipeline from verified single-document rules: scope all header/table/title/summary/signature/page/line operations and postchecks by explicit region, support attachment headers with absent number/date/signature, correct width to available section text area and verify actual rendering, use existing UndoFix2 XML rule mechanism with region-scoped old/new line inventory, preserve prior fixes and content. No destructive cut/rejoin or blind global calls. Compare both blocks with individually normalized equivalent fixtures under the appropriate profile, including actual Word macro, repeated normalization, Undo/Redo and Stop, before calling full parity achieved. Preserve R2 as TEST evidence and existing single-document path. No new production patch/build/OTA in this diagnosis-only step.",
+  "last_completed": "Owner reports R2 still does not fully normalize compound documents. Read-only before/after and exact R2 source review confirms basic-only branch, widened two header tables and 5 unchanged paragraph borders; all text preserved. Full-parity region correction pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7623,5 +7623,61 @@
     },
     "limits": "R2 is a private TEST, not official release or OTA. Actual Word normalization, post-signature pagination, compound documents, Undo/Redo, Stop, Ribbon visuals, print dialog, physical printing, DPI beyond synthetic test, install/upgrade/rollback and security assessment/signing pending. Issue 02 supports basic bounded formatting only, not full structural parity, and ambiguous regions can stop before edits. No inherited Windows binaries executed during packaging; no claim of independent safety clearance. Preserve previous setup. V2/AI/Analytics unchanged.",
     "next": "Owner saves files and closes Word, checks exact R2 test installer under normal protections, tests on copies of previously supplied documents including text-only attachment, secondary header, genuine combined documents, both administrative and Party variants, repeat/Undo/Redo/Stop, Home-only print and In theo yêu cầu. Report failed stage and logs if needed. No additional compile necessary unless code changes; no official OTA before owner acceptance. Preserve original 1.0.8 for rollback. Archive generated cumulative source privately when available."
+  },
+  "v1_1_0_8_r2_multi_document_owner_failure_20261210": {
+    "date": "2026-12-10",
+    "requirement_id": "02",
+    "parent": "v1_1_0_8_r2_fourfix_full_setup_test_20261210",
+    "status": "OWNER_REPORT_FAILED_ACCEPTANCE / BASIC_FORMAT_ONLY_CONFIRMED_BY_FILE_COMPARISON_AND_SOURCE / FULL_PARITY_CORRECTION_PENDING",
+    "owner_quote": "vẫn chưa chuẩn hóa đc các văn bản dạng này",
+    "evidence": {
+      "method": "Read-only compare earlier supplied original DOCX and newly supplied follow-up DOCX; no user document, body text, or image stored on GitHub.",
+      "before_after": {
+        "parsed_pages": [
+          12,
+          10
+        ],
+        "top_level_tables": [
+          3,
+          3
+        ],
+        "body_paragraphs_including_tables": [
+          152,
+          152
+        ],
+        "text_nodes_joined": "Exact identical",
+        "changed_paragraph_property_blocks": 126,
+        "section_properties": "Unchanged",
+        "explicit_attachment_page_break": "Preserved, secondary header page 3 in both",
+        "header_grids_twips": [
+          [
+            9355,
+            10489
+          ],
+          [
+            9355,
+            9639
+          ]
+        ],
+        "signature_grid_twips": [
+          9354,
+          9354
+        ],
+        "available_page_width_twips": 9355,
+        "old_paragraph_border_blocks": "5/5 identical",
+        "body_drawing_objects": [
+          0,
+          0
+        ]
+      },
+      "source": {
+        "cumulative_sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
+        "module_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
+        "observed": "ChuanHoa_VanBanDang lines 7232–7240 routes multiple headers to TT110_FormatMulti then Exit Sub. TT110_ApplyRegion and TT110_HeaderParagraph apply basic font/paragraph properties, do not invoke full header fitting, title geometry, signature or final rule replacement. TT110_LayoutStamp verifies counts/range bounds/orientation/paper size but not actual table widths or borders. TT110_FormatMulti explicitly reports basic format only. QNV16R9_PrepareRules/FinalRules rely on TT10_OfficialHeader(d) = first table and other global range assumptions, so direct calls for later headers would be unsafe.",
+        "qualification": "Document differences are consistent with the R2 branch, including table-width drift and unchanged borders; no same-run progress log or installed hash supplied, so exact runtime path and cause of width changes not independently traced."
+      }
+    },
+    "next": "Treat R2 issue 02 as failed, not a completed feature. Do not repeat the basic-only engine or merely suppress warnings. Derive a region-aware full normalization pipeline from verified single-document rules: scope all header/table/title/summary/signature/page/line operations and postchecks by explicit region, support attachment headers with absent number/date/signature, correct width to available section text area and verify actual rendering, use existing UndoFix2 XML rule mechanism with region-scoped old/new line inventory, preserve prior fixes and content. No destructive cut/rejoin or blind global calls. Compare both blocks with individually normalized equivalent fixtures under the appropriate profile, including actual Word macro, repeated normalization, Undo/Redo and Stop, before calling full parity achieved. Preserve R2 as TEST evidence and existing single-document path. No new production patch/build/OTA in this diagnosis-only step.",
+    "limits": "No new code patch, native Word run or installer created. Other three requirements are not reclassified based on this report. V2/AI/Analytics/OTA unchanged."
   }
 }
