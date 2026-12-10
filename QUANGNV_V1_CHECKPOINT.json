@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA.",
-  "last_completed": "Owner confirmed seven R4 print-dialog visual edits (title, four labels, two button colors); all earlier R4 normalization requirements retained. Implementation pending.",
+  "next": "Owner runs combined R4 BUILD TEST with Word closed under normal protections, returns QuangNV_V1_1.0.8_R4_BUILD_KetQua.zip including failures. Verify native compiler results and exact C#/VBA readback; if successful package private TEST on exact R3 base replacing only Home DLL and VBA project, verify expected 36/38 payloads unchanged. Require native tests on copies of original/R3 duplicate-border two-region docs and 12.docx triple, full applicable formatting parity vs separately normalized documents, old single-document regression, repeated operation/Undo/Redo/Stop, print layout/DPI and functions. Do not claim all formats supported or publish official OTA before acceptance. Preserve R3 rollback.",
+  "last_completed": "R4 scoped multi-document and seven print visual edits implemented as source candidate; 774/783 existing VBA procedures unchanged, 15 structural model cases passed, combined Windows BUILD TEST crossbuilt. Native compile and full parity/regression acceptance pending. No Full Setup; latest packaged baseline remains R3.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7897,5 +7897,76 @@
       "close_button_color": "gray"
     },
     "constraints": "Only presentation labels and button backgrounds; retain dark blue main print button, existing actions, print/range/preview calculations, statistics, compact aligned layout, DPI-adaptive display and all prior fixes. Exact user text/case/punctuation. Fit long labels without clipping, overlap or unnecessary dialog expansion; specific color shades not prescribed. Verify native layout and functionality. Combine with R4 issue 02 corrections, retain single-document behavior and other V1 features, V2/AI/Analytics/OTA. No source changes or build yet."
+  },
+  "v1_1_0_8_r4_scoped_multi_and_print_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "status": "R4_SOURCE_CANDIDATE / COMBINED_BUILD_ONLY_CROSSBUILT / NATIVE_COMPILATION_AND_ACCEPTANCE_PENDING / NOT_FULL_SETUP",
+    "owner_instruction": "Implement all recorded R4 requirements while preserving previously stable functions; full formatting parity required for acceptance.",
+    "base": {
+      "name": "QuangNV_V1_1.0.8_R3_FullSetup_Source_Handover_Compact.zip",
+      "sha256": "9c33a74339f3438e5fecfa0b986566974a1183b6ca6be170475130c99cce58df",
+      "manifest": "136/136",
+      "module1_sha256": "e2e163fff824ff9234d789999e74820b54712025907c3dbee63a5f2c583f4e97"
+    },
+    "vba": {
+      "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
+      "existing_procedures_identical": 774,
+      "existing_total": 783,
+      "changed_multi_only": [
+        "TT110_Plan",
+        "TT111_ClearRule",
+        "TT111_HeaderFormat",
+        "TT111_CaptionFormat",
+        "TT111_FooterFormat",
+        "TT111_BodyDetails",
+        "TT111_Inspect",
+        "TT111_VerifyRegion",
+        "TT111_FormatMulti"
+      ],
+      "added_TT112": 13,
+      "other_vba_inputs_unchanged": 8,
+      "single_document_entry_and_prior_undo_helpers_unchanged": true,
+      "change": "Conservative strong table-header boundary confirmation for consecutive attachments/independent docs without preceding footer or manual break; full agency header page start and verified existing blank fallback; keep existing breaks and preserve text/anchors; inspect serialized WordOpenXML paragraph borders, scoped terminal-cell cleanup and actual XML postchecks; retain R3 verified shape replacement/reuse and UndoFix2. Use existing profile parameters/role helpers for compatible page geometry, body, chapters/sections/articles, legal basis, recipient/signature and footer width. No unrelated object deletion. Non-COM compound branch reports unsupported instead of basic-only success."
+    },
+    "csharp": {
+      "changed_production": "SmartPrint.cs (main dialog title, four requested labels, two backgrounds)",
+      "changed_test": "HomeAudit.cs; UI assertions in SmartPrint.cs",
+      "unchanged_other_files": 11,
+      "colors": {
+        "preview": "#C8EACB",
+        "close": "#D0D0D0",
+        "choice": "Implementer selected exact shades; preserve existing blue print button."
+      },
+      "labels": [
+        "QuangNV-in thông minh, in tùy chọn",
+        "in Văn bản",
+        "Khổ giấy",
+        "Số trang in/mặt",
+        "in tùy chọn theo số trang"
+      ],
+      "calibration_and_print_logic_unchanged": true
+    },
+    "qa": {
+      "static": "136/136 exact baseline manifest, 774/783 old procedures unchanged; 9 altered multi-only, 13 added; single-document entry/preflight, TT108_MoveGroup and QNV16R9_CreateReplacement unchanged; 23 C# and 10 VBA input hashes verified.",
+      "structural_model": "15/15 abstract cases including 1/2/3/10/20 regions, ambiguous markers and consecutive attachments. Six actual DOCX read-only inspection; three-region fixture has 148 top-level body blocks excluding sectPr, headers 0/23/136, four tables, proposed new page at 136 only; previous R3 output two residual header border blocks; scoped XML cleanup model preserves other blocks and text. No user text/documents stored in GitHub. This is not native VBA, compliance, pagination, mixed-profile support or regression proof.",
+      "build_tool": "Go vet Windows 386/amd64 and Windows GUI386 crossbuild passed. Native C# and VBA compilation not yet run. Combined compile-only tool tests 25 callbacks and exact R3 Ribbon, 6000 plans/6000 parity, 154 UI/45 layout, then VBA QNV112_VBA_BUILD_PASS. No installation or product macro execution by builder."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R4_Source_PATCH_REVIEW.zip",
+      "bytes": 768801,
+      "sha256": "3a0ca12eea3153837cac6af7e0886d349a4a39113d2831f8b2c696c5ad93b505",
+      "manifest": "51/51",
+      "entries": 52,
+      "location": "Conversation artifact; no Drive archive."
+    },
+    "build": {
+      "name": "QuangNV_V1_1.0.8_R4_BUILD_TEST.exe",
+      "bytes": 3941888,
+      "sha256": "f24cc0547ad3b5a119270e6693a313a8a8afa62e6ce76490c23fc2fec1b91d00",
+      "unsigned": true,
+      "result_name": "QuangNV_V1_1.0.8_R4_BUILD_KetQua.zip",
+      "location": "Conversation artifact; no Drive archive."
+    },
+    "limits": "Candidate targets verified one-row two-cell official headers, identifiable caption/metadata/note, simple footer; paragraph-based, multirow, nonstandard titles, complex footers/objects or incompatible page profiles in one section may stop or preserve unsupported formatting. Full legacy/legal formatting parity not established; mixed administrative/Party profiles in same section may be refused. No native Word regression, actual serialized cleanup/geometry, repeat, undo/redo/stop, layout DPI or physical printing verified. Errors after edits may need existing Undo; no automatic save. Source equality is not guarantee of unchanged runtime. No R4 installer/release/OTA; R3 remains latest packaged private TEST. Preserve V2/AI/Analytics."
   }
 }
