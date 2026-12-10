@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Apply the optional-metadata requirement together with generic multi-block recognition and approved compact print layout in the next owner-directed correction on exact cumulative R4. Investigate both reported failures and retain all previously recorded acceptance criteria. No official release/OTA before acceptance.",
-  "last_completed": "Owner clarified that not every document has number/date; both are optional structural recognition signals in verified multi-document blocks. Record all presence combinations and downstream guard requirements; no source/build change.",
+  "next": "Owner closes Word, runs exact R5 BUILD TEST EXE under normal security policy, returns QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip even if failed. Verify native input/output hashes, C# 25 callbacks and 6000+6000 planner parity/154 UI/49 expected native layout checks, VBA QNV113_VBA_BUILD_PASS and readback. Only then package private R5 FullSetup from exact R4 replacing verified DLL and VBA project; compare 38 payloads. Native acceptance on both failing fixtures, Plan+Plan, all metadata cases, page starts/rules/text/tables/full-format equivalence, repeat/Undo/Redo/Stop, single-doc regression, approved print layout/DPI and printing. No official release before acceptance.",
+  "last_completed": "R5 source candidate implemented on exact R4 and saved privately with build-only tool and verification report; 780/796 old VBA procedures identical, 19/19 structural model and two read-only fixture checks, 183/183 archive entries verified. Native C#/VBA compile and Word/printing acceptance pending; R4 remains latest packaged.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -770,7 +770,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_next_owner_approved_compact_print_preview_demo_20261210",
+  "latest_v1_pending_source_review": "v1_1_0_8_r5_generic_optional_metadata_compact_print_source_candidate_20261210",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -8053,5 +8053,120 @@
     ],
     "qualification": "Formatting an incomplete draft does not certify that missing required legal elements are acceptable for issuance. No source change, build or new runtime test in this requirement-recording turn.",
     "next": "Apply the optional-metadata requirement together with generic multi-block recognition and approved compact print layout in the next owner-directed correction on exact cumulative R4. Investigate both reported failures and retain all previously recorded acceptance criteria."
+  },
+  "v1_1_0_8_r5_generic_optional_metadata_compact_print_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "status": "R5_SOURCE_CANDIDATE_SAVED_BUILD_TOOL_READY_NATIVE_COMPILATION_PENDING",
+    "owner_authorized": "vậy bạn sửa những lỗi tôi yêu cầu đi",
+    "parent": "v1_next_owner_optional_number_and_date_all_blocks_20261210",
+    "base": {
+      "archive_sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
+      "drive_id": "1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE",
+      "manifest_verified": 147,
+      "latest_packaged_remains": "1.0.8 R4"
+    },
+    "archive": {
+      "folder_id": "1a2kBFZ3V6FNRCjkUz0V0xo7JFzG2rMfV",
+      "source": {
+        "name": "QuangNV_V1_1.0.8_R5_Source_Candidate_Compact.zip",
+        "id": "1E-hbYaye1_HgeyGc-fEszf4ggpGP4kwK",
+        "sha256": "56b40328154ffbf6384e0c67f797207d660d806aec52f9fe5c94efefca4f8fa2",
+        "bytes": 19294713,
+        "manifest_verified": 183
+      },
+      "builder": {
+        "name": "QuangNV_V1_1.0.8_R5_BUILD_TEST.exe",
+        "id": "1iAKKYHlefE3-GlZ3Gj9YaNrvXi9PAT7r",
+        "sha256": "762b3c47cbe0fb1e148f0a88717a83dc277547f432c66930c76ac6ece082db52",
+        "bytes": 3951104,
+        "go_vet_windows_386_amd64": "PASS",
+        "go_build_windows_gui_386": "PASS",
+        "native_csharp_vba": "NOT_RUN",
+        "expected_result": "QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip",
+        "vba_pass_marker": "QNV113_VBA_BUILD_PASS"
+      },
+      "report": {
+        "name": "QuangNV_V1_1.0.8_R5_Source_Verification.json",
+        "id": "1SgR7-NAz-gEnSCy2NyGl4JnylFNbjKm4",
+        "sha256": "e0c9cfff50538cc5259cd33abb8318b6d367373adae730983af96072e98a3726",
+        "bytes": 5105
+      },
+      "readback": "3/3 SHA-256, size, parent verified; owner-only, shared false"
+    },
+    "implementation": {
+      "vba": {
+        "old_module_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
+        "candidate_module_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+        "unchanged_existing_procedures": 780,
+        "original_procedures": 796,
+        "changed": [
+          "TT110_Key",
+          "TT110_Date",
+          "TT110_Org",
+          "TT110_Header",
+          "TT110_Caption",
+          "TT110_Plan",
+          "TT110_HeaderParagraph",
+          "TT111_Header",
+          "TT111_Caption",
+          "TT111_HeaderFormat",
+          "TT111_CaptionFormat",
+          "TT111_FormatMulti",
+          "TT112_ConfirmStart",
+          "TT112_InspectRuleXML",
+          "TT112_ClearHeaderRules",
+          "TT112_PageStart"
+        ],
+        "added": [
+          "TT113_Trace",
+          "TT113_Number",
+          "TT113_IssuanceNote",
+          "TT113_BodyEvidence"
+        ],
+        "other_inputs_unchanged": 8,
+        "summary": "Separate optional number/date and attachment evidence; allow structurally verified full header regardless of metadata; same-type and consecutive named titles incl Plan; placeholder detection; multiline comparison keys and issuance note variants; body evidence without summary where verified; namespace-aware XML guard and scoped full header-cell horizontal-border clearing; preserve safe page boundary and original single-document dispatch/UndoFix2; region/phase diagnostics. No metadata invented."
+      },
+      "csharp": {
+        "production_changed": "SmartPrint.cs",
+        "other_source_unchanged": 10,
+        "summary": "in theo số trang; target 82% R4 control width subject to readable floor and screen; align close to labels, retain normal dialog baseline width/height, more preview width and height-aware preview capacity; retain colors, layout and calibration branch; added layout checks, not native-tested."
+      },
+      "source_tree": "133 R4 current files; only Module1.bas, SmartPrint.cs and BASE_SmartPrint.cs plus C# input manifest differ; all Go/FullSetup files and binary payloads remain exact R4. New builder sources included; 23 C# and 10 VBA input hashes verified."
+    },
+    "tests": {
+      "synthetic_structural_model": "19/19 PASS, not production VBA",
+      "fixtures": [
+        {
+          "sha256": "7a7a75b9fe27ec3f2a7140cefe2dbbee2f3588d2f8b3f73fb0f5d52a1e0554ba",
+          "regions": 2,
+          "headers": [
+            0,
+            27
+          ],
+          "new_page_starts": [],
+          "tables": 3
+        },
+        {
+          "sha256": "37237086fba749f637bd9ad105c420b06e85c94bee38f6f6bb9eaf263ea047f8",
+          "regions": 3,
+          "headers": [
+            0,
+            23,
+            136
+          ],
+          "new_page_starts": [
+            136
+          ],
+          "tables": 4,
+          "direct_paragraph_borders": 9,
+          "header_borders_removed_in_xml_model": 6
+        }
+      ],
+      "native_word": "NOT_RUN",
+      "native_ui": "NOT_RUN",
+      "note": "Model header-only XML cleanup, not actual VBA/Word. No user document text archived."
+    },
+    "limitations": "No native C# or VBA compilation, Word/COM runtime, actual 9-border cleanup, formatting parity, DPI or print regression. Second R4 failure's exact runtime stage unknown. Expanded path remains verified one-row two-cell official header plus recognizable named caption/body; paragraph or multi-row headers, title-less correspondence, special objects, complex footer and incompatible profiles need further coverage; do not claim all formats or full legal compliance. Target 18% shrink subject to readability and actual DPI. No FullSetup R5, no release/OTA, no V2/AI/Analytics changes.",
+    "next": "Owner closes Word, runs exact R5 BUILD TEST EXE under normal security policy, returns QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip even if failed. Verify native input/output hashes, C# 25 callbacks and 6000+6000 planner parity/154 UI/49 expected native layout checks, VBA QNV113_VBA_BUILD_PASS and readback. Only then package private R5 FullSetup from exact R4 replacing verified DLL and VBA project; compare 38 payloads. Native acceptance on both failing fixtures, Plan+Plan, all metadata cases, page starts/rules/text/tables/full-format equivalence, repeat/Undo/Redo/Stop, single-doc regression, approved print layout/DPI and printing. No official release before acceptance."
   }
 }
