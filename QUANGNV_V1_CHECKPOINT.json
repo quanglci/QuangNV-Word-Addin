@@ -9625,5 +9625,55 @@
     },
     "limits": "Owner uploaded the exact archive previously blocked by Google Drive cannotDownloadAbusiveFile. Hash and manifest establish provenance/integrity, not safety. Contains 15 inherited PE files; no independent AV or malware clearance available here. Read-only ZIP inspection only; no inherited program or script executed, no executable repackaging, no upload or distribution of the flagged archive.",
     "next": "Resolve provider warning through approved security review of exact inherited payload and baseline, e.g. owner/IT scan results and provenance verification. Preserve existing R10 source and compiled readback, R9B packaged QA TEST/R8 rollback references and normal protections. Do not rebuild R10 merely for this blocker; no new setup, runtime acceptance, release or OTA."
+  },
+  "v1_1_0_8_r10_adaptive_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R10",
+    "parent": "v1_1_0_8_r10_owner_uploaded_r9b_base_integrity_verified_20261210",
+    "status": "PRIVATE_QA_FULL_SETUP_PACKAGED / OWNER_KASPERSKY_SCAN_NO_THREATS_REPORTED / LIVE_WORD_PENDING",
+    "owner_scan": {
+      "product": "Kaspersky Plus",
+      "objects": 769,
+      "duration_seconds": 15,
+      "result": "No threats detected",
+      "limits": "Owner reports scan of R9B archive; screenshot does not establish exact SHA-256 or independent clearance. Prior Google warning not independently resolved; no protection bypass."
+    },
+    "base": "R9B exact archive SHA256 4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+    "folder_drive_id": "1eybsCfxxkdlQxW_eKVvkyx2UFWYTsNnO",
+    "setup": {
+      "id": "1axf4d5MKNLaQbUFeMS5_iSJO8UTfQQ3T",
+      "name": "QuangNV_Setup_1.0.8_R10_Universal_TEST.exe",
+      "bytes": 34540032,
+      "sha256": "1fc93debb2cce1965f2822849a44e6ccee587695dbf3b3d72e006624b92527b4",
+      "url": "https://drive.google.com/file/d/1axf4d5MKNLaQbUFeMS5_iSJO8UTfQQ3T/view",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 37,
+      "unsigned": true
+    },
+    "source": {
+      "id": "10xE9kbCitCrI9rDGafu68VZ93lcHgdb2",
+      "name": "QuangNV_V1_1.0.8_R10_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 32636325,
+      "sha256": "59d133bf2abd284d05baa7ea6eeb1d681d72a53f10bd683c62b83f5a69bc33d2",
+      "url": "https://drive.google.com/file/d/10xE9kbCitCrI9rDGafu68VZ93lcHgdb2/view",
+      "manifest_verified": 325,
+      "current_tree_entries": 133,
+      "module1_sha256": "a9b92310b0c7092c704512a2832e3bb14d0493f829e085a1dbb695e7679b5be1",
+      "verified": true
+    },
+    "verification": {
+      "id": "1O1E6wmGvLV2C49W2zDDRTPhtaQXQlFqY",
+      "name": "QuangNV_V1_1.0.8_R10_FullSetup_Verification.json",
+      "bytes": 19943,
+      "sha256": "8533977bed8e916d1fd83b49d85259c7db2771c64a8432120f8b7666e88b5263",
+      "url": "https://drive.google.com/file/d/1O1E6wmGvLV2C49W2zDDRTPhtaQXQlFqY/view",
+      "verified": true
+    },
+    "verification_summary": "Native VBA compile/readback 6/6, 39 stream inventory and 12/12 form streams exact against R9B, DOTM 40/41 parts unchanged, 38/38 actual EXE payloads verified, only VBA project changed, Go Linux test and Windows 386/amd64 vet and crossbuild 386 PASS, 9 PE resources verified current structure; 133 current tree entries, only Module1.bas, DOTM and manifest changed. No execution of inherited Windows binaries. Drive 3/3 metadata hash/size/parent owner-only verified.",
+    "home_dll_sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781",
+    "limits": "Private unsigned QA TEST; owner scan of prior archive not a scan of newly built EXE. No independent malware or p-code assessment. No official release, OTA, V2, AI or Analytics change. Real Word normalization, page starts, Undo/Redo, save/reopen, Party and install/upgrade/rollback pending. Preserve normal protection. No repeat build or repeat scan of same R9B archive requested.",
+    "next": "Use R10 only for controlled QA, test on a copy of original two-document fixture, full format, page starts, signature, Kinh gui, content/table/bookmark/section preservation, Ctrl+Z/Y, then regress prior single/2/3/N and Party. If fail, same-run progress.log and output copy. Keep R9B rollback. No official release before owner approval and runtime acceptance."
   }
 }
