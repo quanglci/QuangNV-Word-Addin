@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Combine with requirements 01–06 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA now.",
-  "last_completed": "V1 1.0.7 R1: seven next-round requirements recorded, including a compact manual-duplex inter-pass dialog and printer-specific verified paper reinsertion guidance. No code/build changes.",
+  "next": "Owner closes Word, runs exact combined BUILD TEST under normal protections, sends QuangNV_V1_1.0.8_BUILD_KetQua.zip even on failure. Verify nested CSharp/VBA logs, exact input hashes, DLL/COM and compiled VBA source/form streams before integrating only requested changes into exact 1.0.7 R1 setup. No repeat full approval; test both normalization modes, actual print UI and manual duplex before official release/OTA.",
+  "last_completed": "V1 1.0.8 seven authorized source changes and combined native CSharp/VBA BUILD TEST helper archived privately. Go crossbuild/vet and static scope checks pass, native readback pending; 1.0.7 R1 latest installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7050,7 +7050,9 @@
         "Văn bản hành chính"
       ],
       "requirement": "Apply the entire post-signature appendix/table grouping and page-start rule to both V1 normalization paths. Recognize the appropriate signature and recipient patterns independently for each system; preserve each system's existing formatting profiles. Test both paths, including all group variants already recorded. No change to unrelated formatting or V2."
-    }
+    },
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_home_printer_icon_enlarge_requirement_20261210": {
     "date": "2026-12-10",
@@ -7061,7 +7063,9 @@
     "observation": "Owner's Word Home screenshot confirms button caption has disappeared in 1.0.7 R1, with visible unused vertical space below the orange printer icon.",
     "requirement": "Enlarge the visible existing orange printer artwork as far as the supported Word Ribbon image slot permits, removing unnecessary transparent padding where possible; aim for balanced vertical placement and more visual presence. Keep the exact printer design, orange color, no shield, no button caption, exact group caption 'in Văn bản', existing callback, tooltip and all neighboring controls. Prefer native large Ribbon control and supported image sizing; do not fake a larger icon by stretching/clipping or change other Ribbon controls. Word controls icon slot size and vertical positioning, so no specific visual size or centering guarantee before native verification; if existing artwork already fills the native slot, report the limitation instead of claiming success.",
     "acceptance": "Compare before/after actual Word Home at same DPI; visible printer artwork enlarged if feasible, crisp, not clipped, no caption below, exact group name, unchanged print action, adjacent UI and other functionality. Check x86/x64 and representative DPI; do not alter other tabs without owner direction.",
-    "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now."
+    "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now.",
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_home_hide_three_controls_requirement_20261210": {
     "date": "2026-12-10",
@@ -7071,7 +7075,9 @@
     "owner_quote": "tôi thấy tính năng: Thêm số trang, Chỉ dấu loại VB, Hướng trang; tôi muốn bỏ hiển thị trên tab Home, vẫn giữ nguyên trong tab Thể thức Văn bản",
     "requirement": "Remove from the V1 Home Ribbon display only these three existing controls/groups: Thêm số trang, Chỉ dấu loại VB, Hướng trang. Hide/remove their Home instances as complete controls, including icon, label and dropdown where present; do not delete the underlying functionality, shared callbacks, menu definitions used elsewhere, or their instances in the Thể thức Văn bản tab. Preserve existing functionality and presentation within Thể thức Văn bản, all other Home controls and relative order, current group captions, print action and prior approved improvements. Let Word reclaim the freed Home space without adding empty placeholders or changing unrelated controls. Do not apply to V2.",
     "acceptance": "Native Word Home no longer displays exactly the three requested controls, with no empty reserved space; Thể thức Văn bản still displays all three in their current order and layout with every existing subcommand working; other Home controls and print behavior unchanged. Verify x86/x64 and representative DPI.",
-    "next": "Combine with requirements 01 post-signature appendix groups (Party/admin) and 02 larger Home printer icon in the next owner-authorized correction round on 1.0.7 R1. Requirements only; no source change, build or OTA until implementation is explicitly authorized."
+    "next": "Combine with requirements 01 post-signature appendix groups (Party/admin) and 02 larger Home printer icon in the next owner-authorized correction round on 1.0.7 R1. Requirements only; no source change, build or OTA until implementation is explicitly authorized.",
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_printer_dropdown_compact_status_icons_requirement_20261210": {
     "date": "2026-12-10",
@@ -7082,7 +7088,9 @@
     "owner_acceptance_quote": "đc, tôi thấy thế là đẹp, phần hộp máy in ok",
     "requirement": "Match approved visual mockup: closed printer field and open dropdown outer width equal the other five left-column input fields, aligned at same left/right boundaries; no horizontal spill into preview. Show printer name on left, compact green circle with white check for genuinely ready status, red circle with white X for genuinely offline status, and dropdown arrow inside closed field; list uses same status icons aligned at right. Preserve actual detection and all other states (use distinct neutral indicator for unknown/other, never misrepresent readiness); accessible full status labels and tooltip/full printer name for truncation. Slightly reduce only printer-name font if necessary; long names ellipsize within available space, without enlarging dropdown, clipping icons or obscuring preview. Preserve keyboard navigation, selection, printer list, six-row layout, all other fonts, print logic, thumbnail/statistics and bottom alignment. Use same width at representative DPI; no window enlargement. Mockup approval is design acceptance only, not native runtime acceptance.",
     "acceptance": "Native Word open/closed printer controls aligned with other input fields, dropdown never spills horizontally, ready/offline icons correct, full names/status available via accessible descriptions or tooltip, long-name and other-status handling, no clipping/flicker, printer selection and all print functions unchanged; compare at same DPI and verify x86/x64.",
-    "next": "Combine with requirements 01–03 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA yet."
+    "next": "Combine with requirements 01–03 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA yet.",
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_print_compact_statistics_larger_preview_requirement_20261210": {
     "date": "2026-12-10",
@@ -7093,7 +7101,9 @@
     "observation": "Owner's screenshot shows two equal statistic cards below the three thumbnail previews, with headings above large numbers; this stacked layout consumes vertical space.",
     "requirement": "Re-layout the two existing equal statistic cards in a compact horizontal format: label on the left, vertically balanced, allowing natural wrapping when needed; large legible value aligned on the right within the same card. Reduce card height, retain respective blue predicted-sheet and green saved-sheet values, exact dynamic A4/A5 label semantics, accurate counts and matching widths. Preserve the common bottom edge of both cards and the Trang cần in field, six-row left settings geometry, overall compact dialog width and height, all action buttons and prior requirements. Reallocate the saved vertical space to slightly larger visible sheet thumbnails (normally up to three); preserve true document XPS thumbnail/fallback, aspect ratio, front/back and N-up representation, page labels, preview navigation and full preview. Make top A4/A5 orientation and sheet-range navigation strip slimmer if feasible without clipping text or making previous/next controls difficult to use. Do not increase overall dialog size or reduce other control font sizes; use adaptive sizing at representative DPI and avoid clipping, flicker and needless scrolling. No fixed pixel sizes or exact reduction percentage specified; implement within native layout constraints.",
     "acceptance": "Native Word and WinForms compare at same DPI: both statistic cards shorter than 1.0.7 R1 with text left/value right; bottom edges still aligned with Trang cần in; no overlap for large values and A4/A5 text, accurate statistics. Thumbnail viewport gains usable height and images enlarge where aspect ratio permits, navigation stays operable, no dialog height increase, no regression of print plans or copy-count flicker. Test x86/x64, representative DPI, portrait/landscape, A4/A5, one/two-sided, N-up, multiple groups and large numbers.",
-    "next": "Combine with recorded requirements 01–04 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now."
+    "next": "Combine with recorded requirements 01–04 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now.",
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_print_compact_footer_requirement_20261210": {
     "date": "2026-12-10",
@@ -7109,7 +7119,9 @@
       "date": "2026-12-10",
       "quote": "phần mép dưới chỉ cần để khoảng cách mỏng như cũ là đc, trên cũng chỉnh vậy",
       "requirement": "Preserve the existing thin bottom margin of the footer buttons as shown in the owner's screenshot. Make the top gap between the main content and the footer buttons approximately equal to that existing bottom margin, visually balanced at the same DPI. This replaces the earlier suggested 6–8 logical pixel gap; measure the existing margin rather than adopting an arbitrary fixed dimension. Keep the button heights, horizontal arrangement, labels, colors and functionality unchanged, and maintain sufficient space for required warnings when present. Reduce window height by removing only redundant vertical spacing."
-    }
+    },
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
   },
   "v1_manual_duplex_compact_printer_specific_guidance_requirement_20261210": {
     "date": "2026-12-10",
@@ -7120,6 +7132,77 @@
     "observation": "Owner screenshot of the manual-duplex inter-pass dialog shows a large printer illustration in the left column, large blue header 'Chuẩn bị in lượt 2', sent sheet count, instructions for waiting and reinserting paper, red directional warning, correct/incorrect paper diagrams and continue/cancel controls. The illustrated face-up direction is the displayed example, not a universal printer rule.",
     "requirement": "Compact the manual duplex inter-pass dialog by removing the large decorative printer illustration and the 'Chuẩn bị in lượt 2' header (remove unused header space as well). Reflow remaining content in a single balanced compact area, modestly increase instruction text size if appropriate, maintain readable complete content at representative DPI/work areas, preserve two correct/incorrect paper diagrams, actual first-pass sheet count, wait/reinsert entire stack/order and jam warnings, continue and cancel actions. Make reinsertion guidance specific to the actual printer/queue used for the current print job and its verified calibration/profile for paper size, orientation, feed/tray and duplex workflow as supported; display actual selected printer name. Reuse existing per-printer/orientation calibration; inspect whether key/lookup and rendering actually reflect the frozen job's validated profile. Text and diagrams must agree with verified face-up/down, leading-edge orientation and any required stack handling; do not infer these solely from printer brand/model or reuse an incompatible profile. If profile missing, ambiguous or configuration changed, use the existing safe calibration/confirmation flow before first-pass submission where feasible, or stop safely without sending pass 2 if detected later; do not fabricate instructions or auto-print a calibration sheet without consent. Keep both manual duplex pass ordering, page counts, cancellation, error/recovery behavior, A4/A5 and N-up logic, other print windows, unrelated features and V2 intact. Exact sizing and layout remain to be verified natively.",
     "acceptance": "Native Word/WinForms x86/x64: visibly smaller dialog without decorative printer icon or header text/empty banner, clearer instructions, correct/incorrect illustrations agree with active verified printer profile. Test two printer queues with distinct validated reload orientations, same printer with different supported paper orientation/size, unknown/missing/mismatched profile, printer/driver/tray changes, counts and cancellation; no guessed orientation or accidental second-pass print. Test DPI/work areas with all instructions visible and buttons usable; compare manual duplex order, whole-stack handling, A4/A5 and N-up with baseline.",
-    "next": "Combine with requirements 01–06 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA now."
+    "next": "Combine with requirements 01–06 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA now.",
+    "owner_sentence": {
+      "date": "2026-12-10",
+      "text": "Đợi máy in xong lượt 1, nạp lại toàn bộ các tờ đã in theo hướng dẫn, không thay đổi thứ tự tài liệu đã in."
+    },
+    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+  },
+  "v1_1_0_8_source_and_combined_build_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8",
+    "status": "SEVEN_REQUIREMENTS_SOURCE_CANDIDATE / COMBINED_WINDOWS_BUILD_HELPER_READY / NATIVE_CSHARP_VBA_PENDING / NO_FULL_SETUP",
+    "parent": "v1_1_0_7_r1_full_setup_test_20261209",
+    "owner_authorization": "ok, hãy sửa lỗi đi, tôi đã tổng hợp xong; ok, bạn ra bản test đi",
+    "requirements": [
+      "v1_post_signature_appendix_requirement_20261210",
+      "v1_home_printer_icon_enlarge_requirement_20261210",
+      "v1_home_hide_three_controls_requirement_20261210",
+      "v1_printer_dropdown_compact_status_icons_requirement_20261210",
+      "v1_print_compact_statistics_larger_preview_requirement_20261210",
+      "v1_print_compact_footer_requirement_20261210",
+      "v1_manual_duplex_compact_printer_specific_guidance_requirement_20261210"
+    ],
+    "base_verification": {
+      "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
+      "manifest": "141/141",
+      "prior_vba_builder": {
+        "id": "1l0oSmT5bHxiP70Bcg1HhMz-9OC6Qhu1T",
+        "sha256": "1bd70557cafe668eaf119174f4217b054d4c976694625580c42c7c1bf4500a28",
+        "manifest": "15/15"
+      }
+    },
+    "source": {
+      "id": "15gC5ZMLpKnLIjqJwdnSC3YR4IpzG-_3e",
+      "url": "https://drive.google.com/file/d/15gC5ZMLpKnLIjqJwdnSC3YR4IpzG-_3e/view",
+      "name": "QuangNV_V1_1.0.8_Source_PATCH_REVIEW.zip",
+      "bytes": 910413,
+      "sha256": "d19c21ba3332bffbed28919ac41bb20e792fe5fd5174a44330f5f53c5f7f040c",
+      "entries": 66,
+      "manifest_verified": 65,
+      "role": "Source-only candidate overlay with exact 1.0.7 R1 cumulative base reference, CSharp and VBA source/build tool, diff, QA. No inherited EXE/DLL/DOTM/docx in ZIP."
+    },
+    "build_tool": {
+      "id": "1Kqs_INsM8bFXumRLkNbjcTli47PHnhfG",
+      "url": "https://drive.google.com/file/d/1Kqs_INsM8bFXumRLkNbjcTli47PHnhfG/view",
+      "name": "QuangNV_V1_1.0.8_BUILD_TEST.exe",
+      "bytes": 3959296,
+      "sha256": "314a0d110d80d1dd3bbbe0cf5a517e475f1585b4fb55aef966e9b9ac84279a23",
+      "result_name": "QuangNV_V1_1.0.8_BUILD_KetQua.zip",
+      "scope": "One EXE, first C# native compile and synthetic x86/x64; only on pass VBA native compile/readback of fresh non-installed template using verified prior build-only source. No install, registration, printing, OTA or security policy change. If C# fails, return logs without proceeding.",
+      "verification": "Windows 386 and amd64 Go vet PASS; GUI386 crossbuild PASS; inputs C# 23/23 and VBA 10/10 verified; no native execution here."
+    },
+    "folder": "1YAZI8erB5Cmp-z8v1AHBtg8OYKrtYBdF",
+    "drive_verification": "2/2 exact SHA/size/parent/owner-only verified",
+    "vba": {
+      "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+      "existing_procedures": 726,
+      "unchanged": 724,
+      "changed": [
+        "AutoCreateFooterTable",
+        "TT_QNV_A05_AppendixBreak"
+      ],
+      "added": 9,
+      "other_source_files_unchanged": 8,
+      "scope": "Recognize footer table or paragraph signature; iterate post-signature top-level table gaps and explicit appendix headings; move first caption with PageBreakBefore/KeepWithNext, verify actual page positions and restore properties if failed. Existing stage 6 stop/text/Undo guard maintained; no text insertion. Protect existing explicit breaks and content; ambiguous/protected/anchored cases may warn rather than force."
+    },
+    "csharp": {
+      "scope": "Only three Home nodes removed; exact dedicated tab XML and callback source preserved. Artwork alpha extent 124->126px within 128px, native slot limits. Printer exact dropdown width, 9pt name, ready/offline icons plus neutral other states and selected full tooltip. Horizontal stats, thinner nav, more preview area, remove unused footer status row/padding. ReloadDialog compact/no banner or art, actual printer and exact sentence. New calibration stores face up, leading head/tail, rotation keyed queue/paper/orientation/default tray/resolution; validate before each pass, old R0/R180 not overwritten but insufficient.",
+      "verification": "C# lexical delimiter check, XML parse and exact removal of three nodes, C# 23 hashes. Native fixture planned: inherited 6000 plans/6000 parity/154 UI and 36 native layout checks plus profile/status/guide. Native compile/fixtures NOT_RUN."
+    },
+    "limits": "No native C# or VBA readback yet; no installer or OTA. Word ribbon limits visible enlargement/position, must compare native. Warning row may resize when actual warning appears. Actual Word appendix, Undo/Redo, flicker, printing, driver/tray reload orientation not tested. New manual duplex profile requires explicit calibration once per key; same-metadata driver changes may require recalibration. Keep 1.0.7 R1 as latest installable TEST. No V2/AI/Analytics changes.",
+    "next": "Owner closes Word, runs exact combined BUILD TEST under normal protections, sends QuangNV_V1_1.0.8_BUILD_KetQua.zip even on failure. Verify nested CSharp/VBA logs, exact input hashes, DLL/COM and compiled VBA source/form streams before integrating only requested changes into exact 1.0.7 R1 setup. No repeat full approval; test both normalization modes, actual print UI and manual duplex before official release/OTA."
   }
 }
