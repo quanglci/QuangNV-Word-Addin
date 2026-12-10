@@ -54,11 +54,11 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_1.0.8_R2_FullSetup_Source_Handover_Compact.zip",
-    "bytes": 21058705,
-    "sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
-    "module1_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
-    "role": "Latest packaged R2 cumulative TEST source; original 1.0.8 base retained separately; generated in conversation, private Drive archive pending",
+    "name": "QuangNV_V1_1.0.8_R3_FullSetup_Source_Handover_Compact.zip",
+    "bytes": 20653525,
+    "sha256": "9c33a74339f3438e5fecfa0b986566974a1183b6ca6be170475130c99cce58df",
+    "module1_sha256": "e2e163fff824ff9234d789999e74820b54712025907c3dbee63a5f2c583f4e97",
+    "role": "Latest packaged R3 cumulative private TEST source, exact R2 parent retained; conversation file, private Drive archive pending",
     "private_access_verified": false
   },
   "latest_v1_local_version_verified": false,
@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner runs R3 VBA-only BUILD TEST under normal protection with Word closed and returns QuangNV_V1_1.0.8_R3_VBA_KetQua.zip (including errors). Verify native compile and exact component/form stream readback; if successful package on exact R2 baseline replacing only VBA project, verify 37/38 payloads unchanged. Do not recompile C# unnecessarily. Owner then tests on copies of original and R2 compound examples and ordinary previously passing single documents, both administrative and Party variants, geometry/lines, repeat, Undo/Redo/Stop and preserved print functions. No OTA before acceptance. Archive new artifacts privately when possible.",
-  "last_completed": "R3 multi-document scoped source candidate completed, 762/763 existing procedures unchanged (single dispatch change), 20 added, static and structural model checks passed, VBA-only BUILD TEST crossbuilt. Native compile and acceptance pending; R2 remains latest packaged TEST.",
+  "next": "Owner tests R3 Full Setup under normal protection on copies of original Decision+Regulation and R2 output, checks each header/table/line, attachment page, content preservation, repeated normalization and Ctrl+Z/Y/Stop, and verifies formerly passing single documents. Report actual Word outcomes. No additional build needed unless source changes; no official OTA before acceptance. Preserve R2 rollback; archive cumulative source when permitted.",
+  "last_completed": "R3 private Full Setup TEST packaged; native VBA compiler pass and exact readback verification; 37/38 embedded payloads identical to R2, only VBA project changed. Word runtime and full parity pending; no OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7721,5 +7721,53 @@
     },
     "limits": "Source candidate for confirmed one-row two-column header tables, simple signer/receiver and named attachment regions with note; complex/unverified forms or protected objects may stop rather than modify. Party and other variants not natively verified. Full legacy structural parity, VBA compilation/readback, native geometry/rules, Word visual acceptance, Undo/Redo/Stop/repeat and regression remain unverified. No user document or document contents archived on GitHub. No Full Setup, release or OTA for R3 yet; R2 remains current packaged TEST baseline.",
     "next": "Owner runs R3 VBA-only BUILD TEST under normal protection with Word closed and returns QuangNV_V1_1.0.8_R3_VBA_KetQua.zip (including errors). Verify native compile and exact component/form stream readback; if successful package on exact R2 baseline replacing only VBA project, verify 37/38 payloads unchanged. Do not recompile C# unnecessarily. Owner then tests on copies of original and R2 compound examples and ordinary previously passing single documents, both administrative and Party variants, geometry/lines, repeat, Undo/Redo/Stop and preserved print functions. No OTA before acceptance. Archive new artifacts privately when possible."
+  },
+  "v1_1_0_8_r3_scoped_multi_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r3_scoped_multi_header_rules_source_candidate_20261210",
+    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_VBA_COMPILER_READBACK_VERIFIED / WORD_RUNTIME_AND_FULL_PARITY_PENDING",
+    "base": {
+      "name": "QuangNV_V1_1.0.8_R2_FullSetup_Source_Handover_Compact.zip",
+      "sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
+      "manifest": "137/137",
+      "installer_sha256": "87b59fba3279861e4a3dec3b1f309104a32a1fdcde13d5786d9d77afef6aace7"
+    },
+    "build_result": {
+      "name": "QuangNV_V1_1.0.8_R3_VBA_KetQua.zip",
+      "bytes": 1785153,
+      "sha256": "ce353894e79d49b95f898c085780694b42b64bc61067d92d7887225a6fdf6c8a",
+      "compiler": "QNV111_VBA_BUILD_PASS / COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "inputs": 10,
+      "outputs": 10,
+      "modules_matched": 6,
+      "form_streams_unchanged": 12,
+      "this_document": "attributes only",
+      "vba_project_sha256": "c5fb9f9f29b9db1b71f234d7a20d4c6b09ed4747b71780e0d47eed81f27e29a4"
+    },
+    "verification": "R2 base manifest 137/137, R3 patch 30/30, ZIP CRC pass; 10 inputs and 10 outputs verified; all six source components matched normalized exports and decompressed project streams; 12 form streams identical. Go Linux tests, Windows 386/amd64 vet and 386 GUI crossbuild pass. Compared exact R2 and R3 EXE embedded manifests and all 38 payloads; 37 identical, only original DOTM VBA project changed (40/41 parts unchanged). All nine PE resources equal. Only Module1 source changed, all C# inputs and DLL remain exact R2. No inherited Windows binary executed here.",
+    "setup": {
+      "name": "QuangNV_Setup_1.0.8_R3_Universal_TEST.exe",
+      "bytes": 34453504,
+      "sha256": "d02d87ff65fd91994101eeec89ec99c86d3c53956a0a5618aa6efea83f40354a",
+      "numeric_version": "1.0.8",
+      "unsigned": true,
+      "location": "Generated conversation file, not archived to Drive."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R3_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 20653525,
+      "sha256": "9c33a74339f3438e5fecfa0b986566974a1183b6ca6be170475130c99cce58df",
+      "manifest": "136/136",
+      "current_tree_entries": 123,
+      "module1_sha256": "e2e163fff824ff9234d789999e74820b54712025907c3dbee63a5f2c583f4e97",
+      "location": "Generated conversation file, not archived to Drive."
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R3_FullSetup_Verification.json",
+      "bytes": 24005,
+      "sha256": "1fa94103671d74b39809ead1d9adc48fbb895274c7aa5bf6b5c00d546dad3be3"
+    },
+    "limits": "Private unsigned TEST only. Actual macro, geometry, line replacement, full parity, repeat, Undo/Redo, Stop, install/upgrade/rollback and regression not verified on Word. R3 recognized table-header regions and simple footer/attachment; complex or ambiguous regions may stop; non-COM fallback remains R2 basic-only. No official release or OTA, no V2/AI/Analytics change. Preserve R2 rollback. Numeric version unchanged per previous packaging practice; R3 identified by filename, manifest source and SHA. No Drive archive yet.",
+    "next": "Owner tests R3 Full Setup under normal protection on copies of original Decision+Regulation and R2 output, checks each header/table/line, attachment page, content preservation, repeated normalization and Ctrl+Z/Y/Stop, and verifies formerly passing single documents. Report actual Word outcomes. No additional build needed unless source changes; no official OTA before acceptance. Preserve R2 rollback; archive cumulative source when permitted."
   }
 }
