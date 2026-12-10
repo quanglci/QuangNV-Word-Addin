@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner extracts conversation test kit into new directory, saves/closes Word, runs Build_R9.cmd under normal protections in permitted development environment, returns single result ZIP including failures (or screenshot if blocked). Require native build/readback plus all actual runtime cases and post-save check before FullSetup. Check exact row-marker inventory and trace if fails; no speculative package. Source-only private archive excludes original docs; no raw user log/document on remote. R8 remains latest packaged TEST; retain rollback and V2/AI/OTA/Analytics unchanged.",
+  "next": "Extract retest ZIP into original R9 BUILD folder containing BUILD_R9_Work and FIXTURES, close Word, run KiemThu_R9_Lai.cmd with normal protections, return QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip or screenshot if blocked. No BUILD again. Exact R9 compiled source retained; R8 remains latest packaged TEST. No release/OTA/V2/AI/Analytics changes.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9275,5 +9275,39 @@
     "result": "QuangNV_V1_1.0.8_R9_BUILD_KetQua.zip",
     "next": "Owner extracts conversation test kit into new directory, saves/closes Word, runs Build_R9.cmd under normal protections in permitted development environment, returns single result ZIP including failures (or screenshot if blocked). Require native build/readback plus all actual runtime cases and post-save check before FullSetup. Check exact row-marker inventory and trace if fails; no speculative package. Source-only private archive excludes original docs; no raw user log/document on remote. R8 remains latest packaged TEST; retain rollback and V2/AI/OTA/Analytics unchanged.",
     "limits": "Row-end hypothesis not proven until native inventory. Tests and harness static only. No R9 setup. Existing single-document fit issue and print width target not changed. No security settings change, release or OTA."
+  },
+  "v1_1_0_8_r9_native_row_confirmed_compile_pass_context_retest_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9",
+    "status": "NATIVE_ROW_MARK_CONFIRMED / VBA_COMPILE_READBACK_PASS / RUNTIME_INVOCATION_FAILED_BEFORE_NORMALIZE / TEST_HARNESS_ONLY_RETEST_READY / NO_SETUP",
+    "parent": "v1_1_0_8_r9_row_end_candidate_native_e2e_gate_20261210",
+    "build": {
+      "name": "QuangNV_V1_1.0.8_R9_BUILD_KetQua.zip",
+      "bytes": 2116662,
+      "sha256": "266c8a70d69824cc1dec50e0c99d9e363bd0c391a026b3644c03400cf854cef8",
+      "entries": 22,
+      "crc": "PASS",
+      "manifest": "15/15 candidate manifest and returned source; both fixtures verified on owner machine; 9 VBA input files and VBS identical",
+      "compile": "QNV117_VBA_BUILD_PASS / COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "dotm_sha256": "75322e825f48d9e9dc80522eb5329bed818cae1f526319c57fa23f109174a2e2",
+      "vba_project_sha256": "864846211e68042cbcbde5bed2988e1f4215e45f4d216dcc6e73e6691293f307",
+      "module1_export_stream_sha256": "dbdbc5e4923615956c013353da2552f592e8c38124bd845d9ad23c0cfe59f514",
+      "readback": "6/6 normalized exports and decompressed source streams match; 12/12 UserForm streams byte-identical; 39 streams; ThisDocument attributes only"
+    },
+    "evidence": "Word 16.0 native outer table inventory proves distinct row marks: first header P9 start158 end159 text CR+EOC len2 IsEndOfRowMark=True, last cell end158 row/table end159; tables 3/4 P7 likewise. Actual final blank cell paragraphs have IsEndOfRowMark=False. All three runtime tests stop prepare_candidate ERR=80020003, before normalization; exit2. R9 actual normalize/Undo/Redo untested.",
+    "diagnosis": "Old harness opened fresh template as separate document, did not attach to active fixture. Microsoft Application.Run requires related context; R8 installed payload and R9 developer template also share project name QuangNV_Dev_Build (verified static PROJECT stream). These are context risks, not proof of exact COM/security cause. No unqualified fallback or global install.",
+    "retest": {
+      "name": "QuangNV_V1_R9_KiemThu_Lai.zip",
+      "bytes": 7798,
+      "sha256": "e3af6923245a912210ebe66293d0385c57551f63d4b5a585251f84c8519ac156",
+      "id": "18LmncMJh93ujDWiOrM2JFsvejl3Txklk",
+      "folder_id": "1JraG8JszbckeXvphj0yCSU5CQUX_EoS2",
+      "url": "https://drive.google.com/file/d/18LmncMJh93ujDWiOrM2JFsvejl3Txklk/view?usp=drivesdk",
+      "verified": "3/3 script manifest and ZIP CRC, Drive SHA/size/parent and owner-only verified",
+      "scope": "Reuse exact local compiled DOTM, copy to unique filename QNV_R9_Retest_75322e82.dotm, open macro-free disposable fixtures with ForceDisable, attach exact template under existing UI Trust Center policy (AutomationSecurity ByUI for candidate context), UpdateStylesOnOpen=False, validate attached path/project and unchanged text/layout; use documented template filename!Module1 macro qualifier, stop on invocation/context/security failure, never global install or unqualified call. Restore session setting. No production source change, no compile, no installer, no deliberate updater or AI/network. Original files preserved, report only ZIP; test copies local.",
+      "result": "QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip",
+      "limits": "Retest scripts statically checked only; actual Word execution pending. Do not enable blocked macros or change Trust Center. Same E2E multi/party/single and Undo/Redo/post-save gates; no package unless passed."
+    },
+    "next": "Extract retest ZIP into original R9 BUILD folder containing BUILD_R9_Work and FIXTURES, close Word, run KiemThu_R9_Lai.cmd with normal protections, return QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip or screenshot if blocked. No BUILD again. Exact R9 compiled source retained; R8 remains latest packaged TEST. No release/OTA/V2/AI/Analytics changes."
   }
 }
