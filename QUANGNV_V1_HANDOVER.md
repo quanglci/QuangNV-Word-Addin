@@ -1006,3 +1006,8 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 - Ghi yêu cầu đầu tiên của đợt sửa tiếp theo trên đúng nền 1.0.7 R1. Chưa sửa VBA, C#, build hoặc OTA; giữ 1.0.7 R1 hiện hành, không đổi V2/AI/Analytics. Mốc `v1_post_signature_appendix_requirement_20261210`.
 
 - **Bổ sung phạm vi theo chỉ đạo 10/12/2026:** “áp dụng cả văn bản đảng, hành chính;”. Yêu cầu số 01 áp dụng cho cả Chuẩn hóa thể thức văn bản Đảng và Hành chính: toàn bộ tên bảng/biểu/phụ lục, ghi chú kèm theo và bảng sau chữ ký phải bắt đầu cùng cụm ở đầu trang mới; nhận diện khối ký riêng theo từng hệ, giữ nguyên thể thức và cấu hình đã duyệt của mỗi hệ. Kiểm thử đầy đủ cả hai đường chuẩn hóa, không phát sinh trang trắng, giữ Undo/Redo/Dừng; không đổi V2. Chưa sửa nguồn hoặc đóng gói.
+
+## V1 — Yêu cầu số 02: tăng kích thước biểu tượng máy in Home (10/12/2026)
+
+- Ảnh Word của chủ dự án xác nhận nhãn nút máy in đã bỏ, nhưng còn khoảng trống bên dưới. Chủ dự án chọn phương án 1: tăng kích thước biểu tượng máy in. Giữ nguyên mẫu máy in màu cam, không khiên, không chữ dưới nút, tên nhóm chính xác `in Văn bản`, callback/tooltip và các nút bên cạnh. Tận dụng tối đa vùng ảnh lớn Ribbon, giảm đệm trong suốt nếu còn, ưu tiên hình rõ nét và cân đối dọc. Word quyết định kích thước slot và vị trí nút, nên không cam kết phóng vượt giới hạn hoặc căn giữa tuyệt đối; kiểm Word thực tế cùng DPI và báo giới hạn nếu ảnh đã kín slot. Không kéo méo/cắt hình/đổi nút khác.
+- Gộp cùng yêu cầu số 01 về bảng/phụ lục sau chữ ký của cả Đảng/Hành chính trong đợt sửa tiếp theo theo chỉ đạo chủ dự án. Giữ nguyên nền 1.0.7 R1; chưa sửa nguồn, build, OTA, V2, AI hoặc Analytics. Mốc `v1_home_printer_icon_enlarge_requirement_20261210`.
