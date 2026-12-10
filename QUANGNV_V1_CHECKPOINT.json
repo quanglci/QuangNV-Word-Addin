@@ -110,7 +110,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Combine with requirements 01–05 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now.",
-  "last_completed": "V1 1.0.7 R1: six next-round requirements recorded, including moving the three print footer buttons upward and reclaiming unused vertical space. No code/build changes.",
+  "last_completed": "V1 1.0.7 R1: six next-round requirements recorded; owner clarified requirement 06 to retain the existing thin lower footer margin and match it above the buttons. No code/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7103,7 +7103,12 @@
     "owner_quote": "cũng tại bảng in này, để tối ưu kích thước hơn thì đẩy 3 ô Xem trước, in tài liệu, đóng lên giáp bên trên nữa, có thể thu gọn chiều cao bảng được chút nữa,",
     "observation": "Screenshot shows a large unused vertical gap between the aligned lower edges of Trang cần in and the two statistics cards and the top of the three footer buttons.",
     "requirement": "Move the existing footer row of three buttons (Xem trước, In tài liệu, Đóng) upward so it sits close below the main settings/preview content, with only a small readable DPI-aware separation. Reduce the overall print dialog height by reclaiming the unused gap. Preserve the three buttons' current equal-width layout, sizes, typography, colors, actions and order; keep bottom padding sufficient and no overlap, clipping or unnecessary scrolling. Do not shrink the six input rows, the preview viewport or the two newly compact horizontal statistics cards to obtain the height reduction; requirement 05 reallocates space within the preview area to larger thumbnails. Preserve alignment of the bottom edges of Trang cần in and both statistic cards, width, responsive DPI behavior, copy-count flicker fix and all printing functions. A small gap (for example 6–8 logical pixels if feasible) is a design proposal only, not a fixed owner-specified dimension. Retain space only for functional messages when actually required; ensure warnings remain readable. Validate at same DPI against 1.0.7 R1 and across representative displays.",
-    "acceptance": "Native Word/WinForms: smaller vertical gap and reduced dialog height, unchanged action button sizes, no overlap or missing warnings, three content bottom edges remain aligned, enlarged preview per requirement 05, no change to print functions. Test x86/x64 and representative DPI.",
-    "next": "Combine with requirements 01–05 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now."
+    "acceptance": "Native Word/WinForms: smaller vertical gap and reduced dialog height, unchanged action button sizes, no overlap or missing warnings, three content bottom edges remain aligned, enlarged preview per requirement 05, no change to print functions. Test x86/x64 and representative DPI. Compare the top and bottom footer spacing against the owner-approved thin bottom margin, at matching DPI; the two margins should look equally thin in the normal state.",
+    "next": "Combine with requirements 01–05 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now.",
+    "owner_clarification": {
+      "date": "2026-12-10",
+      "quote": "phần mép dưới chỉ cần để khoảng cách mỏng như cũ là đc, trên cũng chỉnh vậy",
+      "requirement": "Preserve the existing thin bottom margin of the footer buttons as shown in the owner's screenshot. Make the top gap between the main content and the footer buttons approximately equal to that existing bottom margin, visually balanced at the same DPI. This replaces the earlier suggested 6–8 logical pixel gap; measure the existing margin rather than adopting an arbitrary fixed dimension. Keep the button heights, horizontal arrangement, labels, colors and functionality unchanged, and maintain sufficient space for required warnings when present. Reduce window height by removing only redundant vertical spacing."
+    }
   }
 }
