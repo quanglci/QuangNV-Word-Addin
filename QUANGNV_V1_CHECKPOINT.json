@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Extract retest ZIP into original R9 BUILD folder containing BUILD_R9_Work and FIXTURES, close Word, run KiemThu_R9_Lai.cmd with normal protections, return QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip or screenshot if blocked. No BUILD again. Exact R9 compiled source retained; R8 remains latest packaged TEST. No release/OTA/V2/AI/Analytics changes.",
+  "next": "Do not send another speculative macro-call script or change protections. Keep exact compiled R9 project and R8 packaged baseline. For end-to-end testing, use an authorized development Word environment where the exact R9 template can execute normally (approved/signed where required), or propose owner-approved controlled R9 QA installation using actual existing Ribbon callback on disposable copies, explicitly changing the prior pre-packaging runtime gate for TEST only. Do not create/install R9 TEST until owner authorizes changed gate. Require actual normalization, 2/3/N page starts, formatting, text/table integrity, one Undo/Redo, Party and single regression; no production release/OTA until accepted.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9309,5 +9309,30 @@
       "limits": "Retest scripts statically checked only; actual Word execution pending. Do not enable blocked macros or change Trust Center. Same E2E multi/party/single and Undo/Redo/post-save gates; no package unless passed."
     },
     "next": "Extract retest ZIP into original R9 BUILD folder containing BUILD_R9_Work and FIXTURES, close Word, run KiemThu_R9_Lai.cmd with normal protections, return QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip or screenshot if blocked. No BUILD again. Exact R9 compiled source retained; R8 remains latest packaged TEST. No release/OTA/V2/AI/Analytics changes."
+  },
+  "v1_1_0_8_r9_context_retest_failed_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9",
+    "status": "LOCAL_TEMPLATE_CONTEXT_PASS / MACRO_INVOCATION_FAILED_AGAIN_BEFORE_NORMALIZATION / RUNTIME_NOT_ACCEPTED / NO_SETUP",
+    "parent": "v1_1_0_8_r9_native_row_confirmed_compile_pass_context_retest_20261210",
+    "owner_result": {
+      "name": "QuangNV_V1_1.0.8_R9_KIEMTHU_KetQua.zip",
+      "bytes": 1387,
+      "sha256": "0bf51114304dd192f614b09a8f06356640ef9c8750144dbb3a7c16f2de20896f",
+      "entries": 2,
+      "crc": "PASS",
+      "template_and_fixtures": "Exact local compiled template and both fixture hashes verified by runner",
+      "observed": [
+        "RUNTIME_CONTEXT_PASS MULTI",
+        "ROW_P MULTI T=1 P=9 START=158 END=159 LEN=2 TOKEN=CR_EOC POINT_ROW=True",
+        "RUNTIME_FAIL MULTI PHASE=prepare_candidate ERR=80020003",
+        "RUNTIME_STOP_CONTEXT_OR_POLICY_NO_FALLBACK",
+        "WORD_RETEST_EXIT=2"
+      ],
+      "interpretation": "Only Multi attempted; Party and Single not started after stop. No actual normalize, page, Undo/Redo or post-save checks executed. Owner reported accepting the per-file Word macro security prompt, but exact reason Application.Run failed is still unknown; do not infer malware or policy bypass."
+    },
+    "review": "Read exact retest VBS and R9 Module1.bas: TT_QNV_PrepareNormalize is Public Function with no parameters, exists in source. The script attaches hash-verified template and checks project and document baseline, then calls Application.Run with quoted filename!Module1.TT_QNV_PrepareNormalize. Microsoft documents this qualifier for current context; not proof of successful macro resolution. The existing production Ribbon callback in R8 QuangNV.Progress.cs calls word.Run(\"TT_QNV_PrepareNormalize\") synchronously on the Word callback thread, which is different from this external automation harness. No proven source fix from this log.",
+    "next": "Do not send another speculative macro-call script or change protections. Keep exact compiled R9 project and R8 packaged baseline. For end-to-end testing, use an authorized development Word environment where the exact R9 template can execute normally (approved/signed where required), or propose owner-approved controlled R9 QA installation using actual existing Ribbon callback on disposable copies, explicitly changing the prior pre-packaging runtime gate for TEST only. Do not create/install R9 TEST until owner authorizes changed gate. Require actual normalization, 2/3/N page starts, formatting, text/table integrity, one Undo/Redo, Party and single regression; no production release/OTA until accepted.",
+    "limits": "No new code, compile or setup. No raw business document/log uploaded. R8 remains latest packaged TEST; R9 compilation/readback and row-marker evidence remain valid, runtime pending. No V2/AI/Analytics/OTA changes."
   }
 }
