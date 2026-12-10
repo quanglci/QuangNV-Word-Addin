@@ -110,7 +110,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA.",
-  "last_completed": "V1 1.0.7 R1 remains current TEST with initial owner feedback basic OK. Owner reports persistent V1-YC05 post-signature appendix page grouping; exact current VBA reviewed, requirement recorded, no code change.",
+  "last_completed": "Recorded persistent V1-YC05 appendix page grouping issue and owner explicit scope confirmation: both Party and administrative documents. No code/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7038,8 +7038,18 @@
     "acceptance": [
       "Supplied anonymized structural equivalent: signature on page N, title+subtitle+note+first data row start on page N+1 after one normalization; full table follows, not just table moved.",
       "Post-signature title with multiple paragraphs/soft breaks, multiple independent appendices/tables, one appendix with multiple tables, appendix without table, unlabelled table, already separated, table spanning pages, signature in normal paragraphs or table, portrait/landscape section boundaries.",
-      "No accidental changes to body tables, recipient/signature block, text, bookmarks/fields, section layout, no extra blank page, second run idempotent, native Ctrl+Z/Y and Stop."
+      "No accidental changes to body tables, recipient/signature block, text, bookmarks/fields, section layout, no extra blank page, second run idempotent, native Ctrl+Z/Y and Stop.",
+      "Native Word acceptance for both administrative and Party documents; same post-signature grouping behavior with their respective signature recognition and formatting preserved."
     ],
-    "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA."
+    "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA.",
+    "owner_scope_confirmation": {
+      "date": "2026-12-10",
+      "quote": "áp dụng cả văn bản đảng, hành chính;",
+      "scope": [
+        "Văn bản Đảng",
+        "Văn bản hành chính"
+      ],
+      "requirement": "Apply the entire post-signature appendix/table grouping and page-start rule to both V1 normalization paths. Recognize the appropriate signature and recipient patterns independently for each system; preserve each system's existing formatting profiles. Test both paths, including all group variants already recorded. No change to unrelated formatting or V2."
+    }
   }
 }
