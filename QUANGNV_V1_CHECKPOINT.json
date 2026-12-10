@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Record this as first issue of next V1 correction round on 1.0.7 R1. Preserve latest installer/source. On explicit implementation instruction, make scoped VBA correction and native compile/reproduction; no C# changes assumed unless evidence requires. No release/OTA.",
-  "last_completed": "Recorded persistent V1-YC05 appendix page grouping issue and owner explicit scope confirmation: both Party and administrative documents. No code/build changes.",
+  "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now.",
+  "last_completed": "V1 1.0.7 R1: two next-round requirements recorded: post-signature appendix grouping for Party/admin and owner-selected option 1 to enlarge Home printer icon. No code/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7051,5 +7051,16 @@
       ],
       "requirement": "Apply the entire post-signature appendix/table grouping and page-start rule to both V1 normalization paths. Recognize the appropriate signature and recipient patterns independently for each system; preserve each system's existing formatting profiles. Test both paths, including all group variants already recorded. No change to unrelated formatting or V2."
     }
+  },
+  "v1_home_printer_icon_enlarge_requirement_20261210": {
+    "date": "2026-12-10",
+    "id": "02",
+    "base": "v1_1_0_7_r1_full_setup_test_20261209",
+    "status": "OWNER_SELECTED_OPTION_1 / REQUIREMENT_RECORDED / NO_CODE_OR_BUILD",
+    "owner_quote": "vậy bạn có thể làm theo phương án 1 ko, tăng kích thước máy in lên",
+    "observation": "Owner's Word Home screenshot confirms button caption has disappeared in 1.0.7 R1, with visible unused vertical space below the orange printer icon.",
+    "requirement": "Enlarge the visible existing orange printer artwork as far as the supported Word Ribbon image slot permits, removing unnecessary transparent padding where possible; aim for balanced vertical placement and more visual presence. Keep the exact printer design, orange color, no shield, no button caption, exact group caption 'in Văn bản', existing callback, tooltip and all neighboring controls. Prefer native large Ribbon control and supported image sizing; do not fake a larger icon by stretching/clipping or change other Ribbon controls. Word controls icon slot size and vertical positioning, so no specific visual size or centering guarantee before native verification; if existing artwork already fills the native slot, report the limitation instead of claiming success.",
+    "acceptance": "Compare before/after actual Word Home at same DPI; visible printer artwork enlarged if feasible, crisp, not clipped, no caption below, exact group name, unchanged print action, adjacent UI and other functionality. Check x86/x64 and representative DPI; do not alter other tabs without owner direction.",
+    "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now."
   }
 }
