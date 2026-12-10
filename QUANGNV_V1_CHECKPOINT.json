@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Obtain progress.log from same failed R8 run (%LOCALAPPDATA%\\QuangNV\\ProgressPilot). Inspect TT116_PVIEW, TT115_PREFLIGHT_OK, TT115_PAGE_SETUP_OK, r7multi_fail and ownership/other trace to locate exact failure; no speculative edits. Before next FullSetup require end-to-end native normalization on a disposable copy of the exact multi-document fixture, including correct page starts, formatting, content and Undo/Redo, and regression of single/Party document. A compiler PASS or scratch border probe alone does not establish actual acceptance. Preserve all unrelated R8 behavior; R8 remains latest packaged TEST, not accepted. No release/OTA/V2/AI/Analytics changes.",
+  "next": "Owner extracts conversation test kit into new directory, saves/closes Word, runs Build_R9.cmd under normal protections in permitted development environment, returns single result ZIP including failures (or screenshot if blocked). Require native build/readback plus all actual runtime cases and post-save check before FullSetup. Check exact row-marker inventory and trace if fails; no speculative package. Source-only private archive excludes original docs; no raw user log/document on remote. R8 remains latest packaged TEST; retain rollback and V2/AI/OTA/Analytics unchanged.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9220,5 +9220,60 @@
       "limits": "No current R8 runtime log supplied. Generic dialog cannot identify failed stage or independently verify installed binary. Earlier R7 log and scratch native probe are not evidence of R8 runtime success. No raw DOCX, screenshot or log uploaded to GitHub."
     },
     "next": "Obtain progress.log from same failed R8 run (%LOCALAPPDATA%\\QuangNV\\ProgressPilot). Inspect TT116_PVIEW, TT115_PREFLIGHT_OK, TT115_PAGE_SETUP_OK, r7multi_fail and ownership/other trace to locate exact failure; no speculative edits. Before next FullSetup require end-to-end native normalization on a disposable copy of the exact multi-document fixture, including correct page starts, formatting, content and Undo/Redo, and regression of single/Party document. A compiler PASS or scratch border probe alone does not establish actual acceptance. Preserve all unrelated R8 behavior; R8 remains latest packaged TEST, not accepted. No release/OTA/V2/AI/Analytics changes."
+  },
+  "v1_1_0_8_r9_row_end_candidate_native_e2e_gate_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9",
+    "status": "R8_RUNTIME_PARAGRAPH_FAILURE_CONFIRMED / ROW_DELIMITER_SOURCE_CANDIDATE / END_TO_END_NATIVE_GATE_PREPARED / NOT_COMPILED / NO_SETUP",
+    "parent": "v1_1_0_8_r8_owner_multidoc_retest_failed_20261210",
+    "base_sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
+    "base_manifest_verified": 275,
+    "evidence": {
+      "log": {
+        "name": "progress(20261210-115939).log",
+        "bytes": 755064,
+        "sha256": "abb552a3e467360bfe1d52990126e204088a3cdb0364ff6b0ea92dde1fb36e82"
+      },
+      "observed": "18:55:04,18:55:16,18:56:41 multi failures TT116_PVIEW_terminal_mark_0 / index9; 18:55:25 index7; all BORDER_1/status4 OWNED. 18:56:18 Party same terminal_mark_0 and TT115_PARTY_RULE_FAILED_paragraph_rules_0. 18:55:57 single status2. R8 trace confirms new code path. Earlier per-cell probe covered 8 actual paragraphs in first header, not extra paragraph in outer table range.",
+      "hypothesis": "Distinct end-of-row mark in outer Paragraphs collection, after actual cell paragraphs, is leading hypothesis, not yet directly measured. Exact R8 phase groups terminal character/text/table/cell tests; native predicate unknown. Microsoft Range.IsEndOfRowMark documented for collapsed point (https://learn.microsoft.com/en-us/office/vba/api/word.range.isendofrowmark)."
+    },
+    "implementation": {
+      "module1_sha256": "fa0eed263d8e6de1123198a504858255fe90b8309ec9d2e1c734cefe31cb4220",
+      "changed_production_files": [
+        "01_CURRENT/VBA/Module1.bas"
+      ],
+      "unchanged_current_files": 132,
+      "old_procedures": 812,
+      "unchanged": 811,
+      "new_total": 813,
+      "changed": "TT115_ParagraphView",
+      "added": "TT117_RowDelimiter",
+      "details": "Recognize pure CR+EOC or EOC, span1, collapsed Word IsEndOfRowMark and exact last-cell endpoint/row/table endpoint, 1-row 2-column top-level geometry. No actual paragraph or blank terminal cell skipped. For real cell paragraph use Characters.Last from native probe with exact start/end and cell/paragraph validation; granular TT117_PVIEW phase. Preserve existing conservative distinct delimiter branch. All outside function/addition byte-identical. No new Undo group or live XML. C# exact R8 DLL unchanged."
+    },
+    "checks": "R8 manifest 275/275 verified, byte restoration test and 11/11 reference model cases (hypothetical row geometry, not native). Both ZIPs CRC and 15/15 source manifests. Exact DOCX fixture hashes and ZIP checks, no macro/ActiveX/external relationships; no user docs in private source archive.",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R9_Source_Candidate.zip",
+      "bytes": 262641,
+      "sha256": "b645bfc2507b22a9d735b76cccc002faad84d2aec820a4254718613862ed8afb",
+      "id": "1G2Lo7esMynS8h_zhsyEakHlB_iA0aFkO",
+      "folder_id": "1JraG8JszbckeXvphj0yCSU5CQUX_EoS2",
+      "url": "https://drive.google.com/file/d/1G2Lo7esMynS8h_zhsyEakHlB_iA0aFkO/view?usp=drivesdk",
+      "private_access_verified": true,
+      "manifest_verified": 15
+    },
+    "local_test_kit": {
+      "name": "QuangNV_V1_1.0.8_R9_Build_Test_Word.zip",
+      "bytes": 332971,
+      "sha256": "e0726c3505491e8375eed573445090b967c3afc6faf982985073bbd5d4b758df",
+      "location": "Conversation download only; contains two exact owner-supplied DOCX copies; not uploaded to Drive or GitHub.",
+      "fixtures": {
+        "multi": "37237086fba749f637bd9ad105c420b06e85c94bee38f6f6bb9eaf263ea047f8",
+        "party": "98068b32f576cf6dc958089ef2c85e10204558f375703457e8e2caff0b4f3051"
+      }
+    },
+    "runtime_gate": "Build_R9.cmd VBA-only compile/readback exact 6 modules using proven native scaffold; no C# rebuild. Native test harness invokes freshly created QuangNV_Dev_Build.Module1 public Prepare/RunPreparedNormalizeResult under existing protection, ForceDisable for opened docs; exact disposable copies in R9_Runtime_Local, single derived from first block. Row inventory for outer table range, status2/OWNED+CLOSED, content/structure/layout signature, actual header page starts, one Undo/Redo and saved multi pBdr visibility zero. Report only diagnostic codes and source outputs, no DOCX in return ZIP; saved test docs stay local. If policy or macro context blocks, report failure, no bypass. Harness not executed or compiled here; actual COM Ribbon/label descriptors, physical print and installer acceptance still pending.",
+    "result": "QuangNV_V1_1.0.8_R9_BUILD_KetQua.zip",
+    "next": "Owner extracts conversation test kit into new directory, saves/closes Word, runs Build_R9.cmd under normal protections in permitted development environment, returns single result ZIP including failures (or screenshot if blocked). Require native build/readback plus all actual runtime cases and post-save check before FullSetup. Check exact row-marker inventory and trace if fails; no speculative package. Source-only private archive excludes original docs; no raw user log/document on remote. R8 remains latest packaged TEST; retain rollback and V2/AI/OTA/Analytics unchanged.",
+    "limits": "Row-end hypothesis not proven until native inventory. Tests and harness static only. No R9 setup. Existing single-document fit issue and print width target not changed. No security settings change, release or OTA."
   }
 }
