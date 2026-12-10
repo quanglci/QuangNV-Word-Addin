@@ -109,7 +109,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA.",
-  "last_completed": "Owner reiterated mandatory whole-document compliance for every document region in R4; full formatting parity, applicable rule verification and native regression acceptance required. Requirements recorded; implementation pending.",
+  "last_completed": "Owner confirmed seven R4 print-dialog visual edits (title, four labels, two button colors); all earlier R4 normalization requirements retained. Implementation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7878,5 +7878,24 @@
     "owner_quote": "tôi xin nhắc lại toàn bộ văn bản phải chuẩn hóa theo đúng quy định;",
     "acceptance": "Mandatory full-document formatting compliance for all verified regions in the compound file, not merely header cleanup or successful completion of the macro. Reuse the established full single-document formatting profiles for administrative and Party documents, including page geometry, typography, paragraph formatting, all existing header and title/summary roles, chapter/section/article/clause/point hierarchy, body, recipients, signatory roles and signatures where present, and official rules. Verify applicable rules before implementation/acceptance; no unverified claim of legal compliance. Do not fabricate absent fields in attachments. Each verified later document begins at the complete agency header on a new page where needed. Preserve content, objects, unrelated table borders, established single-document routing and all existing functions. Verify equivalent independently normalized outputs and applicable formatting requirements, native Word rendering, rule inventory, regression, repeat, Undo/Redo/Stop before declaring acceptance.",
     "limits": "Requirement reiteration only. No R4 source modification, build, release or native test this turn. R3 remains packaged TEST; issue 02 not accepted. Prior R4 requirements retained; no change to V2, AI, Analytics, print, Ribbon or OTA."
+  },
+  "v1_1_0_8_r4_owner_print_dialog_seven_visual_changes_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_CONFIRMED_PRINT_DIALOG_VISUAL_CHANGES / IMPLEMENTATION_PENDING",
+    "owner_quotes": [
+      "sửa từ In tài liệu thành: in Văn bản; sửa từ Hướng giấy thành: Khổ giấy; Trang/mặt thành: Số trang in/mặt; In theo yêu cầu thành: in tùy chọn theo số trang",
+      "đổi ô xem trước thành mầu xanh lá cây nhạt, ô đóng thành mầu xám",
+      "sửa chữ này thành: QuangNV-in thông minh, in tùy chọn"
+    ],
+    "changes": {
+      "window_title": "QuangNV-in thông minh, in tùy chọn",
+      "print_button": "in Văn bản",
+      "paper_label": "Khổ giấy",
+      "pages_per_side_label": "Số trang in/mặt",
+      "range_label": "in tùy chọn theo số trang",
+      "preview_button_color": "light green",
+      "close_button_color": "gray"
+    },
+    "constraints": "Only presentation labels and button backgrounds; retain dark blue main print button, existing actions, print/range/preview calculations, statistics, compact aligned layout, DPI-adaptive display and all prior fixes. Exact user text/case/punctuation. Fit long labels without clipping, overlap or unnecessary dialog expansion; specific color shades not prescribed. Verify native layout and functionality. Combine with R4 issue 02 corrections, retain single-document behavior and other V1 features, V2/AI/Analytics/OTA. No source changes or build yet."
   }
 }
