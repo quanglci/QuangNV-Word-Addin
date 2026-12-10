@@ -54,12 +54,12 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_1.0.7_R1_FullSetup_Source_Handover_Compact.zip",
-    "drive_id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
-    "bytes": 18903431,
-    "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
-    "module1_sha256": "38560fd007a272cbd813d0944512f5d1f0074c1f634b7da52f44082b90126b21",
-    "role": "1.0.7 R1 complete current Full Setup TEST source; exact 1.0.6 parent retained separately",
+    "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+    "drive_id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
+    "bytes": 21037001,
+    "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+    "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+    "role": "1.0.8 complete current Full Setup TEST source; exact 1.0.7 R1 parent referenced separately",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word, runs exact combined BUILD TEST under normal protections, sends QuangNV_V1_1.0.8_BUILD_KetQua.zip even on failure. Verify nested CSharp/VBA logs, exact input hashes, DLL/COM and compiled VBA source/form streams before integrating only requested changes into exact 1.0.7 R1 setup. No repeat full approval; test both normalization modes, actual print UI and manual duplex before official release/OTA.",
-  "last_completed": "V1 1.0.8 seven authorized source changes and combined native CSharp/VBA BUILD TEST helper archived privately. Go crossbuild/vet and static scope checks pass, native readback pending; 1.0.7 R1 latest installer.",
+  "next": "Owner saves documents, closes Word, checks installer with normal protections and installs exact 1.0.8 Full Setup TEST if no warnings. Test all seven changes, especially real administrative and Party appendix cases with repeated normalization and Undo/Redo/Stop, all three commands still present in dedicated tab, compact dropdown/cards/footer and XPS preview, selected printer calibration and actual two-pass guidance using a small safe job. Preserve 1.0.7 R1 for rollback. No further C#/VBA build required unless a new correction is requested. Do not release OTA without explicit acceptance.",
+  "last_completed": "V1 1.0.8 Full Setup TEST packaged on exact 1.0.7 R1, verified CSharp/VBA native readback and all 38 embedded payloads; source, setup, report and combined result privately archived. Actual Word/print acceptance pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -130,92 +130,105 @@
     "limitations": "Source and static checks plus verified owner build readback and Full Setup assembly; no runtime Word, performance, callback identity, installer/rollback acceptance or security clearance. Original screenshot showed LCI 2.0 TEST; V1 attribution not independently confirmed. 289 Word cases NOT_RUN."
   },
   "latest_v1_build_record": {
-    "date": "2026-12-09",
-    "version": "1.0.7",
-    "revision": "R1",
-    "status": "FULL_SETUP_TEST / OWNER_NATIVE_CSHARP_READBACK_VERIFIED / WORD_RUNTIME_PENDING",
-    "parent": "v1_1_0_7_r1_csharp_readback_pass_20261209",
-    "base": "v1_1_0_6_full_setup_test_20261209",
-    "requirements": "v1_1_0_7_pending_owner_review_20261209",
-    "folder_drive_id": "1QPbt8kEtwP4kgCDdtMumzgI6EswZjGdc",
+    "date": "2026-12-10",
+    "version": "1.0.8",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_CSHARP_VBA_READBACK_VERIFIED / WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "base": "v1_1_0_7_r1_full_setup_test_20261209",
+    "requirements": [
+      "v1_post_signature_appendix_requirement_20261210",
+      "v1_home_printer_icon_enlarge_requirement_20261210",
+      "v1_home_hide_three_controls_requirement_20261210",
+      "v1_printer_dropdown_compact_status_icons_requirement_20261210",
+      "v1_print_compact_statistics_larger_preview_requirement_20261210",
+      "v1_print_compact_footer_requirement_20261210",
+      "v1_manual_duplex_compact_printer_specific_guidance_requirement_20261210"
+    ],
+    "folder_drive_id": "14U_idJqKDauAvgpxUqZ0sPRcmu3QNCQo",
     "setup": {
-      "id": "1CKPsrj7e_gcN70PF9D-NbZd3nihPB8CP",
-      "name": "QuangNV_Setup_1.0.7_Universal_TEST.exe",
-      "bytes": 34341888,
-      "sha256": "01378ac9293b8e5836bf24c407e76445a03a62f340511db1c8ed67a5bdc85b5a",
-      "url": "https://drive.google.com/file/d/1CKPsrj7e_gcN70PF9D-NbZd3nihPB8CP/view",
+      "id": "1LUZI8GgWAxbrck8RuvI04rp4q8dtkToB",
+      "name": "QuangNV_Setup_1.0.8_Universal_TEST.exe",
+      "bytes": 34371072,
+      "sha256": "7f7f596b7d0471877c9303f3aa65513d7138ee705a21282c9ec29240d23af9e1",
+      "url": "https://drive.google.com/file/d/1LUZI8GgWAxbrck8RuvI04rp4q8dtkToB/view",
       "verified": true,
       "pe": "i386 Windows GUI unsigned",
       "payloads": 38,
-      "unchanged_payloads": 37
+      "unchanged_payloads": 36
     },
     "source": {
-      "id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
-      "name": "QuangNV_V1_1.0.7_R1_FullSetup_Source_Handover_Compact.zip",
-      "bytes": 18903431,
-      "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
-      "url": "https://drive.google.com/file/d/1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP/view",
-      "entries": 142,
-      "manifest_verified": 141,
+      "id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
+      "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21037001,
+      "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+      "url": "https://drive.google.com/file/d/1U74giPsyU0knp38SiGFEgOq6qMUCKGTL/view",
+      "entries": 145,
+      "manifest_verified": 144,
       "current_tree_entries": 123,
       "verified": true,
       "parent_archive": {
-        "id": "1fWdqyUZULBBXTqKH0-s9n98o_ua6GhzE",
-        "sha256": "587ff4472a11caf9e212cc1d9d791f30f5e6fb6c24c15635b1ce41aa61d4e7b6",
-        "bytes": 18793100
-      },
-      "archival_note": "Complete current tree, R1 patch and native receipts; exact 1.0.6 parent referenced separately."
+        "id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
+        "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
+        "bytes": 18903431
+      }
     },
     "verification": {
-      "id": "1KxaJqmgz1ZbHd_1Jv9nmDswM1frcbrBp",
-      "name": "QuangNV_V1_1.0.7_R1_FullSetup_Verification.json",
-      "bytes": 21339,
-      "sha256": "bf8f3233a7eeb1b980e9675995377c4f1b80ad972464d387ad8bcc21d9f5dbaf",
-      "url": "https://drive.google.com/file/d/1KxaJqmgz1ZbHd_1Jv9nmDswM1frcbrBp/view",
+      "id": "1acuIboFxCShJfd82iM3nzdL4KkbSJFKo",
+      "name": "QuangNV_V1_1.0.8_FullSetup_Verification.json",
+      "bytes": 23210,
+      "sha256": "0421ce745bf3da562db8759e28b1d5ac8e72b2f3449720b1ade932f1490c207d",
+      "url": "https://drive.google.com/file/d/1acuIboFxCShJfd82iM3nzdL4KkbSJFKo/view",
+      "verified": true
+    },
+    "combined_build_readback": {
+      "id": "1hXELaTzr--xl_p4fuT5VYIm0Mc-6T6gG",
+      "name": "QuangNV_V1_1.0.8_BUILD_KetQua.zip",
+      "bytes": 1861631,
+      "sha256": "31f96f4b6c3d2ba083ea75ef50c8e6d47f0fe601f9dfe95fae73e9ba54da2d14",
+      "url": "https://drive.google.com/file/d/1hXELaTzr--xl_p4fuT5VYIm0Mc-6T6gG/view",
+      "entries": 5,
+      "csharp_entries": 8,
+      "vba_entries": 13,
       "verified": true
     },
     "csharp_readback": {
-      "id": "1Q8Vsly7w4UvQqmxWcMj_L-h-ckUGAVcW",
-      "name": "QuangNV_V1_1.0.7_R1_CSharp_KetQua.zip",
-      "bytes": 173084,
-      "sha256": "f4d3c9e45ca759fb8dfb86927071676e36d161fcdfe8a6829ca0d3d0cbe004ba",
-      "crc": "8/8 PASS",
-      "source_manifest": "50/50",
-      "input_hashes": "23/23 exact against R1 compiler inputs",
-      "folder_id": "1rhIxCepF7GTDw1fMFg-CoeOXSViC-B1H",
-      "owner_only": true
+      "input_hashes": 23,
+      "dll": {
+        "bytes": 390656,
+        "sha256": "a3ba58eefa2bf247e8d9e6576c0813ed6d8a564a0ddafbaa7faae5c3ceef9be1",
+        "managed": "ILONLY AnyCPU"
+      },
+      "audit": "HOME_AUDIT_PASS both x86/x64, 25 callbacks unchanged, exact Ribbon Home removal and exported types unchanged",
+      "tests_each_arch": "QNV108_SELF_TEST_PASS plans=6000 invalid=7 renders=13 statuses=24 parity=6000 monitor=20 preview=4 ribbon=1 scroll=4 completion=6 new_checks=55 ui_checks=154 native_layout=36",
+      "layout": "722x392 DPI125, left=351 right=337, all three bottom edges Y=772 initial/copies/A5_duplex, footer topGap=5 bottomPadding=6 cards=51 preview=200. 43px less height than R1 fixture, not Word field measurement."
     },
-    "home_dll": {
-      "name": "QuangNV.Home.dll",
-      "bytes": 377856,
-      "sha256": "9bfb08a5147565d7b8979d20524e60f2716c4e87ce8799e12ca0be23c81dd920",
-      "pe": "PE32 i386 CLI ILONLY AnyCPU (flags 0x1)",
-      "ribbon": "Exact R1 XML UTF-16LE present",
-      "verified": "Matches BuildResults.json; static byte inspection, not execution here"
-    },
-    "native_tests": {
-      "architectures": [
-        "x86",
-        "x64"
-      ],
-      "log_time": "2026-12-09T22:23:38+07:00",
-      "home_audit": "Both PASS, 25 existing callbacks, no additions, COM identity/exported types unchanged; ribbon print labels only.",
-      "each_arch": "QNV107_SELF_TEST_PASS plans=6000 invalid=7 renders=13 statuses=24 parity=6000 monitor=20 preview=4 ribbon=1 scroll=4 completion=6 new_checks=55 ui_checks=154 native_layout=31",
-      "alignment": "Initial, copy count change, A5 duplex: range=772, sheet=772, saved=772; legacy card bottoms 773. QNV107_INLINE_LAYOUT_R1_PASS checks=31.",
-      "size_at_dpi_125": "R1 722x435, left=351, right=337; 1.0.6 prior fixture 1779x481. Measured width reduction 59.4%, height -46px; comparison of fixture results, not native Word window acceptance.",
-      "warnings": "CS0618 FormattedText obsolete warning in baseline and candidate. PASS COMPILE_AND_SYNTHETIC_TESTS_ONLY"
+    "vba_readback": {
+      "inputs_verified": 10,
+      "outputs_verified": 10,
+      "log": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE / QNV108_VBA_BUILD_PASS",
+      "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+      "source_components": 6,
+      "form_streams_identical": 12,
+      "this_document": "attributes only",
+      "normalization": "case outside strings; empty lines and known generated form attributes; six exported sources also match decompressed VBA project streams",
+      "vba_project_sha256": "72e865b26932595a22ac238ab3e1e8c4b7f7ae65637b9ed25262e6f910466c18",
+      "dev_dotm_sha256": "cd48f4c0cc7a62d9394bfa7a219c2b0aa29ceaa4559440c94e3bef63dd47b0f7"
     },
     "dotm": {
-      "unchanged": true,
-      "bytes": 1469779,
-      "sha256": "a871463d8051f7dd7304b29df3c706610529cdef098b2abb66f3c4de31bc6182",
-      "vba_source_files_unchanged": 9
+      "bytes": 1486291,
+      "sha256": "72d42d384276c7fd0dd1ea507e9bd5bb043c3c0b35b3aa3cffaa807dffd92603",
+      "changed_parts": [
+        "word/vbaProject.bin"
+      ],
+      "parts": 41,
+      "unchanged_parts": 40,
+      "vba_source_files_unchanged": 8
     },
-    "manifest_sha256": "fc3fc529647162d91b2ceace8f1b31fa4bbbcfb2dcf071af298334c357d3463a",
-    "verification_summary": "Exact owner-uploaded 1.0.6 140/140 manifest, R1 patch 50/50, 23/23 inputs, 8/8 result ZIP, native x86/x64 tests passed per owner logs. Offline Go Linux tests, Windows vet 386/amd64, GUI386 crossbuild PASS. Rebuilt 1.0.6 byte-identical to prior EXE SHA 9203ded8e183a556c2abcd45ad7097bad839b4801ec81f1966a3ab4bea2fd0ab. 38/38 embedded payloads verified in both builds, 37 unchanged; 8/9 resources identical, version manifest only changed. 141/141 source hashes, 123 current tree entries, 3/3 Drive SHA/size/parent/owner-only verified.",
-    "scope": "Nine approved print UI requirements packaged. Only Home DLL and installer version metadata changed; VBA/DOTM and all unrelated payloads retained byte-for-byte. No V2, AI, Analytics or OTA feed changes.",
-    "limits": "Unsigned TEST; actual Word Ribbon icon/label, real XPS thumbnail render, visual flicker, physical print, full DPI/monitor, install/upgrade/rollback and independent security assessment NOT RUN. Previous provider refusal not overridden; user uploaded exact 1.0.6 source directly, SHA/CRC/manifest matched retained records. SHA matching establishes identity, not absence of malware. No inherited Windows executable or new installer executed here. No OTA release.",
-    "next": "Owner closes Word after saving documents, tries exact 1.0.7 Full Setup TEST with normal security protections unchanged; stop on security warnings. Check all nine UI requirements, especially compact dimensions, visible Home icon and caption, printer status, real preview, card alignment, fast typing 1–999 copies and flicker, A4/A5, one/two sides, 3-sheet paging. Regress normalization, Ctrl+Z/Y, Stop, templates and other existing features. Keep 1.0.6 for rollback. No repeat C#/VBA build needed. No official release or OTA pending owner acceptance."
+    "manifest_sha256": "be47f17b66b40da4328d6106ea0141d152f7ed377f20e031d20abedb094011db",
+    "verification_summary": "141/141 base manifest, 65/65 patch, 23 CSharp+10 VBA exact input hashes, combined ZIP CRC 5 + nested CSharp 8 + VBA 13 entries, VBA 10 output hashes, six exported and actual module source streams match, 12 form streams byte-identical. Go Linux test, Windows x86/x64 vet and GUI386 crossbuild pass. Exact old EXE SHA verified, both installers 38/38 embedded bytes checked, 36 unchanged, 8/9 resources unchanged except assembly manifest. 144/144 source archive hashes, 123 current tree files. All 4 Drive files SHA/size/parent/owner-only verified.",
+    "scope": "All seven requested groups packaged; only Home DLL, VBA project inside DOTM and version metadata changed. No other payload changes. Calibration profile needs one-time verified information per key; native Word determines icon slot.",
+    "limits": "Unsigned TEST; native Word normalization both systems, actual post-signature appendix grouping, Ctrl+Z/Y/Stop, visual Ribbon enlargement, printer icons/dropdown, real preview, flicker, physical print, verified per-printer calibration/reload orientation, representative DPI and actual install/upgrade/rollback remain pending. No independent security assessment; no inherited Windows exe or installer executed in packaging environment. No official release or OTA, no V2/AI/Analytics change. Hash checks establish identity, not safety.",
+    "next": "Owner saves documents, closes Word, checks installer with normal protections and installs exact 1.0.8 Full Setup TEST if no warnings. Test all seven changes, especially real administrative and Party appendix cases with repeated normalization and Undo/Redo/Stop, all three commands still present in dedicated tab, compact dropdown/cards/footer and XPS preview, selected printer calibration and actual two-pass guidance using a small safe job. Preserve 1.0.7 R1 for rollback. No further C#/VBA build required unless a new correction is requested. Do not release OTA without explicit acceptance."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -763,28 +776,27 @@
     "limits": "Single Undo/Redo, XML import, styles, page layout, original content/objects and all 608 Word cases NOT_RUN. MSXML 6.0 and Flat OPC insertion require Word validation; unsupported positions should be refused without mutation. No installer runtime, AV clearance, signing, OTA or V2 change."
   },
   "latest_v1_source_handover": {
-    "date": "2026-12-09",
-    "version": "1.0.7",
-    "revision": "R1",
+    "date": "2026-12-10",
+    "version": "1.0.8",
     "status": "CUMULATIVE_FULL_SETUP_TEST_CURRENT_SOURCE_ARCHIVED_COMPACT",
-    "folder_drive_id": "1QPbt8kEtwP4kgCDdtMumzgI6EswZjGdc",
+    "folder_drive_id": "14U_idJqKDauAvgpxUqZ0sPRcmu3QNCQo",
     "archive": {
-      "name": "QuangNV_V1_1.0.7_R1_FullSetup_Source_Handover_Compact.zip",
-      "drive_id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
-      "bytes": 18903431,
-      "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
-      "entries": 142,
-      "manifest_verified": 141,
+      "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+      "drive_id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
+      "bytes": 21037001,
+      "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+      "entries": 145,
+      "manifest_verified": 144,
       "crc": "PASS",
       "current_tree_entries": 123
     },
     "parent_archive": {
-      "id": "1fWdqyUZULBBXTqKH0-s9n98o_ua6GhzE",
-      "sha256": "587ff4472a11caf9e212cc1d9d791f30f5e6fb6c24c15635b1ce41aa61d4e7b6",
-      "bytes": 18793100
+      "id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
+      "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
+      "bytes": 18903431
     },
-    "drive_verification": "3/3 SHA-256, bytes, parent and owner-only verified",
-    "limits": "Unsigned TEST; actual Word Ribbon icon/label, real XPS thumbnail render, visual flicker, physical print, full DPI/monitor, install/upgrade/rollback and independent security assessment NOT RUN. Previous provider refusal not overridden; user uploaded exact 1.0.6 source directly, SHA/CRC/manifest matched retained records. SHA matching establishes identity, not absence of malware. No inherited Windows executable or new installer executed here. No OTA release."
+    "drive_verification": "4/4 SHA-256, bytes, parent and owner-only verified",
+    "limits": "Unsigned TEST; native Word normalization both systems, actual post-signature appendix grouping, Ctrl+Z/Y/Stop, visual Ribbon enlargement, printer icons/dropdown, real preview, flicker, physical print, verified per-printer calibration/reload orientation, representative DPI and actual install/upgrade/rollback remain pending. No independent security assessment; no inherited Windows exe or installer executed in packaging environment. No official release or OTA, no V2/AI/Analytics change. Hash checks establish identity, not safety."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -4036,7 +4048,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_7_r1_full_setup_test_20261209",
+  "latest_compiled_test_history": "v1_1_0_8_full_setup_test_20261210",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -7051,8 +7063,8 @@
       ],
       "requirement": "Apply the entire post-signature appendix/table grouping and page-start rule to both V1 normalization paths. Recognize the appropriate signature and recipient patterns independently for each system; preserve each system's existing formatting profiles. Test both paths, including all group variants already recorded. No change to unrelated formatting or V2."
     },
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_home_printer_icon_enlarge_requirement_20261210": {
     "date": "2026-12-10",
@@ -7064,8 +7076,8 @@
     "requirement": "Enlarge the visible existing orange printer artwork as far as the supported Word Ribbon image slot permits, removing unnecessary transparent padding where possible; aim for balanced vertical placement and more visual presence. Keep the exact printer design, orange color, no shield, no button caption, exact group caption 'in Văn bản', existing callback, tooltip and all neighboring controls. Prefer native large Ribbon control and supported image sizing; do not fake a larger icon by stretching/clipping or change other Ribbon controls. Word controls icon slot size and vertical positioning, so no specific visual size or centering guarantee before native verification; if existing artwork already fills the native slot, report the limitation instead of claiming success.",
     "acceptance": "Compare before/after actual Word Home at same DPI; visible printer artwork enlarged if feasible, crisp, not clipped, no caption below, exact group name, unchanged print action, adjacent UI and other functionality. Check x86/x64 and representative DPI; do not alter other tabs without owner direction.",
     "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now.",
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_home_hide_three_controls_requirement_20261210": {
     "date": "2026-12-10",
@@ -7076,8 +7088,8 @@
     "requirement": "Remove from the V1 Home Ribbon display only these three existing controls/groups: Thêm số trang, Chỉ dấu loại VB, Hướng trang. Hide/remove their Home instances as complete controls, including icon, label and dropdown where present; do not delete the underlying functionality, shared callbacks, menu definitions used elsewhere, or their instances in the Thể thức Văn bản tab. Preserve existing functionality and presentation within Thể thức Văn bản, all other Home controls and relative order, current group captions, print action and prior approved improvements. Let Word reclaim the freed Home space without adding empty placeholders or changing unrelated controls. Do not apply to V2.",
     "acceptance": "Native Word Home no longer displays exactly the three requested controls, with no empty reserved space; Thể thức Văn bản still displays all three in their current order and layout with every existing subcommand working; other Home controls and print behavior unchanged. Verify x86/x64 and representative DPI.",
     "next": "Combine with requirements 01 post-signature appendix groups (Party/admin) and 02 larger Home printer icon in the next owner-authorized correction round on 1.0.7 R1. Requirements only; no source change, build or OTA until implementation is explicitly authorized.",
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_printer_dropdown_compact_status_icons_requirement_20261210": {
     "date": "2026-12-10",
@@ -7089,8 +7101,8 @@
     "requirement": "Match approved visual mockup: closed printer field and open dropdown outer width equal the other five left-column input fields, aligned at same left/right boundaries; no horizontal spill into preview. Show printer name on left, compact green circle with white check for genuinely ready status, red circle with white X for genuinely offline status, and dropdown arrow inside closed field; list uses same status icons aligned at right. Preserve actual detection and all other states (use distinct neutral indicator for unknown/other, never misrepresent readiness); accessible full status labels and tooltip/full printer name for truncation. Slightly reduce only printer-name font if necessary; long names ellipsize within available space, without enlarging dropdown, clipping icons or obscuring preview. Preserve keyboard navigation, selection, printer list, six-row layout, all other fonts, print logic, thumbnail/statistics and bottom alignment. Use same width at representative DPI; no window enlargement. Mockup approval is design acceptance only, not native runtime acceptance.",
     "acceptance": "Native Word open/closed printer controls aligned with other input fields, dropdown never spills horizontally, ready/offline icons correct, full names/status available via accessible descriptions or tooltip, long-name and other-status handling, no clipping/flicker, printer selection and all print functions unchanged; compare at same DPI and verify x86/x64.",
     "next": "Combine with requirements 01–03 on exact 1.0.7 R1 baseline when owner explicitly instructs implementation. Requirements only; no code/build/OTA yet.",
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_print_compact_statistics_larger_preview_requirement_20261210": {
     "date": "2026-12-10",
@@ -7102,8 +7114,8 @@
     "requirement": "Re-layout the two existing equal statistic cards in a compact horizontal format: label on the left, vertically balanced, allowing natural wrapping when needed; large legible value aligned on the right within the same card. Reduce card height, retain respective blue predicted-sheet and green saved-sheet values, exact dynamic A4/A5 label semantics, accurate counts and matching widths. Preserve the common bottom edge of both cards and the Trang cần in field, six-row left settings geometry, overall compact dialog width and height, all action buttons and prior requirements. Reallocate the saved vertical space to slightly larger visible sheet thumbnails (normally up to three); preserve true document XPS thumbnail/fallback, aspect ratio, front/back and N-up representation, page labels, preview navigation and full preview. Make top A4/A5 orientation and sheet-range navigation strip slimmer if feasible without clipping text or making previous/next controls difficult to use. Do not increase overall dialog size or reduce other control font sizes; use adaptive sizing at representative DPI and avoid clipping, flicker and needless scrolling. No fixed pixel sizes or exact reduction percentage specified; implement within native layout constraints.",
     "acceptance": "Native Word and WinForms compare at same DPI: both statistic cards shorter than 1.0.7 R1 with text left/value right; bottom edges still aligned with Trang cần in; no overlap for large values and A4/A5 text, accurate statistics. Thumbnail viewport gains usable height and images enlarge where aspect ratio permits, navigation stays operable, no dialog height increase, no regression of print plans or copy-count flicker. Test x86/x64, representative DPI, portrait/landscape, A4/A5, one/two-sided, N-up, multiple groups and large numbers.",
     "next": "Combine with recorded requirements 01–04 on exact 1.0.7 R1 baseline when owner explicitly authorizes implementation. Requirements only; no code/build/OTA now.",
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_print_compact_footer_requirement_20261210": {
     "date": "2026-12-10",
@@ -7120,8 +7132,8 @@
       "quote": "phần mép dưới chỉ cần để khoảng cách mỏng như cũ là đc, trên cũng chỉnh vậy",
       "requirement": "Preserve the existing thin bottom margin of the footer buttons as shown in the owner's screenshot. Make the top gap between the main content and the footer buttons approximately equal to that existing bottom margin, visually balanced at the same DPI. This replaces the earlier suggested 6–8 logical pixel gap; measure the existing margin rather than adopting an arbitrary fixed dimension. Keep the button heights, horizontal arrangement, labels, colors and functionality unchanged, and maintain sufficient space for required warnings when present. Reduce window height by removing only redundant vertical spacing."
     },
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_manual_duplex_compact_printer_specific_guidance_requirement_20261210": {
     "date": "2026-12-10",
@@ -7137,8 +7149,8 @@
       "date": "2026-12-10",
       "text": "Đợi máy in xong lượt 1, nạp lại toàn bộ các tờ đã in theo hướng dẫn, không thay đổi thứ tự tài liệu đã in."
     },
-    "implementation_record": "v1_1_0_8_source_and_combined_build_test_20261210",
-    "implementation_status": "SOURCE_CANDIDATE_CODED / NATIVE_COMPILE_AND_ACCEPTANCE_PENDING"
+    "implementation_record": "v1_1_0_8_full_setup_test_20261210",
+    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
   },
   "v1_1_0_8_source_and_combined_build_test_20261210": {
     "date": "2026-12-10",
@@ -7204,5 +7216,106 @@
     },
     "limits": "No native C# or VBA readback yet; no installer or OTA. Word ribbon limits visible enlargement/position, must compare native. Warning row may resize when actual warning appears. Actual Word appendix, Undo/Redo, flicker, printing, driver/tray reload orientation not tested. New manual duplex profile requires explicit calibration once per key; same-metadata driver changes may require recalibration. Keep 1.0.7 R1 as latest installable TEST. No V2/AI/Analytics changes.",
     "next": "Owner closes Word, runs exact combined BUILD TEST under normal protections, sends QuangNV_V1_1.0.8_BUILD_KetQua.zip even on failure. Verify nested CSharp/VBA logs, exact input hashes, DLL/COM and compiled VBA source/form streams before integrating only requested changes into exact 1.0.7 R1 setup. No repeat full approval; test both normalization modes, actual print UI and manual duplex before official release/OTA."
+  },
+  "v1_1_0_8_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8",
+    "status": "FULL_SETUP_TEST / OWNER_NATIVE_CSHARP_VBA_READBACK_VERIFIED / WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_8_source_and_combined_build_test_20261210",
+    "base": "v1_1_0_7_r1_full_setup_test_20261209",
+    "requirements": [
+      "v1_post_signature_appendix_requirement_20261210",
+      "v1_home_printer_icon_enlarge_requirement_20261210",
+      "v1_home_hide_three_controls_requirement_20261210",
+      "v1_printer_dropdown_compact_status_icons_requirement_20261210",
+      "v1_print_compact_statistics_larger_preview_requirement_20261210",
+      "v1_print_compact_footer_requirement_20261210",
+      "v1_manual_duplex_compact_printer_specific_guidance_requirement_20261210"
+    ],
+    "folder_drive_id": "14U_idJqKDauAvgpxUqZ0sPRcmu3QNCQo",
+    "setup": {
+      "id": "1LUZI8GgWAxbrck8RuvI04rp4q8dtkToB",
+      "name": "QuangNV_Setup_1.0.8_Universal_TEST.exe",
+      "bytes": 34371072,
+      "sha256": "7f7f596b7d0471877c9303f3aa65513d7138ee705a21282c9ec29240d23af9e1",
+      "url": "https://drive.google.com/file/d/1LUZI8GgWAxbrck8RuvI04rp4q8dtkToB/view",
+      "verified": true,
+      "pe": "i386 Windows GUI unsigned",
+      "payloads": 38,
+      "unchanged_payloads": 36
+    },
+    "source": {
+      "id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
+      "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21037001,
+      "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+      "url": "https://drive.google.com/file/d/1U74giPsyU0knp38SiGFEgOq6qMUCKGTL/view",
+      "entries": 145,
+      "manifest_verified": 144,
+      "current_tree_entries": 123,
+      "verified": true,
+      "parent_archive": {
+        "id": "1JFYF9Vs_6nHG7lJTn4A9uQ4_smGdw1VP",
+        "sha256": "e1beafac36d772b16796a3c7f0a158945c296113c47b0b9e3bb15ed8fd56c55d",
+        "bytes": 18903431
+      }
+    },
+    "verification": {
+      "id": "1acuIboFxCShJfd82iM3nzdL4KkbSJFKo",
+      "name": "QuangNV_V1_1.0.8_FullSetup_Verification.json",
+      "bytes": 23210,
+      "sha256": "0421ce745bf3da562db8759e28b1d5ac8e72b2f3449720b1ade932f1490c207d",
+      "url": "https://drive.google.com/file/d/1acuIboFxCShJfd82iM3nzdL4KkbSJFKo/view",
+      "verified": true
+    },
+    "combined_build_readback": {
+      "id": "1hXELaTzr--xl_p4fuT5VYIm0Mc-6T6gG",
+      "name": "QuangNV_V1_1.0.8_BUILD_KetQua.zip",
+      "bytes": 1861631,
+      "sha256": "31f96f4b6c3d2ba083ea75ef50c8e6d47f0fe601f9dfe95fae73e9ba54da2d14",
+      "url": "https://drive.google.com/file/d/1hXELaTzr--xl_p4fuT5VYIm0Mc-6T6gG/view",
+      "entries": 5,
+      "csharp_entries": 8,
+      "vba_entries": 13,
+      "verified": true
+    },
+    "csharp_readback": {
+      "input_hashes": 23,
+      "dll": {
+        "bytes": 390656,
+        "sha256": "a3ba58eefa2bf247e8d9e6576c0813ed6d8a564a0ddafbaa7faae5c3ceef9be1",
+        "managed": "ILONLY AnyCPU"
+      },
+      "audit": "HOME_AUDIT_PASS both x86/x64, 25 callbacks unchanged, exact Ribbon Home removal and exported types unchanged",
+      "tests_each_arch": "QNV108_SELF_TEST_PASS plans=6000 invalid=7 renders=13 statuses=24 parity=6000 monitor=20 preview=4 ribbon=1 scroll=4 completion=6 new_checks=55 ui_checks=154 native_layout=36",
+      "layout": "722x392 DPI125, left=351 right=337, all three bottom edges Y=772 initial/copies/A5_duplex, footer topGap=5 bottomPadding=6 cards=51 preview=200. 43px less height than R1 fixture, not Word field measurement."
+    },
+    "vba_readback": {
+      "inputs_verified": 10,
+      "outputs_verified": 10,
+      "log": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE / QNV108_VBA_BUILD_PASS",
+      "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+      "source_components": 6,
+      "form_streams_identical": 12,
+      "this_document": "attributes only",
+      "normalization": "case outside strings; empty lines and known generated form attributes; six exported sources also match decompressed VBA project streams",
+      "vba_project_sha256": "72e865b26932595a22ac238ab3e1e8c4b7f7ae65637b9ed25262e6f910466c18",
+      "dev_dotm_sha256": "cd48f4c0cc7a62d9394bfa7a219c2b0aa29ceaa4559440c94e3bef63dd47b0f7"
+    },
+    "dotm": {
+      "bytes": 1486291,
+      "sha256": "72d42d384276c7fd0dd1ea507e9bd5bb043c3c0b35b3aa3cffaa807dffd92603",
+      "changed_parts": [
+        "word/vbaProject.bin"
+      ],
+      "parts": 41,
+      "unchanged_parts": 40,
+      "vba_source_files_unchanged": 8
+    },
+    "manifest_sha256": "be47f17b66b40da4328d6106ea0141d152f7ed377f20e031d20abedb094011db",
+    "verification_summary": "141/141 base manifest, 65/65 patch, 23 CSharp+10 VBA exact input hashes, combined ZIP CRC 5 + nested CSharp 8 + VBA 13 entries, VBA 10 output hashes, six exported and actual module source streams match, 12 form streams byte-identical. Go Linux test, Windows x86/x64 vet and GUI386 crossbuild pass. Exact old EXE SHA verified, both installers 38/38 embedded bytes checked, 36 unchanged, 8/9 resources unchanged except assembly manifest. 144/144 source archive hashes, 123 current tree files. All 4 Drive files SHA/size/parent/owner-only verified.",
+    "scope": "All seven requested groups packaged; only Home DLL, VBA project inside DOTM and version metadata changed. No other payload changes. Calibration profile needs one-time verified information per key; native Word determines icon slot.",
+    "limits": "Unsigned TEST; native Word normalization both systems, actual post-signature appendix grouping, Ctrl+Z/Y/Stop, visual Ribbon enlargement, printer icons/dropdown, real preview, flicker, physical print, verified per-printer calibration/reload orientation, representative DPI and actual install/upgrade/rollback remain pending. No independent security assessment; no inherited Windows exe or installer executed in packaging environment. No official release or OTA, no V2/AI/Analytics change. Hash checks establish identity, not safety.",
+    "next": "Owner saves documents, closes Word, checks installer with normal protections and installs exact 1.0.8 Full Setup TEST if no warnings. Test all seven changes, especially real administrative and Party appendix cases with repeated normalization and Undo/Redo/Stop, all three commands still present in dedicated tab, compact dropdown/cards/footer and XPS preview, selected printer calibration and actual two-pass guidance using a small safe job. Preserve 1.0.7 R1 for rollback. No further C#/VBA build required unless a new correction is requested. Do not release OTA without explicit acceptance."
   }
 }
