@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "On owner implementation instruction, combine issue 01 post-signature pagination, issue 02 bounded multi-document normalization, and revised issue 03 Home-only print icon/label merged into existing Thể thức Văn bản group. Remove dedicated-tab print instance only; retain underlying print functionality. Review exact 1.0.8 source, retain R1 anchored pagination safeguards, verify regressions and native behavior. Preserve other features, V2/AI/Analytics/OTA.",
-  "last_completed": "Owner clarified issue 03: print control only on Home, merged into existing Thể thức Văn bản group; no separate print group or dedicated-tab print control. Prior icon and label design retained. Requirements 01–03 pending implementation.",
+  "next": "On owner implementation instruction, combine issue 01 post-signature pagination, issue 02 bounded multi-document normalization, and revised issue 03 Home-only print icon/label merged into existing Thể thức Văn bản group. Remove dedicated-tab print instance only; retain underlying print functionality. Review exact 1.0.8 source, retain R1 anchored pagination safeguards, verify regressions and native behavior. Preserve other features, V2/AI/Analytics/OTA. Include issue 04: change the print range label to 'In theo yêu cầu' only, preserving functionality and layout.",
+  "last_completed": "Owner confirmed correction-round issue 04: rename print dialog range label 'Trang cần in' to 'In theo yêu cầu'. Issues 01–04 pending implementation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7477,5 +7477,13 @@
     "requirement": "Show the existing smart print control only on Home, as part of the existing Thể thức Văn bản group. Remove the separate print group and its bottom caption; remove the print control instance from the dedicated Thể thức Văn bản tab, without removing the underlying print implementation. Preserve the approved dark orange printer and orange output paper artwork; retain the control label 'in Văn bản' directly beneath its icon as distinct from the eliminated separate group caption. Keep control functionality, callback, settings, calibration, preview, and printing behavior unchanged. Preserve other Home and dedicated tab controls and relative order. Review exact Ribbon XML/resources and control IDs before implementation; verify native layout/click behavior on both tabs, Word x86/x64 and representative DPI.",
     "qualification": "Latest owner clarification overrides earlier request to show print on both tabs. Interpreted removal of the small tab name as removal of separate group caption, not the previously approved button label.",
     "next": "Combine with issues 01 and 02 when owner authorizes the correction round. No source/build/installer change yet; preserve 1.0.8/R1 artifacts, AI, Analytics, V2 and OTA."
+  },
+  "v1_1_0_8_print_custom_range_label_requirement_20261210": {
+    "date": "2026-12-10",
+    "requirement_id": "04",
+    "status": "OWNER_CONFIRMED_PRINT_RANGE_LABEL / IMPLEMENTATION_PENDING",
+    "owner_quote": "trong hộp in này sửa tên Trang cần in thành: In theo yêu cầu",
+    "requirement": "In the existing smart print dialog, change the visible label 'Trang cần in' to exactly 'In theo yêu cầu'. Preserve the page-range input, validation, empty-input semantics, print logic, preview, control alignment and compact dialog layout. Check the longer label fits without clipping, overlap or unnecessary window growth at representative DPI. No other wording or control changes.",
+    "next": "Combine with current 1.0.8 correction-round issues 01–03 when implementing. Requirement recording only, no source edits, build or release. Preserve V2/AI/Analytics/OTA."
   }
 }
