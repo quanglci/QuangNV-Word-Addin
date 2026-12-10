@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Close all Word and run PageUndo TEST2 under normal security policy, select same failed DOCX, send log QuangNV_R5_PageUndo_KetQua.log from auto-opened new temporary folder; if visible host/Word error, capture screenshot as well. If blocked, report without changing protections. Identify first native Undo transition; compare seven independent cases. Product R5 page_setup phase confirmed, exact cause still unknown. Retain trace contract fix, prior full regression requirements and 15–20% print width target; no R6 build/release or product edits yet.",
-  "last_completed": "PageUndo probe 1 returned correct file/script hashes only, no native test output. Built and privately archived TEST2 with direct incremental file logging, visible normal host, explicit launch/completion markers and added preflight reads. Native run pending; no product edits or new installer.",
+  "next": "Next owner-directed R6 correction on exact cumulative R5: eliminate every live Range.WordOpenXML read reachable inside the owned multi-document normalization Undo transaction, including TT111_Inspect and TT112_ClearHeaderRules before/after, TT111_CaptionFormat and TT111_VerifyRegion. Keep verified region boundaries, full-cell terminal paragraph horizontal-rule clearing, text/table/anchor/section/layout and ownership guards, UndoFix2 preformatted line InsertXML (not the same operation). Use safe COM border checks within record and establish serialized XML verification on isolated saved test copies; if any live before/after-record XML check is proposed, prove it does not erase undo history or break Ctrl+Z/Y first. Do not simply reorder XML and margins, reopen custom records mid-operation, force-close foreign records, disable checks, auto-save or claim success on partial formatting. Repair TT113 ASCII trace encoding without loosening C# filter. Preserve all unrelated R5 code including print logic, retain unmet input-width target in queue. Native build and Word acceptance on both actual failing fixtures, 2/3/N metadata combinations and plans, exact full-format parity, borders saved/reopened, page starts, repeat and one-step Undo/Redo/Stop; no official release/OTA before acceptance. No additional standalone PageUndo probe required to confirm the identified XML side effect.",
+  "last_completed": "Complete native PageUndo TEST2 on exact failing DOCX: 7/7 cases completed; all 4 WordOpenXML cases close owned Undo immediately, 3 non-XML controls preserve ownership. Correlates with R5 TT113 page_setup 0 and exact R5 source call chain. Root cause localized. R6 correction pending; no more isolated probe needed to establish XML side effect.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8517,5 +8517,62 @@
     },
     "limits": "R5 actual failure phase page_setup confirmed by TT113; exact root cause still unknown. No R6, no release/OTA, no V2/AI/Analytics changes; retain R4/R5 rollback and all prior acceptance requirements.",
     "next": "Close all Word and run PageUndo TEST2 under normal security policy, select same failed DOCX, send log QuangNV_R5_PageUndo_KetQua.log from auto-opened new temporary folder; if visible host/Word error, capture screenshot as well. If blocked, report without changing protections. Identify first native Undo transition; compare seven independent cases. Product R5 page_setup phase confirmed, exact cause still unknown. Retain trace contract fix, prior full regression requirements and 15–20% print width target; no R6 build/release or product edits yet."
+  },
+  "v1_1_0_8_r5_pageundo2_native_wordopenxml_root_cause_confirmed_20261210": {
+    "date": "2026-12-10",
+    "status": "NATIVE_WORDOPENXML_UNDO_CLOSURE_REPRODUCED / ROOT_CAUSE_LOCALIZED / R6_SOURCE_CORRECTION_PENDING",
+    "parent": "v1_1_0_8_r5_pageundo_incomplete_probe2_20261210",
+    "evidence": {
+      "file": "QuangNV_R5_PageUndo_KetQua(1).log",
+      "bytes": 6930,
+      "sha256": "8aec8740bbdfdbbaea46b261349b0ebb148c580626e5bee1cf54657974cb2ae2",
+      "physical_lines": 174,
+      "input_bytes": 51697,
+      "input_sha256": "7a7a75b9fe27ec3f2a7140cefe2dbbee2f3588d2f8b3f73fb0f5d52a1e0554ba",
+      "script_sha256": "6467505af7cd7e469596d9d2799026713da327ec61df98009d2834f0499a6cb1",
+      "host": "wscript.exe",
+      "word_version": "16.0",
+      "complete": true,
+      "host_exit_code": 0,
+      "cases": [
+        {
+          "name": "CONTROL",
+          "result": "OWNED after ordinary read; paired close OK"
+        },
+        {
+          "name": "XML_HEADER_1",
+          "result": "OWNED -> CLOSED immediately after WordOpenXML, Err=0, XML length 399849"
+        },
+        {
+          "name": "XML_HEADER_LAST",
+          "result": "OWNED -> CLOSED immediately after WordOpenXML, Err=0, XML length 395946"
+        },
+        {
+          "name": "PAGE_MARGIN_ONLY",
+          "result": "OWNED through PageSetup right margin 48.2 -> 42.5 pt, target 42.51968, Err=0, other 5 fields skipped, paired close OK"
+        },
+        {
+          "name": "XML_THEN_MARGIN",
+          "result": "OWNED -> CLOSED at WordOpenXML; subsequent margin skipped safely"
+        },
+        {
+          "name": "MARGIN_THEN_XML",
+          "result": "Margin change succeeds with OWNED; XML read then closes record"
+        },
+        {
+          "name": "PAGE_PREFLIGHT_READS",
+          "result": "OWNED through page properties, table count and widths; paired close OK"
+        }
+      ],
+      "integrity": "7/7 case begin/end, TEXT_UNCHANGED=True, all copies close without saving and deleted with Err=0; security setting restored, Quit Err=0, PROBE_COMPLETE=true. Four XML cases reproduced closure, three non-XML controls preserve ownership. Raw log not uploaded to public GitHub."
+    },
+    "source_review": {
+      "archive_sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "verified_path": "QNV16N_NormalizeOwned starts custom record, calls ChuanHoa_VanBanDang -> TT111_FormatMulti -> TT111_Inspect -> TT112_InspectRuleXML -> r.WordOpenXML; TT111_Inspect succeeds without ownership check, then TT112_PageProfiles(False) and stamp/anchor read; TT112_PageProfiles(True) rejects loss of ownership via TT111_Ready at entry. Native TT113 failed page_setup 0, historical R4 trace end CLOSED, and four isolated native probes establish the causative side effect. Also active calls in TT112_ClearHeaderRules pre/post, TT111_CaptionFormat and TT111_VerifyRegion via TT112_RulesXMLClear. Not a margin error or optional metadata classification issue in this fixture.",
+      "qualification": "Native probe does not run full product formatting or prove undo/redo availability after a closed-record XML read, and does not establish that there are no later failures. Do not use XML read after paired close on the user's live doc without verifying preserved undo history; validate saved copies separately. Keep true XML line insertion from UndoFix2 distinct."
+    },
+    "limits": "No product source edit, build or R6 installer generated in this log-review turn. R5 remains private TEST. R4/R5 rollback, all prior generic multi-document and compact print requirements retained. No changes V2/AI/Analytics/OTA.",
+    "next": "Next owner-directed R6 correction on exact cumulative R5: eliminate every live Range.WordOpenXML read reachable inside the owned multi-document normalization Undo transaction, including TT111_Inspect and TT112_ClearHeaderRules before/after, TT111_CaptionFormat and TT111_VerifyRegion. Keep verified region boundaries, full-cell terminal paragraph horizontal-rule clearing, text/table/anchor/section/layout and ownership guards, UndoFix2 preformatted line InsertXML (not the same operation). Use safe COM border checks within record and establish serialized XML verification on isolated saved test copies; if any live before/after-record XML check is proposed, prove it does not erase undo history or break Ctrl+Z/Y first. Do not simply reorder XML and margins, reopen custom records mid-operation, force-close foreign records, disable checks, auto-save or claim success on partial formatting. Repair TT113 ASCII trace encoding without loosening C# filter. Preserve all unrelated R5 code including print logic, retain unmet input-width target in queue. Native build and Word acceptance on both actual failing fixtures, 2/3/N metadata combinations and plans, exact full-format parity, borders saved/reopened, page starts, repeat and one-step Undo/Redo/Stop; no official release/OTA before acceptance. No additional standalone PageUndo probe required to confirm the identified XML side effect."
   }
 }
