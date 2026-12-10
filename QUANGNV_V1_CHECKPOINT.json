@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Treat R2 issue 02 as failed, not a completed feature. Do not repeat the basic-only engine or merely suppress warnings. Derive a region-aware full normalization pipeline from verified single-document rules: scope all header/table/title/summary/signature/page/line operations and postchecks by explicit region, support attachment headers with absent number/date/signature, correct width to available section text area and verify actual rendering, use existing UndoFix2 XML rule mechanism with region-scoped old/new line inventory, preserve prior fixes and content. No destructive cut/rejoin or blind global calls. Compare both blocks with individually normalized equivalent fixtures under the appropriate profile, including actual Word macro, repeated normalization, Undo/Redo and Stop, before calling full parity achieved. Preserve R2 as TEST evidence and existing single-document path. No new production patch/build/OTA in this diagnosis-only step.",
-  "last_completed": "Owner reports R2 still does not fully normalize compound documents. Read-only before/after and exact R2 source review confirms basic-only branch, widened two header tables and 5 unchanged paragraph borders; all text preserved. Full-parity region correction pending.",
+  "next": "Owner runs R3 VBA-only BUILD TEST under normal protection with Word closed and returns QuangNV_V1_1.0.8_R3_VBA_KetQua.zip (including errors). Verify native compile and exact component/form stream readback; if successful package on exact R2 baseline replacing only VBA project, verify 37/38 payloads unchanged. Do not recompile C# unnecessarily. Owner then tests on copies of original and R2 compound examples and ordinary previously passing single documents, both administrative and Party variants, geometry/lines, repeat, Undo/Redo/Stop and preserved print functions. No OTA before acceptance. Archive new artifacts privately when possible.",
+  "last_completed": "R3 multi-document scoped source candidate completed, 762/763 existing procedures unchanged (single dispatch change), 20 added, static and structural model checks passed, VBA-only BUILD TEST crossbuilt. Native compile and acceptance pending; R2 remains latest packaged TEST.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7679,5 +7679,47 @@
     },
     "next": "Treat R2 issue 02 as failed, not a completed feature. Do not repeat the basic-only engine or merely suppress warnings. Derive a region-aware full normalization pipeline from verified single-document rules: scope all header/table/title/summary/signature/page/line operations and postchecks by explicit region, support attachment headers with absent number/date/signature, correct width to available section text area and verify actual rendering, use existing UndoFix2 XML rule mechanism with region-scoped old/new line inventory, preserve prior fixes and content. No destructive cut/rejoin or blind global calls. Compare both blocks with individually normalized equivalent fixtures under the appropriate profile, including actual Word macro, repeated normalization, Undo/Redo and Stop, before calling full parity achieved. Preserve R2 as TEST evidence and existing single-document path. No new production patch/build/OTA in this diagnosis-only step.",
     "limits": "No new code patch, native Word run or installer created. Other three requirements are not reclassified based on this report. V2/AI/Analytics/OTA unchanged."
+  },
+  "v1_1_0_8_r3_scoped_multi_header_rules_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r2_multi_document_owner_failure_20261210",
+    "status": "R3_SCOPED_MULTI_SOURCE_CANDIDATE / VBA_BUILD_ONLY_CROSSBUILT / NATIVE_PENDING / NOT_FULL_SETUP",
+    "owner_requirement": "Complete compound document normalization while preserving all previously working document processing and other features.",
+    "base": {
+      "name": "QuangNV_V1_1.0.8_R2_FullSetup_Source_Handover_Compact.zip",
+      "sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
+      "manifest": "137/137",
+      "module1_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34"
+    },
+    "change": {
+      "module1_sha256": "e2e163fff824ff9234d789999e74820b54712025907c3dbee63a5f2c583f4e97",
+      "old_procedures_identical": "762/763",
+      "only_changed_procedure": "ChuanHoa_VanBanDang: one-line TT110_FormatMulti to TT111_FormatMulti dispatch",
+      "added_procedures": 20,
+      "other_vba_inputs_unchanged": 8,
+      "scope": "COM-owned multi-region branch: preflight explicit regions; freeze AutoFit and constrain header table width to section text area; local header/title/summary/attached note/simple footer and body formatting; preserve text/section/anchor inventory; use existing QNV16R9_RuleTarget/CreateReplacement/ReplacementOK UndoFix2 XML rules; stage and validate replacement rules before clearing confirmed old paragraph borders or deleting verified named QuangNV rules; reuse correct rules on repeat; page-boundary and geometry checks. No cut/rejoin. Non-COM path retains R2 fallback with basic-only warning. Single-document code, R1 attachment path, C#, print, Ribbon, setup, V2/AI/Analytics/OTA unchanged."
+    },
+    "qa": {
+      "static": "762/763 old procedures byte-for-byte equal, remaining procedure changed dispatch only; all eight other VBA source/form inputs equal; all non-VBA components remain base R2.",
+      "model": "12/12 existing abstract region detection cases and 6/6 new abstract width cases; three supplied documents inspected read-only. Original and R2 output compound files both recognized as two regions at blocks 0 and 23 with footer at 21; five horizontal border blocks identified. Widths 9355/9355 vs 10489/9639 twips; target section text width about 16.5cm. Third one-header document remains on old path. Tests approximate OOXML structure, not actual VBA or native Word.",
+      "builder": "10/10 embedded input manifest; Windows Go vet 386/amd64 and GUI386 cross-build succeeded; new compiler marker QNV111_VBA_BUILD_PASS; fresh template compile-only tool, no product macro/install/policy modification; not executed natively here."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R3_Source_PATCH_REVIEW.zip",
+      "bytes": 510802,
+      "sha256": "0b8a1642537223dc9caad0f2e3d6b7eac146ad07832e21212110df9ce83097be",
+      "manifest": "30/30; CRC pass; 31 entries including manifest",
+      "location": "Conversation attachment; private Drive archive pending."
+    },
+    "build": {
+      "name": "QuangNV_V1_1.0.8_R3_VBA_BUILD_TEST.exe",
+      "bytes": 3482624,
+      "sha256": "b7ee9c2cfe58008f89f4349e8e845c610427a7084dd7ceae689d1baf26f38624",
+      "result_name": "QuangNV_V1_1.0.8_R3_VBA_KetQua.zip",
+      "unsigned": true,
+      "location": "Conversation artifact; private Drive archive pending."
+    },
+    "limits": "Source candidate for confirmed one-row two-column header tables, simple signer/receiver and named attachment regions with note; complex/unverified forms or protected objects may stop rather than modify. Party and other variants not natively verified. Full legacy structural parity, VBA compilation/readback, native geometry/rules, Word visual acceptance, Undo/Redo/Stop/repeat and regression remain unverified. No user document or document contents archived on GitHub. No Full Setup, release or OTA for R3 yet; R2 remains current packaged TEST baseline.",
+    "next": "Owner runs R3 VBA-only BUILD TEST under normal protection with Word closed and returns QuangNV_V1_1.0.8_R3_VBA_KetQua.zip (including errors). Verify native compile and exact component/form stream readback; if successful package on exact R2 baseline replacing only VBA project, verify 37/38 payloads unchanged. Do not recompile C# unnecessarily. Owner then tests on copies of original and R2 compound examples and ordinary previously passing single documents, both administrative and Party variants, geometry/lines, repeat, Undo/Redo/Stop and preserved print functions. No OTA before acceptance. Archive new artifacts privately when possible."
   }
 }
