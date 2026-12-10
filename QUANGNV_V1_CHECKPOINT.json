@@ -9483,5 +9483,84 @@
       "Regression against R9B baseline including 2/3/N regions, one-row headers, Party three-cell headers and title rule, single documents, new multirow fixture, merged/blank cells, missing metadata, no manual break and negative controls for false boundaries. Keep existing stable Style, printing, AI, both Ribbon tabs, 38 templates, V2, Analytics and OTA unchanged."
     ],
     "next": "Inspect exact cumulative R9B source and same-run trace if available; build a generalized candidate and verify on local/synthetic fixtures, native Word Ribbon QA before acceptance. No source edit, compile, installer, official release or OTA performed for this requirement record. Retain current R9B TEST and R8 rollback."
+  },
+  "v1_1_0_8_r10_adaptive_multiro_row_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "target": "V1 1.0.8 R10 Adaptive Source Build TEST",
+    "parent": "v1_1_0_8_r9b_owner_adaptive_multiform_normalization_requirement_20261210",
+    "status": "SOURCE_PATCH_CREATED_AND_STATIC_MODELS_PASS / PRIVATE_SOURCE_ARCHIVED / NATIVE_COMPILE_AND_RUNTIME_PENDING / NO_SETUP",
+    "base": {
+      "source_only_drive_id": "1FALirC2XfXgLffIf3aV-Z4CtojCmYMyg",
+      "sha256": "985fafca7b417653cca8b37da469644226f4ba06cc1c7befad353bcc2d4845e8",
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "manifest": "13/13",
+      "blocker": "Cumulative R9B FullSetup source archive Google 403 cannotDownloadAbusiveFile; no override or blocked-byte recovery. Separately maintained source-only R9B kit accessible, exact hash verified."
+    },
+    "fixture": {
+      "sha256": "2e6772eb5cd9d86ef104723070d921cfc166ef5d052225214f953750e6291282",
+      "bytes": 47058,
+      "crc": "PASS",
+      "header_rows": [
+        1,
+        2
+      ],
+      "tables": 5,
+      "sections": 2,
+      "bookmarks": 3,
+      "additional_findings": "Separate Kinh gui table; acting-director signature not covered by old exact role; last receiver/signature table floating. No explicit page break immediately before second header. Original not modified or uploaded."
+    },
+    "implementation": {
+      "module1_sha256": "a9b92310b0c7092c704512a2832e3bb14d0493f829e085a1dbb695e7679b5be1",
+      "old_procedures": 815,
+      "unchanged": 800,
+      "changed": [
+        "TT110_Header",
+        "TT108_IsFooter",
+        "TT112_SignCell",
+        "TT111_Header",
+        "TT111_TableGeometry",
+        "TT111_FitHeader",
+        "TT111_HeaderFormat",
+        "TT118_CollectRuleScopes",
+        "TT117_RowDelimiter",
+        "TT112_ClearHeaderRules",
+        "TT111_FooterTable",
+        "TT111_FormatMulti",
+        "TT111_Inspect",
+        "TT111_VerifyRegion",
+        "TT110_ApplyRegion"
+      ],
+      "added": [
+        "TT119_TwoColRows",
+        "TT119_SignRole",
+        "TT119_WidthsOK",
+        "TT119_MultiGeometry",
+        "TT119_PlainFooter",
+        "TT119_FooterInline",
+        "TT119_Recipients",
+        "TT119_PlainBookmarkedBody"
+      ],
+      "scope": "Rectangular top-level 2-column multiple rows with agency and national heading in first row and metadata optional/separate; verify contiguous physical row/cell coverage and native row marker. Preserve boundary plan and confirm guard, line XML staging, Party final rule, eight other VBA inputs. Strict acting signer aliases, verified simple floating footer converted to inline under owned Undo and integrity checks, simple Kinh gui table and plain bookmarked body format-only. Merged/nested/tab-only and arbitrary multi-column header migration not covered. No C# edits."
+    },
+    "verification": {
+      "static_model_tests": "54/54",
+      "other_vba_files_byte_exact": 8,
+      "archive_manifest": "15/15",
+      "new_procedures": 823,
+      "restore": "Original module exact bytes after restoring declared procedures and comment",
+      "native_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "installer": "NOT_CREATED"
+    },
+    "artifact": {
+      "name": "QuangNV_V1_1.0.8_R10_Adaptive_Source_Build_TEST.zip",
+      "bytes": 262999,
+      "sha256": "e84ad60add5a7e31e3ddc617ec6c62eff773063ae05fcbdec00ffe30ee450e6d",
+      "drive_id": "1Ya73N9fMq_MNmBvAdXGMqKiLaOVLXqjB",
+      "folder_id": "1eybsCfxxkdlQxW_eKVvkyx2UFWYTsNnO",
+      "url": "https://drive.google.com/file/d/1Ya73N9fMq_MNmBvAdXGMqKiLaOVLXqjB/view?usp=drivesdk",
+      "verified": "metadata SHA-256/size/parent/owner-only; no EXE/DLL/DOTM or original DOCX"
+    },
+    "next": "Review source and security warnings; compile only with Build_R10.cmd in permitted Word development environment; do not bypass warnings. Return QuangNV_V1_1.0.8_R10_BUILD_KetQua.zip or log; QNV119_VBA_BUILD_PASS and QNV119_COMPILE_READBACK_COMPLETE. Verify native readback and approved baseline before any QA packaging. Actual fixture two regions, page starts, caption/receiver/footer, exact content/tables/section/bookmarks, Undo/Redo, save/reopen and regressions 2/3/N/single/Party. R9B remains latest packaged QA TEST, R8 rollback, no OTA/release/V2/AI/Analytics changes."
   }
 }
