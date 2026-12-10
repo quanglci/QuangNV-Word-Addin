@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "In the next owner-directed V1 correction use the exact cumulative R4 source, address confirmed date-only metadata defect, investigate both reported runtime failures, generalize multi-block planning beyond type-pair heuristics, keep all earlier acceptance conditions and approved compact print demo. No release before actual acceptance.",
-  "last_completed": "Owner expanded multi-document requirements to generic consecutive blocks in one file, explicitly including Plan + Plan / multiple attached Plans. Record design and regression targets; R4 still fails reported cases; source/build unchanged.",
+  "next": "Apply the optional-metadata requirement together with generic multi-block recognition and approved compact print layout in the next owner-directed correction on exact cumulative R4. Investigate both reported failures and retain all previously recorded acceptance criteria. No official release/OTA before acceptance.",
+  "last_completed": "Owner clarified that not every document has number/date; both are optional structural recognition signals in verified multi-document blocks. Record all presence combinations and downstream guard requirements; no source/build change.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8039,5 +8039,19 @@
     ],
     "qualification": "Owner has expanded the required coverage. Example combinations and proposed structure recognition are acceptance/design targets, not proven support. Exact R4 native failure stages still unconfirmed; no source edit, compilation or runtime test in this requirement-recording turn.",
     "next": "In the next owner-directed V1 correction use the exact cumulative R4 source, address confirmed date-only metadata defect, investigate both reported runtime failures, generalize multi-block planning beyond type-pair heuristics, keep all earlier acceptance conditions and approved compact print demo. No release before actual acceptance."
+  },
+  "v1_next_owner_optional_number_and_date_all_blocks_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_CLARIFIED_OPTIONAL_NUMBER_DATE_FOR_DOCUMENT_RECOGNITION / REQUIREMENT_ONLY / IMPLEMENTATION_PENDING",
+    "parent": "v1_next_owner_generic_consecutive_document_blocks_20261210",
+    "owner_quote": "nhưng, ko phải văn bản nào cũng có phần số, phần ngày tháng nữa",
+    "requirements": [
+      "Do not make document number or place/date metadata mandatory admission conditions for verified document blocks, including independent drafts and attached documents. Treat number and date as separate optional recognition signals; support all four presence combinations and blank/incomplete placeholders. Determine true block identity from sufficient combined structural evidence, not merely absent metadata or a keyword. Do not equate missing number/date with attachment status; do not require a particular title/type pair or preceding signature.",
+      "Format existing components within each verified region according to applicable profile/type; preserve actual text and placeholders. Do not invent, remove, renumber or populate missing metadata. Distinguish format normalization from completeness/legal validity; missing legally required content may be reported separately but must not alone prevent formatting a structurally verified block. Retain genuinely ambiguous-boundary, integrity and Undo safeguards; do not broadly disable verification.",
+      "Correct both the combined metadata classification and downstream guards in multi-document paths; also verify optional number/date geometry and role-specific formatting when one or both are absent. Preserve existing single-document dispatch and approved rules, full per-region formatting parity, page start before each verified subsequent full header, scoped rule cleanup, text/tables/objects/section preservation, Undo/Redo/Stop, and approved compact print demo.",
+      "Add mandatory regressions for number+date, number-only, date-only, neither, partially filled and blank placeholders, across verified same-type and mixed-type consecutive independent and attached blocks, including Plan + Plan, the two reported R4 fixtures, ambiguous false positives and both applicable profiles. No artificial document count limit. Verify native Word, serialized XML, repeated runs and previous stable ordinary-document behavior before acceptance; no changes to V2/AI/Analytics/OTA."
+    ],
+    "qualification": "Formatting an incomplete draft does not certify that missing required legal elements are acceptable for issuance. No source change, build or new runtime test in this requirement-recording turn.",
+    "next": "Apply the optional-metadata requirement together with generic multi-block recognition and approved compact print layout in the next owner-directed correction on exact cumulative R4. Investigate both reported failures and retain all previously recorded acceptance criteria."
   }
 }
