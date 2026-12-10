@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Implement the already agreed isolated R4 full-parity multi-document path and broaden verified boundary planning for consecutive attachments and independent document headers without manual breaks. Use exact R3 baseline; add the three-region fixture and false-positive/regression tests, native Word acceptance and repeat/undo/stop validation. No official OTA before acceptance.",
-  "last_completed": "Owner supplied 12.docx showing ATTACHMENT_BOUNDARY_3; exact R3 source and OOXML corroborate overly strict requirement for prior footer or explicit page break. Third verified attachment has neither. R4 boundary and regression requirement recorded; implementation pending.",
+  "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA.",
+  "last_completed": "Owner added R4 requirement: each verified subsequent document starts a new page at the beginning of the full agency/official header block, not at the title; preserve existing breaks and ordinary document behavior. Requirement recorded, R4 implementation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7854,5 +7854,20 @@
     ],
     "limits": "Read-only diagnosis and requirement recording only. No R4 source edit, compilation or native Word test this turn; R3 remains latest packaged private TEST, issue 02 failed acceptance. Keep V2, AI, Analytics, Ribbon, print and OTA unchanged.",
     "next": "Implement the already agreed isolated R4 full-parity multi-document path and broaden verified boundary planning for consecutive attachments and independent document headers without manual breaks. Use exact R3 baseline; add the three-region fixture and false-positive/regression tests, native Word acceptance and repeat/undo/stop validation. No official OTA before acceptance."
+  },
+  "v1_1_0_8_r4_owner_page_start_at_agency_header_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r4_three_region_boundary_failure_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_PROPOSED_PAGE_START_AT_AGENCY_HEADER / REQUIREMENT_RECORDED / IMPLEMENTATION_PENDING",
+    "owner_quote": "tôi có thêm đề xuất nên làm, đó là khi chuẩn hóa phải tách sang trang khác bắt đầu từ tên cơ quan; để làm cho đúng yêu cầu của văn bản",
+    "requirements": [
+      "For each verified second or subsequent document region, start a new page immediately before its complete official header block, beginning with the issuing agency name (including all agency lines and paired national title/motto or Party header). Never put the break inside the header table or at a later title/summary paragraph; keep the full opening block together.",
+      "Recognize the header as a compound structural signal rather than treating an agency name in prose, an ordinary data table or a repeated running header as a document boundary. Preserve prior requirement for safe detection of consecutive attachments and genuinely independent documents even without preceding signature or explicit page break.",
+      "If the region already starts at a suitable page boundary, retain it without redundant breaks or blank pages; otherwise use safe scoped pagination, respecting existing sections, anchors and content. Preserve single-document routing and all prior functionality. Keep existing treatment of attachments with no independent agency header under issue 01, rather than imposing an agency-name prerequisite on those attachments.",
+      "Verify 12.docx with three header regions: third complete header begins on a new page, existing second-region break remains, all four tables and text preserved. Test repeated normalization, Undo/Redo/Stop and ordinary single-document regressions. Full formatting parity remains required for every region."
+    ],
+    "qualification": "New pagination rule applies only to verified later document headers; not a request to alter the single-document algorithm. No R4 code/build/installer/native execution in this turn.",
+    "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA."
   }
 }
