@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Keep installed R7 until new log diagnosed; use same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot. Existing test document need not be resent if same. Combine print-mode patch with scoped normalization correction, preserve other functions and exact R7 base, native build/readback and runtime verification. No separate print-only build, no official release/OTA or V2/AI/Analytics changes.",
+  "next": "Owner saves/closes Word, runs diagnostic in permitted normal protection environment, selects existing failing DOCX and optionally Party sample; returns QuangNV_R8_KiemTraVien_KetQua.log or error screenshot if blocked. Identify exact failing predicate and proven scoped COM method before applying VBA patch. Combine with archived R8 remove-short-edge C# patch. No repeated full build until correction; retain R7 baseline and V2/AI/OTA unchanged.",
   "last_completed": "R7 four-fix private Full Setup TEST packaged on exact R6; owner native C#/VBA compile/readback and x86/x64 synthetic regressions PASS; 38/38 embedded payloads in both installers, 36 unchanged, only Home DLL and VBA project changed, nine PE resources equal; 226/226 cumulative manifest, 3/3 private Drive files verified. Live Word, physical print and install pending; no OTA or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -8981,5 +8981,33 @@
     "normalization": "R7 user screenshot reports continuing failure. Latest supplied progress(10).log was R6, so do not assume same BORDER_1 phase. Need fresh progress.log immediately following failure, inspect TT115 and r7multi traces or other normalization phase. No VBA change in this patch.",
     "next": "Keep installed R7 until new log diagnosed; use same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot. Existing test document need not be resent if same. Combine print-mode patch with scoped normalization correction, preserve other functions and exact R7 base, native build/readback and runtime verification. No separate print-only build, no official release/OTA or V2/AI/Analytics changes.",
     "limits": "Source-only patch; no C# compile or test run, no installer. R7 remains latest packaged TEST, not accepted for normalization."
+  },
+  "v1_1_0_8_r8_tt115_paragraph_view_native_probe_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R8",
+    "status": "R7_RUNTIME_FAILURE_LOCATED_IN_TT115_PARAGRAPH_VIEW / NATIVE_RANGE_AND_BORDER_PROBE_PREPARED / VBA_FIX_NOT_YET_APPLIED",
+    "parent": "v1_1_0_8_r8_remove_short_edge_and_normalization_retest_20261210",
+    "log": {
+      "name": "progress(20261210-113924).log",
+      "bytes": 739233,
+      "sha256": "7acbf347464bbe3d472dc19adc40e87faabb0aa9c5c523465f1a9474c0a88727",
+      "privacy": "Raw log not uploaded to repository"
+    },
+    "evidence": {
+      "multi": "Six R7 runs 18:29:32–18:35:36, TT115_MULTI_BEGIN / TT115_PARAGRAPH_VIEW_FAILED / TT115_PARAGRAPH_INDEX_3 or 4 / BORDER_1 / status 4; 2–3 blocks recognized; Undo OWNED, no preflight completion.",
+      "party": "18:31:53 and 18:32:00 TT115_PARTY_RULE_FAILED_paragraph_rules_0, status 4. Same paragraph-view preflight is used by Party path, exact failing predicate not separately traced.",
+      "other": "18:30:31 single-document status 2 with final administrative rule OK; 18:31:27 separate single-document r6_header_fit:0/status 4, not proven related; track separately.",
+      "source": "Exact R7 source archive SHA matches checkpoint; TT115_ParagraphView lines 24828–24856 checks CR before end-of-cell, exact cell endpoint, trimmed final CR. Failing fixture SHA 37237086fba749f637bd9ad105c420b06e85c94bee38f6f6bb9eaf263ea047f8, first cell paragraph 4 is terminal number/date slot. Word COM representation of end-of-cell and range positions is leading hypothesis, not proven exact predicate."
+    },
+    "probe": {
+      "name": "QuangNV_R8_KiemTraVien.vbs",
+      "bytes": 20612,
+      "sha256": "ddd206dc41342596592eea52f27e64c3baf0ce90f81f35bbbb3fb29d24b1b450",
+      "location": "Conversation artifact, source script only, not executed here",
+      "output": "QuangNV_R8_KiemTraVien_KetQua.log",
+      "scope": "Private Word COM instance, force-disable macros in instance, select DOCX read-only, no original save. Log range offsets/lengths/special suffixes, table membership, paragraph and border values, no paragraph text or file names. Six synthetic unsaved scratch cases compare FULL/TRIM/POINT terminal paragraph reads and border writes with text/table preservation and Undo/Redo when write proven. No installer, no policy bypass, no live WordOpenXML, no network."
+    },
+    "next": "Owner saves/closes Word, runs diagnostic in permitted normal protection environment, selects existing failing DOCX and optionally Party sample; returns QuangNV_R8_KiemTraVien_KetQua.log or error screenshot if blocked. Identify exact failing predicate and proven scoped COM method before applying VBA patch. Combine with archived R8 remove-short-edge C# patch. No repeated full build until correction; retain R7 baseline and V2/AI/OTA unchanged.",
+    "limits": "Static source review and probe creation only; native probe not run, no new VBA patch or R8 setup. Other single-doc fit failure distinct pending evidence."
   }
 }
