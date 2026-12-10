@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Add confirmed general multi-document support to issue 02 alongside expanded issue 01. On correction-round implementation instruction, review exact 1.0.8 source and warning branch, design safe bounded processing and regression fixtures, retain R1 floating-anchor safeguards and prior fixes. Existing R1 build is insufficient for expanded scope. No new code, build, packaging or release in this requirement-recording step; no C# changes assumed, preserve V2/AI/Analytics/OTA.",
-  "last_completed": "Owner confirmed issue 02 general support for multiple independent documents concatenated in one file, using safe region separation and normalization. Recorded alongside issue 01; implementation and native validation pending.",
+  "next": "On owner implementation instruction, combine expanded issue 01 post-signature page starts, issue 02 safe multi-document normalization and issue 03 synchronized print icon/label. Review exact 1.0.8 source, retain R1 floating-anchor safeguards, change only necessary VBA and Ribbon artwork/label components, verify regressions/native behavior, preserve V2/AI/Analytics/OTA. Existing R1 build does not cover expanded scope.",
+  "last_completed": "Recorded correction-round issue 03: owner approved orange printer plus orange output sheet artwork and exact label 'in Văn bản' on Home and Thể thức Văn bản. Issues 01–03 pending source implementation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7452,5 +7452,17 @@
     ],
     "next": "Add confirmed general multi-document support to issue 02 alongside expanded issue 01. On correction-round implementation instruction, review exact 1.0.8 source and warning branch, design safe bounded processing and regression fixtures, retain R1 floating-anchor safeguards and prior fixes. Existing R1 build is insufficient for expanded scope. No new code, build, packaging or release in this requirement-recording step; no C# changes assumed, preserve V2/AI/Analytics/OTA.",
     "limits": "Owner scope confirmed; technical approach is a proposal, not native-verified implementation. Exact code branch remains unverified. No original user documents stored in GitHub."
+  },
+  "v1_1_0_8_print_icon_label_sync_requirement_20261210": {
+    "date": "2026-12-10",
+    "round": "1.0.8 correction round",
+    "requirement_id": "03",
+    "status": "OWNER_CONFIRMED_RIBBON_ARTWORK_AND_LABEL / IMPLEMENTATION_PENDING",
+    "base": "v1_1_0_8_full_setup_test_20261210",
+    "owner_quote": "vậy thì đồn bộ luôn icon in sang Thể thức Văn bản ở tab home như bạn demo, nhưng chữ In Văn bản tôi đề nghị viết chữ In là; in cho dễ đọc: in Văn bản",
+    "scope": "Existing smart print control on Home and dedicated Thể thức Văn bản tab; align with approved visual demo. Exact visible label 'in Văn bản' (lowercase initial i, capital V, lowercase b).",
+    "requirement": "Use same deep-orange printer artwork with a visible orange output sheet beneath, consistent with approved illustrative demo; no shield or checkmark. Show label 'in Văn bản' directly under the existing printer icon. Preserve existing group naming/layout and compact width where possible; match visual scale with neighboring large normalization and AI proofreading icons subject to Word Ribbon limits. Use one control per existing location, not an additional print command. Preserve callbacks, control identity, accessibility, print algorithms, settings/calibration/preview, all unrelated Ribbon controls and functions. Inspect exact Ribbon XML/image resource references before editing; change only needed artwork and label/display properties. Verify both tabs, Word 32/64-bit, representative DPI and native Ribbon rendering/click behavior. Demo was illustrative, not a native implementation or acceptance.",
+    "next": "Combine with correction-round issues 01 and 02 when owner authorizes implementation; scoped Home/dedicated Ribbon artwork/label change, review and rebuild only affected component(s), preserve earlier six groups of fixes except explicitly requested UI refinements, keep existing installer and R1 candidate, no V2/AI/Analytics/OTA changes.",
+    "limits": "Recorded design approval only; no source edits, native rendering, compilation, installer or release performed."
   }
 }
