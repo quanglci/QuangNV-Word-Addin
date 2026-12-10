@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use the R7 source candidate in permitted trusted Windows development environment, preserve normal protections. Close Word, extract into new directory, run Build_R7.cmd, return BUILD_KetQua.zip (including failures). Validate native build/readback and regression before considering FullSetup. No need to restate four approved requirements.",
+  "next": "No rebuild needed. Place KiemThu_R7.cmd in original BUILD_R7_Work (or parent extracted source folder) with exact local SelfTest_x86.exe and SelfTest_x64.exe. Run under normal protections in permitted environment; return R7_SelfTest_KetQua.zip, even on failure, or report if blocked. Require both QNV108_SELF_TEST_PASS and native layout checks; verify before packaging private FullSetup from exact R6, changing only verified DLL and VBA project as scoped, then actual Word/physical print/installation acceptance.",
   "last_completed": "R6 private Full Setup TEST packaged on exact R5; owner native VBA compiler/readback verified, 38/38 embedded payloads, 37 byte-identical, only VBA project replaced in DOTM (40/41 parts unchanged), C# exact R5. 176/176 cumulative manifest, 3/3 private Drive files verified. Native Word and full parity pending. R5 print-width target still unmet and unchanged. No release/OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -8772,5 +8772,62 @@
     "build": "Source-only compile kit Build_R7.cmd, Build_R7.ps1, BuildVBA_R7.vbs; local C# compiler AnyCPU DLL and x86/x64 test compilation, native VBA compile/readback; no inherited executable or installer, no macro invocation intended, no security policy override. Return QuangNV_V1_1.0.8_R7_BUILD_KetQua.zip or BUILD_LOG.txt/screenshot if blocked/fails.",
     "limits": "Native C#/VBA compilation, Word layout/Undo/Redo, Style, physical printer tests and installation NOT RUN. R6 remains latest packaged TEST. Old 15–20% print width target tracked separately. V2/AI/Analytics/OTA unchanged. No public source/raw document/log upload.",
     "next": "Use the R7 source candidate in permitted trusted Windows development environment, preserve normal protections. Close Word, extract into new directory, run Build_R7.cmd, return BUILD_KetQua.zip (including failures). Validate native build/readback and regression before considering FullSetup. No need to restate four approved requirements."
+  },
+  "v1_1_0_8_r7_native_compile_readback_verified_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R7",
+    "status": "OWNER_NATIVE_CSHARP_VBA_COMPILER_PASS / VBA_READBACK_VERIFIED / NATIVE_REGRESSION_NOT_RUN / NO_SETUP",
+    "parent": "v1_1_0_8_r7_fourfix_source_candidate_20261210",
+    "owner_result": {
+      "name": "QuangNV_V1_1.0.8_R7_BUILD_KetQua.zip",
+      "bytes": 2644866,
+      "sha256": "70e12cf5d00aa3f918a8c6a825b253458bdbdce9b66699b0194d53f1b4141dc0",
+      "entries": 26,
+      "crc": "PASS",
+      "location": "Owner uploaded conversation artifact, not redistributed or run here"
+    },
+    "base_archive": "938e57be0ddec32abcc75a64df3747d430dc4fac340c2860c041a5cfb8980453",
+    "candidate_archive": "4cd458b4d1d26712e2d35dc645129c4abd706cedcbd238efd22f467e90f7577c",
+    "verification": "Base manifest 176/176; candidate manifest 38/38 and returned input manifest exact; 9/9 copied VBA input files and build VBS byte-identical; six normalized exports and decompressed actual source streams match; all 12 prior form streams byte-identical; 39/39 stream inventory unchanged; ThisDocument attributes only. C# and both regression executables compiled, architecture PE/CLI verified. Compiler warning CS0618 nonfatal. No independent C# binary source equivalence/output manifest or callback reflection audit; no test execution.",
+    "csharp": {
+      "dll": {
+        "bytes": 389120,
+        "sha256": "0db97e83fbe0039cbbf45e53c373ff867270a21d1a316d01c0ce2fe895425255",
+        "machine": "PE32 IL-only AnyCPU"
+      },
+      "x86": {
+        "bytes": 406528,
+        "sha256": "c16551bf99060bde01146960ea2b1e1e886444a5683e3b42de6100a51e37998c"
+      },
+      "x64": {
+        "bytes": 406016,
+        "sha256": "e1a4d007059bb8f68bdf523bcb087358f854cdfba639dbd269636d6fbc7e6750"
+      },
+      "native_test": "NOT_RUN"
+    },
+    "vba": {
+      "compile_marker": "QNV115_VBA_BUILD_PASS",
+      "compile_status": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "project_sha256": "835dfa5769121e6c7fb66326df54a75342f22bcf82c80563a89f84952fc29bec",
+      "module1_export_and_stream_sha256": "2853ac164c2ca7c972f82d9d98f70214ec519e1e6c2f10edc6d1216f8ddfe343",
+      "dotm_sha256": "d7367163170f0b4de262658467abf4292f2cfb383a91c09e1a5875f99ba43",
+      "forms_unchanged": 12,
+      "modules_verified": 6
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R7_Build_Readback_Verification.json",
+      "bytes": 2918,
+      "sha256": "b85d3068e9528835a45f43820f5549a18a603967470658d672c4ce014d3a56bd",
+      "location": "Conversation artifact"
+    },
+    "runner": {
+      "name": "KiemThu_R7.cmd",
+      "sha256": "8f3de6da44eeca40213a9c4c89c1cadefcd6bd6e1e98d4e7aef0562e84420545",
+      "location": "Conversation artifact",
+      "scope": "Hash-check and run already owner-compiled x86/x64 synthetic tests, collect stdout/stderr, exit and PASS marker checks. No rebuild/installation/physical print/network/policy change.",
+      "result": "R7_SelfTest_KetQua.zip"
+    },
+    "limits": "R6 remains latest packaged private TEST. No R7 FullSetup, no official release, no OTA or V2/AI/Analytics changes. No real Word macro/Undo/Style or physical duplex verification or independent malware assessment. Existing unresolved print-width target remains tracked separately.",
+    "next": "No rebuild needed. Place KiemThu_R7.cmd in original BUILD_R7_Work (or parent extracted source folder) with exact local SelfTest_x86.exe and SelfTest_x64.exe. Run under normal protections in permitted environment; return R7_SelfTest_KetQua.zip, even on failure, or report if blocked. Require both QNV108_SELF_TEST_PASS and native layout checks; verify before packaging private FullSetup from exact R6, changing only verified DLL and VBA project as scoped, then actual Word/physical print/installation acceptance."
   }
 }
