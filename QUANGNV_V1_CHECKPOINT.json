@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Inspect same-run progress.log if available, fix R5 diagnostic trace contract in next authorized V1 correction, then localize actual failure and verify both fixtures in Word. Keep all previous requirements and R4/R5 rollback; no release/OTA.",
-  "last_completed": "R5 owner reports same normalization failure. Exact DOCX byte-identical to earlier input; checked exact R5 cumulative source. Confirmed trace contract mismatch can suppress failure-phase diagnostics; actual normalization root cause unconfirmed pending log. No source/build changes.",
+  "next": "Use existing R5 local debug marker route on a copy, receive filtered TT113.log; identify phase and underlying guard before next scoped correction. Fix trace encoding contract and retain all prior regression requirements, including approved print layout. Do not release/OTA.",
+  "last_completed": "Full progress(9).log inspected: historical R4 HEADER_2 twice and page_setup once; latest three status4 attempts without detailed trace. Source confirms existing local HOME marker debug route for TT113_FAILED/PLAN. Current R5 failure phase unknown; no new build.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8372,5 +8372,65 @@
       "Obtain existing same-run progress.log at %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log; no need to rerun or resend document. Inspect status/version/trace presence. If diagnostic trace omitted, next authorized correction should emit structured ASCII-only tags compatible with existing strict filter (avoid logging document content), preserve status and Undo safeguards; add substep codes and test full VBA->C# logging contract before packaging. Do not merely suppress error or claim success. Investigate native failure from evidence rather than guessing."
     ],
     "limits": "No native runtime or same-run log available; no product source edit, build or installer generated in this report. R5 remains private TEST, acceptance failed for reported case. Keep R4 rollback and all previous requirements incl input-width shortfall; V2/AI/Analytics/OTA unchanged."
+  },
+  "v1_1_0_8_r5_owner_progress9_trace_missing_native_debug_path_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_LOG_INSPECTED / HISTORICAL_R4_FAILURE_PHASES_CONFIRMED / LATEST_R5_STATUS4_TRACE_MISSING / EXISTING_LOCAL_DEBUG_PATH_IDENTIFIED",
+    "parent": "v1_1_0_8_r5_owner_normalize_failure_trace_filter_defect_20261210",
+    "evidence": {
+      "file": "progress(9).log",
+      "bytes": 674982,
+      "sha256": "adada95cd85db94f93a33a0b10bfca40f6062fe999d2499f8d70c0adc0a6d4f2",
+      "physical_lines": 5270,
+      "source": "Read complete local upload; raw log not uploaded to GitHub.",
+      "historical": [
+        {
+          "time": "2026-12-10T13:56:36",
+          "trace": "r4multi_fail:HEADER_2",
+          "status": 4
+        },
+        {
+          "time": "2026-12-10T13:56:54",
+          "trace": "r4multi_fail:HEADER_2",
+          "status": 4
+        },
+        {
+          "time": "2026-12-10T14:00:58",
+          "trace": "r4multi_fail:page_setup",
+          "status": 4
+        }
+      ],
+      "latest": [
+        {
+          "time": "2026-12-10T14:30:01",
+          "status": 4,
+          "normalize_undo": "absent"
+        },
+        {
+          "time": "2026-12-10T14:31:37",
+          "status": 4,
+          "normalize_undo": "absent"
+        },
+        {
+          "time": "2026-12-10T14:34:15",
+          "status": 4,
+          "normalize_undo": "absent"
+        }
+      ],
+      "interpretation": "Earlier R4 tags confirm two different stop phases, not the exact failing predicate. Three latest attempts are consistent with R5 trace filter rejection; no TT113 or r5multi tags in the uploaded log, no exact installed binary hash or current failure phase. Do not label R4 page_setup as confirmed R5 cause."
+    },
+    "source_review": {
+      "archive_sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "functions": [
+        "TT113_Trace",
+        "TT_DebugLog",
+        "TT11_DebugEnabled",
+        "TT111_FormatMulti",
+        "TT112_PageProfiles"
+      ],
+      "detail": "Existing TT_DebugLog writes local HOME/thethuc_debug.log when HOME/thethuc_debug.on marker exists (or prepared flag captured). TT113_Trace calls it before appending filtered progress trace. TT111_FormatMulti emits TT113_FAILED <why> <hex Err.Number>; TT110_Plan emits TT113_PLAN_FAILED and TT113_PLAN. This permits a diagnostic-only reproduction using existing R5, no reinstall. Set HOME only in a fresh CMD process to a newly created temp directory, create the marker, launch Word with all existing Word instances closed; test only a document copy. Extract only lines containing TT113_ with findstr, not other log content. HOME process-scoped, no permanent env/security changes. If no output, report empty/missing file; this route is source-verified, not native-run by assistant."
+    },
+    "limits": "Current root cause remains unconfirmed; no new code, compilation, setup or release in this log-review turn. Retain pending 15-20% print input-width target and R4/R5 rollback. No change to V2/AI/Analytics/OTA."
   }
 }
