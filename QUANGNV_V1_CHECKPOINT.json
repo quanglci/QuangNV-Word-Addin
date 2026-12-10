@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Review exact 1.0.8 normalization recognition/range/preflight/final checks, then combine issue 02 with expanded issue 01 and preserve R1 pagination-only floating-anchor safeguards. Need revised VBA candidate and build/runtime fixtures; no source/build changes until owner authorizes correction round. Preserve six other 1.0.8 fixes, C#, old R1 package, AI/Analytics/V2/OTA.",
-  "last_completed": "Recorded correction-round issue 02: owner reports normalization refusal for compound document with two administrative header blocks and an existing attachment page break. Read-only DOCX structure review done; issue 01 expanded and retained. Source correction pending.",
+  "next": "On owner instruction, inspect exact 1.0.8 source for the literal warning and its conditions; implement scoped recognition/range correction for issue 02 alongside expanded issue 01 and R1 anchored-pagination safeguards. Validate actual product macro against both supplied structural cases and representative variants before packaging. No code/build or official/OTA release yet; preserve six other fixes, C#, V2, AI and Analytics.",
+  "last_completed": "Issue 02 owner screenshot confirms exact multi-document refusal dialog for decision with attached regulation. Evidence and correction scope recorded; source branch and native validation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7415,5 +7415,23 @@
     ],
     "next": "Review exact 1.0.8 normalization recognition/range/preflight/final checks, then combine issue 02 with expanded issue 01 and preserve R1 pagination-only floating-anchor safeguards. Need revised VBA candidate and build/runtime fixtures; no source/build changes until owner authorizes correction round. Preserve six other 1.0.8 fixes, C#, old R1 package, AI/Analytics/V2/OTA.",
     "limits": "Requirement recorded only; no new production source, compile, native test or installer. Exact failure cause not established."
+  },
+  "v1_1_0_8_multi_block_normalization_warning_20261210": {
+    "date": "2026-12-10",
+    "requirement_id": "02",
+    "related_requirement": "v1_1_0_8_multi_block_normalization_requirement_20261210",
+    "related_issue": "v1_post_signature_all_content_scope_20261210",
+    "status": "OWNER_WARNING_SCREENSHOT_CONFIRMS_MULTI_DOCUMENT_REFUSAL / EXACT_SOURCE_BRANCH_PENDING / REQUIREMENT_EVIDENCE_ONLY",
+    "owner_evidence": {
+      "type": "screenshot",
+      "context": "Owner reports this exact dialog when normalizing previously supplied 12-page decision with an attached regulation and secondary header.",
+      "title": "Chuẩn hóa thể thức",
+      "message": "Có dấu hiệu nhiều văn bản trong cùng tệp. Chưa chuẩn hóa để tránh mất nội dung khi tách/ghép.",
+      "button": "Đóng"
+    },
+    "diagnosis": "Screenshot establishes that the application reports a multi-document safety refusal in this compound document. It does not establish the exact function, count, trigger, branch or whether any changes preceded the warning. Inspect exact 1.0.8 VBA and message references, trace which condition rejects the valid main-plus-attachment structure before choosing correction.",
+    "requirement": "Keep content-integrity safeguards, but distinguish ordinary main-plus-attached documents with secondary headers from ambiguous or genuinely independent concatenated documents. Support legitimate bounded regions without requiring duplicate main-document fields, preserve existing headers and contents and combine with issue 01 page-start behavior. Do not simply remove dialog, suppress errors, bypass guards or report false success. Independently concatenated documents may be processed only if reliable boundaries and suitable profiles can be established; retain a meaningful safe stop for genuinely ambiguous/protected cases. Apply both administrative and Party conventions. Exact native regression acceptance is required, including the supplied compound structure and prior ordinary-document cases, one Undo/Redo, Stop, no content loss.",
+    "next": "On owner instruction, inspect exact 1.0.8 source for the literal warning and its conditions; implement scoped recognition/range correction for issue 02 alongside expanded issue 01 and R1 anchored-pagination safeguards. Validate actual product macro against both supplied structural cases and representative variants before packaging. No code/build or official/OTA release yet; preserve six other fixes, C#, V2, AI and Analytics.",
+    "limits": "Screenshot and previous structural review only; no new native runtime trace, no exact source branch verified, no source changes or build. Image and original document not uploaded to GitHub."
   }
 }
