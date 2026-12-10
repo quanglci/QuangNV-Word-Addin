@@ -9833,5 +9833,66 @@
     },
     "implementation": "TT121_CaptionManualRule recognizes only narrow default-name horizontal free-line under verified independent national document summary, directly anchored or immediately following blank, exact role, same section, preflight geometry; retain oldRules identity and staged replacement. Propagate validated header/caption context through clear and compact guards. TT111_Inspect records independent read-only checks across all regions and rejects before edits on any failure. Preserve final Party path, C#/DLL, printing, Style, AI, V2, Analytics, OTA. Both fixtures reviewed for six line geometry, table layout, recipient/footer and literal tabs; no native Word execution.",
     "next": "Review source and compile with Build_R10B.cmd in authorized Word development environment without changing protection. Return QuangNV_V1_1.0.8_R10B_BUILD_KetQua.zip; expect QNV121_VBA_BUILD_PASS and QNV121_COMPILE_READBACK_COMPLETE. After verified compile/readback package test only. Word runtime acceptance both fixtures and all existing functions remains pending; if failure use all TT121_PREFLIGHT/TT121_CAPTION traces. R10A remains latest packaged QA TEST but owner trial failed; R10 rollback. Do not upload original DOCX/log or release/OTA."
+  },
+  "v1_1_0_8_r10b_caption_rule_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R10B",
+    "parent": "v1_1_0_8_r10b_caption_rule_source_candidate_20261210",
+    "status": "PRIVATE_QA_FULL_SETUP_PACKAGED / NATIVE_VBA_COMPILE_READBACK_PASS / LIVE_WORD_PENDING",
+    "base": "R10A cumulative source 58c8898afbc9e37b6bcdc7ef5e7f58a0db31865e4a27b7e229cac7127d50e6b9; R10A EXE 9866c933739e31fd839af78b4f860ed32fc9cd7c71fa52090b0b76a14b0c2204",
+    "folder_drive_id": "1eybsCfxxkdlQxW_eKVvkyx2UFWYTsNnO",
+    "setup": {
+      "id": "1U2mNVxbyEqqbbIK36YwyLF9ggInz_86r",
+      "name": "QuangNV_Setup_1.0.8_R10B_Universal_TEST.exe",
+      "bytes": 34556416,
+      "sha256": "43841596db48747b9d8a018c1d374ec97da1731747f102e6691c79f1374e1857",
+      "url": "https://drive.google.com/file/d/1U2mNVxbyEqqbbIK36YwyLF9ggInz_86r/view?usp=drivesdk",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 37,
+      "unsigned": true
+    },
+    "source": {
+      "id": "1OBGrAZNFDen_djdITQoLsurSfzAIsLhy",
+      "name": "QuangNV_V1_1.0.8_R10B_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 37523350,
+      "sha256": "204c8d68a6cfccf339fc84a614e242c2dddba4d0511744afcff56062460a8b79",
+      "url": "https://drive.google.com/file/d/1OBGrAZNFDen_djdITQoLsurSfzAIsLhy/view?usp=drivesdk",
+      "manifest_verified": 377,
+      "current_tree_entries": 133,
+      "module1_sha256": "f911c6d01689023959473c73770594c293583477a188a865b2d2f65b9417428b",
+      "verified": true
+    },
+    "build": {
+      "id": "1aqydKFw0ZWzPK3TaKHNtoJd04WEYq1Cb",
+      "name": "QuangNV_V1_1.0.8_R10B_BUILD_KetQua.zip",
+      "bytes": 2160229,
+      "sha256": "cd011e049e5a871539c23ea22b764da97ef2ef8ec3faebb00a1dc170d628941b",
+      "entries": 23,
+      "compile_exit": 0,
+      "markers": [
+        "QNV121_VBA_BUILD_PASS",
+        "QNV121_COMPILE_READBACK_COMPLETE"
+      ],
+      "dev_dotm_sha256": "ff8ebc0e29d399c70f6bbefcd9a3fd6599d8e7f04913c4ef268e9a7676eb4117",
+      "vba_project_sha256": "499b628e1e0526721c4a5f1c8579bcd7d97a403f893bc131433f79169ed5a999",
+      "module1_stream_sha256": "4f07f69b0e5397b8d95eb476251b5ab699b3f24f5825247772828b2cb9416b04"
+    },
+    "verification": {
+      "id": "1_XMhqChaheNgdiFhbBkajiOityJzv5fX",
+      "name": "QuangNV_V1_1.0.8_R10B_FullSetup_Verification.json",
+      "bytes": 19533,
+      "sha256": "567f815912903dd90ac4f6d82844f4d80e14ad7cf31e4029bae479a7da153ff4",
+      "verified": true
+    },
+    "readback_report": {
+      "id": "1iO27NLglW3NYsaIKIOEG7QTlaO9UOopV",
+      "bytes": 2855,
+      "sha256": "e319fef768a585737bdbd2dfb1200dcf16fc646c313bf5c3976a5dfc4e7af858"
+    },
+    "verification_summary": "Parent manifest 351/351, candidate 15/15, owner build CRC 23/23; 9/9 inputs and VBS exact. Native exported and embedded source normalized matches 6/6, literals preserved; 39 stream inventory and 12/12 UserForm streams unchanged vs R10A, ThisDocument attributes only. DOTM 40/41 parts identical; 38/38 actual EXE payloads and manifest verified, 37/38 bytes identical, 9/9 PE resources identical. In 133 current files only Module1.bas, DOTM and manifest changed. Go Linux test, Windows 386/amd64 vet and crossbuild 386 PASS. Drive 5/5 hash/size/parent/owner-only match.",
+    "limits": "Unsigned private QA TEST. No Word runtime normalization, install/upgrade/rollback/print, independent malware assessment or p-code equivalence. Prior Kaspersky scan of R9B does not cover new EXE; prior provider warning not independently resolved. Preserve protections. No OTA, official release, V2, AI, Analytics changes.",
+    "next": "Test Ribbon on copies of both fixtures, verify CAPTION_1, six manual rules, complete formatting of both regions, page starts, exact text/table/section/bookmark and Ctrl+Z/Y, save/reopen and regression single/2/3/N and Party. If failure, same-run progress.log including all TT121_PREFLIGHT_OK/FAIL and TT121_CAPTION traces. Latest packaged QA TEST R10B, R10A rollback. No rebuild needed until source change."
   }
 }
