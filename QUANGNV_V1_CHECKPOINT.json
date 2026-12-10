@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Apply approved visual changes in the next owner-directed V1 correction round on exact cumulative R4 source, retaining R4 rollback and pending normalization/print runtime tests. Do not automatically release. Native R4 Word multi-document full-format parity, ordinary-document regressions, repeat/Undo/Redo/Stop, print and installation acceptance remain pending.",
-  "last_completed": "R4 Full Setup private TEST packaged and archived in previous turn; owner approved a compact print-dialog demo for the next version. No new code or build for the approved layout yet.",
+  "next": "Record the specific date-only attached header case for the next owner-directed correction on exact R4; obtain the same-run progress.log if available to localize the actual stage; do not require re-sending the DOCX. Retain full-format parity and existing regression tests. No release. Include the owner-approved compact print demo requirement in the next correction round; keep R4 and R3 rollback and all prior test requirements.",
+  "last_completed": "Owner reports R4 still cannot normalize. Exact R4 source and new DOCX verified read-only; confirmed static defect classifying attached header with date but no independent number and rejecting it at metadata guard. Exact native stage unconfirmed; source/build unchanged. Approved compact print layout retained.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7948,5 +7948,44 @@
       "Use approved demo as visual target; verify real Word/Windows measurements relative to R4, representative DPI, long printer names and status inside dropdown. Mockup is not proof of exact pixel measurements or runtime acceptance. Preserve prior print algorithms, preview, callbacks, calibration, manual duplex, range calculations, and all prior functionality. No source change, build, or release in approval-only turn. Do not modify V2, AI, Analytics, OTA or normalization."
     ],
     "next": "Apply approved visual changes in the next owner-directed V1 correction round on exact cumulative R4 source, retaining R4 rollback and pending normalization/print runtime tests. Do not automatically release."
+  },
+  "v1_1_0_8_r4_owner_date_only_attachment_failure_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_REPORT_R4_NORMALIZATION_FAILED / CONFIRMED_STATIC_METADATA_CLASSIFICATION_DEFECT / NATIVE_FAILURE_STAGE_UNCONFIRMED",
+    "parent": "v1_1_0_8_r4_scoped_multi_and_print_full_setup_test_20261210",
+    "owner_quote": "vẫn ko chuẩn hóa đc",
+    "fixture": {
+      "description": "New owner-supplied decision plus attached regulation, inspected read-only; file itself and business text not uploaded to GitHub.",
+      "bytes": 51697,
+      "sha256": "7a7a75b9fe27ec3f2a7140cefe2dbbee2f3588d2f8b3f73fb0f5d52a1e0554ba",
+      "crc": "PASS",
+      "stored_pages": 11,
+      "body_blocks": 146,
+      "top_level_paragraphs": 142,
+      "top_level_tables": 3,
+      "header_blocks": [
+        0,
+        27
+      ],
+      "footer_table_block": 25,
+      "explicit_page_break_block": 26,
+      "metadata": "First header contains number placeholder and date placeholder. Second complete header contains date placeholder but no independent number; attached regulation title, summary and two-paragraph issuance note are present. No direct paragraph border nodes; five logical floating line drawings (matching named QuangNV roles), including two repeated names between headers but distinct drawing IDs. No documentProtection in settings. No evidence of file corruption."
+    },
+    "source": {
+      "archive_sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
+      "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
+      "functions": [
+        "TT110_Header",
+        "TT110_Plan",
+        "TT111_Header"
+      ],
+      "defect": "TT110_Header sets a single meta Boolean for number OR date; TT110_Plan only classifies ATTACHMENT when meta=False and caption/note present; date-only attached header becomes MAIN even with valid attached note. TT111_Header requires BOTH num and dt for MAIN, also rejects exactly one for ATTACHMENT via XOR. Read-only reproduction of the predicates on the actual OOXML header paragraph text: first header num=true,date=true,role=MAIN passes metadata guard; second num=false,date=true,note=true,role=MAIN fails. Fix both classification and header guard, not just one. Static/model evidence, not actual COM execution."
+    },
+    "requirements": [
+      "Separate verified number/date presence from independent-vs-attached classification. For independently verified attached regulation with full header/title/summary and binding note, accept absent independent number with date present or absent. Retain actual date/text and format it correctly, do not invent number/date or remove evidence. Keep main-document metadata and ambiguous-boundary guards for unverified regions; no broad bypass.",
+      "Test 2/3/N regions, consecutive attachments with and without existing date, complete independent headers, ambiguous note/metadata, multiline issuance note, existing page breaks and no redundant blank pages, previously normalized lines with repeated names verified by ID/anchor, and full independent-format equivalence. Preserve text/tables/objects and single-document path/UndoFix2/Undo/Redo/Stop. Keep approved compact print demo in next correction queue; preserve AI/V2/Analytics/OTA."
+    ],
+    "limits": "No matching progress.log, error-dialog details or before/after state for this run; exact first failing runtime stage and installed binary not independently confirmed. Other guards may also fail. No source patch/build in this report-only turn. R4 still latest private packaged TEST, normalization multi acceptance failed.",
+    "next": "Record the specific date-only attached header case for the next owner-directed correction on exact R4; obtain the same-run progress.log if available to localize the actual stage; do not require re-sending the DOCX. Retain full-format parity and existing regression tests. No release."
   }
 }
