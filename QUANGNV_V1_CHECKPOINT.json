@@ -10109,5 +10109,129 @@
       "Check final effective indentation, first-line alignment, paragraph spacing and justification after all reflow and pagination steps. Preserve text except planned layout-only whitespace cleanup, region boundaries and protected structures. One-step Undo/Redo, idempotence, save/reopen, native Word regression, legal-profile defaults and existing R10C fixes unchanged."
     ],
     "next": "Combine into upcoming R10C-based legal formatting, footer pagination and semantic reflow patch; no source change, compile or new installer this turn. R10C remains latest QA TEST. No V2, OTA, AI, printing or standalone Style changes."
+  },
+  "v1_1_0_8_r10c_end_of_day_consolidated_handover_20261210": {
+    "date": "2026-12-10",
+    "resume_date": "2026-12-11",
+    "status": "END_OF_DAY_HANDOVER / ALL_CURRENT_NORMALIZATION_REQUIREMENTS_CONSOLIDATED / IMPLEMENTATION_PENDING",
+    "parent": "v1_1_0_8_r10c_owner_uniform_paragraph_indent_requirement_20261210",
+    "reference_records": [
+      "v1_1_0_8_r10c_cell_terminal_full_setup_test_20261210",
+      "v1_1_0_8_r10c_owner_normalize_pass_legal_format_audit_20261210",
+      "v1_1_0_8_r10c_owner_footer_pagination_and_gap_requirement_20261210",
+      "v1_1_0_8_r10c_owner_semantic_reflow_cleanup_requirement_20261210",
+      "v1_1_0_8_r10c_owner_uniform_paragraph_indent_requirement_20261210"
+    ],
+    "baseline": {
+      "version": "V1 1.0.8 R10C",
+      "setup": {
+        "id": "15iEY91UB9eHpvwSKBcJfAtFYyASLH2uX",
+        "name": "QuangNV_Setup_1.0.8_R10C_Universal_TEST.exe",
+        "bytes": 34562048,
+        "sha256": "ad3300e5291cce4d923784abfde03bf218b185de7c56f924d0381f8fedd1cad8",
+        "url": "https://drive.google.com/file/d/15iEY91UB9eHpvwSKBcJfAtFYyASLH2uX/view",
+        "payloads": 38,
+        "unchanged_payloads": 37,
+        "unsigned": true
+      },
+      "source": {
+        "id": "1iFrNqnAOQ5NJVLBPwDvS4IPh_YwLyhr2",
+        "name": "QuangNV_V1_1.0.8_R10C_FullSetup_Source_Handover_Compact.zip",
+        "bytes": 39987328,
+        "sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+        "manifest_verified": 404,
+        "module1_sha256": "017e11324f7df0bc9d009fd50a71ef6a5fd91543d11362f401b985936c031629"
+      },
+      "build": {
+        "id": "1DHButqvQQ8spx6wRZ-CZ-fsEPQ5sWYRA",
+        "bytes": 2169451,
+        "sha256": "f14eaa123b342485c2e0bbdb16fad8f947fd5f987cfe955c7abb852fb31e6902",
+        "entries": 24,
+        "compile_exit": 0,
+        "markers": [
+          "QNV122_VBA_BUILD_PASS",
+          "QNV122_COMPILE_READBACK_COMPLETE"
+        ],
+        "dev_dotm_sha256": "f63478b9285024a523cc222644499ad563b96c26bfa6961f6aa618971470037c",
+        "vba_project_sha256": "86bcc7ffbedc51f91d8d63c95da76f0457a1f8fc090753528cbc18e6b02c0391"
+      },
+      "source_only_drive_id": "1ZbY7_vI4h5LyVhkL8vwdLAvybPSMh3b2",
+      "rollback": "R10B",
+      "owner_acceptance": "Owner confirmed normalization works on submitted Tờ trình + Kế hoạch sample; legal formatting not accepted yet. Full regression and Undo/Redo not yet established."
+    },
+    "requirements": [
+      {
+        "id": "N01",
+        "title": "Tuân thủ thể thức hành chính",
+        "detail": "NĐ30/2020/NĐ-CP, phụ lục I–III; check current applicable rules before implementation. Recognize every independent region and type. Audit all 14 groups: national header, agency, number/symbol, date/place, title/summary, basis, body hierarchy, recipients, signing authority/name, distribution list, rules, page size/margins/numbers, font/line/paragraph spacing, appendices/tables/markers."
+      },
+      {
+        "id": "N02",
+        "title": "Tuân thủ thể thức Đảng",
+        "detail": "Separate QĐ399-QĐ/TW 09/01/2026 and HD05-HD/VPTW 27/05/2026 profile; same audit coverage but use applicable Party rules and models, not administrative values. Do not misclassify specialized documents."
+      },
+      {
+        "id": "N03",
+        "title": "Căn cứ đúng kiểu chữ theo tên loại",
+        "detail": "Correct TT110_BodyParagraph and TT112_BodyDetails drift; administrative formal basis of individual Quyết định/Nghị quyết italic, Tờ trình/Kế hoạch/Báo cáo/Thông báo/Công văn upright as applicable, Party per own rules. Explicitly correct existing incorrect formatting; identify continuation lines and avoid blanket keyword italicization."
+      },
+      {
+        "id": "N04",
+        "title": "Nơi nhận và chữ ký cùng trang khi đủ chỗ",
+        "detail": "Inspect redundant breaks and paragraph pagination controls within same region. Reflow and repaginate in native Word. Pull complete block back if it fits without shrinking fonts/margins/spacing or removing signing space; natural pagination otherwise."
+      },
+      {
+        "id": "N05",
+        "title": "Khoảng cách trước Nơi nhận",
+        "detail": "Exactly one plain blank separator paragraph, Times New Roman 14 pt, Single, Before=0 pt, After=0 pt. Preserve legal formatting of recipient/signature content; avoid duplicate blanks on repeat. Do not reduce signing placeholders."
+      },
+      {
+        "id": "N06",
+        "title": "Nối đoạn bị chia sai",
+        "detail": "Join only high-confidence unintended Enter/Shift+Enter fragments within the same substantive paragraph, preserving all words, punctuation and meaningful inline formatting. Distinguish natural line wrapping and legitimate independent paragraphs, list items and headings; leave ambiguous cases unchanged and log."
+      },
+      {
+        "id": "N07",
+        "title": "Xóa dòng trắng, ngắt dòng/ngắt trang thừa",
+        "detail": "Role-aware cleanup only; preserve required document/appendix starts, Section breaks, orientation changes, meaningful layout, table/cell markers, fields, bookmarks, revisions, objects and signature space. No global replace or wholesale clear of pagination controls; do not alter standalone Xóa khoảng trắng."
+      },
+      {
+        "id": "N08",
+        "title": "Đồng nhất thụt đầu dòng",
+        "detail": "Ordinary body FirstLineIndent=1 cm proposed default in both families; administrative 1.27 cm permitted as consistent configured alternative. LeftIndent/RightIndent=0 relative to body margins, Justify for ordinary body. Remove only proven layout-only leading whitespace; same role/level effective indents equal, preserve hierarchy/hanging indents and special role formatting."
+      },
+      {
+        "id": "N09",
+        "title": "Kiểm tra toàn bộ đầu ra",
+        "detail": "One common role-aware rule set for single/multi routes. Verify all applicable formatting including effective paragraph gap >=6pt where required, page numbers, pagination, structures, substantive text/order. Report missing/ambiguous/unsupported or unverified items honestly; never invent metadata or automatically rewrite business content."
+      },
+      {
+        "id": "N10",
+        "title": "Bảo toàn Undo/Redo và tính năng ổn định",
+        "detail": "Keep R10C multi-region, legacy six line, caption and cell terminal patches; one click normalizes, one Ctrl+Z reverses entire action, Ctrl+Y restores; idempotent repeat and save/reopen. Preserve existing features and both Ribbon tabs. No unrelated DLL/C#/printing/AI/Style/Analytics/V2/OTA changes."
+      }
+    ],
+    "fixtures": [
+      {
+        "record": "v1_1_0_8_r10c_owner_normalize_pass_legal_format_audit_20261210",
+        "role": "R10C normalized Tờ trình + Kế hoạch; basis italic, 3/3 pt paragraph gaps, no page numbering in submitted output; verify original and output samples."
+      },
+      {
+        "record": "v1_1_0_8_r10c_owner_footer_pagination_and_gap_requirement_20261210",
+        "role": "lỗi trắng.docx; redundant manual break after Điều 3, 2 pages to 1 in diagnostic LibreOffice render; native Word pending."
+      },
+      {
+        "record": "v1_1_0_8_r10c_cell_terminal_full_setup_test_20261210",
+        "role": "Original one/two-section two-document regression and R10C cell probe; preserve previous fixes."
+      }
+    ],
+    "resume_plan": [
+      "Read this handover and exact cumulative R10C source; verify hashes and relevant prior fixes; preserve all previous history and separately tracked issues.",
+      "Audit existing implementation against current official rules; establish common per-family/per-type/per-role matrix, with explicit unsupported cases.",
+      "Plan safe semantic cleanup and approved whitespace edits, refresh region ranges, normalize consistent role-specific formatting and indentation, then optimize footer placement using actual pagination.",
+      "Validate final content and structures and role-specific effective formatting; test single/multiple regions, administrative/Party, fit/non-fit, intentional breaks, lists, attachments, protections, repeats, one Ctrl+Z/Y and save/reopen. Use local copies; do not upload original business documents or logs to GitHub.",
+      "Compile/readback in permitted Word environment, verify manifests and non-target components, package private QA TEST only after technical gates; no official release or OTA without owner acceptance."
+    ],
+    "limits": "Consolidation and planning only on 10/12/2026; no new source changes, BUILD, executable or runtime tests. R10C remains latest packaged TEST, unsigned, not full compliance or independent malware acceptance. Tomorrow's work resumes when owner returns; no background work or automatic release. Previous unresolved issues remain in prior records and are not marked fixed."
   }
 }
