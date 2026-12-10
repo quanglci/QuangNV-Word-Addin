@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes all Word, runs standalone PageUndo TEST under normal protections, picks the same failing date-only attachment DOCX, returns QuangNV_R5_PageUndo_KetQua.log even if blocked or incomplete. Compare CONTROL, XML_HEADER_1, XML_HEADER_LAST, PAGE_MARGIN_ONLY, XML_THEN_MARGIN, MARGIN_THEN_XML; identify first native state transition and setter/readback. Do not force-close a foreign Undo record, weaken verification, or assume the standalone probe reproduces the whole R5 path. If XML closes Undo, redesign read-only preflight/verification outside live ownership or another verified technique without losing user Undo; if margin setter closes/changes record or fails readback, isolate that call and reuse proven layout approach. Fix TT113 trace encoding in next scoped source correction and retain two/three-region and print requirements. No R6 product build or release until justified.",
-  "last_completed": "TT113.log native evidence confirms correct R5 two-region optional metadata classification and failure at page_setup. Historical R4 same phase closed Undo before paired close. Source review isolates TT112_PageProfiles(True); XML-in-transaction and page setter/guard are hypotheses, not proven. Standalone PageUndo diagnostic created and privately archived; no product source/build changes.",
+  "next": "Close all Word and run PageUndo TEST2 under normal security policy, select same failed DOCX, send log QuangNV_R5_PageUndo_KetQua.log from auto-opened new temporary folder; if visible host/Word error, capture screenshot as well. If blocked, report without changing protections. Identify first native Undo transition; compare seven independent cases. Product R5 page_setup phase confirmed, exact cause still unknown. Retain trace contract fix, prior full regression requirements and 15–20% print width target; no R6 build/release or product edits yet.",
+  "last_completed": "PageUndo probe 1 returned correct file/script hashes only, no native test output. Built and privately archived TEST2 with direct incremental file logging, visible normal host, explicit launch/completion markers and added preflight reads. Native run pending; no product edits or new installer.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8477,5 +8477,45 @@
     },
     "limits": "Exact R5 subcause unknown. Standalone probe itself needs Windows validation; if blocked do not disable protections. Product source/payloads unchanged, R5 remains latest private TEST, all prior regressions and unmet print-width target retained. No raw user document/log on public GitHub, no official OTA/V2/AI/Analytics changes.",
     "next": "Owner closes all Word, runs standalone PageUndo TEST under normal protections, picks the same failing date-only attachment DOCX, returns QuangNV_R5_PageUndo_KetQua.log even if blocked or incomplete. Compare CONTROL, XML_HEADER_1, XML_HEADER_LAST, PAGE_MARGIN_ONLY, XML_THEN_MARGIN, MARGIN_THEN_XML; identify first native state transition and setter/readback. Do not force-close a foreign Undo record, weaken verification, or assume the standalone probe reproduces the whole R5 path. If XML closes Undo, redesign read-only preflight/verification outside live ownership or another verified technique without losing user Undo; if margin setter closes/changes record or fails readback, isolate that call and reuse proven layout approach. Fix TT113 trace encoding in next scoped source correction and retain two/three-region and print requirements. No R6 product build or release until justified."
+  },
+  "v1_1_0_8_r5_pageundo_incomplete_probe2_20261210": {
+    "date": "2026-12-10",
+    "status": "PROBE1_INCOMPLETE_NO_NATIVE_RESULT / PROBE2_INCREMENTAL_LOG_DIAGNOSTIC_CREATED",
+    "parent": "v1_1_0_8_r5_owner_tt113_page_setup_undo_probe_20261210",
+    "evidence": {
+      "file": "QuangNV_R5_PageUndo_KetQua.log",
+      "bytes": 200,
+      "sha256": "6350008050636084376623fb4907ae4e793458ef2aacab750286629d132dbaf5",
+      "physical_lines": 4,
+      "marker": "QNV_R5_PAGE_UNDO_PROBE_1",
+      "input_bytes": 51697,
+      "input_sha256": "7a7a75b9fe27ec3f2a7140cefe2dbbee2f3588d2f8b3f73fb0f5d52a1e0554ba",
+      "script_sha256": "b50ffd1f511a4ac1090bcedd6d33a1ac0d1bb1a30251b8709e7c27af00b4aa52",
+      "analysis": "Correct input and script hashes, but no native case output, completion marker, or launch error. Prior launcher appended only captured cscript stdout/stderr (with //B); empty output cannot establish host failure cause, security block, or Undo result. Do not count as passing any cases."
+    },
+    "diagnostic": {
+      "probe": {
+        "name": "QuangNV_R5_PageUndo_TEST2.exe",
+        "bytes": 2156032,
+        "sha256": "726c5299a9c006892f9afc04f6fe9c769ad59a70497b26d133ed81201188e1d8",
+        "drive_id": "14isihoTcWToWrPCpXXPWom3Qrt4wVIuD",
+        "url": "https://drive.google.com/file/d/14isihoTcWToWrPCpXXPWom3Qrt4wVIuD/view?usp=drivesdk"
+      },
+      "source": {
+        "name": "QuangNV_R5_PageUndo_TEST2_Source.zip",
+        "bytes": 7283,
+        "sha256": "71a4861c72e5eae6f2fa84c96505d6b738a85b42c9c2870e414edbae26684b23",
+        "drive_id": "1-2NPILAqbVotvwpw4XC0izzHlV1dwgT1",
+        "url": "https://drive.google.com/file/d/1-2NPILAqbVotvwpw4XC0izzHlV1dwgT1/view?usp=drivesdk",
+        "entries": 4
+      },
+      "script_sha256": "6467505af7cd7e469596d9d2799026713da327ec61df98009d2834f0499a6cb1",
+      "private_folder": "1sVAfCudKnHx2iki5bbtiLeCJZ4zD1eHM",
+      "drive_verification": "2/2 SHA-256, size, parent, owner-only verified",
+      "changes": "Use ordinary wscript host previously used by successful VBA builds, no silent batch/error suppression and no policy change. Create result before launch, open folder immediately, append and close every diagnostic line, SCRIPT_START before Word creation, visible Word, host exit plus SCRIPT_ENTERED and PROBE_COMPLETE flags. Keep six original independent probes; add PAGE_PREFLIGHT_READS (approximate section/table/width reads). Partial log available during failure. No forced Word termination, no unknown Undo closure, no original DOCX changes, no document text logging, no registry/network/installation, stricter automation macro policy restored in test instance.",
+      "verification": "Go vet Windows 386/amd64 and crossbuild Windows GUI386 passed; 4 entry source ZIP CRC PASS. Native VBScript and Word COM not run here. Diagnostic only, no product code changes."
+    },
+    "limits": "R5 actual failure phase page_setup confirmed by TT113; exact root cause still unknown. No R6, no release/OTA, no V2/AI/Analytics changes; retain R4/R5 rollback and all prior acceptance requirements.",
+    "next": "Close all Word and run PageUndo TEST2 under normal security policy, select same failed DOCX, send log QuangNV_R5_PageUndo_KetQua.log from auto-opened new temporary folder; if visible host/Word error, capture screenshot as well. If blocked, report without changing protections. Identify first native Undo transition; compare seven independent cases. Product R5 page_setup phase confirmed, exact cause still unknown. Retain trace contract fix, prior full regression requirements and 15–20% print width target; no R6 build/release or product edits yet."
   }
 }
