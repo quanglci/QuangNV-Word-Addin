@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Resume from a verified clean source-only V1 project obtained through permitted means after resolving the provider block. Review actual 1.0.8 warning/region logic and R1 anchored-pagination safeguards; implement all four authorized requirements, perform appropriate source/build/native checks before private TEST distribution. Do not request that owner reupload the flagged archive, disable protections or bypass restrictions. Preserve existing installer, rollback records, V2/AI/Analytics/OTA.",
-  "last_completed": "Owner authorized implementation and private TEST for issues 01–04. Exact 1.0.8 source download refused by Drive HTTP 403 cannotDownloadAbusiveFile; identity metadata matched. No source/build/release performed.",
+  "next": "Owner can run combined BUILD TEST under normal protection after closing Word and send result ZIP, including errors. Verify compiled C# and VBA source/stream readback. Native trial must determine whether bounded basic formatting meets expected official layout; full structural parity still pending. Do not call R2 fully accepted or publish OTA. Keep both existing installation and rollback.",
+  "last_completed": "V1 1.0.8 R2 source candidate: integrated bounded basic multi-document formatting, retained partial 01/03/04 changes; 12 structural simulations pass, combined Windows build-only helper crossbuilt; native compilation/runtime and full structural parity pending. No Full Setup or OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7515,5 +7515,48 @@
     },
     "limits": "No attempt to bypass provider restriction or recover blocked archive via alternate route; no production code edits, compile, packaging, native test, new installer, official release or OTA. Existing TEST records remain unchanged.",
     "next": "Resume from a verified clean source-only V1 project obtained through permitted means after resolving the provider block. Review actual 1.0.8 warning/region logic and R1 anchored-pagination safeguards; implement all four authorized requirements, perform appropriate source/build/native checks before private TEST distribution. Do not request that owner reupload the flagged archive, disable protections or bypass restrictions. Preserve existing installer, rollback records, V2/AI/Analytics/OTA."
+  },
+  "v1_1_0_8_r2_fourfix_bounded_multi_source_build_20261210": {
+    "date": "2026-12-10",
+    "status": "FOUR_FIX_SOURCE_CANDIDATE / BOUNDED_MULTI_BASIC_FORMAT_INTEGRATED / COMBINED_BUILD_TEST_CROSSBUILT / NATIVE_PENDING / NOT_FULL_SETUP",
+    "owner_authorization": "Owner supplied exact 1.0.8 source and scan screenshot, asked to correct issue 02 before TEST release.",
+    "base": {
+      "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+      "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+      "manifest": "144/144"
+    },
+    "r1": {
+      "sha256": "496cb7922e02cb5a9f303acfc3ef2555c2c0388d1cef91908da2410ed69cb388",
+      "manifest": "17/17"
+    },
+    "partial": {
+      "name": "QuangNV_V1_1.0.8_FourFix_Partial_Source_Review.zip",
+      "sha256": "4bffbfc2b01a4d86aba5735a45075b4b721414b465daff77edf07bac26a79d60",
+      "manifest": "14/14"
+    },
+    "scope": "Keep partial changes 01, 03 and 04. Issue 02 now has a bounded in-place VBA formatting branch TT110_* dispatched before the old global core, with revised read-only preflight and distinct regions. Recognize verified table headers and conservative paragraph header candidates, independent metadata and attached title/note, footer and page break evidence, per-region profile. No cut/copy/delete/rejoin, no physical split, no automatic save. Keep normal protection checks, Undo owner, Stop, text checks and R1 anchored pagination helper. Existing single-document engine retained. Unconfirmed boundaries stop before edits.",
+    "verification": {
+      "module_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
+      "static": "741/743 previous procedures unchanged; only TT_QNV_A05_Preflight and ChuanHoa_VanBanDang changed, 20 new TT110 procedures; source-only checks no destructive text/section changes in new routines.",
+      "structural_model": "12/12 table-header structural approximation tests; local two supplied files inspected without storing them; 85 blocks one header => old path; 135 blocks two headers at 0 and 23, footer at 21 => MAIN ADMIN then ATTACHMENT ADMIN. This is not native VBA/Word.",
+      "builder": "23/23 C# and 10/10 VBA input hashes; Go vet Windows 386/amd64 PASS, GUI386 crossbuild PASS. No inherited executables or DLLs run."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R2_Source_PATCH_REVIEW.zip",
+      "bytes": 838747,
+      "sha256": "0f196247e697467788c62b7a26f1cbbf756ae9a35333aed27d93979c53022e67",
+      "manifest": "57/57",
+      "location": "Generated conversation attachment; not yet archived in private Drive."
+    },
+    "build": {
+      "name": "QuangNV_V1_1.0.8_R2_BUILD_TEST.exe",
+      "bytes": 3979264,
+      "sha256": "3ed3c4d473e81029395d56d8bb8c5281646c914f97d1497a1e0f4f31f52bd648",
+      "result_name": "QuangNV_V1_1.0.8_R2_BUILD_KetQua.zip",
+      "location": "Generated conversation attachment; not yet archived in private Drive.",
+      "role": "Compile-only tool derived from prior combined build source; C# first, then VBA new non-installed template; no install, print, macro product execution, persistent policy changes or OTA."
+    },
+    "limits": "New multi-document path is basic formatting of existing bounded regions, not full parity with legacy structural reconstruction (header geometry, margins, line generation, etc.). Ambiguous regions stop the file before editing rather than selectively normalize. Native compilation, Word, true page starts, Undo/Redo, Stop, DPI, regression and actual layout not verified. No release, no new Full Setup; preserve 1.0.8 and prior R1. No changes to V2, AI, Analytics, OTA. Source pack and helper exist as conversation artifacts; private Drive upload not performed this turn.",
+    "next": "Owner can run combined BUILD TEST under normal protection after closing Word and send result ZIP, including errors. Verify compiled C# and VBA source/stream readback. Native trial must determine whether bounded basic formatting meets expected official layout; full structural parity still pending. Do not call R2 fully accepted or publish OTA. Keep both existing installation and rollback."
   }
 }
