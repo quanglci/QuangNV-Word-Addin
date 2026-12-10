@@ -9894,5 +9894,46 @@
     "verification_summary": "Parent manifest 351/351, candidate 15/15, owner build CRC 23/23; 9/9 inputs and VBS exact. Native exported and embedded source normalized matches 6/6, literals preserved; 39 stream inventory and 12/12 UserForm streams unchanged vs R10A, ThisDocument attributes only. DOTM 40/41 parts identical; 38/38 actual EXE payloads and manifest verified, 37/38 bytes identical, 9/9 PE resources identical. In 133 current files only Module1.bas, DOTM and manifest changed. Go Linux test, Windows 386/amd64 vet and crossbuild 386 PASS. Drive 5/5 hash/size/parent/owner-only match.",
     "limits": "Unsigned private QA TEST. No Word runtime normalization, install/upgrade/rollback/print, independent malware assessment or p-code equivalence. Prior Kaspersky scan of R9B does not cover new EXE; prior provider warning not independently resolved. Preserve protections. No OTA, official release, V2, AI, Analytics changes.",
     "next": "Test Ribbon on copies of both fixtures, verify CAPTION_1, six manual rules, complete formatting of both regions, page starts, exact text/table/section/bookmark and Ctrl+Z/Y, save/reopen and regression single/2/3/N and Party. If failure, same-run progress.log including all TT121_PREFLIGHT_OK/FAIL and TT121_CAPTION traces. Latest packaged QA TEST R10B, R10A rollback. No rebuild needed until source change."
+  },
+  "v1_1_0_8_r10c_cell_terminal_native_probe_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10b_caption_rule_full_setup_test_20261210",
+    "status": "R10B_OWNER_RUNTIME_BORDER_2_FAILURE / R10C_SOURCE_CANDIDATE_STATIC_PASS / NATIVE_READONLY_PROBE_AND_BUILD_PENDING",
+    "evidence": {
+      "latest_runs": [
+        "21:19:59",
+        "21:20:11",
+        "21:20:41",
+        "21:20:49"
+      ],
+      "trace": "Two MAIN regions; TT121_PREFLIGHT_OK_HEADER/CAPTION/RECIPIENT/FOOTER and SHAPES for both; BORDER_1 OK; TT117_PVIEW_terminal_character_0; TT118_SCOPE_cell_paragraphs_T1_R1_C1_0; TT121_PREFLIGHT_FAIL_BORDER_2; r7multi_fail:BORDER_2; r7multi_err:0; status 4; text8:OK; end:CLOSED.",
+      "interpretation": "The R10B terminal-character native projection predicate fails in the first cell of the second header. Both inspected fixtures have five real paragraphs including a text-empty final paragraph with drawing in this cell; right cell also has a text-empty final paragraph. Exact native offsets not available in old trace. Earlier final_check/status 13 and region_1_base/status 3 concern separate runs, not claimed fixed."
+    },
+    "fixtures": [
+      {
+        "bytes": 47058,
+        "sha256": "2e6772eb5cd9d86ef104723070d921cfc166ef5d052225214f953750e6291282",
+        "sections": 2,
+        "tables": 5
+      },
+      {
+        "bytes": 39923,
+        "sha256": "44877a9f9e424ea8a371abe4006651a26a89e439c73bf242e40fe44ead844e33",
+        "sections": 1,
+        "tables": 5,
+        "latest_upload_exact_match": true
+      }
+    ],
+    "source": {
+      "id": "1ZbY7_vI4h5LyVhkL8vwdLAvybPSMh3b2",
+      "name": "QuangNV_V1_1.0.8_R10C_CellTerminal_Source_Build_TEST.zip",
+      "bytes": 270642,
+      "sha256": "4809383e56d9964d5f8f1c48608e98f180a52b24da44569c91d1c1470819bfb8",
+      "module1_sha256": "017e11324f7df0bc9d009fd50a71ef6a5fd91543d11362f401b985936c031629",
+      "url": "https://drive.google.com/file/d/1ZbY7_vI4h5LyVhkL8vwdLAvybPSMh3b2/view?usp=drivesdk",
+      "verification": "51/51 static/XML/reference-model checks; 16/16 manifest, CRC; 823/828 procedures unchanged, 5 modified, 2 added, eight other VBA inputs exact. Drive size/hash/parent/owner-only verified."
+    },
+    "implementation": "Preserve previous native CR+EOC path; TT122_CellTerminalMark fallback checks exact physical cell, row marker/next-cell boundary, unique paragraph membership and directly read literal suffix at one or two positions. TT122_BorderMark shared by read/clear. No text removal, no relaxing integrity checks; added final_text/final_structure and verify phase traces. Separate read-only Word COM reference probe before build, selects local two-document sample, excludes active/external-linked ZIP content, disables document macros/link updates during probe and restores settings, verifies original SHA before/after, logs numeric geometry only. Build stops and archives report if probe fails. Probe tests header geometry, not full normalization. No C#/DLL/in/AI/Style/V2/Analytics/OTA change.",
+    "next": "Run Build_R10C.cmd in permitted existing Word developer environment, select local sample, return QuangNV_V1_1.0.8_R10C_BUILD_KetQua.zip even if probe fails. Require QNV122_NATIVE_CELL_PROBE_PASS, FIXTURE_UNCHANGED_SHA256, QNV122_VBA_BUILD_PASS and QNV122_COMPILE_READBACK_COMPLETE before packaging. No native probe/compile/full Word normalization yet. R10B remains latest packaged QA TEST but failed owner fixture; R10A rollback. Preserve normal protections, no release/OTA. Do not upload original DOCX/log."
   }
 }
