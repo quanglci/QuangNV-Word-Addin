@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Implement isolated R4 multi-document orchestration and scoped reuse of full legacy formatting rules on exact R3 cumulative source; preserve original single-document path and all other components. Verify actual parity, rule cleanup and regression before claiming completion.",
-  "last_completed": "Owner clarified R4 core architecture: extend existing full single-document formatting to every region of a multi-document file, equivalent output rather than a new reduced formatter. Requirements recorded; R4 implementation pending.",
+  "next": "Implement the already agreed isolated R4 full-parity multi-document path and broaden verified boundary planning for consecutive attachments and independent document headers without manual breaks. Use exact R3 baseline; add the three-region fixture and false-positive/regression tests, native Word acceptance and repeat/undo/stop validation. No official OTA before acceptance.",
+  "last_completed": "Owner supplied 12.docx showing ATTACHMENT_BOUNDARY_3; exact R3 source and OOXML corroborate overly strict requirement for prior footer or explicit page break. Third verified attachment has neither. R4 boundary and regression requirement recorded; implementation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7830,5 +7830,29 @@
     "acceptance": "Use equivalent independently normalized fixtures as the reference, compare every region's formatting and serialized rule inventory, verify native Word layout, repeat, undo/redo, stop, document preservation and previously passing ordinary single-document regressions. Compiler pass alone is insufficient. No release until appropriate validation; no official OTA before owner acceptance.",
     "next": "Implement isolated R4 multi-document orchestration and scoped reuse of full legacy formatting rules on exact R3 cumulative source; preserve original single-document path and all other components. Verify actual parity, rule cleanup and regression before claiming completion.",
     "limits": "Requirements recorded only. No R4 source changes, build, installer or native testing this turn. R3 remains current packaged private TEST; issue 02 still failed acceptance."
+  },
+  "v1_1_0_8_r4_three_region_boundary_failure_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r4_owner_core_architecture_parity_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_REPRODUCED_THREE_REGION_BOUNDARY_FAILURE / DIAGNOSED / R4_REQUIREMENT_ADDED",
+    "owner_quote": "tôi thử thêm 1 băn bản nữa xuống chuẩn hóa lỗi này",
+    "observed_dialog": "Chưa xác định an toàn ranh giới văn bản: ATTACHMENT_BOUNDARY_3. Giữ nguyên tệp; chưa chuẩn hóa.",
+    "fixture": {
+      "name": "12.docx",
+      "inspection": "Read-only OOXML CRC pass; 149 top-level body elements including sectPr, 4 tables. Three verified header tables at zero-based body block 0, 23, 136; signature/recipient table at block 21; explicit page break at block 22. Third header at block 136 follows last content paragraph of previous regulation at block 134 and empty paragraph at block 135; no explicit page break, pageBreakBefore or section boundary there. Third header followed by title, summary, attached-decision note, chapter and article/body at blocks 137–146. No number/date in both attached headers; previous attachment has no signature block of its own. Extracted third region starts on page 12. User document and contents not uploaded to GitHub."
+    },
+    "source": {
+      "archive_sha256": "9c33a74339f3438e5fecfa0b986566974a1183b6ca6be170475130c99cce58df",
+      "module_sha256": "e2e163fff824ff9234d789999e74820b54712025907c3dbee63a5f2c583f4e97",
+      "cause": "TT110_Plan lines 23182–23198, particularly 23194, classifies header without metadata plus recognized caption and note as ATTACHMENT. For any later attachment requires TT110_Footer in preceding region or TT110_ExplicitBoundary; otherwise raises ATTACHMENT_BOUNDARY_i. Error screenshot is consistent with this exact branch and third fixture boundary. Similar requirement at line 23197 for later MAIN. Not a maximum-count limit."
+    },
+    "r4_requirements": [
+      "Separate recognition of a verified document start from pagination: do not require existing manual page break or preceding signature for every subsequent region. Accept strongly corroborated new official header, title and attachment note or independent metadata, complete structural context and nonoverlapping boundaries; do not infer new region from keywords alone, repeated table headers or prose.",
+      "Recognize consecutive attached documents without their own signature, including a third and later region. Once verified, add only the necessary page start using existing safe pagination mechanism; preserve existing breaks, no extra blank pages, repeat normalization stable. Genuine ambiguity must remain safe and report precise reason; no blind removal of boundary guards.",
+      "Add 12.docx to regression suite with expected three regions and preserved four tables, all text and existing page break; third verified region receives new page start. Include 1/2/3/N region cases, consecutive attachments, independent documents without prior signature, repeated headers in ordinary content, both profiles and already-passing single documents. Apply full existing formatting parity to every verified region, including all titles, body, signatures/receivers where present, verified official rule cleanup and Undo/Redo/Stop. Preserve R3 single-document path and all unrelated features."
+    ],
+    "limits": "Read-only diagnosis and requirement recording only. No R4 source edit, compilation or native Word test this turn; R3 remains latest packaged private TEST, issue 02 failed acceptance. Keep V2, AI, Analytics, Ribbon, print and OTA unchanged.",
+    "next": "Implement the already agreed isolated R4 full-parity multi-document path and broaden verified boundary planning for consecutive attachments and independent document headers without manual breaks. Use exact R3 baseline; add the three-region fixture and false-positive/regression tests, native Word acceptance and repeat/undo/stop validation. No official OTA before acceptance."
   }
 }
