@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Next owner-directed R6 correction on exact cumulative R5: eliminate every live Range.WordOpenXML read reachable inside the owned multi-document normalization Undo transaction, including TT111_Inspect and TT112_ClearHeaderRules before/after, TT111_CaptionFormat and TT111_VerifyRegion. Keep verified region boundaries, full-cell terminal paragraph horizontal-rule clearing, text/table/anchor/section/layout and ownership guards, UndoFix2 preformatted line InsertXML (not the same operation). Use safe COM border checks within record and establish serialized XML verification on isolated saved test copies; if any live before/after-record XML check is proposed, prove it does not erase undo history or break Ctrl+Z/Y first. Do not simply reorder XML and margins, reopen custom records mid-operation, force-close foreign records, disable checks, auto-save or claim success on partial formatting. Repair TT113 ASCII trace encoding without loosening C# filter. Preserve all unrelated R5 code including print logic, retain unmet input-width target in queue. Native build and Word acceptance on both actual failing fixtures, 2/3/N metadata combinations and plans, exact full-format parity, borders saved/reopened, page starts, repeat and one-step Undo/Redo/Stop; no official release/OTA before acceptance. No additional standalone PageUndo probe required to confirm the identified XML side effect.",
-  "last_completed": "Complete native PageUndo TEST2 on exact failing DOCX: 7/7 cases completed; all 4 WordOpenXML cases close owned Undo immediately, 3 non-XML controls preserve ownership. Correlates with R5 TT113 page_setup 0 and exact R5 source call chain. Root cause localized. R6 correction pending; no more isolated probe needed to establish XML side effect.",
+  "next": "Owner closes Word, runs exact R6 BUILD TEST with normal protections, sends direct QuangNV_V1_1.0.8_R6_BUILD_KetQua.zip even on failure (or log/LauncherError). Verify QNV114_VBA_BUILD_PASS, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE, 10/10 input hashes, output hashes, six normalized exports and decompressed streams, 12 unchanged form streams. Use exact R5 packaged source + R6 candidate, preserve Home DLL byte-for-byte and every other payload; replace only word/vbaProject.bin within original template, compare 38/38 payloads and unchanged template parts and PE resources, then archive private FullSetup TEST. Test actual Ribbon on both original failure fixtures, require TT114_PREFLIGHT_OK and TT114_PAGE_SETUP_OK, phase/status and ownership, optional metadata and 2/3/N including Plans, full-format parity, no old borders (offline serialized saved copy AFTER testing Undo/Redo), page starts, preservation, repeat/one-step Ctrl+Z/Y/Stop, ordinary documents and print regression. Do not read live WordOpenXML or disable guards. No further isolated probe needed for original read-XML side effect. No official release before native acceptance.",
+  "last_completed": "R6 source correction implemented on exact R5, 791/800 existing VBA procedures unchanged, 132/133 current files unchanged and all 38 binary payloads still R5. Removes live WordOpenXML reads in compound path and fixes trace contract. Source and VBA-only BUILD tool archived privately, 162/162 manifest and 3/3 Drive metadata verified. Native compiler/readback and product tests pending; R5 latest packaged.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -851,7 +851,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r5_generic_optional_metadata_compact_print_full_setup_test_20261210",
+  "latest_v1_pending_source_review": "v1_1_0_8_r6_no_live_wordopenxml_undo_source_candidate_20261210",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -8574,5 +8574,91 @@
     },
     "limits": "No product source edit, build or R6 installer generated in this log-review turn. R5 remains private TEST. R4/R5 rollback, all prior generic multi-document and compact print requirements retained. No changes V2/AI/Analytics/OTA.",
     "next": "Next owner-directed R6 correction on exact cumulative R5: eliminate every live Range.WordOpenXML read reachable inside the owned multi-document normalization Undo transaction, including TT111_Inspect and TT112_ClearHeaderRules before/after, TT111_CaptionFormat and TT111_VerifyRegion. Keep verified region boundaries, full-cell terminal paragraph horizontal-rule clearing, text/table/anchor/section/layout and ownership guards, UndoFix2 preformatted line InsertXML (not the same operation). Use safe COM border checks within record and establish serialized XML verification on isolated saved test copies; if any live before/after-record XML check is proposed, prove it does not erase undo history or break Ctrl+Z/Y first. Do not simply reorder XML and margins, reopen custom records mid-operation, force-close foreign records, disable checks, auto-save or claim success on partial formatting. Repair TT113 ASCII trace encoding without loosening C# filter. Preserve all unrelated R5 code including print logic, retain unmet input-width target in queue. Native build and Word acceptance on both actual failing fixtures, 2/3/N metadata combinations and plans, exact full-format parity, borders saved/reopened, page starts, repeat and one-step Undo/Redo/Stop; no official release/OTA before acceptance. No additional standalone PageUndo probe required to confirm the identified XML side effect."
+  },
+  "v1_1_0_8_r6_no_live_wordopenxml_undo_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "status": "R6_SOURCE_CANDIDATE_SAVED / VBA_ONLY_BUILD_TOOL_READY / NATIVE_COMPILE_AND_PRODUCT_RUNTIME_PENDING",
+    "owner_authorized": "ok, vậy thì sửa luôn cho tôi đi",
+    "parent": "v1_1_0_8_r5_pageundo2_native_wordopenxml_root_cause_confirmed_20261210",
+    "base": {
+      "drive_id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+      "archive_sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "manifest_verified": 197,
+      "old_module_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112"
+    },
+    "archive": {
+      "folder_drive_id": "1GXLBN71OMEU3HygT5D-9Q9cC1xS2MhJ0",
+      "source": {
+        "name": "QuangNV_V1_1.0.8_R6_Source_Candidate_Compact.zip",
+        "drive_id": "1ORPXd7GXc5j_Adyz8HH0k4VObPUI9os0",
+        "bytes": 19037041,
+        "sha256": "65aa83d543ddce04790b9cbdf2bc3458f44f6b4251dc58c56ec4a6b55f55f374",
+        "url": "https://drive.google.com/file/d/1ORPXd7GXc5j_Adyz8HH0k4VObPUI9os0/view?usp=drivesdk",
+        "manifest_verified": 162,
+        "current_tree_files": 133,
+        "module1_sha256": "3b83b6befbcdbac5aa7f005236f4edf90296ab2cf4329283795eb48ce3d1ad88"
+      },
+      "builder": {
+        "name": "QuangNV_V1_1.0.8_R6_BUILD_TEST.exe",
+        "drive_id": "1_78RC2gHv4P5V7IPp7QSWmuNXbPllger",
+        "bytes": 3517440,
+        "sha256": "12b202f62774d4d13e436103f05fe1ba4f7e422e864ca8eaf6bf727295271dd1",
+        "url": "https://drive.google.com/file/d/1_78RC2gHv4P5V7IPp7QSWmuNXbPllger/view?usp=drivesdk",
+        "scope": "VBA-only, direct VBA result ZIP (not combined R5 layout), proven native import and compiler route, no C# build, no installation, no product macro invocation",
+        "expected_result": "QuangNV_V1_1.0.8_R6_BUILD_KetQua.zip",
+        "expected_marker": "QNV114_VBA_BUILD_PASS",
+        "native_compile": "NOT_RUN",
+        "go_vet_windows_386_amd64": "PASS",
+        "go_crossbuild_gui386": "PASS"
+      },
+      "report": {
+        "name": "QuangNV_V1_1.0.8_R6_Source_Verification.json",
+        "drive_id": "19migKxRC9BkcSuS9s6PShm_9dBvWeK2X",
+        "bytes": 8609,
+        "sha256": "af19b5ffec96779bbf03472679cda3e2cf617820a01052eb4a1a79adae9abff3",
+        "url": "https://drive.google.com/file/d/19migKxRC9BkcSuS9s6PShm_9dBvWeK2X/view?usp=drivesdk"
+      },
+      "readback": "3/3 SHA-256, bytes, parent and owner-only verified; folder owner-only"
+    },
+    "implementation": {
+      "current_tree_changed": [
+        "01_CURRENT/VBA/Module1.bas"
+      ],
+      "unchanged_current_files": 132,
+      "binary_payloads_unchanged": 38,
+      "old_procedures": 800,
+      "unchanged_procedures": 791,
+      "new_total": 803,
+      "modified_existing": [
+        "TT111_CaptionFormat",
+        "TT111_FormatMulti",
+        "TT111_Inspect",
+        "TT111_VerifyRegion",
+        "TT112_ClearHeaderRules",
+        "TT112_ClearParagraphRules",
+        "TT113_Trace"
+      ],
+      "replaced": [
+        "TT112_InspectRuleXML -> TT112_InspectRuleCOM",
+        "TT112_RulesXMLClear -> TT112_RulesCOMClear"
+      ],
+      "added": [
+        "TT114_FourRulesSafe",
+        "TT114_ParagraphRulesSafe",
+        "TT114_InsideRulesSafe"
+      ],
+      "summary": "Eliminate all live WordOpenXML reads in multi path; inspect four paragraph and paragraph-format borders, only none or single horizontal at verified positions, inspect between-paragraph style within cells or contiguous caption, resolve mixed aggregate by adjacent pairs or stop; retain full-cell terminal mark and per-paragraph clearing, caption group clear after paragraph clearing, readback and ownership guard. No live XML export moved after close, no new Undo groups, no forced close/save. Preserve UndoFix2 InsertXML, metadata planning, page setup, single-document and all C#. TT113 sanitizes internal tags to existing ASCII filter; final r6multi_fail/r6multi_err and new phase tags. 8 unrelated VBA source/resources unchanged, 10 builder inputs hashed."
+    },
+    "tests": {
+      "native_R5_evidence": "PageUndo TEST2 7 cases complete, 4 XML cases close Undo, 3 controls retain; verified raw log SHA from previous checkpoint",
+      "static_call_graph": "192 lexical reachable procedures from TT111_FormatMulti; no WordOpenXML read; TT14_BodyXML separate draft path unchanged; qnv16r9_createreplacement InsertXML preserved; lexical approximation, not runtime proof",
+      "recognition_model": "19/19, two read-only DOCX fixture inventories",
+      "border_predicate_model": "17/17",
+      "trace_contract_model": "13/13",
+      "native_R6_compile": "NOT_RUN",
+      "native_R6_runtime": "NOT_RUN"
+    },
+    "limits": "No native R6 VBA compilation or product Word runtime yet. COM border model checks cannot prove actual direct serialized pBdr cleanup; mixed/unsupported styles may safely stop. Actual full formatting parity, 9 old borders including terminal blank paragraphs, layout, one-step Undo/Redo/Stop, repeat, single-document and other regressions, install/upgrade/rollback remain pending. No user document/raw log uploaded. R5 input width -3.33% vs target -15 to -20% remains unmet; R6 retains R5 UI/DLL and does not fix this. No OTA/official release or V2/AI/Analytics changes.",
+    "next": "Owner closes Word, runs exact R6 BUILD TEST with normal protections, sends direct QuangNV_V1_1.0.8_R6_BUILD_KetQua.zip even on failure (or log/LauncherError). Verify QNV114_VBA_BUILD_PASS, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE, 10/10 input hashes, output hashes, six normalized exports and decompressed streams, 12 unchanged form streams. Use exact R5 packaged source + R6 candidate, preserve Home DLL byte-for-byte and every other payload; replace only word/vbaProject.bin within original template, compare 38/38 payloads and unchanged template parts and PE resources, then archive private FullSetup TEST. Test actual Ribbon on both original failure fixtures, require TT114_PREFLIGHT_OK and TT114_PAGE_SETUP_OK, phase/status and ownership, optional metadata and 2/3/N including Plans, full-format parity, no old borders (offline serialized saved copy AFTER testing Undo/Redo), page starts, preservation, repeat/one-step Ctrl+Z/Y/Stop, ordinary documents and print regression. Do not read live WordOpenXML or disable guards. No further isolated probe needed for original read-XML side effect. No official release before native acceptance."
   }
 }
