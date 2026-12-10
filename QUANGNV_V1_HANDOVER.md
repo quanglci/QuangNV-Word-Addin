@@ -1099,3 +1099,8 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 ## V1 — Yêu cầu 04 đợt sửa 1.0.8: đổi nhãn phạm vi trang in (10/12/2026)
 
 - Chủ dự án yêu cầu đổi chữ **Trang cần in** trong hộp in thành chính xác **In theo yêu cầu**. Chỉ đổi nhãn hiển thị, giữ ô nhập phạm vi trang, kiểm tra dữ liệu, ý nghĩa khi bỏ trống, xem trước, thuật toán in, bố cục và kích thước hộp hiện có. Kiểm nhãn dài hơn không bị cắt/chồng, giữ căn chỉnh tại các DPI đại diện. Gộp cùng yêu cầu 01–03. Chưa sửa nguồn/build/phát hành; không đổi V2/AI/Analytics/OTA. Mốc `v1_1_0_8_print_custom_range_label_requirement_20261210`.
+
+## V1 — Đã chốt triển khai 04 yêu cầu TEST, vướng tải nền nguồn (10/12/2026)
+
+- Chủ dự án: “ok, ổn thì phát hành đi bạn, để tôi test”. Đã cho phép triển khai và gửi bản TEST riêng cho bốn yêu cầu đợt sửa 1.0.8: ngắt trang toàn bộ tài liệu độc lập sau chữ ký, chuẩn hóa nhiều văn bản ghép an toàn, icon/nút `in Văn bản` chỉ trên Home trong nhóm Thể thức Văn bản, đổi nhãn hộp in `In theo yêu cầu`. Không phải chấp thuận OTA chính thức.
+- Đọc checkpoint và thử tải đúng kho nguồn tích lũy 1.0.8 qua Google Drive: HTTP 403 `cannotDownloadAbusiveFile`, thông báo `This file has been identified as malware or spam and cannot be downloaded.`. Truy vấn metadata sau đó khớp tên, 21.037.001 byte và SHA-256 `53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf`; chưa có byte nguồn để kiểm tra, không kết luận an toàn hay dương tính giả. Không né chặn, chưa sửa mã/biên dịch/đóng EXE/phát hành/OTA. Tiếp tục khi có nền nguồn sạch được xác minh và truy cập hợp lệ; không yêu cầu tải lại tệp bị chặn hoặc tắt bảo vệ. Giữ 1.0.8/R1, V2/AI/Analytics/OTA. Mốc `v1_1_0_8_correction_round_owner_authorized_source_blocked_20261210`.
