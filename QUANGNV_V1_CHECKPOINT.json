@@ -9465,5 +9465,23 @@
     "drive_verification": "3/3 file SHA/size/parent owner-only verified, private folder owner-only. No raw user DOCX or log uploaded.",
     "limits": "Unsigned TEST. Actual Word normalization, complete page starts and format, Party rule, Undo/Redo, save/reopen and installation/rollback pending; prior isolated header-fit error and width target still unresolved. No independent malware/p-code assessment. No new C# build/test; R8 print and other payloads preserved. No official release, OTA, V2, AI or Analytics changes.",
     "next": "Owner closes Word and installs R9B TEST with existing protections in approved environment; no further BUILD or external macro harness. On disposable copies use actual Ribbon to test 12-page 3-region fixture, 2/N regions, each region starts from agency heading, all formatting, content/tables preserved, one Undo/Redo; both Party fixtures including rule under ĐẢNG CỘNG SẢN VIỆT NAM, repeat and save/reopen; single-document regression. Send same-run progress.log and output copy if failure. TT118 diagnostics identify exact failing phase. Retain R8 rollback. No official/OTA release until live acceptance and owner approval."
+  },
+  "v1_1_0_8_r9b_owner_adaptive_multiform_normalization_requirement_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r9b_owner_authorized_ribbon_qa_full_setup_test_20261210",
+    "status": "OWNER_REQUEST_ADAPTIVE_MULTIFORM_NORMALIZATION / FIXTURE_STRUCTURE_REVIEWED / REQUIREMENT_ONLY / NO_SOURCE_CHANGE",
+    "owner_request": "Extend normalization to additional real-world document layouts, rather than fixed templates, while retaining existing stable functions.",
+    "evidence": {
+      "dialog": "DOCUMENT_BOUNDARY_2; Word dialog reports file retained and normalization not performed.",
+      "fixture": "Read-only local DOCX inspection: CRC PASS; two independent named administrative documents, five top-level tables; first official header 1 row/2 cells, second 2 rows/2 cells with metadata in its own row; separate recipient and signature tables; second summary split across paragraphs; no explicit page break immediately before second header; two sections in file, later blank paragraphs and explicit page break near end. No same-run progress.log; exact failing predicate and installed binary not established.",
+      "privacy": "Do not upload original business DOCX, screenshot, names or text to GitHub."
+    },
+    "requirements": [
+      "Recognize roles by combined structural and semantic evidence, not fixed row/cell counts; cover one/multiple rows, two/three or more cells, merged and real blank cells, metadata in separate rows/paragraphs, tab/paragraph headers, multiline summaries, distinct recipient/footer tables, varied signature roles, same/different named documents and attached appendices, with or without explicit breaks. Treat complex unsupported layouts conservatively and distinguish appendices and body tables from new official headers.",
+      "Generalize region discovery, boundary validation, formatting scopes and row-end handling together; verify full coverage and preserve true blank cells, table contents, bookmarks and section layout. Never merely suppress DOCUMENT_BOUNDARY guard, force classification, or hardcode fixture-specific text.",
+      "Apply existing approved administrative/Party formatting fully per validated independent region, start each independent document on a fresh page from its agency heading; preserve related attachment semantics, existing text and table content, no invented metadata; validate final rules and one-step Undo/Redo and repeat/save/reopen.",
+      "Regression against R9B baseline including 2/3/N regions, one-row headers, Party three-cell headers and title rule, single documents, new multirow fixture, merged/blank cells, missing metadata, no manual break and negative controls for false boundaries. Keep existing stable Style, printing, AI, both Ribbon tabs, 38 templates, V2, Analytics and OTA unchanged."
+    ],
+    "next": "Inspect exact cumulative R9B source and same-run trace if available; build a generalized candidate and verify on local/synthetic fixtures, native Word Ribbon QA before acceptance. No source edit, compile, installer, official release or OTA performed for this requirement record. Retain current R9B TEST and R8 rollback."
   }
 }
