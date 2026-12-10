@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Record the specific date-only attached header case for the next owner-directed correction on exact R4; obtain the same-run progress.log if available to localize the actual stage; do not require re-sending the DOCX. Retain full-format parity and existing regression tests. No release. Include the owner-approved compact print demo requirement in the next correction round; keep R4 and R3 rollback and all prior test requirements.",
-  "last_completed": "Owner reports R4 still cannot normalize. Exact R4 source and new DOCX verified read-only; confirmed static defect classifying attached header with date but no independent number and rejecting it at metadata guard. Exact native stage unconfirmed; source/build unchanged. Approved compact print layout retained.",
+  "next": "During next authorized correction round use exact cumulative R4, address confirmed date-only defect and test both two- and three-region cases; localize this case by existing TT112_FAILED/ATTACHMENT_BOUNDARY logs if available; do not ask for DOCX again. Keep R4/R3 rollback and pending full-format/native regression requirements. Retain approved compact print demo and all previous requirements; no release.",
+  "last_completed": "R4 failure reported on additional three-region DOCX. Read-only OOXML and exact R4 source inspected: 3 headers, 4 tables, 9 direct borders, missing explicit boundary before region 3, both attachments have neither independent number nor date. Prior date-only defect does not explain this case alone. Native stage unconfirmed; no code/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7987,5 +7987,43 @@
     ],
     "limits": "No matching progress.log, error-dialog details or before/after state for this run; exact first failing runtime stage and installed binary not independently confirmed. Other guards may also fail. No source patch/build in this report-only turn. R4 still latest private packaged TEST, normalization multi acceptance failed.",
     "next": "Record the specific date-only attached header case for the next owner-directed correction on exact R4; obtain the same-run progress.log if available to localize the actual stage; do not require re-sending the DOCX. Retain full-format parity and existing regression tests. No release."
+  },
+  "v1_1_0_8_r4_owner_three_region_regression_report_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_REPORT_R4_THREE_REGION_FAILURE / OOXML_FIXTURE_INSPECTED / NATIVE_FAILURE_STAGE_UNCONFIRMED",
+    "parent": "v1_1_0_8_r4_owner_date_only_attachment_failure_20261210",
+    "owner_quote": "file này cũng lỗi tương tự",
+    "fixture": {
+      "name": "12(1).docx",
+      "bytes": 41943,
+      "sha256": "37237086fba749f637bd9ad105c420b06e85c94bee38f6f6bb9eaf263ea047f8",
+      "crc": "PASS",
+      "stored_pages": 12,
+      "body_blocks_including_sectPr": 149,
+      "body_paragraphs": 144,
+      "body_tables": 4,
+      "header_blocks_zero_based": [
+        0,
+        23,
+        136
+      ],
+      "footer_block": 21,
+      "explicit_page_break_block": 22,
+      "blank_before_third": 135,
+      "third_starts_page_in_extracted_text": 12,
+      "structure": "All three official headers are one-row two-cell tables; first contains number and date placeholders, second and third have neither; second/third have centered title/summary and one-paragraph attached issuance note. Third follows previous body and blank paragraph without explicit page break or section boundary. First footer has recipient list and role, no signatory name in cell. Nine direct paragraph bottom borders, all single: six in header tables (four on terminal empty cell paragraphs of regions 2 and 3), three in blank caption paragraphs. Zero wp:anchor elements; no documentProtection. No document or business text uploaded to GitHub."
+    },
+    "source": {
+      "archive_sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
+      "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
+      "analysis": "Read-only R4 source confirms no-date/no-number attached headers with recognized caption/note can satisfy the metadata classification and TT111_Header both-absent guard. Therefore the date-only defect found in previous document does not by itself explain this report. Third boundary invokes TT112_ConfirmStart when neither footer nor explicit boundary exists, depending on native header, caption, body and profile checks. Other relevant stages include TT111_Inspect, TT112_ClearParagraphRules/TT112_ClearHeaderRules (terminal cell ranges and actual WordOpenXML), TT111_CaptionFormat, TT112_PageStart/PageBoundaryOK, TT111_Rules and final verification. Exact runtime failure stage or installed version cannot be confirmed without matching logs; do not assert a second proven cause or disable safeguards."
+    },
+    "requirements": [
+      "Keep both new fixtures, the date-only attached header and this three-region fixture, as mandatory regression cases. Recognize all verified headers before edits; handle multiple consecutive attachments without forcing manual breaks or preceding signature/metadata. Verify third begins a fresh page at entire issuer header, existing second break kept, no extra blank page; preserve four tables, text, anchors and section structure.",
+      "Verify scoped cleanup of all nine old direct official-format borders, especially four terminal-cell borders, then one approved new line per applicable target; do not erase unrelated borders. Check actual serialized XML after native save/reopen, stable layout on repeat, Undo/Redo/Stop. Do not assume success from the static structural model.",
+      "Retain full format parity with independently normalized equivalents, established single-document behavior, all prior patches and approved compact print demo. No V2/AI/Analytics/OTA changes. If implementing the next correction, improve phase-specific logging with region number and non-sensitive guard reason; no personal document text in logs."
+    ],
+    "limits": "User reports failure only, without exact dialog or same-run progress.log. Input state inspected, not a verified before/after pair. No Word native execution in analysis environment, no new source modification or build.",
+    "next": "During next authorized correction round use exact cumulative R4, address confirmed date-only defect and test both two- and three-region cases; localize this case by existing TT112_FAILED/ATTACHMENT_BOUNDARY logs if available; do not ask for DOCX again. Keep R4/R3 rollback and pending full-format/native regression requirements."
   }
 }
