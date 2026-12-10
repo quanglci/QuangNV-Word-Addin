@@ -10044,5 +10044,26 @@
       "Verify all applicable rules on output, distinguish skipped/unverified from success; test single and multi route parity, mixed type regions and Party independent cases, repeat and native Undo/Redo; retain R10C boundary/legacy rule/cell terminal fixes. No automatic OTA or official release."
     ],
     "next": "Prepare comprehensive rule audit and scoped candidate from R10C, not another ad-hoc fix. The current turn records concrete issue and requirements; no source edit, compile or installer. R10C remains latest packaged QA TEST, not full compliance acceptance. No V2, AI, printing, Style or other features changed."
+  },
+  "v1_1_0_8_r10c_owner_footer_pagination_and_gap_requirement_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10c_owner_normalize_pass_legal_format_audit_20261210",
+    "status": "OWNER_REQUIREMENT_RECORDED / FOOTER_PAGINATION_CAUSE_CONFIRMED_IN_DOCX / DIAGNOSTIC_RENDER_PASS / PRODUCT_PATCH_PENDING",
+    "owner_request": "When a redundant page break pushes the Nơi nhận/signature block to another page despite enough space on the previous page, automatically bring the entire block back to the same page as the end of the document body. Exactly one blank separator paragraph: Times New Roman 14 pt, Before 0 pt, After 0 pt, single line spacing.",
+    "evidence": {
+      "fixture": "lỗi trắng.docx",
+      "bytes": 36453,
+      "sha256": "cf5d796cd2ff87baefc90a4d1e86446ee2e286f45d21c8c01aac7315cd11924b",
+      "crc": "PASS",
+      "structure": "One section, two top-level tables; one explicit w:br type=page at the very end of Điều 3 paragraph, immediately before the final two-column single-row recipient/signature table. Row cantSplit is present. Signature cell includes seven empty signature-space paragraphs. No need to delete these.",
+      "diagnostic": "On a separate temporary copy removed only the page-break-only run and inserted one blank separator paragraph, 14pt TNR, single spacing, Before/After 0. LibreOffice render original 2 pages, diagnostic copy 1 page, complete recipient and signer block fits with original margins, font sizes and signature space unchanged. This is not Microsoft Word native acceptance or a product fix. Original untouched; no DOCX content or sample uploaded to repository."
+    },
+    "requirements": [
+      "Apply after standards-compliant formatting and before final validation, in both single and multi-region paths, for recognized administrative and Party end blocks. Detect redundant page break at end of body, in a separator or PageBreakBefore/keep-with-next conflicts; consider only layout controls proven inside the same independent region. Preserve section breaks, necessary page starts of independent documents/appendices, orientation changes and all content.",
+      "Measure actual pagination after repaginate; test whether complete Nơi nhận plus signature fits on the previous page without changing required margins, body font size/spacing or signature space. Remove only redundant controls if verified; if genuinely insufficient space retain natural pagination and keep the block intact when possible. No deletion of text, table rows or signature placeholders, no unconditional page-break clearing.",
+      "Normalize gap between last substantive body paragraph and footer table/recipient block to exactly one plain blank paragraph TNR 14, Before/After 0, single spacing, no extra empty separator lines; preserve content and legal formatting of the block itself. Avoid accidental page-break or keep-with-next inherited on spacer. Do not alter body paragraphs merely to force a fit.",
+      "Verify final actual page membership of complete block and preceding body, intact contents, valid required boundaries, repeated normalization idempotence, Ctrl+Z/Y, save/reopen and native Word regression with fit/non-fit, explicit break at last body run, separate separator break, PageBreakBefore, keep-next chain, legitimate region/section break, administrative/Party, table and non-table formats."
+    ],
+    "next": "Combine with earlier R10C standards audit in next scoped V1 patch. No source change, build or new installer in this requirement turn. R10C stays latest packaged QA TEST; no V2, OTA, AI, print or Style changes."
   }
 }
