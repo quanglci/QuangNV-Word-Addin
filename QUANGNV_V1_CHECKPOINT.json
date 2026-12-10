@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-09",
+  "updated_date": "2026-12-10",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word after saving documents, tries exact 1.0.7 Full Setup TEST with normal security protections unchanged; stop on security warnings. Check all nine UI requirements, especially compact dimensions, visible Home icon and caption, printer status, real preview, card alignment, fast typing 1–999 copies and flicker, A4/A5, one/two sides, 3-sheet paging. Regress normalization, Ctrl+Z/Y, Stop, templates and other existing features. Keep 1.0.6 for rollback. No repeat C#/VBA build needed. No official release or OTA pending owner acceptance.",
-  "last_completed": "V1 1.0.7 R1 Full Setup TEST packaged, exact 1.0.6 baseline reproduced and 38 payloads verified; source, installer and verification archived privately. Nine approved UI items await Word runtime acceptance.",
+  "next": "Retain exact 1.0.7 R1 Full Setup TEST and cumulative source as current trial baseline. Record any further owner feedback, do not change code or release OTA without explicit instructions. Detailed Word/printing/regression acceptance remains open.",
+  "last_completed": "1.0.7 R1 Full Setup TEST packaged and archived; owner reports initial feedback 'cơ bản ok' on 2026-12-10. Detailed acceptance and official release remain open.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7006,5 +7006,14 @@
     "scope": "Nine approved print UI requirements packaged. Only Home DLL and installer version metadata changed; VBA/DOTM and all unrelated payloads retained byte-for-byte. No V2, AI, Analytics or OTA feed changes.",
     "limits": "Unsigned TEST; actual Word Ribbon icon/label, real XPS thumbnail render, visual flicker, physical print, full DPI/monitor, install/upgrade/rollback and independent security assessment NOT RUN. Previous provider refusal not overridden; user uploaded exact 1.0.6 source directly, SHA/CRC/manifest matched retained records. SHA matching establishes identity, not absence of malware. No inherited Windows executable or new installer executed here. No OTA release.",
     "next": "Owner closes Word after saving documents, tries exact 1.0.7 Full Setup TEST with normal security protections unchanged; stop on security warnings. Check all nine UI requirements, especially compact dimensions, visible Home icon and caption, printer status, real preview, card alignment, fast typing 1–999 copies and flicker, A4/A5, one/two sides, 3-sheet paging. Regress normalization, Ctrl+Z/Y, Stop, templates and other existing features. Keep 1.0.6 for rollback. No repeat C#/VBA build needed. No official release or OTA pending owner acceptance."
+  },
+  "v1_1_0_7_r1_owner_initial_feedback_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_7_r1_full_setup_test_20261209",
+    "version": "1.0.7 R1",
+    "status": "OWNER_INITIAL_FEEDBACK_BASIC_OK / DETAILED_ACCEPTANCE_NOT_CONFIRMED",
+    "owner_quote": "cơ bản ok,",
+    "interpretation": "Positive preliminary feedback in the immediate Full Setup TEST trial context. No individual test results, installed hash, full regression acceptance or release approval supplied.",
+    "next": "Retain exact 1.0.7 R1 Full Setup TEST and cumulative source as current trial baseline. Record any further owner feedback, do not change code or release OTA without explicit instructions. Detailed Word/printing/regression acceptance remains open."
   }
 }
