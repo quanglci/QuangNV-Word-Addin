@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves and closes Word, installs exact R7 Full Setup TEST under normal protections, no more BUILD unless code change. Test four requested fixes: 2/3/N text blocks, full formatting and starts, scoped old lines, TT115/Undo ownership, one Ctrl+Z/Y; Party line and Undo/Redo; auto duplex capability and edges, manual pass 1/2 without calibration on suitable printer; Style selection/cursor including tables, preserve unrelated text. Test ordinary document and other functions. If failure return same-run progress.log and screenshot; retain R6/R5/R4 rollback. Actual product runtime and physical print pending; no release/OTA.",
+  "next": "Keep installed R7 until new log diagnosed; use same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot. Existing test document need not be resent if same. Combine print-mode patch with scoped normalization correction, preserve other functions and exact R7 base, native build/readback and runtime verification. No separate print-only build, no official release/OTA or V2/AI/Analytics changes.",
   "last_completed": "R7 four-fix private Full Setup TEST packaged on exact R6; owner native C#/VBA compile/readback and x86/x64 synthetic regressions PASS; 38/38 embedded payloads in both installers, 36 unchanged, only Home DLL and VBA project changed, nine PE resources equal; 226/226 cumulative manifest, 3/3 private Drive files verified. Live Word, physical print and install pending; no OTA or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -8957,5 +8957,29 @@
     "drive_verification": "3/3 SHA256/size/parent verified; owner only, shared false; folder owner only",
     "limits": "Unsigned private TEST; no independent malware assessment; earlier R6 Drive warning not overridden; normal protection, stop on detection. No inherited Windows binaries executed by assistant. No actual Word normalization/Undo/Redo/Style, printer hardware/real driver, install/upgrade/rollback acceptance. Synthetic DPI test shows input 180 vs 180 target unmet, do not imply otherwise. No official release, OTA, V2, AI, Analytics changes.",
     "next": "Owner saves and closes Word, installs exact R7 Full Setup TEST under normal protections, no more BUILD unless code change. Test four requested fixes: 2/3/N text blocks, full formatting and starts, scoped old lines, TT115/Undo ownership, one Ctrl+Z/Y; Party line and Undo/Redo; auto duplex capability and edges, manual pass 1/2 without calibration on suitable printer; Style selection/cursor including tables, preserve unrelated text. Test ordinary document and other functions. If failure return same-run progress.log and screenshot; retain R6/R5/R4 rollback. Actual product runtime and physical print pending; no release/OTA."
+  },
+  "v1_1_0_8_r8_remove_short_edge_and_normalization_retest_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R8",
+    "status": "PRINT_MODE_SOURCE_PATCH_SAVED / R7_NORMALIZATION_REPORTED_STILL_FAILING / SAME_RUN_LOG_PENDING / NOT_COMPILED / NO_NEW_SETUP",
+    "parent": "v1_1_0_8_r7_fourfix_full_setup_test_20261210",
+    "owner_authorization": "Remove automatic short-edge choice, keep all other features unchanged. Owner then reported that normalization still fails in R7.",
+    "base_sha256": "4692080d80b58d0efab73ceb1dd6895b53012d7fd24a026c6ede6010e87118b8",
+    "base_manifest_verified": 226,
+    "base_current_tree_files": 133,
+    "patch": {
+      "name": "QuangNV_V1_1.0.8_R8_PrintMode_SourcePatch.zip",
+      "bytes": 29841,
+      "sha256": "a323ab72dcc79c6219273445a580578b1edb01aa902ad5be4ba52633c206b2e6",
+      "id": "1oHt8lms1AK4WDvXMiKBLy6w2qFy_eKSo",
+      "folder_id": "1ut_mCAv5m_jU6bh--36KPLZF_v895Jib",
+      "url": "https://drive.google.com/file/d/1oHt8lms1AK4WDvXMiKBLy6w2qFy_eKSo/view?usp=drivesdk",
+      "manifest_verified": 4,
+      "private_access_verified": true
+    },
+    "changes": "SmartPrint.cs only production source: remove sixth combo choice and tooltip reference, identity mapping for retained 0..4, remove short-edge dispatch and keep Duplex.Vertical and CanDuplex guard, add exact five-mode assertion in layout test. SelfTest.cs updated mode/binding assertions; C# input manifest 23/23 verified. 130/133 current tree files unchanged if applied, including entire VBA, manual duplex, planner, bridge.",
+    "normalization": "R7 user screenshot reports continuing failure. Latest supplied progress(10).log was R6, so do not assume same BORDER_1 phase. Need fresh progress.log immediately following failure, inspect TT115 and r7multi traces or other normalization phase. No VBA change in this patch.",
+    "next": "Keep installed R7 until new log diagnosed; use same-run progress.log from %LOCALAPPDATA%\\QuangNV\\ProgressPilot. Existing test document need not be resent if same. Combine print-mode patch with scoped normalization correction, preserve other functions and exact R7 base, native build/readback and runtime verification. No separate print-only build, no official release/OTA or V2/AI/Analytics changes.",
+    "limits": "Source-only patch; no C# compile or test run, no installer. R7 remains latest packaged TEST, not accepted for normalization."
   }
 }
