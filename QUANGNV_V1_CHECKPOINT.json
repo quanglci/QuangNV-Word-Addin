@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves and closes Word, installs exact R8 Full Setup TEST under normal protections, no rebuild or separate SelfTest. Test original failing 2/3/N DOCX: full formatting, start each independent header on new page, no old rule leftovers, Ctrl+Z/Y; Party document and Undo/Redo. Print dialog exactly five options, long-edge automatic and manual without forced calibration, Style whole-document/selection and other stable features. If error return same-run progress.log and screenshot. Retain R7/R6 rollback; separate r6_header_fit issue and width target unresolved, no release or OTA until owner acceptance.",
+  "next": "Obtain progress.log from same failed R8 run (%LOCALAPPDATA%\\QuangNV\\ProgressPilot). Inspect TT116_PVIEW, TT115_PREFLIGHT_OK, TT115_PAGE_SETUP_OK, r7multi_fail and ownership/other trace to locate exact failure; no speculative edits. Before next FullSetup require end-to-end native normalization on a disposable copy of the exact multi-document fixture, including correct page starts, formatting, content and Undo/Redo, and regression of single/Party document. A compiler PASS or scratch border probe alone does not establish actual acceptance. Preserve all unrelated R8 behavior; R8 remains latest packaged TEST, not accepted. No release/OTA/V2/AI/Analytics changes.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9197,5 +9197,28 @@
     "drive_verification": "3/3 SHA256, size and parent verified; owner only, shared false; folder owner only",
     "limits": "Unsigned private TEST, no independent malware assessment or independent C# binary source/p-code equivalence. No inherited Windows binaries executed by assistant. Full multi-document normalization and Party path, actual serialized border cleanup, Word Undo/Redo, physical printer, install/upgrade/rollback NOT RUN. Separate prior r6_header_fit:0 failure not diagnosed or changed. Input width 174 vs 180 at 125% synthetic DPI, prior 15–20% target unmet. No official release, OTA, V2, AI, Analytics changes.",
     "next": "Owner saves and closes Word, installs exact R8 Full Setup TEST under normal protections, no rebuild or separate SelfTest. Test original failing 2/3/N DOCX: full formatting, start each independent header on new page, no old rule leftovers, Ctrl+Z/Y; Party document and Undo/Redo. Print dialog exactly five options, long-edge automatic and manual without forced calibration, Style whole-document/selection and other stable features. If error return same-run progress.log and screenshot. Retain R7/R6 rollback; separate r6_header_fit issue and width target unresolved, no release or OTA until owner acceptance."
+  },
+  "v1_1_0_8_r8_owner_multidoc_retest_failed_20261210": {
+    "date": "2026-12-10",
+    "status": "R8_OWNER_RUNTIME_NORMALIZATION_FAILED / SAME_RUN_LOG_REQUIRED / NO_SOURCE_CHANGE",
+    "parent": "v1_1_0_8_r8_terminal_cell_fix_full_setup_test_20261210",
+    "evidence": {
+      "owner": "Reports continuing failure; screenshot shows generic format verification failure",
+      "docx": {
+        "bytes": 41943,
+        "sha256": "37237086fba749f637bd9ad105c420b06e85c94bee38f6f6bb9eaf263ea047f8",
+        "same_bytes_as_prior_two_copies": true,
+        "crc": "PASS",
+        "pages": 12,
+        "regions": 3,
+        "top_level_tables": 4,
+        "sections": 1,
+        "paragraph_borders": 9,
+        "anchored_drawings": 0
+      },
+      "source": "Verified local R8 Module1.bas hash matches checkpoint 98e6ff3b81988f0ff74af3a6aff12e2dabf23a9b76e7f28a31d5eb56c275e702. TT115_ParagraphView terminal CR+EOC correction present; TT111_FormatMulti has independent preflight, page setup, region format, pagination, rule replacement and verification gates.",
+      "limits": "No current R8 runtime log supplied. Generic dialog cannot identify failed stage or independently verify installed binary. Earlier R7 log and scratch native probe are not evidence of R8 runtime success. No raw DOCX, screenshot or log uploaded to GitHub."
+    },
+    "next": "Obtain progress.log from same failed R8 run (%LOCALAPPDATA%\\QuangNV\\ProgressPilot). Inspect TT116_PVIEW, TT115_PREFLIGHT_OK, TT115_PAGE_SETUP_OK, r7multi_fail and ownership/other trace to locate exact failure; no speculative edits. Before next FullSetup require end-to-end native normalization on a disposable copy of the exact multi-document fixture, including correct page starts, formatting, content and Undo/Redo, and regression of single/Party document. A compiler PASS or scratch border probe alone does not establish actual acceptance. Preserve all unrelated R8 behavior; R8 remains latest packaged TEST, not accepted. No release/OTA/V2/AI/Analytics changes."
   }
 }
