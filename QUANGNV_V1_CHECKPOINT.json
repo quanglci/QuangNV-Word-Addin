@@ -9727,5 +9727,66 @@
     },
     "implementation": "Admit narrowly scoped default-name horizontal free lines in verified national header cells, anchored to required issuing agency or motto paragraph or immediately adjacent blank. Initial geometry and duplicate-role checks, existing oldRules identity and staged XML replacement preserved. No general shape permission, no other shape deletion. Added TT120_HEADER, TT120_HEADSAFE, TT120_LEGACY traces. Unchanged C#, DLL, printing, Style, AI, Party final rule, V2, Analytics, OTA.",
     "next": "Review source, compile using Build_R10A.cmd in authorized Word dev environment; return QuangNV_V1_1.0.8_R10A_BUILD_KetQua.zip. Native compile/readback, packaging and actual Word acceptance not performed. Verify four legacy header lines, text/section/bookmark, page boundaries, Ctrl+Z/Y, repeat/save/reopen and regression. Do not bypass protection. No official release. R10 remains latest packaged QA TEST but owner fixture failed; R9B rollback. Do not upload original DOCX/log."
+  },
+  "v1_1_0_8_r10a_legacy_header_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R10A",
+    "parent": "v1_1_0_8_r10a_legacy_header_rule_source_candidate_20261210",
+    "status": "PRIVATE_QA_FULL_SETUP_PACKAGED / NATIVE_VBA_COMPILE_READBACK_PASS / LIVE_WORD_PENDING",
+    "base": "R10 cumulative source 59d133bf2abd284d05baa7ea6eeb1d681d72a53f10bd683c62b83f5a69bc33d2; R10 EXE 1fc93debb2cce1965f2822849a44e6ccee587695dbf3b3d72e006624b92527b4",
+    "folder_drive_id": "1eybsCfxxkdlQxW_eKVvkyx2UFWYTsNnO",
+    "setup": {
+      "id": "1EAJrEmbreZg2DWe16pYrp1uZdsH8MMyf",
+      "name": "QuangNV_Setup_1.0.8_R10A_Universal_TEST.exe",
+      "bytes": 34550272,
+      "sha256": "9866c933739e31fd839af78b4f860ed32fc9cd7c71fa52090b0b76a14b0c2204",
+      "url": "https://drive.google.com/file/d/1EAJrEmbreZg2DWe16pYrp1uZdsH8MMyf/view",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 37,
+      "unsigned": true
+    },
+    "source": {
+      "id": "1rLiovS3LglnWp6mer5pSkVMt5Ji4JEAl",
+      "name": "QuangNV_V1_1.0.8_R10A_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 35076182,
+      "sha256": "58c8898afbc9e37b6bcdc7ef5e7f58a0db31865e4a27b7e229cac7127d50e6b9",
+      "url": "https://drive.google.com/file/d/1rLiovS3LglnWp6mer5pSkVMt5Ji4JEAl/view",
+      "manifest_verified": 351,
+      "current_tree_entries": 133,
+      "module1_sha256": "057b8000d25c61b427c347d7ddb58eb6719fdc9be463eee6100213805d18ab7f",
+      "verified": true
+    },
+    "build": {
+      "id": "1WwxQjzYBppHyRqO-6TLtMtzsubaMuiir",
+      "name": "QuangNV_V1_1.0.8_R10A_BUILD_KetQua.zip",
+      "bytes": 2149842,
+      "sha256": "fa17bd5697f24c3b97345d962ca02da9cfbf7880b00c57ebe7340350881d549a",
+      "entries": 23,
+      "compile_exit": 0,
+      "markers": [
+        "QNV120_VBA_BUILD_PASS",
+        "QNV120_COMPILE_READBACK_COMPLETE"
+      ],
+      "dev_dotm_sha256": "1f41f4a657502ca4a88d6e38641104d480dca91ec586ff8bf86e0ab387990423",
+      "vba_project_sha256": "7c15c8c058333ab726957d9807dfc4a1fae1c564b1f59a2ae0486307cb27f74e",
+      "module1_stream_sha256": "65ab576a0b15cf0cb6a5b0022156bab7c634c1924bdac738e48d4cbc1a6cc7a4"
+    },
+    "verification": {
+      "id": "1ePbdIeVCWnTLyeo4hz_TF9fzAeW1Tt-7",
+      "name": "QuangNV_V1_1.0.8_R10A_FullSetup_Verification.json",
+      "bytes": 19528,
+      "sha256": "d7625d346daad65c7d5fceeb6b3771192662b76dcdbd430875591b4593f24e09",
+      "verified": true
+    },
+    "readback_report": {
+      "id": "1JPRqk4DEefs4UIrs96ZwKiW7rXlJBNAt",
+      "bytes": 2855,
+      "sha256": "c869bc761753f5d61d51f36ff6271afa67de54266b41dd528ab1e8b334ecc126"
+    },
+    "verification_summary": "Parent manifest 325/325, candidate 15/15, owner build CRC 23/23; 9/9 inputs and script exact. Native exported and embedded source normalized matches 6/6, literal text preserved; 39 stream inventory and 12/12 UserForm streams unchanged versus R10, ThisDocument attributes only. DOTM 40/41 parts identical; 38/38 embedded payloads and manifest verified against actual R10 and R10A EXEs, 37/38 payload bytes identical, 9/9 PE resources identical. Only Module1.bas, DOTM and manifest changed in 133 current files. Go Linux tests, Windows 386/amd64 vet, Windows 386 crossbuild pass, no network dependencies. Drive 5/5 SHA/size/parent/owner-only metadata match. Home DLL unchanged.",
+    "limits": "Unsigned private QA TEST, no native Word normalization or install/upgrade/rollback, no independent malware assessment or p-code equivalence. Earlier reported Kaspersky scan concerns R9B, not new EXE; prior Google warning not independently resolved. Keep normal protections. No official release, OTA, V2, AI or Analytics changes.",
+    "next": "Test R10A via Ribbon on copy of original two-document fixture, specifically prior HEADER_1, four legacy connector rules, complete normalization of both regions, page starts, preserve contents, sections, tables, bookmarks, single Undo/Redo, repeat/save/reopen, then single/2/3/N/Party regression. If failed, provide same-run progress.log with TT120_HEADER/HEADSAFE/LEGACY and later trace. R10 rollback. No further build required unless new source changes."
   }
 }
