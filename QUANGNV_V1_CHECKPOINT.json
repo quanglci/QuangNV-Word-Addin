@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves documents, closes Word, checks installer with normal protections and installs exact 1.0.8 Full Setup TEST if no warnings. Test all seven changes, especially real administrative and Party appendix cases with repeated normalization and Undo/Redo/Stop, all three commands still present in dedicated tab, compact dropdown/cards/footer and XPS preview, selected printer calibration and actual two-pass guidance using a small safe job. Preserve 1.0.7 R1 for rollback. No further C#/VBA build required unless a new correction is requested. Do not release OTA without explicit acceptance.",
-  "last_completed": "V1 1.0.8 Full Setup TEST packaged on exact 1.0.7 R1, verified CSharp/VBA native readback and all 38 embedded payloads; source, setup, report and combined result privately archived. Actual Word/print acceptance pending.",
+  "next": "Owner closes Word, runs VBA-only R1 BUILD TEST with normal protections unchanged and returns QuangNV_V1_1.0.8_R1_VBA_KetQua.zip including failure. Verify exact 10 input hashes, compile/readback and both synthetic fixture markers; if pass, integrate only new VBA project and version metadata into exact 1.0.8 Full Setup, preserve Home DLL. Native trial must reproduce actual supplied document and Party cases, multiple groups, Undo/Redo/Stop. No official release/OTA.",
+  "last_completed": "1.0.8 issue 01 persists in owner after-normalization DOCX; identified floating-shape guard conflict, verified local OOXML layout proof, saved R1 VBA-only candidate and build helper. Native compile/fixtures pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7064,7 +7064,8 @@
       "requirement": "Apply the entire post-signature appendix/table grouping and page-start rule to both V1 normalization paths. Recognize the appropriate signature and recipient patterns independently for each system; preserve each system's existing formatting profiles. Test both paths, including all group variants already recorded. No change to unrelated formatting or V2."
     },
     "implementation_record": "v1_1_0_8_full_setup_test_20261210",
-    "implementation_status": "COMPILED_AND_PACKAGED_TEST / WORD_RUNTIME_ACCEPTANCE_PENDING"
+    "implementation_status": "OWNER_REPORTED_STILL_FAILS_IN_1.0.8 / R1_SOURCE_CANDIDATE_NATIVE_PENDING",
+    "latest_correction_record": "v1_1_0_8_r1_anchored_appendix_source_candidate_20261210"
   },
   "v1_home_printer_icon_enlarge_requirement_20261210": {
     "date": "2026-12-10",
@@ -7317,5 +7318,59 @@
     "scope": "All seven requested groups packaged; only Home DLL, VBA project inside DOTM and version metadata changed. No other payload changes. Calibration profile needs one-time verified information per key; native Word determines icon slot.",
     "limits": "Unsigned TEST; native Word normalization both systems, actual post-signature appendix grouping, Ctrl+Z/Y/Stop, visual Ribbon enlargement, printer icons/dropdown, real preview, flicker, physical print, verified per-printer calibration/reload orientation, representative DPI and actual install/upgrade/rollback remain pending. No independent security assessment; no inherited Windows exe or installer executed in packaging environment. No official release or OTA, no V2/AI/Analytics change. Hash checks establish identity, not safety.",
     "next": "Owner saves documents, closes Word, checks installer with normal protections and installs exact 1.0.8 Full Setup TEST if no warnings. Test all seven changes, especially real administrative and Party appendix cases with repeated normalization and Undo/Redo/Stop, all three commands still present in dedicated tab, compact dropdown/cards/footer and XPS preview, selected printer calibration and actual two-pass guidance using a small safe job. Preserve 1.0.7 R1 for rollback. No further C#/VBA build required unless a new correction is requested. Do not release OTA without explicit acceptance."
+  },
+  "v1_1_0_8_r1_anchored_appendix_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R1",
+    "parent": "v1_1_0_8_full_setup_test_20261210",
+    "requirement": "v1_post_signature_appendix_requirement_20261210",
+    "status": "OWNER_CONFIRMED_REGRESSION_01 / SOURCE_FIX_CANDIDATE / VBA_ONLY_BUILD_TEST_READY / NATIVE_PENDING",
+    "owner_quote": "lỗi 1 này vẫn chưa sửa",
+    "evidence": {
+      "before_after": "Both supplied before and after DOCX parsed and local OOXML compared. After normalization has 2 rendered pages; footer on page 2 followed by heading+subtitle+note and data table. Signature 1x2, three caption paragraphs, a blank paragraph with a floating Line 61, data table 8x5. No pageBreakBefore or KeepWithNext in caption/anchor paragraphs. Original files not modified or archived to Drive/GitHub.",
+      "diagnosis": "TT108_MoveGroup applies TT_QNV_A05_CanRebuildRange to all caption paragraphs including the floating-line anchor. That guard rejects floating shapes even for property-only pagination. Concrete blocking condition identified in source and actual OOXML; no native runtime trace to prove sole failing branch.",
+      "local_layout_proof": "On an isolated copy of the after document added exactly 5 pagination properties (PageBreakBefore on heading, KeepWithNext on 4 paragraphs); other ZIP parts unchanged; document XML identical after removing added properties. LibreOffice rendered 3 pages, inspected all: signature page 2, complete caption/note/line/table page 3. Not actual Word or macro execution; no personal document or rendering archived."
+    },
+    "source": {
+      "id": "1a75exaJxeXZuCIjy_bfs4T0BXCPJec8l",
+      "url": "https://drive.google.com/file/d/1a75exaJxeXZuCIjy_bfs4T0BXCPJec8l/view",
+      "name": "QuangNV_V1_1.0.8_R1_Source_PATCH_REVIEW.zip",
+      "bytes": 240831,
+      "sha256": "496cb7922e02cb5a9f303acfc3ef2555c2c0388d1cef91908da2410ed69cb388",
+      "entries": 18,
+      "manifest_verified": 17
+    },
+    "module1": {
+      "old_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+      "new_sha256": "e615fc0f040921e418e41611157ca663aa171de5e443765579f4bd20a30a0be5",
+      "old_procedures": 735,
+      "unchanged": 733,
+      "changed": [
+        "TT_QNV_A05_AppendixBreak",
+        "TT108_MoveGroup"
+      ],
+      "added": [
+        "TT108_CanPaginate",
+        "TT108_AnchorSnapshot",
+        "TT108_AnchorsMatch",
+        "TT108_ContentPoint"
+      ],
+      "scope": "Use separate pagination-only guard, retaining existing field/content-control/inline/bookmark/revision/list safeguards; allow floating anchors without editing shapes, snapshot IDs/name/type/anchor bounds, compare text before/after, sample actual character positions, keep existing page verification, rollback and Stop/Undo transaction. Local optional TT108R1_APPENDIX_* phase trace without text. Both normalization paths use shared stage. All 8 other VBA files and CSharp unchanged."
+    },
+    "build": {
+      "id": "1RCN_XSvje7vnk0JJY1XLf0rQTBMaetR9",
+      "url": "https://drive.google.com/file/d/1RCN_XSvje7vnk0JJY1XLf0rQTBMaetR9/view",
+      "name": "QuangNV_V1_1.0.8_R1_VBA_BUILD_TEST.exe",
+      "bytes": 3420160,
+      "sha256": "6c1b0e424c92d912e97e676a585a08e10a21ba37b76feabbda44b372cb1b1f7c",
+      "inputs_verified": 10,
+      "verification": "Go vet Windows 386/amd64 and GUI386 crossbuild PASS. Native compile and fixtures NOT_RUN.",
+      "scope": "VBA compile/readback in new developer template; two synthetic Word COM fixtures ADMIN/PARTY with floating line anchored to blank before data table; verify page transition, text/line/anchor preservation, repeat pagination, one Undo/Redo. Fixtures exercise property operations, NOT actual product macro. No real documents included, no install/print/registration/persistent security policy change. Native result requires compile and both fixture PASS markers.",
+      "result_name": "QuangNV_V1_1.0.8_R1_VBA_KetQua.zip"
+    },
+    "folder_id": "1gCoFBgnG6zm6tN43HnwcR1EiopMPURh3",
+    "drive_verification": "2/2 SHA/size/parent/owner-only verified",
+    "limits": "No native Word runtime of product macro; exact reported branch remains unconfirmed without trace. Native compile and synthetic COM fixtures pending. Full Setup 1.0.8 R1 NOT_BUILT. 1.0.8 remains latest packaged TEST, not accepted for issue 01. No CSharp rebuild, no changes to other six items, V2/AI/Analytics/OTA.",
+    "next": "Owner closes Word, runs VBA-only R1 BUILD TEST with normal protections unchanged and returns QuangNV_V1_1.0.8_R1_VBA_KetQua.zip including failure. Verify exact 10 input hashes, compile/readback and both synthetic fixture markers; if pass, integrate only new VBA project and version metadata into exact 1.0.8 Full Setup, preserve Home DLL. Native trial must reproduce actual supplied document and Party cases, multiple groups, Undo/Redo/Stop. No official release/OTA."
   }
 }
