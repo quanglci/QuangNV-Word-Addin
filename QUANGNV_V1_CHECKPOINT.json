@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word and installs exact R6 Full Setup TEST under normal protections; no additional BUILD unless source correction. Test both failing DOCX on copies, first confirm TT114_PREFLIGHT_OK and TT114_PAGE_SETUP_OK, R6 detailed ASCII trace and actual success/ownership. Verify two/three/N blocks, Plans and optional number/date, full independent-format parity, old borders including terminal cell blank paragraphs, correct page starts, preserved content/tables/anchors/sections, repeat and one-step Ctrl+Z/Y and Stop; inspect saved-copy serialized XML only after Undo/Redo checks, never live WordOpenXML in transaction. Return progress.log and screenshot if failure. Verify ordinary-document and print regression and installation. Do not assume compile success equals Word acceptance. Retain unmet 15-20% print-width goal and R4/R5 rollback. No release/OTA before acceptance.",
+  "next": "Obtain clean source-only R6 development tree (VBA, C# print and Style callback/implementation dependencies and build manifests) from trusted existing development files, with provenance and expected hashes. Review exact source before limited patch; perform native build/readback and regression before private R7 setup. No further owner approval of the four fixes required.",
   "last_completed": "R6 private Full Setup TEST packaged on exact R5; owner native VBA compiler/readback verified, 38/38 embedded payloads, 37 byte-identical, only VBA project replaced in DOTM (40/41 parts unchanged), C# exact R5. 176/176 cumulative manifest, 3/3 private Drive files verified. Native Word and full parity pending. R5 print-width target still unmet and unchanged. No release/OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -8706,5 +8706,44 @@
     "drive_verification": "3/3 SHA/size/parent/owner-only verified; folder owner-only",
     "limits": "Unsigned private TEST. Native compiler log/readback verified, no product Word macro or installer runtime run here. COM paragraph/group border checks cannot prove direct serialized old border cleanup; mixed/unsupported borders or ambiguous structures may safely stop. Full-format parity, nine old borders including terminal cell paragraphs, correct page starts, one-step Undo/Redo/Stop, repeat, single-document regression, actual print and install/upgrade/rollback pending. R5 input width -3.33% at synthetic 125% DPI vs requested 15-20% remains unmet; R6 intentionally keeps entire C# and Home DLL byte-identical. No official release/OTA or V2/AI/Analytics changes. Keep R4/R5 rollback and normal protections.",
     "next": "Owner closes Word and installs exact R6 Full Setup TEST under normal protections; no additional BUILD unless source correction. Test both failing DOCX on copies, first confirm TT114_PREFLIGHT_OK and TT114_PAGE_SETUP_OK, R6 detailed ASCII trace and actual success/ownership. Verify two/three/N blocks, Plans and optional number/date, full independent-format parity, old borders including terminal cell blank paragraphs, correct page starts, preserved content/tables/anchors/sections, repeat and one-step Ctrl+Z/Y and Stop; inspect saved-copy serialized XML only after Undo/Redo checks, never live WordOpenXML in transaction. Return progress.log and screenshot if failure. Verify ordinary-document and print regression and installation. Do not assume compile success equals Word acceptance. Retain unmet 15-20% print-width goal and R4/R5 rollback. No release/OTA before acceptance."
+  },
+  "v1_1_0_8_r7_fourfix_owner_authorized_source_blocked_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R7 TEST",
+    "status": "OWNER_AUTHORIZED / REQUIREMENTS_AND_EVIDENCE_REVIEWED / SOURCE_ACCESS_BLOCKED / NO_SOURCE_CHANGES_OR_BUILD",
+    "parent": "v1_1_0_8_r6_no_live_wordopenxml_undo_full_setup_test_20261210",
+    "base": {
+      "archive_sha256": "938e57be0ddec32abcc75a64df3747d430dc4fac340c2860c041a5cfb8980453",
+      "module1_sha256": "3b83b6befbcdbac5aa7f005236f4edf90296ab2cf4329283795eb48ce3d1ad88"
+    },
+    "requirements": [
+      {
+        "id": "R7-01",
+        "scope": "Multi-document normalization",
+        "evidence": "R6 runtime traces detect three blocks; TT114_RULE_CHECK_paragraph_clear:False_err:0; r6multi_fail:BORDER_1; status 4; owned record at failure. Read-only DOCX inspection: 4 tables and nine single black bottom paragraph borders on empty paragraphs. Exact failing COM predicate not established.",
+        "acceptance": "Correct 2/3/N regions and optional metadata, full formatting, page start at each agency header, scoped old-border removal and safe replacement, preserve content/tables/anchors; one Undo/Redo, repeat/Stop; no live WordOpenXML in active Undo; do not suppress guards."
+      },
+      {
+        "id": "R7-02",
+        "scope": "Party document normalization Undo",
+        "evidence": "Owner reports Undo fails; supplied saved sample contains mispositioned LineTieuNguDang shape; mechanism not yet confirmed in current source.",
+        "acceptance": "One Ctrl+Z restores pre-normalization and one Ctrl+Y restores normalized text/lines and prior history; review Party line creation/replacement using proven UndoFix2 approach if compatible; protect administrative path."
+      },
+      {
+        "id": "R7-03",
+        "scope": "SmartPrint duplex",
+        "acceptance": "Remove mandatory calibration UI/gate; automatic duplex uses supported driver capability and long/short edge, manual duplex keeps two-pass plan and clear printer-specific or generic reinsertion instructions without required calibration. No unsupported automatic mode or silent downgrade. Preserve other print behavior."
+      },
+      {
+        "id": "R7-04",
+        "scope": "Clear Style formatting",
+        "acceptance": "Collapsed text cursor: whole main document including tables; explicit text selection: only selected scope, respecting Word paragraph-style semantics; preserve existing clearing behavior, contents, tables, images, other stories unless existing command supports them; one Undo/Redo, responsive without flicker; consistent existing Ribbon entrypoints."
+      }
+    ],
+    "verification": "Read-only reinspection of two supplied DOCX files and latest log; R6 Drive verification JSON SHA-256 matches checkpoint. No production source read in this turn.",
+    "blocker": "Exact cumulative R6 archive normal Drive download returned HTTP 403 cannotDownloadAbusiveFile again. No override or alternate acquisition of blocked artifact; no separate verified source-only R6 located in its two recorded folders. Need clean trusted development source for exact R6, not an installer or flagged archive.",
+    "preserve": "R6 remains latest packaged TEST, all earlier rollback versions, all unrelated functions; no V2/AI/Analytics/OTA or release change; prior unmet print width target remains tracked, not implicitly authorized as additional fix.",
+    "next": "Obtain clean source-only R6 development tree (VBA, C# print and Style callback/implementation dependencies and build manifests) from trusted existing development files, with provenance and expected hashes. Review exact source before limited patch; perform native build/readback and regression before private R7 setup. No further owner approval of the four fixes required.",
+    "privacy": "Do not upload raw documents or logs or their contents to GitHub."
   }
 }
