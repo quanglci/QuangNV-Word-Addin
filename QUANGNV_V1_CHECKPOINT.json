@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Keep R3 as latest packaged TEST, mark issue 02 failed acceptance. Focus next fix on verified header cell terminal blank paragraphs and actual serialized w:pBdr/shape inventory, preserving text and cell end markers and not modifying single-document code or unrelated tables. Diagnose Word COM boundary/paragraph vs cell border behavior on a minimal fixture; verify native save/reopen or Range.WordOpenXML readback and exactly one visible rule per intended target, before accepting or packaging next candidate. Compare both supplied documents, R3 repeat, single-document regressions and Undo/Redo/Stop. Request existing same-run progress.log or displayed outcome only if available; do not ask owner to repeat supplied source or general requirements. No new code/build in this diagnostic turn. V2/AI/Analytics/print/OTA unchanged.",
-  "last_completed": "Owner reports R3 compound normalization still unacceptable. Before/after XML and local render confirm both header widths correct and six new line anchors, but two old bottom borders remain in final empty cell paragraphs of attachment header, causing duplicate visible rules. Content preserved. Targeted correction and native regression pending.",
+  "next": "Implement R4 only after requirements are sufficiently specified, using exact R3 cumulative TEST baseline and narrowly scoped multi-region cleanup. Keep old single-document code and routing behavior, verify serialized rule inventory including terminal cell paragraphs, native Word rendering, repeat, Undo/Redo/Stop, and regression of previously passing documents before acceptance. Keep R3 rollback; preserve V2/AI/Analytics/print/OTA.",
+  "last_completed": "Owner confirmed R4 targeted official-rule cleanup for verified compound documents and mandatory preservation of ordinary single-document processing. Requirements recorded; no R4 source/build yet.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7786,5 +7786,23 @@
     },
     "next": "Keep R3 as latest packaged TEST, mark issue 02 failed acceptance. Focus next fix on verified header cell terminal blank paragraphs and actual serialized w:pBdr/shape inventory, preserving text and cell end markers and not modifying single-document code or unrelated tables. Diagnose Word COM boundary/paragraph vs cell border behavior on a minimal fixture; verify native save/reopen or Range.WordOpenXML readback and exactly one visible rule per intended target, before accepting or packaging next candidate. Compare both supplied documents, R3 repeat, single-document regressions and Undo/Redo/Stop. Request existing same-run progress.log or displayed outcome only if available; do not ask owner to repeat supplied source or general requirements. No new code/build in this diagnostic turn. V2/AI/Analytics/print/OTA unchanged.",
     "limits": "No R4 patch, compilation, installer or native Word execution created in this diagnostic turn. Other potential defects not ruled out. 01/03/04 not reclassified by this report."
+  },
+  "v1_1_0_8_r4_owner_rule_cleanup_isolation_requirement_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r3_owner_failure_duplicate_attachment_borders_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_CONFIRMED_R4_RULE_CLEANUP_AND_SINGLE_DOCUMENT_ISOLATION / REQUIREMENT_ONLY / IMPLEMENTATION_PENDING",
+    "owner_quotes": [
+      "tôi đề xuất thế này, cũng theo hướng xử lý là xóa hết dòng kẻ đi, rồi áp dòng kẻ chuẩn mới là đỡ lỗi nhất; các tiêu đề",
+      "nhưng đảm bảo ko ảnh hưởng đến các văn bản bình thường khác"
+    ],
+    "requirements": [
+      "Retain the previously working single-document dispatch and algorithms without applying the new cleanup there; do not broaden multi-document classification to ordinary single documents, including those with attachments without independent headers.",
+      "In confirmed multi-document regions, inventory and remove only identified official-format rules (including relevant terminal cell paragraph borders, existing verified shape rules and title/summary rules), then apply standard rules for each region. Do not remove unrelated table borders, content lines or unknown objects.",
+      "Before changing the document, validate scope, targets and replacement plan. Preserve the established UndoFix2 mechanism and atomic undo/rollback; stage new rules before deleting originals where needed for integrity, rather than forcing destructive delete-first if rollback cannot be verified. Check actual serialized border and logical shape inventories, repeat normalization and no duplicate visible rules.",
+      "Preserve all previously working formatting rules, page handling, administrative/Party profiles, print, AI, Ribbon, Undo/Redo, Stop, V2, Analytics and OTA. Require regression checks on existing single-document fixtures and native Word acceptance, not merely source equality or successful compilation."
+    ],
+    "qualification": "Owner's unfinished phrase 'các tiêu đề' does not specify further title changes; no new title-specific requirement inferred beyond existing rules. No guarantee of regression-free runtime until tested. No source modification, build, release or OTA this turn.",
+    "next": "Implement R4 only after requirements are sufficiently specified, using exact R3 cumulative TEST baseline and narrowly scoped multi-region cleanup. Keep old single-document code and routing behavior, verify serialized rule inventory including terminal cell paragraphs, native Word rendering, repeat, Undo/Redo/Stop, and regression of previously passing documents before acceptance. Keep R3 rollback; preserve V2/AI/Analytics/print/OTA."
   }
 }
