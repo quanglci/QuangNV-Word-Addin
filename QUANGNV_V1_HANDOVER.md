@@ -1095,3 +1095,7 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 ### Chốt lại yêu cầu 03 — nút in chỉ trên Home, gộp nhóm Thể thức Văn bản (10/12/2026)
 
 - Chủ dự án yêu cầu “bỏ tên tab nhỏ in Văn bản đi, gộp chung vào thành Thể thức Văn bản” và “icon in Văn bản chi có ở tab Home thôi, ko cần để trong tab Thể thức Văn bản”. Thay thế yêu cầu đồng bộ nút in trên hai tab trước đó. Nút in chỉ còn ở Home, gộp vào nhóm Thể thức Văn bản hiện có, bỏ nhóm in riêng và tên nhóm nhỏ phía dưới. Giữ icon máy in cam đậm có tờ giấy cam đã duyệt, nhãn nút `in Văn bản` dưới icon; phân biệt nhãn nút với tên nhóm đã bỏ. Bỏ instance nút in ở tab Thể thức Văn bản chuyên dụng, không xóa callback/chức năng in. Giữ nguyên các nút khác, thứ tự tương đối, cài đặt, hiệu chỉnh, xem trước và thuật toán in. Kiểm Ribbon thực tế x86/x64 và DPI, đúng chức năng khi click. Gộp vào yêu cầu 03 cùng lỗi 01–02, không tạo yêu cầu mới. Chưa sửa mã/build; giữ 1.0.8/R1, V2/AI/Analytics/OTA. Mốc `v1_1_0_8_print_home_only_group_confirmation_20261210`.
+
+## V1 — Yêu cầu 04 đợt sửa 1.0.8: đổi nhãn phạm vi trang in (10/12/2026)
+
+- Chủ dự án yêu cầu đổi chữ **Trang cần in** trong hộp in thành chính xác **In theo yêu cầu**. Chỉ đổi nhãn hiển thị, giữ ô nhập phạm vi trang, kiểm tra dữ liệu, ý nghĩa khi bỏ trống, xem trước, thuật toán in, bố cục và kích thước hộp hiện có. Kiểm nhãn dài hơn không bị cắt/chồng, giữ căn chỉnh tại các DPI đại diện. Gộp cùng yêu cầu 01–03. Chưa sửa nguồn/build/phát hành; không đổi V2/AI/Analytics/OTA. Mốc `v1_1_0_8_print_custom_range_label_requirement_20261210`.
