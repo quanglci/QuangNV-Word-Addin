@@ -54,12 +54,12 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_1.0.8_R4_FullSetup_Source_Handover_Compact.zip",
-    "drive_id": "1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE",
-    "bytes": 21270831,
-    "sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
-    "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
-    "role": "Latest packaged R4 cumulative private TEST source",
+    "name": "QuangNV_V1_1.0.8_R5_FullSetup_Source_Handover_Compact.zip",
+    "drive_id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+    "bytes": 21330520,
+    "sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+    "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+    "role": "Latest packaged R5 cumulative private TEST source; R4 parent retained",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word, runs exact R5 BUILD TEST EXE under normal security policy, returns QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip even if failed. Verify native input/output hashes, C# 25 callbacks and 6000+6000 planner parity/154 UI/49 expected native layout checks, VBA QNV113_VBA_BUILD_PASS and readback. Only then package private R5 FullSetup from exact R4 replacing verified DLL and VBA project; compare 38 payloads. Native acceptance on both failing fixtures, Plan+Plan, all metadata cases, page starts/rules/text/tables/full-format equivalence, repeat/Undo/Redo/Stop, single-doc regression, approved print layout/DPI and printing. No official release before acceptance.",
-  "last_completed": "R5 source candidate implemented on exact R4 and saved privately with build-only tool and verification report; 780/796 old VBA procedures identical, 19/19 structural model and two read-only fixture checks, 183/183 archive entries verified. Native C#/VBA compile and Word/printing acceptance pending; R4 remains latest packaged.",
+  "next": "Owner tests exact R5 Full Setup TEST under normal protections; no additional BUILD unless code corrections. Test copies of both failed DOCX, generic same/different types and Plan+Plan, optional number/date, page starts, scoped old borders and new rules, full formatting equivalence to single document, preserved text/tables/anchors/sections, repeat/Undo/Redo/Stop and ordinary-document regression. If failure return same-run progress.log and dialog incl TT113 region/phase. Test actual print dialog against approved demo, width target and DPI, print/calibration/manual duplex, install/upgrade/rollback. Retain unmet 15–20% target unless owner accepts actual visual result. Preserve R4 rollback; no release/OTA before acceptance.",
+  "last_completed": "R5 private Full Setup TEST packaged on exact R4, native compiler/readback verified, 38/38 embedded payloads, 36 unchanged, 197/197 cumulative manifest, Drive 3/3 verified. 125% DPI fixture width reduction 3.33%, requested 15–20% NOT met, right pane +27.66%, same window; native runtime and actual print acceptance pending. No official OTA or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,35 +131,105 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-10",
-    "version": "1.0.8 R4",
-    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_BUILD_READBACK_VERIFIED / RUNTIME_ACCEPTANCE_PENDING",
-    "parent": "v1_1_0_8_r4_scoped_multi_and_print_source_candidate_20261210",
-    "base": "v1_1_0_8_r3_scoped_multi_full_setup_test_20261210",
-    "folder_drive_id": "16U8uXXzBoZQ4brA0brKqrICFD-aisp7E",
+    "version": "1.0.8 R5",
+    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_CSHARP_VBA_COMPILER_READBACK_VERIFIED / WORD_RUNTIME_FULL_PARITY_AND_INPUT_WIDTH_TARGET_PENDING",
+    "parent": "v1_1_0_8_r5_generic_optional_metadata_compact_print_source_candidate_20261210",
+    "base": "v1_1_0_8_r4_scoped_multi_and_print_full_setup_test_20261210",
+    "folder_drive_id": "1sVAfCudKnHx2iki5bbtiLeCJZ4zD1eHM",
     "setup": {
-      "name": "QuangNV_Setup_1.0.8_R4_Universal_TEST.exe",
-      "id": "1O8QEvtyJCzjehbQcH6iGKqY4Fk4P8vEr",
-      "bytes": 34478592,
-      "sha256": "7bc1b2fe79f4a64c660bb0f2ca9005489e1f4e62395d4af40624957b6904c949",
-      "url": "https://drive.google.com/file/d/1O8QEvtyJCzjehbQcH6iGKqY4Fk4P8vEr/view"
+      "id": "1NAk7SPi_m_56BxtwX3NrubTWTeeaZbyR",
+      "name": "QuangNV_Setup_1.0.8_R5_Universal_TEST.exe",
+      "bytes": 34487808,
+      "sha256": "10d824453ddd044a62b51563213587bf8a7b4e60456a012f42e99a1c18b8d691",
+      "url": "https://drive.google.com/file/d/1NAk7SPi_m_56BxtwX3NrubTWTeeaZbyR/view",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 36,
+      "unsigned": true
     },
     "source": {
-      "name": "QuangNV_V1_1.0.8_R4_FullSetup_Source_Handover_Compact.zip",
-      "id": "1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE",
-      "bytes": 21270831,
-      "sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
-      "url": "https://drive.google.com/file/d/1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE/view",
-      "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57"
+      "id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+      "name": "QuangNV_V1_1.0.8_R5_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21330520,
+      "sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "url": "https://drive.google.com/file/d/12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI/view",
+      "entries": 198,
+      "manifest_verified": 197,
+      "current_tree_entries": 133,
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "verified": true
     },
     "verification": {
-      "name": "QuangNV_V1_1.0.8_R4_FullSetup_Verification.json",
-      "id": "18MNnZLqSS7SeWbHAz3rHkrjleLuMtcUh",
-      "bytes": 26224,
-      "sha256": "0adef65b4a6a13f17196935ab2d0100793db2481eb81fbe73b197ea02ef6f1dd",
-      "url": "https://drive.google.com/file/d/18MNnZLqSS7SeWbHAz3rHkrjleLuMtcUh/view"
+      "id": "1iydCAZeOmLNLt-ZFfAH3yERD1sGWOpGX",
+      "name": "QuangNV_V1_1.0.8_R5_FullSetup_Verification.json",
+      "bytes": 26625,
+      "sha256": "1915860d4a5f8c5add59056c0a14d5d1a194300d7e305a67304932d655a86c88",
+      "url": "https://drive.google.com/file/d/1iydCAZeOmLNLt-ZFfAH3yERD1sGWOpGX/view",
+      "verified": true
     },
-    "verification_summary": "Prior packaging turn verified owner C# x86/x64 and VBA compile results, 23 C# and 10 VBA input hashes, six VBA source components, twelve unchanged form streams, 25 callbacks, 6000 print plans/parity per architecture, 154 UI and 45 layout checks. Both installers 38/38 embedded payloads verified, 36 unchanged; only Home DLL and DOTM VBA project changed, 40/41 DOTM parts unchanged. Go test/vet/crossbuild passed. Private Drive three files and folder readback confirmed sizes, SHA-256, correct parent and owner-only permissions. This entry reconciles the previous packaging turn whose GitHub update did not finish.",
-    "limits": "Private unsigned TEST; compile and synthetic tests are not Word runtime/full formatting compliance, print/DPI/physical printer or installer acceptance. Existing scope limitations of R4 source remain. Keep R3 for rollback. No release, OTA, V2, AI or Analytics changes."
+    "combined_build_readback": {
+      "name": "QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip",
+      "bytes": 2002901,
+      "sha256": "0f43100ab718cf9f00d8cf9158fa2512916839847e7aaef09d710427439d0e37",
+      "entries": 5,
+      "csharp_entries": 8,
+      "vba_entries": 13,
+      "location": "Original ZIP inside private cumulative source evidence",
+      "verified": true
+    },
+    "csharp_readback": {
+      "input_hashes": 23,
+      "output_hashes": 1,
+      "dll": {
+        "bytes": 386048,
+        "sha256": "19e53713c4f4b53ea0c2f6f70e375dcd3df7344c9941ceea6a17c1b1d09a0f27",
+        "managed": "IL-only AnyCPU"
+      },
+      "audit": "25 callbacks, zero added, COM identity/Ribbon/exported types unchanged on x86/x64",
+      "tests_each_arch": "6000 plans, 6000 parity, 154 UI, 49 layout PASS",
+      "layout": {
+        "dpi": 125,
+        "dialog_px": [
+          722,
+          392
+        ],
+        "r4": {
+          "input": 180,
+          "left": 406,
+          "right": 282,
+          "preview_height": 183
+        },
+        "r5": {
+          "input": 174,
+          "left": 328,
+          "right": 360,
+          "preview_width": 352,
+          "preview_height": 200
+        },
+        "input_reduction_pct": 3.33,
+        "right_pane_increase_pct": 27.66,
+        "preview_height_increase_pct": 9.29,
+        "requested_width_target": "NOT_MET_IN_SYNTHETIC_FIXTURE",
+        "note": "Measured directly from archived R4/R5 native logs; all three lower edges Y772 in initial/copies/A5 duplex. Live Word rendered-page size unverified."
+      },
+      "labels": "New label in theo số trang and title found in DLL; old label only used in baseline width measurement; CS0618 also in baseline."
+    },
+    "vba_readback": {
+      "input_hashes": 10,
+      "output_hashes": 10,
+      "log": "QNV113_VBA_BUILD_PASS / COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "source_components": 6,
+      "form_streams_identical": 12,
+      "stream_inventory_same": true,
+      "this_document": "attributes only",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "vba_project_sha256": "87accc6a66570f472f195031cf7d3bbc2eea78cff273a22f906e306a7698c77a"
+    },
+    "verification_summary": "R4 archive 147/147, R5 candidate 183/183 manifest, CRC and exact prior installer verified. 23 C#,10 VBA input; 1 C#,10 VBA output hashes. Six normalized exports and decompressed source streams match; 12 form streams unchanged; 133 candidate current files, only Module1, SmartPrint, BASE_SmartPrint and C# input manifest changed. Go test Linux, vet Win386/amd64, GUI386 crossbuild PASS. Both EXEs 38/38 embedded payloads and manifest verified; 36 unchanged, only Home DLL and DOTM changed (40/41 DOTM parts unchanged, only VBA project). All 9 PE resources equal. Source 197/197 manifest, 133 current tree files. Folder and 3/3 Drive files verified owner-only, size, SHA-256 and parent.",
+    "drive_verification": "3/3 SHA/size/parent/owner-only confirmed",
+    "limits": "Unsigned private TEST only. No Word native runtime/full formatting parity, line/page cleanup, repeat/Undo/Redo/Stop, single-document regression, real DPI/printing or install/upgrade/rollback verified. R5 expanded verified one-row two-cell header with recognizable caption/body; unsupported/ambiguous structures may stop. Fixture at 125% DPI measured input width 180->174 px (-3.33%), does NOT meet target 15–20%; right pane 282->360 (+27.66%), preview height 183->200, same 722x392 window. Live Word visual target remains pending. No independent security assessment; normal protections remain. No official release, OTA, V2, AI or Analytics changes. Preserve R4 rollback.",
+    "next": "Owner tests exact R5 Full Setup TEST under normal protections; no additional BUILD unless code corrections. Test copies of both failed DOCX, generic same/different types and Plan+Plan, optional number/date, page starts, scoped old borders and new rules, full formatting equivalence to single document, preserved text/tables/anchors/sections, repeat/Undo/Redo/Stop and ordinary-document regression. If failure return same-run progress.log and dialog incl TT113 region/phase. Test actual print dialog against approved demo, width target and DPI, print/calibration/manual duplex, install/upgrade/rollback. Retain unmet 15–20% target unless owner accepts actual visual result. Preserve R4 rollback; no release/OTA before acceptance."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -708,20 +778,31 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-10",
-    "version": "1.0.8 R4",
-    "status": "CUMULATIVE_FULL_SETUP_TEST_ARCHIVED",
-    "folder_drive_id": "16U8uXXzBoZQ4brA0brKqrICFD-aisp7E",
+    "version": "1.0.8 R5",
+    "status": "CUMULATIVE_FULL_SETUP_TEST_CURRENT_SOURCE_ARCHIVED_COMPACT",
+    "folder_drive_id": "1sVAfCudKnHx2iki5bbtiLeCJZ4zD1eHM",
     "archive": {
+      "id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+      "name": "QuangNV_V1_1.0.8_R5_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21330520,
+      "sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "url": "https://drive.google.com/file/d/12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI/view",
+      "entries": 198,
+      "manifest_verified": 197,
+      "current_tree_entries": 133,
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "verified": true,
+      "drive_id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+      "crc": "PASS"
+    },
+    "parent_archive": {
       "name": "QuangNV_V1_1.0.8_R4_FullSetup_Source_Handover_Compact.zip",
       "id": "1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE",
-      "bytes": 21270831,
       "sha256": "1f99e4bdd154a3e425e6727395e66dc0d032c5ee09a58555f059ffe1f36adf0e",
-      "url": "https://drive.google.com/file/d/1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE/view",
-      "module1_sha256": "66b1860719ece690250da62202c95b33985459a6927fce49325bd8aa2eaedb57",
-      "drive_id": "1Kk1JP3QtOiK2thjSejBOkotkKl4JoKlE"
+      "bytes": 21270831
     },
-    "drive_verification": "3/3 metadata SHA-256, bytes, parent, owner-only previously verified",
-    "limits": "Private unsigned TEST; compile and synthetic tests are not Word runtime/full formatting compliance, print/DPI/physical printer or installer acceptance. Existing scope limitations of R4 source remain. Keep R3 for rollback. No release, OTA, V2, AI or Analytics changes."
+    "drive_verification": "3/3 SHA/size/parent/owner-only confirmed",
+    "limits": "Unsigned private TEST only. No Word native runtime/full formatting parity, line/page cleanup, repeat/Undo/Redo/Stop, single-document regression, real DPI/printing or install/upgrade/rollback verified. R5 expanded verified one-row two-cell header with recognizable caption/body; unsupported/ambiguous structures may stop. Fixture at 125% DPI measured input width 180->174 px (-3.33%), does NOT meet target 15–20%; right pane 282->360 (+27.66%), preview height 183->200, same 722x392 window. Live Word visual target remains pending. No independent security assessment; normal protections remain. No official release, OTA, V2, AI or Analytics changes. Preserve R4 rollback."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -770,7 +851,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r5_generic_optional_metadata_compact_print_source_candidate_20261210",
+  "latest_v1_pending_source_review": "v1_1_0_8_r5_generic_optional_metadata_compact_print_full_setup_test_20261210",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -3973,7 +4054,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_8_r4_scoped_multi_and_print_full_setup_test_20261210",
+  "latest_compiled_test_history": "v1_1_0_8_r5_generic_optional_metadata_compact_print_full_setup_test_20261210",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -8168,5 +8249,107 @@
     },
     "limitations": "No native C# or VBA compilation, Word/COM runtime, actual 9-border cleanup, formatting parity, DPI or print regression. Second R4 failure's exact runtime stage unknown. Expanded path remains verified one-row two-cell official header plus recognizable named caption/body; paragraph or multi-row headers, title-less correspondence, special objects, complex footer and incompatible profiles need further coverage; do not claim all formats or full legal compliance. Target 18% shrink subject to readability and actual DPI. No FullSetup R5, no release/OTA, no V2/AI/Analytics changes.",
     "next": "Owner closes Word, runs exact R5 BUILD TEST EXE under normal security policy, returns QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip even if failed. Verify native input/output hashes, C# 25 callbacks and 6000+6000 planner parity/154 UI/49 expected native layout checks, VBA QNV113_VBA_BUILD_PASS and readback. Only then package private R5 FullSetup from exact R4 replacing verified DLL and VBA project; compare 38 payloads. Native acceptance on both failing fixtures, Plan+Plan, all metadata cases, page starts/rules/text/tables/full-format equivalence, repeat/Undo/Redo/Stop, single-doc regression, approved print layout/DPI and printing. No official release before acceptance."
+  },
+  "v1_1_0_8_r5_generic_optional_metadata_compact_print_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R5",
+    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_CSHARP_VBA_COMPILER_READBACK_VERIFIED / WORD_RUNTIME_FULL_PARITY_AND_INPUT_WIDTH_TARGET_PENDING",
+    "parent": "v1_1_0_8_r5_generic_optional_metadata_compact_print_source_candidate_20261210",
+    "base": "v1_1_0_8_r4_scoped_multi_and_print_full_setup_test_20261210",
+    "folder_drive_id": "1sVAfCudKnHx2iki5bbtiLeCJZ4zD1eHM",
+    "setup": {
+      "id": "1NAk7SPi_m_56BxtwX3NrubTWTeeaZbyR",
+      "name": "QuangNV_Setup_1.0.8_R5_Universal_TEST.exe",
+      "bytes": 34487808,
+      "sha256": "10d824453ddd044a62b51563213587bf8a7b4e60456a012f42e99a1c18b8d691",
+      "url": "https://drive.google.com/file/d/1NAk7SPi_m_56BxtwX3NrubTWTeeaZbyR/view",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 36,
+      "unsigned": true
+    },
+    "source": {
+      "id": "12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI",
+      "name": "QuangNV_V1_1.0.8_R5_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21330520,
+      "sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "url": "https://drive.google.com/file/d/12NUIOw1fOK__jwRrMahEl1wXoMpqfVmI/view",
+      "entries": 198,
+      "manifest_verified": 197,
+      "current_tree_entries": 133,
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "verified": true
+    },
+    "verification": {
+      "id": "1iydCAZeOmLNLt-ZFfAH3yERD1sGWOpGX",
+      "name": "QuangNV_V1_1.0.8_R5_FullSetup_Verification.json",
+      "bytes": 26625,
+      "sha256": "1915860d4a5f8c5add59056c0a14d5d1a194300d7e305a67304932d655a86c88",
+      "url": "https://drive.google.com/file/d/1iydCAZeOmLNLt-ZFfAH3yERD1sGWOpGX/view",
+      "verified": true
+    },
+    "combined_build_readback": {
+      "name": "QuangNV_V1_1.0.8_R5_BUILD_KetQua.zip",
+      "bytes": 2002901,
+      "sha256": "0f43100ab718cf9f00d8cf9158fa2512916839847e7aaef09d710427439d0e37",
+      "entries": 5,
+      "csharp_entries": 8,
+      "vba_entries": 13,
+      "location": "Original ZIP inside private cumulative source evidence",
+      "verified": true
+    },
+    "csharp_readback": {
+      "input_hashes": 23,
+      "output_hashes": 1,
+      "dll": {
+        "bytes": 386048,
+        "sha256": "19e53713c4f4b53ea0c2f6f70e375dcd3df7344c9941ceea6a17c1b1d09a0f27",
+        "managed": "IL-only AnyCPU"
+      },
+      "audit": "25 callbacks, zero added, COM identity/Ribbon/exported types unchanged on x86/x64",
+      "tests_each_arch": "6000 plans, 6000 parity, 154 UI, 49 layout PASS",
+      "layout": {
+        "dpi": 125,
+        "dialog_px": [
+          722,
+          392
+        ],
+        "r4": {
+          "input": 180,
+          "left": 406,
+          "right": 282,
+          "preview_height": 183
+        },
+        "r5": {
+          "input": 174,
+          "left": 328,
+          "right": 360,
+          "preview_width": 352,
+          "preview_height": 200
+        },
+        "input_reduction_pct": 3.33,
+        "right_pane_increase_pct": 27.66,
+        "preview_height_increase_pct": 9.29,
+        "requested_width_target": "NOT_MET_IN_SYNTHETIC_FIXTURE",
+        "note": "Measured directly from archived R4/R5 native logs; all three lower edges Y772 in initial/copies/A5 duplex. Live Word rendered-page size unverified."
+      },
+      "labels": "New label in theo số trang and title found in DLL; old label only used in baseline width measurement; CS0618 also in baseline."
+    },
+    "vba_readback": {
+      "input_hashes": 10,
+      "output_hashes": 10,
+      "log": "QNV113_VBA_BUILD_PASS / COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "source_components": 6,
+      "form_streams_identical": 12,
+      "stream_inventory_same": true,
+      "this_document": "attributes only",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "vba_project_sha256": "87accc6a66570f472f195031cf7d3bbc2eea78cff273a22f906e306a7698c77a"
+    },
+    "verification_summary": "R4 archive 147/147, R5 candidate 183/183 manifest, CRC and exact prior installer verified. 23 C#,10 VBA input; 1 C#,10 VBA output hashes. Six normalized exports and decompressed source streams match; 12 form streams unchanged; 133 candidate current files, only Module1, SmartPrint, BASE_SmartPrint and C# input manifest changed. Go test Linux, vet Win386/amd64, GUI386 crossbuild PASS. Both EXEs 38/38 embedded payloads and manifest verified; 36 unchanged, only Home DLL and DOTM changed (40/41 DOTM parts unchanged, only VBA project). All 9 PE resources equal. Source 197/197 manifest, 133 current tree files. Folder and 3/3 Drive files verified owner-only, size, SHA-256 and parent.",
+    "drive_verification": "3/3 SHA/size/parent/owner-only confirmed",
+    "limits": "Unsigned private TEST only. No Word native runtime/full formatting parity, line/page cleanup, repeat/Undo/Redo/Stop, single-document regression, real DPI/printing or install/upgrade/rollback verified. R5 expanded verified one-row two-cell header with recognizable caption/body; unsupported/ambiguous structures may stop. Fixture at 125% DPI measured input width 180->174 px (-3.33%), does NOT meet target 15–20%; right pane 282->360 (+27.66%), preview height 183->200, same 722x392 window. Live Word visual target remains pending. No independent security assessment; normal protections remain. No official release, OTA, V2, AI or Analytics changes. Preserve R4 rollback.",
+    "next": "Owner tests exact R5 Full Setup TEST under normal protections; no additional BUILD unless code corrections. Test copies of both failed DOCX, generic same/different types and Plan+Plan, optional number/date, page starts, scoped old borders and new rules, full formatting equivalence to single document, preserved text/tables/anchors/sections, repeat/Undo/Redo/Stop and ordinary-document regression. If failure return same-run progress.log and dialog incl TT113 region/phase. Test actual print dialog against approved demo, width target and DPI, print/calibration/manual duplex, install/upgrade/rollback. Retain unmet 15–20% target unless owner accepts actual visual result. Preserve R4 rollback; no release/OTA before acceptance."
   }
 }
