@@ -9935,5 +9935,72 @@
     },
     "implementation": "Preserve previous native CR+EOC path; TT122_CellTerminalMark fallback checks exact physical cell, row marker/next-cell boundary, unique paragraph membership and directly read literal suffix at one or two positions. TT122_BorderMark shared by read/clear. No text removal, no relaxing integrity checks; added final_text/final_structure and verify phase traces. Separate read-only Word COM reference probe before build, selects local two-document sample, excludes active/external-linked ZIP content, disables document macros/link updates during probe and restores settings, verifies original SHA before/after, logs numeric geometry only. Build stops and archives report if probe fails. Probe tests header geometry, not full normalization. No C#/DLL/in/AI/Style/V2/Analytics/OTA change.",
     "next": "Run Build_R10C.cmd in permitted existing Word developer environment, select local sample, return QuangNV_V1_1.0.8_R10C_BUILD_KetQua.zip even if probe fails. Require QNV122_NATIVE_CELL_PROBE_PASS, FIXTURE_UNCHANGED_SHA256, QNV122_VBA_BUILD_PASS and QNV122_COMPILE_READBACK_COMPLETE before packaging. No native probe/compile/full Word normalization yet. R10B remains latest packaged QA TEST but failed owner fixture; R10A rollback. Preserve normal protections, no release/OTA. Do not upload original DOCX/log."
+  },
+  "v1_1_0_8_r10c_cell_terminal_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R10C",
+    "parent": "v1_1_0_8_r10c_cell_terminal_native_probe_source_candidate_20261210",
+    "status": "OWNER_NATIVE_CELL_PROBE_PASS / VBA_COMPILE_READBACK_PASS / PRIVATE_QA_FULL_SETUP_PACKAGED / LIVE_NORMALIZATION_PENDING",
+    "base": "R10B source SHA256 204c8d68a6cfccf339fc84a614e242c2dddba4d0511744afcff56062460a8b79; R10B EXE 43841596db48747b9d8a018c1d374ec97da1731747f102e6691c79f1374e1857",
+    "native_probe": {
+      "fixture_sha256": "44877a9f9e424ea8a371abe4006651a26a89e439c73bf242e40fe44ead844e33",
+      "reported_unchanged": true,
+      "read_only": true,
+      "headers": 2,
+      "cells": 6,
+      "paragraphs": 20,
+      "alternate": 1,
+      "detail": "T=4 R=1 C=1 P=5 LAST_START_DELTA=-1 LAST_END_DELTA=0 MARK_POS=1 EMPTY=True",
+      "markers": [
+        "QNV122_NATIVE_CELL_PROBE_PASS",
+        "FIXTURE_UNCHANGED_SHA256"
+      ],
+      "limit": "Reference Word COM geometry probe only; not full product normalization."
+    },
+    "build": {
+      "id": "1DHButqvQQ8spx6wRZ-CZ-fsEPQ5sWYRA",
+      "bytes": 2169451,
+      "sha256": "f14eaa123b342485c2e0bbdb16fad8f947fd5f987cfe955c7abb852fb31e6902",
+      "entries": 24,
+      "compile_exit": 0,
+      "markers": [
+        "QNV122_VBA_BUILD_PASS",
+        "QNV122_COMPILE_READBACK_COMPLETE"
+      ],
+      "dev_dotm_sha256": "f63478b9285024a523cc222644499ad563b96c26bfa6961f6aa618971470037c",
+      "vba_project_sha256": "86bcc7ffbedc51f91d8d63c95da76f0457a1f8fc090753528cbc18e6b02c0391"
+    },
+    "setup": {
+      "id": "15iEY91UB9eHpvwSKBcJfAtFYyASLH2uX",
+      "name": "QuangNV_Setup_1.0.8_R10C_Universal_TEST.exe",
+      "bytes": 34562048,
+      "sha256": "ad3300e5291cce4d923784abfde03bf218b185de7c56f924d0381f8fedd1cad8",
+      "url": "https://drive.google.com/file/d/15iEY91UB9eHpvwSKBcJfAtFYyASLH2uX/view",
+      "payloads": 38,
+      "unchanged_payloads": 37,
+      "unsigned": true
+    },
+    "source": {
+      "id": "1iFrNqnAOQ5NJVLBPwDvS4IPh_YwLyhr2",
+      "name": "QuangNV_V1_1.0.8_R10C_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 39987328,
+      "sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+      "manifest_verified": 404,
+      "module1_sha256": "017e11324f7df0bc9d009fd50a71ef6a5fd91543d11362f401b985936c031629"
+    },
+    "verification": {
+      "id": "1WH7rCP8EYBOZi7qEuDo2jkxw9wN5heK3",
+      "bytes": 19645,
+      "sha256": "8a3a489eb0b22be870c3bcd14b86316b99892ec2fc563f56ef63d4c460922a67"
+    },
+    "readback_report": {
+      "id": "1m81aIY5wLPxH-2N4Eyr3x80xheo-8te9",
+      "bytes": 3205,
+      "sha256": "cd5e2b11f5854dee6eae52f041dea70d77a59a25fb94a74d210f07392699ebc0"
+    },
+    "verification_summary": "Parent manifest 377/377, candidate 16/16, build CRC 24/24, source inputs 9/9 and VBS exact, exported and embedded VBA code 6/6 normalized source matches, 12/12 UserForm streams unchanged, 39 stream inventory, DOTM 40/41 parts identical, 38/38 installer payloads verified and 37/38 unchanged, 9/9 PE resources unchanged. Go Linux test, Windows 386/amd64 vet and 386 crossbuild pass. Drive 5/5 hash/size/parent/owner-only verified.",
+    "owner_message": "Owner said normalization of a file worked but message ended mid-phrase 'nhưng bấn xó'; exact action, result and tested version unknown. No new issue fix inferred or made.",
+    "limits": "Unsigned private QA TEST. Read-only probe and compile do not prove full Word normalization, Undo/Redo or install/rollback. Prior reported Kaspersky result concerned R9B, not R10C; no independent malware assessment, prior provider warning not independently resolved. No official release, OTA, V2 or other changes.",
+    "next": "Clarify owner's incomplete report about pressing a button. Test R10C on copies of both fixtures, full normalization, one Ctrl+Z/Y, repeat/save/reopen, earlier single/2/3/N and Party regressions. If failure use same-run progress.log. R10C latest packaged QA TEST, R10B rollback. No new source changes since candidate."
   }
 }
