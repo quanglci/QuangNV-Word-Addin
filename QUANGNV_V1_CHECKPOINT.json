@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word, runs VBA-only R1 BUILD TEST with normal protections unchanged and returns QuangNV_V1_1.0.8_R1_VBA_KetQua.zip including failure. Verify exact 10 input hashes, compile/readback and both synthetic fixture markers; if pass, integrate only new VBA project and version metadata into exact 1.0.8 Full Setup, preserve Home DLL. Native trial must reproduce actual supplied document and Party cases, multiple groups, Undo/Redo/Stop. No official release/OTA.",
-  "last_completed": "1.0.8 issue 01 persists in owner after-normalization DOCX; identified floating-shape guard conflict, verified local OOXML layout proof, saved R1 VBA-only candidate and build helper. Native compile/fixtures pending.",
+  "next": "Expand VBA pagination-only candidate on exact 1.0.8 source and preserve R1 floating-anchor safeguards. Existing R1 build helper does not cover new text-only case; do not treat its fixture pass as acceptance of new scope. Revise candidate/build fixture set before integration; keep existing installer and old R1 package unchanged. No C# rebuild, V2, AI, Analytics, OTA or official release.",
+  "last_completed": "Recorded additional issue 01: a text-only appended regulation remains below the signature in supplied DOCX. Read-only OOXML inspection confirms missing boundary. Expanded both administrative/Party scope; source correction pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7372,5 +7372,26 @@
     "drive_verification": "2/2 SHA/size/parent/owner-only verified",
     "limits": "No native Word runtime of product macro; exact reported branch remains unconfirmed without trace. Native compile and synthetic COM fixtures pending. Full Setup 1.0.8 R1 NOT_BUILT. 1.0.8 remains latest packaged TEST, not accepted for issue 01. No CSharp rebuild, no changes to other six items, V2/AI/Analytics/OTA.",
     "next": "Owner closes Word, runs VBA-only R1 BUILD TEST with normal protections unchanged and returns QuangNV_V1_1.0.8_R1_VBA_KetQua.zip including failure. Verify exact 10 input hashes, compile/readback and both synthetic fixture markers; if pass, integrate only new VBA project and version metadata into exact 1.0.8 Full Setup, preserve Home DLL. Native trial must reproduce actual supplied document and Party cases, multiple groups, Undo/Redo/Stop. No official release/OTA."
+  },
+  "v1_post_signature_all_content_scope_20261210": {
+    "date": "2026-12-10",
+    "base": "v1_1_0_8_full_setup_test_20261210",
+    "prior_candidate": "v1_1_0_8_r1_anchored_appendix_source_candidate_20261210",
+    "requirement_id": "01",
+    "status": "OWNER_REPORTED_ADDITIONAL_NON_TABLE_FAILURE / SCOPE_EXPANDED / IMPLEMENTATION_PENDING",
+    "owner_quote": "các phần dưới chữ ký thì yêu cầu đẩy về đầu trang mới",
+    "scope": [
+      "Hành chính",
+      "Đảng (interpreted from earlier explicit scope confirmation and current typo)"
+    ],
+    "evidence": "Local read-only OOXML inspection of newly supplied DOCX: first top-level table is heading; second is one-row/two-column recipient/signature table, then a blank paragraph, independent regulation heading, two subtitle paragraphs, two accompanying-decision note paragraphs, chapter and articles. No later top-level table, no page break or pageBreakBefore at regulation heading; parsed page 2 contains both signature and regulation. An existing explicit page break precedes the signature table; preserve it. No user file/body uploaded or stored in repository.",
+    "requirement": "After the complete recognized main-document recipient/signature block, every independent appended document or group must begin at the top of a new page, including regulations, rules, instructions, annexes, lists, forms, tables, plans and other text-only or untitled appended material. No requirement for a following data table or a fixed heading keyword. Keep the signature, recipient list, signer name, signature/stamp and associated objects together. Ignore purely blank trailing paragraphs. Begin at the first meaningful attached heading/content and keep heading/subtitle/accompanying note/initial content together; long text/tables flow naturally. Each genuinely independent appended group starts on a new page; do not split each chapter/article/paragraph or each table of one attachment into a new page. Preserve existing breaks, sections, page numbering, text, table geometry, shapes/anchors, formatting profiles and one Undo/Redo/Stop; no duplicate blank page on repeat. Avoid mistaking main-body or nested-table text or signature components for appended material. Apply both administrative and Party paths.",
+    "acceptance": [
+      "Reproduce supplied non-table structure: signature on page N, complete regulation heading/subtitles/accompanying note at start of page N+1, chapters/articles flow naturally.",
+      "Also reproduce prior anchored-line table group, text-only and untitled attachments, multiple independent groups, existing page break, no attachment, body tables, paragraph and table signatures, Party and administrative variants.",
+      "Native Word product macro, repeated normalization, Undo/Redo and Stop; preserve text, objects and existing breaks."
+    ],
+    "next": "Expand VBA pagination-only candidate on exact 1.0.8 source and preserve R1 floating-anchor safeguards. Existing R1 build helper does not cover new text-only case; do not treat its fixture pass as acceptance of new scope. Revise candidate/build fixture set before integration; keep existing installer and old R1 package unchanged. No C# rebuild, V2, AI, Analytics, OTA or official release.",
+    "limits": "New file inspected; no production source change, native run, build or Full Setup performed in this requirement-recording step."
   }
 }
