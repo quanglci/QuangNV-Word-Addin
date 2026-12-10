@@ -9599,5 +9599,31 @@
     },
     "next": "No rebuild necessary. R9B cumulative FullSetup archive previously returned provider 403 cannotDownloadAbusiveFile; do not attempt to bypass, retrieve blocked bytes or replace protections. Need an approved accessible verified installer baseline and assessment of provider warning before packaging. R10 not packaged; R9B remains latest packaged QA TEST, R8 rollback. Actual Word Ribbon normalization, two-region fixture, pages, content/tables, Party, Undo/Redo, save/reopen and existing functions still pending. No release/OTA/V2/AI/Analytics changes.",
     "limits": "No executable or macro run by assistant, no p-code equivalence or independent security determination, no native Word runtime acceptance."
+  },
+  "v1_1_0_8_r10_owner_uploaded_r9b_base_integrity_verified_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10_native_compile_readback_verified_20261210",
+    "status": "OWNER_UPLOADED_R9B_BASE / READ_ONLY_INTEGRITY_PASS / PROVIDER_WARNING_UNRESOLVED / NO_NEW_INSTALLER",
+    "base": {
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 30206502,
+      "sha256": "4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+      "crc": "PASS",
+      "archive_entries": 301,
+      "manifest_verified": 300,
+      "payload_manifest_verified": 38,
+      "payload_pe_count": 15,
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "home_dll_sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781"
+    },
+    "r10_build": {
+      "bytes": 2137014,
+      "sha256": "44a8f1aa621bc02b67b90878741e829f0d97c4ba88736c1f632f35086518d8c8",
+      "entries": 23,
+      "crc": "PASS",
+      "prior_compile": "PASS; no rebuild"
+    },
+    "limits": "Owner uploaded the exact archive previously blocked by Google Drive cannotDownloadAbusiveFile. Hash and manifest establish provenance/integrity, not safety. Contains 15 inherited PE files; no independent AV or malware clearance available here. Read-only ZIP inspection only; no inherited program or script executed, no executable repackaging, no upload or distribution of the flagged archive.",
+    "next": "Resolve provider warning through approved security review of exact inherited payload and baseline, e.g. owner/IT scan results and provenance verification. Preserve existing R10 source and compiled readback, R9B packaged QA TEST/R8 rollback references and normal protections. Do not rebuild R10 merely for this blocker; no new setup, runtime acceptance, release or OTA."
   }
 }
