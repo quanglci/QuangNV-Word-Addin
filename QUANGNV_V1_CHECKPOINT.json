@@ -9702,5 +9702,30 @@
     },
     "next": "Obtain same-run progress.log at %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially latest NORMALIZE UNDO with r7multi_fail/r7multi_err and TT118/TT119 traces. Determine exact phase before another production patch; test copy and verify one-step Undo/Redo, avoid overwriting original after partial formatting. No repeat fixture/build requested. R10 remains latest packaged QA TEST but failed this owner trial; R9B rollback, no official/OTA/V2/AI/Analytics changes.",
     "limits": "Read-only source and DOCX inspection only. No source change or packaging. Original document and screenshot not uploaded to GitHub."
+  },
+  "v1_1_0_8_r10a_legacy_header_rule_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10_owner_normalization_failed_20261210",
+    "status": "R10_RUNTIME_LOG_DIAGNOSED / R10A_SOURCE_CANDIDATE_STATIC_PASS / NATIVE_BUILD_PENDING",
+    "evidence": {
+      "latest_runs": [
+        "20:43:23",
+        "20:43:27"
+      ],
+      "trace": "TT113_PLAN two MAIN regions; TT118_MULTI_BEGIN_2; r7multi_fail:HEADER_1; r7multi_err:0; NORMALIZE STATUS 4; text8:OK; Undo end:CLOSED",
+      "interpretation": "Boundary discovery reached two MAIN regions. Failure at header 1 preflight; exact native predicate not traced in R10. Source and original fixture reveal incompatibility: four Word default-name Straight Connector lines, whereas TT111_HeadSafe and TT111_Inspect require QuangNV role names. Earlier final_check/status 13 traces separate, not attributed to R10A fix."
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R10A_LegacyHeader_Source_Build_TEST.zip",
+      "bytes": 263894,
+      "sha256": "5649a1d674ad63c713520ee0227539ac435e535a93ec5d0104b1734fc0b9a367",
+      "module1_sha256": "057b8000d25c61b427c347d7ddb58eb6719fdc9be463eee6100213805d18ab7f",
+      "drive_id": "1a1J46bC_tTg4muOopb44IhkyzgDctg9e",
+      "url": "https://drive.google.com/file/d/1a1J46bC_tTg4muOopb44IhkyzgDctg9e/view",
+      "parent_source_sha256": "e84ad60add5a7e31e3ddc617ec6c62eff773063ae05fcbdec00ffe30ee450e6d",
+      "verification": "43/43 static/reference-model tests, CRC, 15/15 manifest, Drive metadata SHA/size/parent/owner-only match; 816/823 existing procedures and 8 other VBA inputs unchanged; 7 changed, 2 added."
+    },
+    "implementation": "Admit narrowly scoped default-name horizontal free lines in verified national header cells, anchored to required issuing agency or motto paragraph or immediately adjacent blank. Initial geometry and duplicate-role checks, existing oldRules identity and staged XML replacement preserved. No general shape permission, no other shape deletion. Added TT120_HEADER, TT120_HEADSAFE, TT120_LEGACY traces. Unchanged C#, DLL, printing, Style, AI, Party final rule, V2, Analytics, OTA.",
+    "next": "Review source, compile using Build_R10A.cmd in authorized Word dev environment; return QuangNV_V1_1.0.8_R10A_BUILD_KetQua.zip. Native compile/readback, packaging and actual Word acceptance not performed. Verify four legacy header lines, text/section/bookmark, page boundaries, Ctrl+Z/Y, repeat/save/reopen and regression. Do not bypass protection. No official release. R10 remains latest packaged QA TEST but owner fixture failed; R9B rollback. Do not upload original DOCX/log."
   }
 }
