@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner extracts into new folder, saves/closes Word, runs Build_R9B.cmd in permitted development environment, returns result ZIP or error report. After verified compile/readback, use approved Word-native actual Ribbon QA route on disposable copies, including exact 12-page 3-block file, two-block and larger N, both Party fixtures, single regression, correct full formatting/page starts and one Undo/Redo, saved line integrity. No more speculative macro invocation harness; no official release/OTA before live acceptance. R8 remains latest packaged TEST; prior pre-packaging gate remains unless owner authorizes controlled QA TEST. Preserve R8 DLL, all stable printing/Style/AI/V2/Analytics.",
+  "next": "No further BUILD required unless code changes. Exact verified R9B VBA project ready for approved Word-native development test or owner-authorized private QA TEST installer using unchanged R8 Home DLL and original DOTM container with only VBA project replaced. Prior pre-packaging live runtime gate retained pending owner authorization of controlled QA TEST; do not repeat external macro invocation harness or alter security. Require actual Ribbon normalization on disposable copies of original 12-page 3-region file and 2/N variants, both Party fixtures, single-document regression, correct full format/page starts, Party line and no duplicates, one Undo/Redo and save/reopen before acceptance or production release. Preserve R8 rollback. No V2/AI/Analytics/OTA changes.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9426,5 +9426,47 @@
     "build": "Build_R9B.cmd compile/readback only, based on native compile scaffold; QNV118_VBA_BUILD_PASS plus QNV118_COMPILE_READBACK_COMPLETE, no external Application.Run or attaching test template, no installation/security policy change. Return QuangNV_V1_1.0.8_R9B_BUILD_KetQua.zip. Native compile/readback not yet performed; original R9 PASS does not apply to R9B.",
     "next": "Owner extracts into new folder, saves/closes Word, runs Build_R9B.cmd in permitted development environment, returns result ZIP or error report. After verified compile/readback, use approved Word-native actual Ribbon QA route on disposable copies, including exact 12-page 3-block file, two-block and larger N, both Party fixtures, single regression, correct full formatting/page starts and one Undo/Redo, saved line integrity. No more speculative macro invocation harness; no official release/OTA before live acceptance. R8 remains latest packaged TEST; prior pre-packaging gate remains unless owner authorizes controlled QA TEST. Preserve R8 DLL, all stable printing/Style/AI/V2/Analytics.",
     "limits": "No actual Word compile or runtime, no claim definitive resolution. Current scope verified single-row top-level layout, not arbitrary complex mixed/multi-row header migration; final checks remain conservative. No setup created. Failure after staged Party cleanup may retain staged line and prior lines until user Undo; no false success. No raw DOCX/log uploaded."
+  },
+  "v1_1_0_8_r9b_native_compile_readback_verified_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9B",
+    "status": "OWNER_NATIVE_VBA_COMPILE_PASS / INDEPENDENT_SOURCE_READBACK_PASS / PRIVATE_BUILD_RESULT_ARCHIVED / LIVE_WORD_ACCEPTANCE_PENDING / NO_SETUP",
+    "parent": "v1_1_0_8_r9b_physical_cell_scope_and_party_rule_source_build_20261210",
+    "base_sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
+    "base_manifest_verified": 275,
+    "source_kit_sha256": "985fafca7b417653cca8b37da469644226f4ba06cc1c7befad353bcc2d4845e8",
+    "source_manifest_verified": 13,
+    "build_result": {
+      "name": "QuangNV_V1_1.0.8_R9B_BUILD_KetQua.zip",
+      "bytes": 2119236,
+      "sha256": "4ee9688ede15b012a67089036ff69c1425b805c05dde83e49621df022f7aeead",
+      "entries": 23,
+      "crc": "PASS",
+      "id": "1wx-kTHKEQfOBJ0RRY-LSmqo11c84Vzeu",
+      "url": "https://drive.google.com/file/d/1wx-kTHKEQfOBJ0RRY-LSmqo11c84Vzeu/view?usp=drivesdk"
+    },
+    "vba": {
+      "compile_marker": "QNV118_VBA_BUILD_PASS",
+      "readback_marker": "QNV118_COMPILE_READBACK_COMPLETE",
+      "compile_status": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "word_compile_exit": 0,
+      "source_module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "module1_export_stream_sha256": "49234e0e88135c330f14006a36d7d93d2bb6d408bdc4e530a579dff7ffcf892b",
+      "dotm_bytes": 1614567,
+      "dotm_sha256": "103ae430112774645000005c2f536557dd9e5d6c9f312d5d4e72cf554340550a",
+      "project_bytes": 4763648,
+      "project_sha256": "2cc030b9d773b454015d63e0b344851b46ed2bc1e1fd46bde3dfe900a0900928",
+      "readback": "9 source inputs and native VBS byte-exact against R9B kit; 6/6 normalized export and embedded decompressed module source match, literal spelling preserved; ThisDocument attributes only; 39/39 inventory, 12/12 UserForm streams unchanged relative R8. Exported FRX differs 6 bytes in each of three files, underlying form streams unchanged."
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R9B_Build_Readback_Verification.json",
+      "bytes": 3433,
+      "sha256": "38b56e839e9d9303d38450f12a4309c473a21f9749a6890edc63f12c87f66e58",
+      "id": "1q9OhZ0OZtk2UWsSXfMBEJjONuGOZW9Vd",
+      "url": "https://drive.google.com/file/d/1q9OhZ0OZtk2UWsSXfMBEJjONuGOZW9Vd/view?usp=drivesdk"
+    },
+    "archive": "R9 candidate private folder 1JraG8JszbckeXvphj0yCSU5CQUX_EoS2; both uploaded files verified exact SHA256, size, parent, owner-only; no raw user DOCX",
+    "next": "No further BUILD required unless code changes. Exact verified R9B VBA project ready for approved Word-native development test or owner-authorized private QA TEST installer using unchanged R8 Home DLL and original DOTM container with only VBA project replaced. Prior pre-packaging live runtime gate retained pending owner authorization of controlled QA TEST; do not repeat external macro invocation harness or alter security. Require actual Ribbon normalization on disposable copies of original 12-page 3-region file and 2/N variants, both Party fixtures, single-document regression, correct full format/page starts, Party line and no duplicates, one Undo/Redo and save/reopen before acceptance or production release. Preserve R8 rollback. No V2/AI/Analytics/OTA changes.",
+    "limits": "Build log explicitly LIVE_WORD_NORMALIZATION_NOT_RUN. No new source change, no independent p-code/malware assessment, no installer, live Word or print acceptance. R8 remains latest packaged TEST."
   }
 }
