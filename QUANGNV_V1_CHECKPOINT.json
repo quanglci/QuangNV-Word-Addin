@@ -9675,5 +9675,32 @@
     "home_dll_sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781",
     "limits": "Private unsigned QA TEST; owner scan of prior archive not a scan of newly built EXE. No independent malware or p-code assessment. No official release, OTA, V2, AI or Analytics change. Real Word normalization, page starts, Undo/Redo, save/reopen, Party and install/upgrade/rollback pending. Preserve normal protection. No repeat build or repeat scan of same R9B archive requested.",
     "next": "Use R10 only for controlled QA, test on a copy of original two-document fixture, full format, page starts, signature, Kinh gui, content/table/bookmark/section preservation, Ctrl+Z/Y, then regress prior single/2/3/N and Party. If fail, same-run progress.log and output copy. Keep R9B rollback. No official release before owner approval and runtime acceptance."
+  },
+  "v1_1_0_8_r10_owner_normalization_failed_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10_adaptive_full_setup_test_20261210",
+    "status": "OWNER_REPORTS_R10_NORMALIZATION_FAILURE / SAME_RUN_LOG_REQUIRED / NO_SOURCE_CHANGE",
+    "evidence": {
+      "dialog": "Không hoàn tất bước xác nhận định dạng. Hãy kiểm tra nội dung và lịch sử Undo. Chi tiết trạng thái được lưu trong progress.log.",
+      "fixture": {
+        "bytes": 47058,
+        "sha256": "2e6772eb5cd9d86ef104723070d921cfc166ef5d052225214f953750e6291282",
+        "crc": "PASS",
+        "exact_match_prior_original": true,
+        "top_level_tables": 5,
+        "table_row_counts": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "sections": 2,
+        "bookmarks": 3
+      },
+      "source_review": "Verified R10 Module1.bas SHA256 a9b92310b0c7092c704512a2832e3bb14d0493f829e085a1dbb695e7679b5be1; Home C# generic failure dialog does not identify the failing phase. TT111_FormatMulti records r7multi_fail and r7multi_err plus TT118/TT119 and earlier guard traces. Different dialog from earlier DOCUMENT_BOUNDARY_2 suggests progress beyond original boundary failure but no runtime evidence confirms actual region discovery or completion, installed binary not independently verified."
+    },
+    "next": "Obtain same-run progress.log at %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially latest NORMALIZE UNDO with r7multi_fail/r7multi_err and TT118/TT119 traces. Determine exact phase before another production patch; test copy and verify one-step Undo/Redo, avoid overwriting original after partial formatting. No repeat fixture/build requested. R10 remains latest packaged QA TEST but failed this owner trial; R9B rollback, no official/OTA/V2/AI/Analytics changes.",
+    "limits": "Read-only source and DOCX inspection only. No source change or packaging. Original document and screenshot not uploaded to GitHub."
   }
 }
