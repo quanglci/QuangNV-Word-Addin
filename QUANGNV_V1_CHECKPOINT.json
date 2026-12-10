@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Implement narrowly scoped R4 multi-document full-format parity and verified official-rule cleanup on exact R3 baseline. Preserve old single-document routing/algorithms. Check later-region title, body, section hierarchy, recipient/signature and missing-field handling against equivalent normal-document outputs, then native Word and regression acceptance. No official OTA before acceptance.",
-  "last_completed": "Owner confirmed full presentation parity for titles, other sections, recipient and signature blocks of every later document region, in addition to R4 rule cleanup and isolation. Requirements recorded; no R4 patch/build yet.",
+  "next": "Implement isolated R4 multi-document orchestration and scoped reuse of full legacy formatting rules on exact R3 cumulative source; preserve original single-document path and all other components. Verify actual parity, rule cleanup and regression before claiming completion.",
+  "last_completed": "Owner clarified R4 core architecture: extend existing full single-document formatting to every region of a multi-document file, equivalent output rather than a new reduced formatter. Requirements recorded; R4 implementation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7819,5 +7819,16 @@
     ],
     "qualification": "Requirement clarification only; no new source/build/installer or native tests in this turn. R3 remains latest packaged TEST and issue 02 remains failed acceptance.",
     "next": "Implement narrowly scoped R4 multi-document full-format parity and verified official-rule cleanup on exact R3 baseline. Preserve old single-document routing/algorithms. Check later-region title, body, section hierarchy, recipient/signature and missing-field handling against equivalent normal-document outputs, then native Word and regression acceptance. No official OTA before acceptance."
+  },
+  "v1_1_0_8_r4_owner_core_architecture_parity_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r4_owner_full_region_format_parity_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_CONFIRMED_CORE_ARCHITECTURE_SINGLE_TO_MULTIPLE / REQUIREMENT_ONLY / IMPLEMENTATION_PENDING",
+    "owner_quote": "bản chất của vấn đề là trước là trình bày 1 văn bản/file; giờ phải thêm thuật toán trong 1 file có nhiều văn bản phải trình bày; yêu cầu là trình bày các văn bản trong 1 file tổng này phải chuẩn như trình bày văn bản đơn lẻ",
+    "design": "Extend the scope of the proven single-document formatting rules to each independently verified document region in a compound file. Do not substitute a reduced basic formatter or independent inconsistent rule set. Preserve original single-document routing and code. Keep the compound document in one file; prefer bounded in-place operations, preserving text, objects, order, page and section structure, attachment distinctions and absent fields. Clean and replace verified official-format rules only, preserving unrelated table and content borders. Apply full existing administrative/Party profile parity to all present elements, including later titles, summaries, bodies, recipients and signatures. Preserve Undo/Redo/Stop and existing functionality. No artificial document count cap; ambiguous or unsupported boundaries must fail safely and report actual incomplete work.",
+    "acceptance": "Use equivalent independently normalized fixtures as the reference, compare every region's formatting and serialized rule inventory, verify native Word layout, repeat, undo/redo, stop, document preservation and previously passing ordinary single-document regressions. Compiler pass alone is insufficient. No release until appropriate validation; no official OTA before owner acceptance.",
+    "next": "Implement isolated R4 multi-document orchestration and scoped reuse of full legacy formatting rules on exact R3 cumulative source; preserve original single-document path and all other components. Verify actual parity, rule cleanup and regression before claiming completion.",
+    "limits": "Requirements recorded only. No R4 source changes, build, installer or native testing this turn. R3 remains current packaged private TEST; issue 02 still failed acceptance."
   }
 }
