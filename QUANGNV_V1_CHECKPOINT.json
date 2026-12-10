@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "On owner implementation instruction, combine issue 01 post-signature pagination, issue 02 bounded multi-document normalization, and revised issue 03 Home-only print icon/label merged into existing Thể thức Văn bản group. Remove dedicated-tab print instance only; retain underlying print functionality. Review exact 1.0.8 source, retain R1 anchored pagination safeguards, verify regressions and native behavior. Preserve other features, V2/AI/Analytics/OTA. Include issue 04: change the print range label to 'In theo yêu cầu' only, preserving functionality and layout.",
-  "last_completed": "Owner confirmed correction-round issue 04: rename print dialog range label 'Trang cần in' to 'In theo yêu cầu'. Issues 01–04 pending implementation.",
+  "next": "Resume from a verified clean source-only V1 project obtained through permitted means after resolving the provider block. Review actual 1.0.8 warning/region logic and R1 anchored-pagination safeguards; implement all four authorized requirements, perform appropriate source/build/native checks before private TEST distribution. Do not request that owner reupload the flagged archive, disable protections or bypass restrictions. Preserve existing installer, rollback records, V2/AI/Analytics/OTA.",
+  "last_completed": "Owner authorized implementation and private TEST for issues 01–04. Exact 1.0.8 source download refused by Drive HTTP 403 cannotDownloadAbusiveFile; identity metadata matched. No source/build/release performed.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7485,5 +7485,35 @@
     "owner_quote": "trong hộp in này sửa tên Trang cần in thành: In theo yêu cầu",
     "requirement": "In the existing smart print dialog, change the visible label 'Trang cần in' to exactly 'In theo yêu cầu'. Preserve the page-range input, validation, empty-input semantics, print logic, preview, control alignment and compact dialog layout. Check the longer label fits without clipping, overlap or unnecessary window growth at representative DPI. No other wording or control changes.",
     "next": "Combine with current 1.0.8 correction-round issues 01–03 when implementing. Requirement recording only, no source edits, build or release. Preserve V2/AI/Analytics/OTA."
+  },
+  "v1_1_0_8_correction_round_owner_authorized_source_blocked_20261210": {
+    "date": "2026-12-10",
+    "status": "OWNER_AUTHORIZED_FOUR_REQUIREMENT_TEST / EXACT_SOURCE_DOWNLOAD_BLOCKED / NO_NEW_RELEASE",
+    "owner_quote": "ok, ổn thì phát hành đi bạn, để tôi test",
+    "scope": "Owner authorizes implementation and private TEST delivery for issues 01–04, not official OTA.",
+    "requirements": [
+      "v1_post_signature_all_content_scope_20261210",
+      "v1_1_0_8_multi_independent_document_owner_confirmation_20261210",
+      "v1_1_0_8_print_home_only_group_confirmation_20261210",
+      "v1_1_0_8_print_custom_range_label_requirement_20261210"
+    ],
+    "base": {
+      "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
+      "drive_id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
+      "bytes": 21037001,
+      "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
+      "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
+      "role": "1.0.8 complete current Full Setup TEST source; exact 1.0.7 R1 parent referenced separately",
+      "private_access_verified": true
+    },
+    "download_attempt": {
+      "provider": "Google Drive",
+      "status": 403,
+      "reason": "cannotDownloadAbusiveFile",
+      "message": "This file has been identified as malware or spam and cannot be downloaded.",
+      "metadata": "Subsequent metadata-only lookup returned exact recorded title, size 21037001 and SHA-256 53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf. Identity metadata only; bytes not retrieved, safety not established."
+    },
+    "limits": "No attempt to bypass provider restriction or recover blocked archive via alternate route; no production code edits, compile, packaging, native test, new installer, official release or OTA. Existing TEST records remain unchanged.",
+    "next": "Resume from a verified clean source-only V1 project obtained through permitted means after resolving the provider block. Review actual 1.0.8 warning/region logic and R1 anchored-pagination safeguards; implement all four authorized requirements, perform appropriate source/build/native checks before private TEST distribution. Do not request that owner reupload the flagged archive, disable protections or bypass restrictions. Preserve existing installer, rollback records, V2/AI/Analytics/OTA."
   }
 }
