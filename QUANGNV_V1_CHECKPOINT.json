@@ -10084,5 +10084,30 @@
       "Native Word verifies final layout and legal formatting, exact preserved content except approved whitespace/break edits, one-step Undo/Redo, repeat operation and original file safety. Existing independent Xóa khoảng trắng function remains unchanged unless owner requests otherwise."
     ],
     "next": "Include with previous legal-format and footer pagination requirements in the next consolidated V1 source patch based on R10C. This turn records requirement only; no code edit, compile, setup, release, OTA or V2/AI/printing/Style changes. R10C remains latest packaged QA TEST."
+  },
+  "v1_1_0_8_r10c_owner_uniform_paragraph_indent_requirement_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10c_owner_semantic_reflow_cleanup_requirement_20261210",
+    "status": "OWNER_REQUIREMENT_RECORDED / SOURCE_PATCH_PENDING",
+    "owner_request": "After normalization, first-line indentation must be compliant and uniform among paragraphs of the same role and hierarchy.",
+    "authorities": [
+      {
+        "name": "Nghị định 30/2020/NĐ-CP, Phụ lục I, Phần I, Mục II.6(e)",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-30-2020-nd-cp-30858-30246#page=26",
+        "rule": "Ordinary body text justified, first line 1 cm or 1.27 cm, paragraph spacing at least 6 pt. Article headings follow their specific applicable rule."
+      },
+      {
+        "name": "Hướng dẫn 05-HD/VPTW ngày 27/5/2026, Phần II, mục 6.2.2",
+        "url": "https://thuvienphapluat.vn/van-ban/bo-may-hanh-chinh/Huong-dan-05-HD-VPTW-2026-the-thuc-va-ky-thuat-trinh-bay-van-ban-cua-Dang-707499.aspx",
+        "rule": "Body justified, first line approximately 10 mm, paragraph spacing at least 6 pt."
+      }
+    ],
+    "implementation_defaults": "Proposed default 1 cm for ordinary body paragraphs in both profiles; allow administrative 1.27 cm as a compliant profile selection. Do not alternate the two values within the same role/level. Preserve distinct applicable rules for other roles.",
+    "requirements": [
+      "After region recognition and planned cleanup/reflow, set actual Word ParagraphFormat FirstLineIndent using centimeter-to-point conversion. For ordinary full-width body use LeftIndent=0 and RightIndent=0 relative to the body text margins; justified alignment. Do not simulate indentation with manually inserted spaces or tabs. Remove redundant leading whitespace only after verifying its layout-only role; preserve meaningful tabs, fields, list labels, and content.",
+      "Normalize ordinary body paragraphs consistently across single/multi-document paths. Match all same-role/same-level paragraph effective indents, including style/list overrides; do not apply a flat indent to every paragraph in document. Preserve legitimate hierarchy and role-specific alignment for headings, articles, clauses, points, numbered/bulleted lists, formal basis, tables, quotations, captions, header, recipient/signature blocks and appendices. Keep numbering and hanging indent semantics.",
+      "Check final effective indentation, first-line alignment, paragraph spacing and justification after all reflow and pagination steps. Preserve text except planned layout-only whitespace cleanup, region boundaries and protected structures. One-step Undo/Redo, idempotence, save/reopen, native Word regression, legal-profile defaults and existing R10C fixes unchanged."
+    ],
+    "next": "Combine into upcoming R10C-based legal formatting, footer pagination and semantic reflow patch; no source change, compile or new installer this turn. R10C remains latest QA TEST. No V2, OTA, AI, printing or standalone Style changes."
   }
 }
