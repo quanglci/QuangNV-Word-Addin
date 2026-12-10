@@ -54,12 +54,12 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_1.0.8_R8_FullSetup_Source_Handover_Compact.zip",
-    "drive_id": "1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2",
-    "bytes": 27301322,
-    "sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
-    "module1_sha256": "98e6ff3b81988f0ff74af3a6aff12e2dabf23a9b76e7f28a31d5eb56c275e702",
-    "role": "Latest packaged R8 cumulative private TEST source; exact R7 parent retained",
+    "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Source_Handover_Compact.zip",
+    "drive_id": "1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk",
+    "bytes": 30206502,
+    "sha256": "4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+    "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+    "role": "Latest packaged R9B private QA TEST cumulative source; exact R8 parent retained",
     "private_access_verified": true
   },
   "latest_v1_local_version_verified": false,
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "No further BUILD required unless code changes. Exact verified R9B VBA project ready for approved Word-native development test or owner-authorized private QA TEST installer using unchanged R8 Home DLL and original DOTM container with only VBA project replaced. Prior pre-packaging live runtime gate retained pending owner authorization of controlled QA TEST; do not repeat external macro invocation harness or alter security. Require actual Ribbon normalization on disposable copies of original 12-page 3-region file and 2/N variants, both Party fixtures, single-document regression, correct full format/page starts, Party line and no duplicates, one Undo/Redo and save/reopen before acceptance or production release. Preserve R8 rollback. No V2/AI/Analytics/OTA changes.",
-  "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
+  "next": "Owner closes Word and installs R9B TEST with existing protections in approved environment; no further BUILD or external macro harness. On disposable copies use actual Ribbon to test 12-page 3-region fixture, 2/N regions, each region starts from agency heading, all formatting, content/tables preserved, one Undo/Redo; both Party fixtures including rule under ĐẢNG CỘNG SẢN VIỆT NAM, repeat and save/reopen; single-document regression. Send same-run progress.log and output copy if failure. TT118 diagnostics identify exact failing phase. Retain R8 rollback. No official/OTA release until live acceptance and owner approval.",
+  "last_completed": "R9B owner-authorized private QA Full Setup TEST packaged on exact R8. Native VBA compile/readback PASS; 38/38 payloads verified, 37 unchanged; only original DOTM VBA project replaced. C# unchanged. 300/300 cumulative manifest and 3/3 private Drive files verified. Live Word acceptance pending. No release/OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -131,124 +131,62 @@
   },
   "latest_v1_build_record": {
     "date": "2026-12-10",
-    "version": "1.0.8 R8",
-    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_COMPILER_READBACK_AND_X86_X64_SYNTHETIC_REGRESSION_PASS / LIVE_WORD_PHYSICAL_PRINT_PENDING",
-    "parent": "v1_1_0_8_r8_terminal_cell_fix_combined_source_candidate_20261210",
-    "base": "v1_1_0_8_r7_fourfix_full_setup_test_20261210",
-    "folder_drive_id": "1lrf0WQPJ7NrU9YrP74D6rHQG4VJ2lH9e",
+    "version": "1.0.8 R9B",
+    "status": "OWNER_AUTHORIZED_PRIVATE_QA_FULL_SETUP_TEST_PACKAGED / NATIVE_VBA_COMPILE_READBACK_PASS / LIVE_WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_8_r9b_native_compile_readback_verified_20261210",
+    "authorization": "Owner explicitly approved controlled R9B TEST packaging for direct Ribbon Word QA (ok, vậy bạn đóng filethôi). Earlier prepackaging runtime gate relaxed only for this private QA package, not official release.",
+    "base": "v1_1_0_8_r8_terminal_cell_fix_full_setup_test_20261210",
+    "folder_drive_id": "1S7_du6MWr984zT_G_quNSbs72u0dz4n7",
     "setup": {
-      "id": "1IzKioqK-JQ_7Tq2QFY6dt7H7axToaU--",
-      "name": "QuangNV_Setup_1.0.8_R8_Universal_TEST.exe",
-      "bytes": 34519552,
-      "sha256": "7aeb2d63dde10d6120df5fc0583555bb919625d61011c44fd276f3f483b17e93",
-      "url": "https://drive.google.com/file/d/1IzKioqK-JQ_7Tq2QFY6dt7H7axToaU--/view?usp=drivesdk",
+      "id": "10pp6bEi-AHIHRIt0wTirbcLspSpbuWue",
+      "name": "QuangNV_Setup_1.0.8_R9B_Universal_TEST.exe",
+      "bytes": 34527232,
+      "sha256": "615208d5e6d6a1304f73fe72a1badd3c1d7bd1618f61e5dac9b76d0585145f77",
+      "url": "https://drive.google.com/file/d/10pp6bEi-AHIHRIt0wTirbcLspSpbuWue/view?usp=drivesdk",
       "numeric_version": "1.0.8",
       "verified": true,
       "payloads": 38,
-      "unchanged_payloads": 36,
+      "unchanged_payloads": 37,
       "unsigned": true
     },
     "source": {
-      "id": "1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2",
-      "name": "QuangNV_V1_1.0.8_R8_FullSetup_Source_Handover_Compact.zip",
-      "bytes": 27301322,
-      "sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
-      "url": "https://drive.google.com/file/d/1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2/view?usp=drivesdk",
-      "entries": 276,
-      "manifest_verified": 275,
+      "id": "1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk",
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 30206502,
+      "sha256": "4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+      "url": "https://drive.google.com/file/d/1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk/view?usp=drivesdk",
+      "entries": 301,
+      "manifest_verified": 300,
       "current_tree_entries": 133,
-      "module1_sha256": "98e6ff3b81988f0ff74af3a6aff12e2dabf23a9b76e7f28a31d5eb56c275e702",
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
       "verified": true
     },
     "verification": {
-      "id": "1oJwIDpcUhZN3j3-RQVKsHXSbDGCWKDD5",
-      "name": "QuangNV_V1_1.0.8_R8_FullSetup_Verification.json",
-      "bytes": 28412,
-      "sha256": "5338d1a8194e1cccf49d06f5dc534a32833292a03c0651d26a5c16c5e4d9da4e",
-      "url": "https://drive.google.com/file/d/1oJwIDpcUhZN3j3-RQVKsHXSbDGCWKDD5/view?usp=drivesdk",
+      "id": "16GoSTYJUdLeT-kdPVUBfksnAACWl0j7n",
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Verification.json",
+      "bytes": 25257,
+      "sha256": "2d6099960ef614f9c3b2984b9982d8cb71c497c0ba9212d09ae4e1b5d26f886b",
+      "url": "https://drive.google.com/file/d/16GoSTYJUdLeT-kdPVUBfksnAACWl0j7n/view?usp=drivesdk",
       "verified": true
     },
-    "owner_build": {
-      "name": "QuangNV_V1_1.0.8_R8_BUILD_KetQua.zip",
-      "bytes": 2649264,
-      "sha256": "64d0ab65e3e9c19562e25e41eac872ac569679c4c4dfe05f41cd34b47cfb3bfc",
-      "entries": 30,
-      "crc": "PASS",
-      "compiler_markers": [
-        "QNV116_CSHARP_BUILD_PASS",
-        "QNV116_VBA_BUILD_PASS"
-      ],
-      "selftest_markers": [
-        "QNV116_SELFTEST_x86_PASS",
-        "QNV116_SELFTEST_x64_PASS"
-      ],
-      "both_exit": 0,
-      "each_arch": {
-        "plans": 6000,
-        "parity": 6000,
-        "ui_checks": 154,
-        "native_layout": 50,
-        "new_checks": 55
-      },
-      "layout": {
-        "dpi": 125,
-        "dialog": [
-          722,
-          392
-        ],
-        "input": 174,
-        "old_input": 180,
-        "preview": [
-          352,
-          200
-        ],
-        "bottom_edges": 772,
-        "prior_width_target": "NOT_MET (3.33% vs 15–20% requested; outside R8 scope)"
-      },
-      "location": "Original owner result ZIP under evidence/R8 in cumulative source"
-    },
-    "probe": {
-      "name": "QuangNV_R8_KiemTraVien_KetQua.log",
-      "bytes": 73608,
-      "sha256": "d40e325735495af929926acadf72bbf2d17023dfbdda6c2c6fff15a7dcac6d21",
-      "word": "16.0 compatibility 14",
-      "readonly_docs": 1,
-      "table_paragraphs": 27,
-      "terminal_paragraphs": 8,
-      "observed": "Terminal Range.End-1 to End spans one position but Text=CR+EOC (length 2), full range len=span+1. R7 incorrectly requires previous position CR then trims terminal mark; all eight logged terminal paragraphs fail reference predicate. Last position stays within exact cell, paragraph start correct. FULL/TRIM/POINT on blank and nonblank terminal scratch paragraphs: 6/6 native per-paragraph clear cases passed, text/table borders unchanged, Undo owned, Undo/Redo restore.",
-      "privacy": "Raw user log/DOCX not uploaded."
-    },
-    "csharp": {
-      "dll": {
-        "bytes": 389120,
-        "sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781",
-        "machine": "PE32 IL-only AnyCPU"
-      },
-      "x86": {
-        "bytes": 407040,
-        "sha256": "0dc5a18f7e3e757453f60c54cf15baf07db4a3d58f6160b5807af537af9f5deb"
-      },
-      "x64": {
-        "bytes": 406016,
-        "sha256": "375f4661fc46761e427aa5f07b888c4805931c3c0c983d0ed173599e7ba30016"
-      },
-      "native_regression": "PASS both architectures; hash and exit verified; stdout identical; stderr empty"
-    },
     "vba": {
-      "compile_marker": "QNV116_VBA_BUILD_PASS",
+      "compile_marker": "QNV118_VBA_BUILD_PASS",
+      "readback_marker": "QNV118_COMPILE_READBACK_COMPLETE",
       "compile_status": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
-      "project_sha256": "8ef6fda558d831dc2ae03c0a8bed46549aa05007754e4b54b3bdae7712c2ee44",
-      "module1_export_and_stream_sha256": "4dd4e16094abe555c99d0acf9473225668467fa7cd6e188e0c9c704978b41896",
-      "dotm_sha256": "0e6aca96932aa3802746cb93ebcb7276a92d0f5f160149609d5b216c358286e6",
-      "forms_unchanged": 12,
-      "modules_verified": 6,
-      "stream_inventory": 39,
-      "frx": "Three exported FRX files differ by 6 bytes each outside form streams; wrapper and actual streams match. VBA exports normalized case match, not all byte identical."
+      "word_compile_exit": 0,
+      "source_module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "module1_export_stream_sha256": "49234e0e88135c330f14006a36d7d93d2bb6d408bdc4e530a579dff7ffcf892b",
+      "dotm_bytes": 1614567,
+      "dotm_sha256": "103ae430112774645000005c2f536557dd9e5d6c9f312d5d4e72cf554340550a",
+      "project_bytes": 4763648,
+      "project_sha256": "2cc030b9d773b454015d63e0b344851b46ed2bc1e1fd46bde3dfe900a0900928",
+      "readback": "9 source inputs and native VBS byte-exact against R9B kit; 6/6 normalized export and embedded decompressed module source match, literal spelling preserved; ThisDocument attributes only; 39/39 inventory, 12/12 UserForm streams unchanged relative R8. Exported FRX differs 6 bytes in each of three files, underlying form streams unchanged."
     },
-    "verification_summary": "Exact R7 archive SHA and manifest 226/226, R8 kit 38/38 and build ZIP 30/30 CRC. Exact 9 VBA input files and script, 6 normalized readback modules and decompressed source streams, 12 UserForm streams equal, inventory 39/39. Native compiler PASS with nonfatal CS0618. Both x86/x64 synthetic tests PASS and exact binary SHA verified. Exact R7 installer SHA, both EXEs 38/38 payloads and manifest, 36/38 unchanged, only Home DLL and word/vbaProject.bin of original DOTM replaced; 40/41 DOTM parts same. Nine PE resources equal. Go Linux tests, Windows 386/amd64 vet, GUI386 crossbuild PASS. R8 cumulative 275/275 manifest, 133 current files: 4 changed source/manifest files, 2 changed payloads and setup manifest, 126 unchanged current files.",
-    "drive_verification": "3/3 SHA256, size and parent verified; owner only, shared false; folder owner only",
-    "limits": "Unsigned private TEST, no independent malware assessment or independent C# binary source/p-code equivalence. No inherited Windows binaries executed by assistant. Full multi-document normalization and Party path, actual serialized border cleanup, Word Undo/Redo, physical printer, install/upgrade/rollback NOT RUN. Separate prior r6_header_fit:0 failure not diagnosed or changed. Input width 174 vs 180 at 125% synthetic DPI, prior 15–20% target unmet. No official release, OTA, V2, AI, Analytics changes.",
-    "next": "Owner saves and closes Word, installs exact R8 Full Setup TEST under normal protections, no rebuild or separate SelfTest. Test original failing 2/3/N DOCX: full formatting, start each independent header on new page, no old rule leftovers, Ctrl+Z/Y; Party document and Undo/Redo. Print dialog exactly five options, long-edge automatic and manual without forced calibration, Style whole-document/selection and other stable features. If error return same-run progress.log and screenshot. Retain R7/R6 rollback; separate r6_header_fit issue and width target unresolved, no release or OTA until owner acceptance."
+    "home_dll_sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781",
+    "verification_summary": "Exact R8 base archive and installer SHA, base manifest 275/275, R9B source 13/13, native result 23/23 CRC, matching 9 VBA inputs and build VBS, 6/6 normalized module source exports and embedded streams, 12/12 form streams and 39/39 inventory preserved. Exact verified native VBA project injected only into original R8 DOTM. 40/41 DOTM parts identical, 37/38 payloads identical, both installers 38/38 payloads and manifest verified, 9 PE resources identical. All DLLs exact R8. Go Linux tests, Windows x86/x64 vet and GUI386 build pass. Current tree 133 files, only Module1.bas, startup DOTM and setup manifest changed. Cumulative manifest 300/300. No inherited Windows binaries executed.",
+    "drive_verification": "3/3 file SHA/size/parent owner-only verified, private folder owner-only. No raw user DOCX or log uploaded.",
+    "limits": "Unsigned TEST. Actual Word normalization, complete page starts and format, Party rule, Undo/Redo, save/reopen and installation/rollback pending; prior isolated header-fit error and width target still unresolved. No independent malware/p-code assessment. No new C# build/test; R8 print and other payloads preserved. No official release, OTA, V2, AI or Analytics changes.",
+    "next": "Owner closes Word and installs R9B TEST with existing protections in approved environment; no further BUILD or external macro harness. On disposable copies use actual Ribbon to test 12-page 3-region fixture, 2/N regions, each region starts from agency heading, all formatting, content/tables preserved, one Undo/Redo; both Party fixtures including rule under ĐẢNG CỘNG SẢN VIỆT NAM, repeat and save/reopen; single-document regression. Send same-run progress.log and output copy if failure. TT118 diagnostics identify exact failing phase. Retain R8 rollback. No official/OTA release until live acceptance and owner approval."
   },
   "owner_authority": "2026-12-04: Owner revoked autonomous decision-making for both V1 and V2. All decisions and ordering are owner-directed. No automatic development, source/OTA/release changes or remote writes beyond explicit requests. Give direct in-chat mandatory steps and exact output filenames; do not require reading TXT instructions. 2026-12-06: owner expressly authorizes automatic private handover archiving and corresponding project-specific checkpoint/handover updates during assigned work without separate reminders. All other restrictions remain.",
   "owner_reports": {
@@ -797,31 +735,31 @@
   },
   "latest_v1_source_handover": {
     "date": "2026-12-10",
-    "version": "1.0.8 R8",
-    "status": "CUMULATIVE_FULL_SETUP_TEST_CURRENT_SOURCE_ARCHIVED_COMPACT",
-    "folder_drive_id": "1lrf0WQPJ7NrU9YrP74D6rHQG4VJ2lH9e",
+    "version": "1.0.8 R9B",
+    "status": "CUMULATIVE_PRIVATE_QA_FULL_SETUP_TEST_ARCHIVED",
+    "folder_drive_id": "1S7_du6MWr984zT_G_quNSbs72u0dz4n7",
     "archive": {
-      "id": "1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2",
-      "name": "QuangNV_V1_1.0.8_R8_FullSetup_Source_Handover_Compact.zip",
-      "bytes": 27301322,
-      "sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
-      "url": "https://drive.google.com/file/d/1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2/view?usp=drivesdk",
-      "entries": 276,
-      "manifest_verified": 275,
+      "id": "1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk",
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 30206502,
+      "sha256": "4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+      "url": "https://drive.google.com/file/d/1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk/view?usp=drivesdk",
+      "entries": 301,
+      "manifest_verified": 300,
       "current_tree_entries": 133,
-      "module1_sha256": "98e6ff3b81988f0ff74af3a6aff12e2dabf23a9b76e7f28a31d5eb56c275e702",
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
       "verified": true,
-      "drive_id": "1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2",
+      "drive_id": "1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk",
       "crc": "PASS"
     },
     "parent_archive": {
-      "name": "QuangNV_V1_1.0.8_R7_FullSetup_Source_Handover_Compact.zip",
-      "id": "1Zss4c8ysYXS9JumDAH-IxFxRUsseBqwh",
-      "sha256": "4692080d80b58d0efab73ceb1dd6895b53012d7fd24a026c6ede6010e87118b8",
-      "bytes": 24095646
+      "name": "QuangNV_V1_1.0.8_R8_FullSetup_Source_Handover_Compact.zip",
+      "id": "1q8bYokH4sfabF2feQ_JPIx_BN9m7Ob_2",
+      "sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
+      "bytes": 27301322
     },
-    "drive_verification": "3/3 SHA256, size and parent verified; owner only, shared false; folder owner only",
-    "limits": "Unsigned private TEST, no independent malware assessment or independent C# binary source/p-code equivalence. No inherited Windows binaries executed by assistant. Full multi-document normalization and Party path, actual serialized border cleanup, Word Undo/Redo, physical printer, install/upgrade/rollback NOT RUN. Separate prior r6_header_fit:0 failure not diagnosed or changed. Input width 174 vs 180 at 125% synthetic DPI, prior 15–20% target unmet. No official release, OTA, V2, AI, Analytics changes."
+    "drive_verification": "3/3 file SHA/size/parent owner-only verified, private folder owner-only. No raw user DOCX or log uploaded.",
+    "limits": "Unsigned TEST. Actual Word normalization, complete page starts and format, Party rule, Undo/Redo, save/reopen and installation/rollback pending; prior isolated header-fit error and width target still unresolved. No independent malware/p-code assessment. No new C# build/test; R8 print and other payloads preserved. No official release, OTA, V2, AI or Analytics changes."
   },
   "handover_autosave": {
     "authorized_date": "2026-12-06",
@@ -870,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r8_terminal_cell_fix_full_setup_test_20261210",
+  "latest_v1_pending_source_review": "v1_1_0_8_r9b_owner_authorized_ribbon_qa_full_setup_test_20261210",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -9468,5 +9406,64 @@
     "archive": "R9 candidate private folder 1JraG8JszbckeXvphj0yCSU5CQUX_EoS2; both uploaded files verified exact SHA256, size, parent, owner-only; no raw user DOCX",
     "next": "No further BUILD required unless code changes. Exact verified R9B VBA project ready for approved Word-native development test or owner-authorized private QA TEST installer using unchanged R8 Home DLL and original DOTM container with only VBA project replaced. Prior pre-packaging live runtime gate retained pending owner authorization of controlled QA TEST; do not repeat external macro invocation harness or alter security. Require actual Ribbon normalization on disposable copies of original 12-page 3-region file and 2/N variants, both Party fixtures, single-document regression, correct full format/page starts, Party line and no duplicates, one Undo/Redo and save/reopen before acceptance or production release. Preserve R8 rollback. No V2/AI/Analytics/OTA changes.",
     "limits": "Build log explicitly LIVE_WORD_NORMALIZATION_NOT_RUN. No new source change, no independent p-code/malware assessment, no installer, live Word or print acceptance. R8 remains latest packaged TEST."
+  },
+  "v1_1_0_8_r9b_owner_authorized_ribbon_qa_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "version": "1.0.8 R9B",
+    "status": "OWNER_AUTHORIZED_PRIVATE_QA_FULL_SETUP_TEST_PACKAGED / NATIVE_VBA_COMPILE_READBACK_PASS / LIVE_WORD_RUNTIME_PENDING",
+    "parent": "v1_1_0_8_r9b_native_compile_readback_verified_20261210",
+    "authorization": "Owner explicitly approved controlled R9B TEST packaging for direct Ribbon Word QA (ok, vậy bạn đóng filethôi). Earlier prepackaging runtime gate relaxed only for this private QA package, not official release.",
+    "base": "v1_1_0_8_r8_terminal_cell_fix_full_setup_test_20261210",
+    "folder_drive_id": "1S7_du6MWr984zT_G_quNSbs72u0dz4n7",
+    "setup": {
+      "id": "10pp6bEi-AHIHRIt0wTirbcLspSpbuWue",
+      "name": "QuangNV_Setup_1.0.8_R9B_Universal_TEST.exe",
+      "bytes": 34527232,
+      "sha256": "615208d5e6d6a1304f73fe72a1badd3c1d7bd1618f61e5dac9b76d0585145f77",
+      "url": "https://drive.google.com/file/d/10pp6bEi-AHIHRIt0wTirbcLspSpbuWue/view?usp=drivesdk",
+      "numeric_version": "1.0.8",
+      "verified": true,
+      "payloads": 38,
+      "unchanged_payloads": 37,
+      "unsigned": true
+    },
+    "source": {
+      "id": "1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk",
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 30206502,
+      "sha256": "4b8f9fabc13a22efcb4335470272a73f9cc9e3bada062d4f4be82a801598639b",
+      "url": "https://drive.google.com/file/d/1ACuM0PUyhX4_e9SJZtoh4SE3IQku1HUk/view?usp=drivesdk",
+      "entries": 301,
+      "manifest_verified": 300,
+      "current_tree_entries": 133,
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "verified": true
+    },
+    "verification": {
+      "id": "16GoSTYJUdLeT-kdPVUBfksnAACWl0j7n",
+      "name": "QuangNV_V1_1.0.8_R9B_FullSetup_Verification.json",
+      "bytes": 25257,
+      "sha256": "2d6099960ef614f9c3b2984b9982d8cb71c497c0ba9212d09ae4e1b5d26f886b",
+      "url": "https://drive.google.com/file/d/16GoSTYJUdLeT-kdPVUBfksnAACWl0j7n/view?usp=drivesdk",
+      "verified": true
+    },
+    "vba": {
+      "compile_marker": "QNV118_VBA_BUILD_PASS",
+      "readback_marker": "QNV118_COMPILE_READBACK_COMPLETE",
+      "compile_status": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE",
+      "word_compile_exit": 0,
+      "source_module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "module1_export_stream_sha256": "49234e0e88135c330f14006a36d7d93d2bb6d408bdc4e530a579dff7ffcf892b",
+      "dotm_bytes": 1614567,
+      "dotm_sha256": "103ae430112774645000005c2f536557dd9e5d6c9f312d5d4e72cf554340550a",
+      "project_bytes": 4763648,
+      "project_sha256": "2cc030b9d773b454015d63e0b344851b46ed2bc1e1fd46bde3dfe900a0900928",
+      "readback": "9 source inputs and native VBS byte-exact against R9B kit; 6/6 normalized export and embedded decompressed module source match, literal spelling preserved; ThisDocument attributes only; 39/39 inventory, 12/12 UserForm streams unchanged relative R8. Exported FRX differs 6 bytes in each of three files, underlying form streams unchanged."
+    },
+    "home_dll_sha256": "12c32571554adb2678be7170aba976a0501f8065e526cb2e8c2c855a27139781",
+    "verification_summary": "Exact R8 base archive and installer SHA, base manifest 275/275, R9B source 13/13, native result 23/23 CRC, matching 9 VBA inputs and build VBS, 6/6 normalized module source exports and embedded streams, 12/12 form streams and 39/39 inventory preserved. Exact verified native VBA project injected only into original R8 DOTM. 40/41 DOTM parts identical, 37/38 payloads identical, both installers 38/38 payloads and manifest verified, 9 PE resources identical. All DLLs exact R8. Go Linux tests, Windows x86/x64 vet and GUI386 build pass. Current tree 133 files, only Module1.bas, startup DOTM and setup manifest changed. Cumulative manifest 300/300. No inherited Windows binaries executed.",
+    "drive_verification": "3/3 file SHA/size/parent owner-only verified, private folder owner-only. No raw user DOCX or log uploaded.",
+    "limits": "Unsigned TEST. Actual Word normalization, complete page starts and format, Party rule, Undo/Redo, save/reopen and installation/rollback pending; prior isolated header-fit error and width target still unresolved. No independent malware/p-code assessment. No new C# build/test; R8 print and other payloads preserved. No official release, OTA, V2, AI or Analytics changes.",
+    "next": "Owner closes Word and installs R9B TEST with existing protections in approved environment; no further BUILD or external macro harness. On disposable copies use actual Ribbon to test 12-page 3-region fixture, 2/N regions, each region starts from agency heading, all formatting, content/tables preserved, one Undo/Redo; both Party fixtures including rule under ĐẢNG CỘNG SẢN VIỆT NAM, repeat and save/reopen; single-document regression. Send same-run progress.log and output copy if failure. TT118 diagnostics identify exact failing phase. Retain R8 rollback. No official/OTA release until live acceptance and owner approval."
   }
 }
