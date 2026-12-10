@@ -109,7 +109,7 @@
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
   "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA.",
-  "last_completed": "Owner added R4 requirement: each verified subsequent document starts a new page at the beginning of the full agency/official header block, not at the title; preserve existing breaks and ordinary document behavior. Requirement recorded, R4 implementation pending.",
+  "last_completed": "Owner reiterated mandatory whole-document compliance for every document region in R4; full formatting parity, applicable rule verification and native regression acceptance required. Requirements recorded; implementation pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7869,5 +7869,14 @@
     ],
     "qualification": "New pagination rule applies only to verified later document headers; not a request to alter the single-document algorithm. No R4 code/build/installer/native execution in this turn.",
     "next": "Implement isolated R4 full-parity multi-document processing on exact R3 baseline, including verified boundaries without pre-existing page breaks, page starts before the entire agency header block, safe official-rule cleanup, and native regression checks. Preserve issue 01 for attachments without independent headers, prior working single-document behavior, V2/AI/Analytics/print/Ribbon/OTA."
+  },
+  "v1_1_0_8_r4_owner_mandatory_whole_document_compliance_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r4_owner_page_start_at_agency_header_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_REITERATED_MANDATORY_WHOLE_DOCUMENT_COMPLIANCE / REQUIREMENT_ONLY / IMPLEMENTATION_PENDING",
+    "owner_quote": "tôi xin nhắc lại toàn bộ văn bản phải chuẩn hóa theo đúng quy định;",
+    "acceptance": "Mandatory full-document formatting compliance for all verified regions in the compound file, not merely header cleanup or successful completion of the macro. Reuse the established full single-document formatting profiles for administrative and Party documents, including page geometry, typography, paragraph formatting, all existing header and title/summary roles, chapter/section/article/clause/point hierarchy, body, recipients, signatory roles and signatures where present, and official rules. Verify applicable rules before implementation/acceptance; no unverified claim of legal compliance. Do not fabricate absent fields in attachments. Each verified later document begins at the complete agency header on a new page where needed. Preserve content, objects, unrelated table borders, established single-document routing and all existing functions. Verify equivalent independently normalized outputs and applicable formatting requirements, native Word rendering, rule inventory, regression, repeat, Undo/Redo/Stop before declaring acceptance.",
+    "limits": "Requirement reiteration only. No R4 source modification, build, release or native test this turn. R3 remains packaged TEST; issue 02 not accepted. Prior R4 requirements retained; no change to V2, AI, Analytics, print, Ribbon or OTA."
   }
 }
