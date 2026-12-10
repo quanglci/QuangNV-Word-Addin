@@ -10002,5 +10002,47 @@
     "owner_message": "Owner said normalization of a file worked but message ended mid-phrase 'nhưng bấn xó'; exact action, result and tested version unknown. No new issue fix inferred or made.",
     "limits": "Unsigned private QA TEST. Read-only probe and compile do not prove full Word normalization, Undo/Redo or install/rollback. Prior reported Kaspersky result concerned R9B, not R10C; no independent malware assessment, prior provider warning not independently resolved. No official release, OTA, V2 or other changes.",
     "next": "Clarify owner's incomplete report about pressing a button. Test R10C on copies of both fixtures, full normalization, one Ctrl+Z/Y, repeat/save/reopen, earlier single/2/3/N and Party regressions. If failure use same-run progress.log. R10C latest packaged QA TEST, R10B rollback. No new source changes since candidate."
+  },
+  "v1_1_0_8_r10c_owner_normalize_pass_legal_format_audit_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r10c_cell_terminal_full_setup_test_20261210",
+    "status": "OWNER_REPORTS_NORMALIZATION_OK / FORMATTING_COMPLIANCE_NOT_ACCEPTED / SOURCE_AND_OUTPUT_AUDITED / REQUIREMENT_RECORDED",
+    "owner_request": "All supported documents must follow applicable administrative or Party document formatting rules, not merely complete normalization. Owner reports normalization OK on latest sample but questions basis paragraph style.",
+    "output": {
+      "bytes": 40474,
+      "sha256": "f3d219a975c441ff34ce3bcf4f735720e7b8ec6f57a70cbeeeac9cf183390865",
+      "crc": "PASS",
+      "sections": 1,
+      "tables": 5,
+      "parsed_pages": 7,
+      "findings": "Tờ trình basis paragraphs 5 and 6 and Kế hoạch basis paragraph 23 directly italic. Body paragraph properties before=3pt/after=3pt, not guaranteed effective minimum 6pt gap. A4, margins top/bottom 20mm, left 30mm, right 17mm in administrative permitted range. No header/footer parts in submitted DOCX; check page-number requirement. Output content kept private; no source document uploaded. Owner success report not evidence of all regression/Undo/Redo or complete legal conformity."
+    },
+    "source_review": {
+      "module1_sha256": "017e11324f7df0bc9d009fd50a71ef6a5fd91543d11362f401b985936c031629",
+      "root_cause": "TT110_BodyParagraph line 23411 unconditionally italicizes non-attachment national basis-keyword paragraphs. TT112_BodyDetails line 24890 adds QD/NQ OR TT_B(LEGAL_BASIS_ITALIC), where CHINH_QUYEN default True, with no explicit upright correction for other types. Single path at 8931 already differentiates QD/NQ and resets other recognized national basis lines; separate multi-path drift. Existing source already cites QD399 and HD05 and some corresponding defaults; audit actual execution, do not merely replace reference labels."
+    },
+    "authorities": [
+      {
+        "name": "Nghị định 30/2020/NĐ-CP",
+        "url": "https://vanban.chinhphu.vn/?docid=199378&pageid=27160",
+        "scope": "Phụ lục I, II, III; current administrative rules and type-specific models"
+      },
+      {
+        "name": "Bộ Nội vụ trả lời 26/04/2023 về căn cứ",
+        "url": "https://baochinhphu.vn/phan-can-cu-ban-hanh-van-ban-chu-nghieng-hay-thuong-102230425132226725.htm",
+        "scope": "Italic for individual QD/NQ, upright for KH/TTr/TB/CV/BC and other named types under model 1.4"
+      },
+      {
+        "name": "Hướng dẫn 05-HD/VPTW 27/05/2026 implementing Quy định 399-QĐ/TW 09/01/2026",
+        "url": "https://tulieuvankien.dangcongsan.vn/van-ban-cua-dang/huong-dan-so-05-hd-vptw-ngay-27-5-2026-cua-van-phong-trung-uong-dang-ve-the-thuc-va-ky-thuat-trinh-bay-van-ban-cua-dang.html",
+        "scope": "Effective 27/05/2026, replaces HD36; Part II I.6.2.2/6.2.3, IV and Appendix 2; Party independent profile, actual body 14–15 upright, first-line about 10mm, paragraph minimum 6pt, Exactly 18–22pt, formal basis hyphen at start and semicolon except final period."
+      }
+    ],
+    "requirements": [
+      "Centralize type-aware role rules; use the same rules in single and multiple region routes, verify document family and named type individually, not just keyword. For ordinary administrative plans/reports/submissions/etc explicit upright on basis paragraphs, preserve italic on recognized formal QD/NQ preamble only; handle continuations and body distinction. Party distinct rules. Do not force administrative profile on Party, specialized documents or documents outside scope.",
+      "Audit mandatory components, type-specific titles and summaries, fonts, sizes, capitalization, line styles, paragraph spacing incl effective min, page layout, page numbers, hierarchy, tables, recipients, signers, appendices and additional markers; defaults/settings constrained in standards mode. Preserve existing stable choices within allowed ranges, existing user content and metadata. Flag missing/ambiguous substantive data, do not invent dates, numbers, authority, legal citations or signatures; text-changing suggestions separate from format-only operations unless explicitly approved.",
+      "Verify all applicable rules on output, distinguish skipped/unverified from success; test single and multi route parity, mixed type regions and Party independent cases, repeat and native Undo/Redo; retain R10C boundary/legacy rule/cell terminal fixes. No automatic OTA or official release."
+    ],
+    "next": "Prepare comprehensive rule audit and scoped candidate from R10C, not another ad-hoc fix. The current turn records concrete issue and requirements; no source edit, compile or installer. R10C remains latest packaged QA TEST, not full compliance acceptance. No V2, AI, printing, Style or other features changed."
   }
 }
