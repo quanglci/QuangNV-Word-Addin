@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now.",
-  "last_completed": "V1 1.0.7 R1: two next-round requirements recorded: post-signature appendix grouping for Party/admin and owner-selected option 1 to enlarge Home printer icon. No code/build changes.",
+  "next": "Combine with requirements 01 post-signature appendix groups (Party/admin) and 02 larger Home printer icon in the next owner-authorized correction round on 1.0.7 R1. Requirements only; no source change, build or OTA until implementation is explicitly authorized.",
+  "last_completed": "V1 1.0.7 R1: three next-round requirements recorded: post-signature appendix grouping for Party/admin, larger Home printer icon, and removal of only three specified controls from Home while retaining Thể thức Văn bản. No code/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7062,5 +7062,15 @@
     "requirement": "Enlarge the visible existing orange printer artwork as far as the supported Word Ribbon image slot permits, removing unnecessary transparent padding where possible; aim for balanced vertical placement and more visual presence. Keep the exact printer design, orange color, no shield, no button caption, exact group caption 'in Văn bản', existing callback, tooltip and all neighboring controls. Prefer native large Ribbon control and supported image sizing; do not fake a larger icon by stretching/clipping or change other Ribbon controls. Word controls icon slot size and vertical positioning, so no specific visual size or centering guarantee before native verification; if existing artwork already fills the native slot, report the limitation instead of claiming success.",
     "acceptance": "Compare before/after actual Word Home at same DPI; visible printer artwork enlarged if feasible, crisp, not clipped, no caption below, exact group name, unchanged print action, adjacent UI and other functionality. Check x86/x64 and representative DPI; do not alter other tabs without owner direction.",
     "next": "Combine with issue 01 post-signature appendix grouping in next owner-authorized V1 correction round. Preserve 1.0.7 R1 current baseline. No code/build/OTA now."
+  },
+  "v1_home_hide_three_controls_requirement_20261210": {
+    "date": "2026-12-10",
+    "id": "03",
+    "base": "v1_1_0_7_r1_full_setup_test_20261209",
+    "status": "OWNER_REQUIREMENT_RECORDED / NO_CODE_OR_BUILD",
+    "owner_quote": "tôi thấy tính năng: Thêm số trang, Chỉ dấu loại VB, Hướng trang; tôi muốn bỏ hiển thị trên tab Home, vẫn giữ nguyên trong tab Thể thức Văn bản",
+    "requirement": "Remove from the V1 Home Ribbon display only these three existing controls/groups: Thêm số trang, Chỉ dấu loại VB, Hướng trang. Hide/remove their Home instances as complete controls, including icon, label and dropdown where present; do not delete the underlying functionality, shared callbacks, menu definitions used elsewhere, or their instances in the Thể thức Văn bản tab. Preserve existing functionality and presentation within Thể thức Văn bản, all other Home controls and relative order, current group captions, print action and prior approved improvements. Let Word reclaim the freed Home space without adding empty placeholders or changing unrelated controls. Do not apply to V2.",
+    "acceptance": "Native Word Home no longer displays exactly the three requested controls, with no empty reserved space; Thể thức Văn bản still displays all three in their current order and layout with every existing subcommand working; other Home controls and print behavior unchanged. Verify x86/x64 and representative DPI.",
+    "next": "Combine with requirements 01 post-signature appendix groups (Party/admin) and 02 larger Home printer icon in the next owner-authorized correction round on 1.0.7 R1. Requirements only; no source change, build or OTA until implementation is explicitly authorized."
   }
 }
