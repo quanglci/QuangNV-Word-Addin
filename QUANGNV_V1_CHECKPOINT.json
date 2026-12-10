@@ -54,13 +54,12 @@
     }
   },
   "latest_v1_working_source": {
-    "name": "QuangNV_V1_1.0.8_FullSetup_Source_Handover_Compact.zip",
-    "drive_id": "1U74giPsyU0knp38SiGFEgOq6qMUCKGTL",
-    "bytes": 21037001,
-    "sha256": "53cf5bc8255ff7bccca84867454980df2de3248c2d53d96fc598c871a57db2cf",
-    "module1_sha256": "99ef6c530f9849704e3d4f055bc51d320061232fbffd47024ceea4adaa0e40a5",
-    "role": "1.0.8 complete current Full Setup TEST source; exact 1.0.7 R1 parent referenced separately",
-    "private_access_verified": true
+    "name": "QuangNV_V1_1.0.8_R2_FullSetup_Source_Handover_Compact.zip",
+    "bytes": 21058705,
+    "sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
+    "module1_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
+    "role": "Latest packaged R2 cumulative TEST source; original 1.0.8 base retained separately; generated in conversation, private Drive archive pending",
+    "private_access_verified": false
   },
   "latest_v1_local_version_verified": false,
   "baseline_note": "FIX15 R4 remains working baseline. R5 SafeNormalize is latest compiled TEST and current owner field-trial version; two-line title mark insertion reported working, overall runtime acceptance pending.",
@@ -109,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner can run combined BUILD TEST under normal protection after closing Word and send result ZIP, including errors. Verify compiled C# and VBA source/stream readback. Native trial must determine whether bounded basic formatting meets expected official layout; full structural parity still pending. Do not call R2 fully accepted or publish OTA. Keep both existing installation and rollback.",
-  "last_completed": "V1 1.0.8 R2 source candidate: integrated bounded basic multi-document formatting, retained partial 01/03/04 changes; 12 structural simulations pass, combined Windows build-only helper crossbuilt; native compilation/runtime and full structural parity pending. No Full Setup or OTA.",
+  "next": "Owner saves files and closes Word, checks exact R2 test installer under normal protections, tests on copies of previously supplied documents including text-only attachment, secondary header, genuine combined documents, both administrative and Party variants, repeat/Undo/Redo/Stop, Home-only print and In theo yêu cầu. Report failed stage and logs if needed. No additional compile necessary unless code changes; no official OTA before owner acceptance. Preserve original 1.0.8 for rollback. Archive generated cumulative source privately when available.",
+  "last_completed": "V1 1.0.8 R2 private Full Setup TEST packaged from exact owner result ZIP; native compiler readbacks verified, 38/38 embedded payloads, 36 unchanged. Word runtime and issue 02 full structural parity pending. No official release or OTA.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7558,5 +7557,71 @@
     },
     "limits": "New multi-document path is basic formatting of existing bounded regions, not full parity with legacy structural reconstruction (header geometry, margins, line generation, etc.). Ambiguous regions stop the file before editing rather than selectively normalize. Native compilation, Word, true page starts, Undo/Redo, Stop, DPI, regression and actual layout not verified. No release, no new Full Setup; preserve 1.0.8 and prior R1. No changes to V2, AI, Analytics, OTA. Source pack and helper exist as conversation artifacts; private Drive upload not performed this turn.",
     "next": "Owner can run combined BUILD TEST under normal protection after closing Word and send result ZIP, including errors. Verify compiled C# and VBA source/stream readback. Native trial must determine whether bounded basic formatting meets expected official layout; full structural parity still pending. Do not call R2 fully accepted or publish OTA. Keep both existing installation and rollback."
+  },
+  "v1_1_0_8_r2_fourfix_full_setup_test_20261210": {
+    "date": "2026-12-10",
+    "status": "PRIVATE_FULL_SETUP_TEST_PACKAGED / OWNER_NATIVE_COMPILER_READBACK_VERIFIED / WORD_RUNTIME_AND_MULTI_DOCUMENT_FULL_PARITY_PENDING",
+    "parent": "v1_1_0_8_r2_fourfix_bounded_multi_source_build_20261210",
+    "requirements": [
+      "Expanded post-signature attachment page starts",
+      "Bounded multi-document basic formatting",
+      "Home-only merged print control with approved icon and label",
+      "Print dialog label In theo yêu cầu"
+    ],
+    "build_result": {
+      "name": "QuangNV_V1_1.0.8_R2_BUILD_KetQua.zip",
+      "bytes": 1912039,
+      "sha256": "b85c3420292db36b9eed905a76aec4c98a5da92840e45fc1186f40d4bae65bd4"
+    },
+    "verification": {
+      "base_manifest": "144/144",
+      "patch_manifest": "57/57",
+      "nested_zip_entries": "5 outer; 8 CSharp; 13 VBA; all CRC pass",
+      "csharp": {
+        "inputs": 23,
+        "output_bytes": 382464,
+        "output_sha256": "3759805554500681fe680f824f9cd8035ebb96107d45880521453462dd75986e",
+        "managed": "ILONLY AnyCPU",
+        "audit": "25 callbacks and COM identity unchanged, exported types unchanged, Home print merged, x86/x64 PASS; exact Ribbon XML present in DLL",
+        "fixtures": "6000 plans + 6000 parity, 154 UI and 36 layout checks per architecture; 722x392 at 125% DPI; three bottom edges Y=772; native synthetic tests, not actual Word."
+      },
+      "vba": {
+        "inputs": 10,
+        "outputs": 10,
+        "compiler": "COMPILE_COMMAND_DISABLED_AFTER_EXECUTE / QNV110_VBA_BUILD_PASS",
+        "source_components_verified": 6,
+        "form_streams_unchanged": 12,
+        "this_document": "attributes only",
+        "module1_source_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
+        "vba_project_sha256": "fa84f3a48a23cf9a16b752177bfc7dfa68ba54bc1916515bb25e01b5fa05a7e8",
+        "dotm_parts": "41; only word/vbaProject.bin changed"
+      },
+      "packaging": "Go Linux tests, Windows 386/amd64 vet and GUI386 cross-build pass; 38/38 embedded payloads verified against current manifest; 36/38 exact baseline bytes; only Home DLL and VBA project changed. Original installer logic and numeric version 1.0.8 unchanged; manifest source identifies R2. Previous EXE not retrieved or byte-compared; comparison to exact base source and embedded payload manifest."
+    },
+    "setup": {
+      "name": "QuangNV_Setup_1.0.8_R2_Universal_TEST.exe",
+      "bytes": 34408448,
+      "sha256": "87b59fba3279861e4a3dec3b1f309104a32a1fdcde13d5786d9d77afef6aace7",
+      "location": "Generated conversation artifact; not yet archived in private Drive",
+      "unsigned": true,
+      "numeric_version": "1.0.8"
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R2_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 21058705,
+      "sha256": "65b700af5a3076dffeceddcd4dad14452022bf864f9b38f17b167c0289590b77",
+      "manifest": "137/137",
+      "current_tree_entries": 123,
+      "module1_sha256": "400b69db199a102e4f0c56f8f631e8becbe55263545602884195ccc372921e34",
+      "location": "Generated conversation artifact; not yet archived in private Drive"
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R2_FullSetup_Verification.json",
+      "bytes": 20163,
+      "sha256": "b8781360a27bc3650b232a18276e595dba38eb77ef59d24f8fc526bcae3eefd4",
+      "location": "Generated conversation artifact"
+    },
+    "limits": "R2 is a private TEST, not official release or OTA. Actual Word normalization, post-signature pagination, compound documents, Undo/Redo, Stop, Ribbon visuals, print dialog, physical printing, DPI beyond synthetic test, install/upgrade/rollback and security assessment/signing pending. Issue 02 supports basic bounded formatting only, not full structural parity, and ambiguous regions can stop before edits. No inherited Windows binaries executed during packaging; no claim of independent safety clearance. Preserve previous setup. V2/AI/Analytics unchanged.",
+    "next": "Owner saves files and closes Word, checks exact R2 test installer under normal protections, tests on copies of previously supplied documents including text-only attachment, secondary header, genuine combined documents, both administrative and Party variants, repeat/Undo/Redo/Stop, Home-only print and In theo yêu cầu. Report failed stage and logs if needed. No additional compile necessary unless code changes; no official OTA before owner acceptance. Preserve original 1.0.8 for rollback. Archive generated cumulative source privately when available."
   }
 }
