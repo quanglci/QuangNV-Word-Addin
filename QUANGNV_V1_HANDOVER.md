@@ -1485,3 +1485,44 @@ Chủ dự án đã thu hồi quyền tự chủ ngày 04/12. Chỉ thực hiệ
 - Chủ dự án yêu cầu sau chuẩn hóa, đầu dòng các đoạn cùng vai trò/cấp phải lùi bằng nhau, đúng quy định. NĐ30/2020/NĐ-CP, Phụ lục I, Phần I, Mục II.6(e): nội dung canh đều hai lề, đầu dòng 1 cm hoặc 1,27 cm, khoảng cách đoạn tối thiểu 6 pt; HD05-HD/VPTW 27/5/2026, Phần II, mục 6.2.2: nội dung dàn đều hai lề, đầu dòng khoảng 10 mm, khoảng cách đoạn tối thiểu 6 pt. Đề xuất mặc định chung 1 cm, cho phép cấu hình hành chính 1,27 cm; thống nhất một giá trị theo bộ quy tắc, không xen lẫn các độ lùi trong cùng vai trò/cấp.
 - Sau nhận diện vùng và làm sạch đoạn, đặt FirstLineIndent thực bằng ParagraphFormat, chuyển cm sang point; đoạn nội dung thường LeftIndent/RightIndent=0 so với lề thân bài, Justify. Không dùng Tab/dấu cách để giả thụt đầu dòng; chỉ loại bỏ ký tự trắng đầu đoạn xác định là thừa, bảo toàn tab có ý nghĩa và cấu trúc đánh số. Cùng cấp phải cùng độ lùi hiệu dụng, kể cả khi Style hoặc ListFormat ghi đè. Không ép đồng loạt 1 cm lên tiêu đề, căn cứ, các cấp chương/mục/điều/khoản/điểm, danh sách, trích dẫn, bảng, phần đầu văn bản, nơi nhận, chữ ký, phụ lục; giữ quy tắc theo vai trò và hệ thống văn bản.
 - Kiểm tra đầu ra sau làm sạch và phân trang, bao gồm độ lùi hiệu dụng, căn đều, khoảng cách đoạn và phân cấp; giữ nội dung ngoài các sửa bố cục đã lập kế hoạch, một Undo/Redo, chạy lặp không sinh sai lệch, lưu/mở lại và hồi quy trên Word. Gộp cùng đợt nâng cấp tuân thủ, Nơi nhận và làm sạch ngắt dòng/trang từ R10C. Chưa sửa mã, BUILD hoặc đóng bộ cài; R10C vẫn latest QA TEST, không V2/OTA/in/AI/Style độc lập. Mốc `v1_1_0_8_r10c_owner_uniform_paragraph_indent_requirement_20261210`.
+
+## CHỐT BÀN GIAO CUỐI NGÀY 10/12/2026 — tiếp tục sáng 11/12/2026
+
+**Mốc tiếp tục V1: 1.0.8 R10C.** Chủ dự án xác nhận đã chuẩn hóa được mẫu Tờ trình + Kế hoạch, nhưng yêu cầu nâng cao chất lượng trình bày đúng toàn bộ quy định. Giữ R10C làm nền, R10B dự phòng. Không quay lại mã cũ, không làm lại từ đầu, không thay V2.
+
+### Nguồn và bộ cài đã lưu
+
+- [Nguồn tích lũy R10C](https://drive.google.com/file/d/1iFrNqnAOQ5NJVLBPwDvS4IPh_YwLyhr2/view), SHA256 e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7, manifest 404/404.
+- [R10C Full Setup Universal TEST](https://drive.google.com/file/d/15iEY91UB9eHpvwSKBcJfAtFYyASLH2uX/view), SHA256 ad3300e5291cce4d923784abfde03bf218b185de7c56f924d0381f8fedd1cad8, 38/38 payload, 37/38 nguyên so R10B.
+- [BUILD R10C đã đạt](https://drive.google.com/file/d/1DHButqvQQ8spx6wRZ-CZ-fsEPQ5sWYRA/view), [báo cáo Full Setup](https://drive.google.com/file/d/1WH7rCP8EYBOZi7qEuDo2jkxw9wN5heK3/view), [readback](https://drive.google.com/file/d/1m81aIY5wLPxH-2N4Eyr3x80xheo-8te9/view). Không cần BUILD lại R10C khi chưa thay đổi nguồn.
+
+### 10 yêu cầu nâng cấp đã chốt để triển khai chung
+
+| Mã | Nội dung | Tiêu chí nghiệm thu |
+|---|---|---|
+| N01 | Thể thức hành chính | NĐ30/2020/NĐ-CP và các phụ lục áp dụng; đúng tên loại, từng thành phần, lề, số trang, phông, cỡ chữ, dòng, đoạn, phân cấp, bảng, phụ lục. |
+| N02 | Thể thức văn bản Đảng | Bộ quy tắc riêng QĐ399-QĐ/TW và HD05-HD/VPTW 2026; không áp nhầm thông số hành chính. Kiểm văn bản chuyên ngành/ngoài phạm vi riêng. |
+| N03 | Căn cứ ban hành | Sửa TT110_BodyParagraph, TT112_BodyDetails; Quyết định/Nghị quyết cá biệt nghiêng, Tờ trình/Kế hoạch/Báo cáo/Thông báo/Công văn đứng theo quy định tương ứng; Đảng theo quy tắc riêng. Không ép nghiêng theo từ khóa. |
+| N04 | Dồn Nơi nhận và chữ ký | Nếu còn đủ chỗ, bỏ ngắt trang thừa và đưa cả khối ký về trang kết thúc nội dung, kiểm bằng phân trang Word thực tế; nếu không đủ chỗ thì phân trang tự nhiên. Không ép nhỏ chữ/lề hay mất chỗ ký. |
+| N05 | Khoảng cách trước Nơi nhận | Đúng một đoạn trắng Times New Roman 14 pt, Single, Before=0 pt, After=0 pt. Không áp cỡ 14 lên nội dung cả bảng. |
+| N06 | Nối đoạn bị ngắt sai | Nhận diện các mảnh cùng đoạn do Enter/Shift+Enter thừa, nối có khoảng trắng thích hợp; giữ nguyên chữ, dấu câu và các đoạn độc lập hợp lệ. Không đoán khi không chắc. |
+| N07 | Làm sạch dòng trắng và ngắt trang | Xóa phần thực sự thừa, giữ ngắt trang văn bản độc lập, phụ lục, Section, hướng giấy, bảng, dấu kỹ thuật, trường, bookmark, đối tượng, khoảng trống ký. Không thay thế hàng loạt ký tự điều khiển. |
+| N08 | Đồng nhất độ lùi đầu dòng | Đoạn nội dung thông thường FirstLineIndent thực 1 cm mặc định đề xuất; hành chính có thể chọn 1,27 cm nhất quán. Left/RightIndent 0, Justify; cùng vai trò/cấp độ lùi hiệu dụng bằng nhau. Giữ phân cấp và thụt treo hợp lệ. |
+| N09 | Kiểm tra đầu ra toàn diện | Dùng chung bộ quy tắc cho nhánh đơn/nhiều; kiểm tất cả thành phần, khoảng cách đoạn thực tối thiểu 6 pt ở nơi quy định, số trang, cấu trúc, nội dung, trường hợp chưa kiểm được. Không tự bịa/sửa nội dung nghiệp vụ. |
+| N10 | Bảo toàn chức năng ổn định | Giữ mọi bản vá R10C, nhất là 2 vùng, 6 đường kẻ, ký tự cuối ô; một lần bấm Chuẩn hóa, một lần Ctrl+Z hoàn tác toàn bộ, Ctrl+Y, lặp lại không sinh sai lệch, lưu/mở lại. Không sửa DLL/AI/in/Style/Analytics/Ribbon/V2/OTA ngoài phạm vi. |
+
+### Mẫu lỗi và kết quả đã xác định
+
+- Tờ trình + Kế hoạch đầu ra R10C: chuẩn hóa chạy được theo xác nhận của chủ dự án, nhưng phần căn cứ còn nghiêng sai loại, khoảng cách Before/After 3/3 pt cần kiểm khoảng cách thực, chưa có số trang trong file gửi. Hai thủ tục và dấu vết nguồn đã ghi trong mục kiểm tuân thủ ở trên.
+- Mẫu lỗi trắng.docx: ngắt trang ở cuối Điều 3 đẩy Nơi nhận sang trang 2; thử bỏ ngắt và thêm đúng một dòng trắng trên bản sao bằng LibreOffice cho kết quả 1 trang, không đổi lề/cỡ chữ/chỗ ký. Còn phải nghiệm thu Word thực tế.
+- Giữ các mẫu hồi quy R9B–R10C và các log đã phân tích; không đưa DOCX nghiệp vụ/log gốc lên GitHub. Các yêu cầu lịch sử ngoài phạm vi đợt này vẫn giữ trong sổ, không tự đánh dấu hoàn thành.
+
+### Thứ tự làm việc khi mở lại
+
+1. Đọc mục này và checkpoint mới nhất, lấy đúng mã nguồn tích lũy R10C, kiểm SHA256 và các bản vá đã có.
+2. Đối chiếu quy định chính thức còn hiệu lực, lập bộ quy tắc theo hệ thống/tên loại/vai trò đoạn, đồng nhất nhánh đơn/nhiều.
+3. Triển khai làm sạch an toàn, chuẩn hóa theo vai trò, đồng nhất thụt đầu dòng, xử lý Nơi nhận sau khi định dạng, kiểm lại phân trang và nội dung.
+4. Kiểm thử hồi quy hành chính/Đảng, một/nhiều văn bản, ngắt hợp lệ/thừa, trường hợp đủ/không đủ chỗ, lặp/lưu mở lại và một Undo/Redo. Kiểm thử gộp trước khi yêu cầu chủ dự án cài thử để hạn chế vòng sửa lẻ.
+5. BUILD/readback và đóng QA TEST sau khi đạt các cổng kỹ thuật; không phát hành chính thức hoặc OTA trước nghiệm thu của chủ dự án. Làm đến đâu lưu bàn giao đến đó.
+
+**Trạng thái khi kết thúc ngày:** đã chốt toàn bộ 10 yêu cầu, chưa sửa nguồn mới, chưa BUILD hoặc tạo bản cài mới. R10C là bản TEST mới nhất, chưa nghiệm thu đầy đủ tuân thủ/Undo/Redo/hồi quy; unsigned, chưa kiểm mã độc độc lập cho EXE R10C. Ngày 11/12/2026 là ngày dự kiến tiếp tục khi chủ dự án quay lại, không có tác vụ chạy nền. Mốc checkpoint `v1_1_0_8_r10c_end_of_day_consolidated_handover_20261210`.
