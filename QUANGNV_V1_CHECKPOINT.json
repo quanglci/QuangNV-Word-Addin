@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Keep R8 packaged baseline and R9 PartyRow source patch. Review precise old-rule representation and replacement/cleanup ordering, then compile combined scoped fixes once under permitted environment. Test through actual Word Ribbon in owner-approved QA or approved native dev environment; do not send another external macro invocation script. Use both existing Party fixtures and multi-document and standalone regression. If missing rule persists collect fresh same-run progress.log and output copy; no repeat of already supplied fixtures required. No official release/OTA or V2/AI/Analytics changes.",
+  "next": "Owner extracts into new folder, saves/closes Word, runs Build_R9B.cmd in permitted development environment, returns result ZIP or error report. After verified compile/readback, use approved Word-native actual Ribbon QA route on disposable copies, including exact 12-page 3-block file, two-block and larger N, both Party fixtures, single regression, correct full formatting/page starts and one Undo/Redo, saved line integrity. No more speculative macro invocation harness; no official release/OTA before live acceptance. R8 remains latest packaged TEST; prior pre-packaging gate remains unless owner authorizes controlled QA TEST. Preserve R8 DLL, all stable printing/Style/AI/V2/Analytics.",
   "last_completed": "R8 private Full Setup TEST packaged on exact R7; owner native C#/VBA compile/readback and integrated x86/x64 regression PASS. Both installers 38/38 payloads verified, 36 unchanged; only Home DLL and VBA project changed, 9 PE resources equal, 275/275 cumulative manifest and 3/3 private Drive files verified. Live Word and printing acceptance pending; no OTA/release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9387,5 +9387,44 @@
     "acceptance": "On both existing three-cell Party fixtures (no prior line and existing anchored line), normalization must create or replace exactly one visible black horizontal rule below ĐẢNG CỘNG SẢN VIỆT NAM, aligned and sized to heading using approved existing 0.5pt geometry. Preserve summary separator, content, other lines, table structure and unrelated functions. Keep existing owned Undo/Redo and verification; preserve prior valid rule until replacement verified wherever feasible; no false success or guard suppression. Test repeated normalization, Ctrl+Z and Ctrl+Y and saved document/reopen; investigate any failure phase and avoid partial loss. Combine with previously archived row delimiter patch; do not alter unrelated C# or printing.",
     "next": "Keep R8 packaged baseline and R9 PartyRow source patch. Review precise old-rule representation and replacement/cleanup ordering, then compile combined scoped fixes once under permitted environment. Test through actual Word Ribbon in owner-approved QA or approved native dev environment; do not send another external macro invocation script. Use both existing Party fixtures and multi-document and standalone regression. If missing rule persists collect fresh same-run progress.log and output copy; no repeat of already supplied fixtures required. No official release/OTA or V2/AI/Analytics changes.",
     "limits": "Recorded acceptance and static source review only; no new code changes, compilation, runtime test or R9 installer in this turn. No raw documents/logs uploaded."
+  },
+  "v1_1_0_8_r9b_physical_cell_scope_and_party_rule_source_build_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R9B",
+    "status": "OWNER_PRIORITIZED_MULTI_DOCUMENT / PHYSICAL_CELL_SCOPE_SOURCE_CORRECTION_AND_PARTY_RULE_STAGING / COMPILE_ONLY_KIT_ARCHIVED / NATIVE_BUILD_AND_WORD_RUNTIME_PENDING / NO_SETUP",
+    "parent": "v1_1_0_8_r9_party_heading_rule_missing_owner_report_20261210",
+    "base_sha256": "e5344dc0ac243941de874c608e099712a31d49b3f7dd3db30cd1faa6bc8c5081",
+    "base_candidate_sha256": "b645bfc2507b22a9d735b76cccc002faad84d2aec820a4254718613862ed8afb",
+    "base_party_patch_sha256": "959052d8a5adab9dd83213c5ee653eddbd13cbf2da83523fbe21fc5f38ebcba0",
+    "implementation": {
+      "module1_sha256": "e3c00c6d364163e8eacbc74d3728acc7b781e9090b03721b9b6cb63b08434dcd",
+      "old_procedures": 813,
+      "unchanged": 810,
+      "new_total": 815,
+      "changed": [
+        "TT111_FormatMulti",
+        "TT112_InspectRuleCOM",
+        "TT115_FinalPartyRule"
+      ],
+      "added": [
+        "TT118_AddRuleGroup",
+        "TT118_CollectRuleScopes"
+      ],
+      "exact_restore": true,
+      "details": "Replace mixed whole-table Paragraphs enumeration during rule preflight and verification by verified physical cell and non-table groups, complete ordered coverage, exact one-position row-end gap confirmed with IsEndOfRowMark, no actual blank paragraph omitted. Keep single-row top-level header/caption guard, all existing region detection, format and page-boundary pipeline; add per-region format/page/verify traces and explicit TT118_MULTI_OK_N. Party same scope collector; stage and verify replacement before clearing old rule/underline, recheck geometry after cleanup, remove prior named line only after replacement verified, keep new line if destructive cleanup has started and error occurs; a failed partial operation still requires undo. No live XML reads, no new Undo group, no C# or unrelated changes."
+    },
+    "verification": "R8/R9/PartyRow exact archive hashes and CRC, original R9 and PartyRow manifests; restoration proves all code outside 3 modified procedures/2 added procedures+comments exact. Reference replay R8 per-cell probe + R9 outer inventory: 4 tables, 8 cells, all 27 real paragraphs and 4 separate row marks matched. Reference coverage model 14/14, includes 2/3/10/20/50 blocks and invalid gaps/overlaps; not native execution of VBA. Source kit 13/13 manifest/CRC.",
+    "artifact": {
+      "name": "QuangNV_V1_1.0.8_R9B_Source_Build.zip",
+      "bytes": 257947,
+      "sha256": "985fafca7b417653cca8b37da469644226f4ba06cc1c7befad353bcc2d4845e8",
+      "id": "1FALirC2XfXgLffIf3aV-Z4CtojCmYMyg",
+      "folder_id": "1JraG8JszbckeXvphj0yCSU5CQUX_EoS2",
+      "url": "https://drive.google.com/file/d/1FALirC2XfXgLffIf3aV-Z4CtojCmYMyg/view?usp=drivesdk",
+      "verified": "SHA/size/parent and owner-only verified; source-only, no user DOCX or EXE/DLL/DOTM"
+    },
+    "build": "Build_R9B.cmd compile/readback only, based on native compile scaffold; QNV118_VBA_BUILD_PASS plus QNV118_COMPILE_READBACK_COMPLETE, no external Application.Run or attaching test template, no installation/security policy change. Return QuangNV_V1_1.0.8_R9B_BUILD_KetQua.zip. Native compile/readback not yet performed; original R9 PASS does not apply to R9B.",
+    "next": "Owner extracts into new folder, saves/closes Word, runs Build_R9B.cmd in permitted development environment, returns result ZIP or error report. After verified compile/readback, use approved Word-native actual Ribbon QA route on disposable copies, including exact 12-page 3-block file, two-block and larger N, both Party fixtures, single regression, correct full formatting/page starts and one Undo/Redo, saved line integrity. No more speculative macro invocation harness; no official release/OTA before live acceptance. R8 remains latest packaged TEST; prior pre-packaging gate remains unless owner authorizes controlled QA TEST. Preserve R8 DLL, all stable printing/Style/AI/V2/Analytics.",
+    "limits": "No actual Word compile or runtime, no claim definitive resolution. Current scope verified single-row top-level layout, not arbitrary complex mixed/multi-row header migration; final checks remain conservative. No setup created. Failure after staged Party cleanup may retain staged line and prior lines until user Undo; no false success. No raw DOCX/log uploaded."
   }
 }
