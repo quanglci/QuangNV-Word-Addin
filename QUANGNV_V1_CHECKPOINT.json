@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner saves/closes Word, runs diagnostic in permitted normal protection environment, selects existing failing DOCX and optionally Party sample; returns QuangNV_R8_KiemTraVien_KetQua.log or error screenshot if blocked. Identify exact failing predicate and proven scoped COM method before applying VBA patch. Combine with archived R8 remove-short-edge C# patch. No repeated full build until correction; retain R7 baseline and V2/AI/OTA unchanged.",
+  "next": "Owner extracts entire source-only candidate to new folder, saves/closes Word, runs Build_R8.cmd with normal protections in permitted environment, returns QuangNV_V1_1.0.8_R8_BUILD_KetQua.zip or error/log. No separate SelfTest needed if bundled tests pass. Verify native compile/readback, both regression logs, and output hashes before private FullSetup. Test supplied 2/3/N fixture and Party in actual Word, page starts/full formatting, Undo/Redo; Style and print regression. R7 remains latest packaged TEST.",
   "last_completed": "R7 four-fix private Full Setup TEST packaged on exact R6; owner native C#/VBA compile/readback and x86/x64 synthetic regressions PASS; 38/38 embedded payloads in both installers, 36 unchanged, only Home DLL and VBA project changed, nine PE resources equal; 226/226 cumulative manifest, 3/3 private Drive files verified. Live Word, physical print and install pending; no OTA or release.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -9009,5 +9009,52 @@
     },
     "next": "Owner saves/closes Word, runs diagnostic in permitted normal protection environment, selects existing failing DOCX and optionally Party sample; returns QuangNV_R8_KiemTraVien_KetQua.log or error screenshot if blocked. Identify exact failing predicate and proven scoped COM method before applying VBA patch. Combine with archived R8 remove-short-edge C# patch. No repeated full build until correction; retain R7 baseline and V2/AI/OTA unchanged.",
     "limits": "Static source review and probe creation only; native probe not run, no new VBA patch or R8 setup. Other single-doc fit failure distinct pending evidence."
+  },
+  "v1_1_0_8_r8_terminal_cell_fix_combined_source_candidate_20261210": {
+    "date": "2026-12-10",
+    "target": "1.0.8 R8",
+    "status": "NATIVE_TERMINAL_CELL_MARK_CONFIRMED / COMBINED_SOURCE_CANDIDATE_ARCHIVED / NATIVE_BUILD_AND_LIVE_NORMALIZATION_PENDING",
+    "parent": "v1_1_0_8_r8_tt115_paragraph_view_native_probe_20261210",
+    "base_sha256": "4692080d80b58d0efab73ceb1dd6895b53012d7fd24a026c6ede6010e87118b8",
+    "base_manifest_verified": 226,
+    "probe_result": {
+      "name": "QuangNV_R8_KiemTraVien_KetQua.log",
+      "bytes": 73608,
+      "sha256": "d40e325735495af929926acadf72bbf2d17023dfbdda6c2c6fff15a7dcac6d21",
+      "word": "16.0 compatibility 14",
+      "readonly_docs": 1,
+      "table_paragraphs": 27,
+      "terminal_paragraphs": 8,
+      "observed": "Terminal Range.End-1 to End spans one position but Text=CR+EOC (length 2), full range len=span+1. R7 incorrectly requires previous position CR then trims terminal mark; all eight logged terminal paragraphs fail reference predicate. Last position stays within exact cell, paragraph start correct. FULL/TRIM/POINT on blank and nonblank terminal scratch paragraphs: 6/6 native per-paragraph clear cases passed, text/table borders unchanged, Undo owned, Undo/Redo restore.",
+      "privacy": "Raw user log/DOCX not uploaded."
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R8_Source_Candidate.zip",
+      "bytes": 506942,
+      "sha256": "92699a36b275a4ad772bff5b87c8c8fe794e7e0a85916375222eed081a353493",
+      "drive_id": "1nzQ8alpJhRf2lC_1fgGl_a-b4hM45X-7",
+      "url": "https://drive.google.com/file/d/1nzQ8alpJhRf2lC_1fgGl_a-b4hM45X-7/view?usp=drivesdk",
+      "folder_id": "1sZDZALeEovNk6JdYlDxadaKoE8EeV-rt",
+      "manifest_verified": 38,
+      "drive_verification": "Exact SHA, size, parent and owner-only verified; folder owner-only.",
+      "source_only": true
+    },
+    "implementation": {
+      "changed": [
+        "01_CURRENT/VBA/Module1.bas",
+        "01_CURRENT/CSharp/Home/SmartPrint.cs",
+        "01_CURRENT/CSharp/Home/SelfTest.cs",
+        "01_CURRENT/CSharp/Home/BUILD_INPUTS_SHA256.json"
+      ],
+      "unchanged_current_files": 129,
+      "one_vba_procedure": "TT115_ParagraphView",
+      "module1_sha256": "98e6ff3b81988f0ff74af3a6aff12e2dabf23a9b76e7f28a31d5eb56c275e702",
+      "details": "Recognize CR+EOC in one terminal Range coordinate; confirm exact terminal position, cell membership/endpoint, paragraph start; keep full paragraph incl terminal blank mark for existing ParagraphFormat border checks/writes; preserve conservative separate delimiter path; TT116_PVIEW failure phase diagnostic. All bytes outside single function/comment unchanged. No live WordOpenXML or new Undo group. Apply exact prior R8 five-mode patch; 23/23 C# manifest."
+    },
+    "checks": "Base 226/226, R7 build kit 38/38, archived print patch 4/4, R8 kit 38/38 CRC/hash. Reference replay old 19/27, revised 27/27; native evidence 6/6 scratch per-paragraph cases, not full normalization. Other source files unchanged.",
+    "build": "Build_R8.cmd -> Build_R8.ps1 / BuildVBA_R8.vbs. Fresh native C# and VBA compile/readback (QNV116_CSHARP_BUILD_PASS / QNV116_VBA_BUILD_PASS), then run freshly compiled synthetic x86/x64 in same command with output/hash/exit/PASS markers, no installation, actual print, intentional document macro run or policy override. QNV116_SELFTEST_x86_PASS and x64_PASS required; archive even on failure.",
+    "result": "QuangNV_V1_1.0.8_R8_BUILD_KetQua.zip",
+    "next": "Owner extracts entire source-only candidate to new folder, saves/closes Word, runs Build_R8.cmd with normal protections in permitted environment, returns QuangNV_V1_1.0.8_R8_BUILD_KetQua.zip or error/log. No separate SelfTest needed if bundled tests pass. Verify native compile/readback, both regression logs, and output hashes before private FullSetup. Test supplied 2/3/N fixture and Party in actual Word, page starts/full formatting, Undo/Redo; Style and print regression. R7 remains latest packaged TEST.",
+    "limits": "No R8 native build/actual macro run yet. Aggregate group border clearing, serialized border removal, multi-document formatting and Party line behavior still require actual Word acceptance. Prior isolated single-doc r6_header_fit:0 not diagnosed or modified. Preserve R7 rollback; V2/AI/OTA/Analytics unchanged; no official release."
   }
 }
