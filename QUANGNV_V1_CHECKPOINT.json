@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "On owner implementation instruction, combine expanded issue 01 post-signature page starts, issue 02 safe multi-document normalization and issue 03 synchronized print icon/label. Review exact 1.0.8 source, retain R1 floating-anchor safeguards, change only necessary VBA and Ribbon artwork/label components, verify regressions/native behavior, preserve V2/AI/Analytics/OTA. Existing R1 build does not cover expanded scope.",
-  "last_completed": "Recorded correction-round issue 03: owner approved orange printer plus orange output sheet artwork and exact label 'in Văn bản' on Home and Thể thức Văn bản. Issues 01–03 pending source implementation.",
+  "next": "On owner implementation instruction, combine issue 01 post-signature pagination, issue 02 bounded multi-document normalization, and revised issue 03 Home-only print icon/label merged into existing Thể thức Văn bản group. Remove dedicated-tab print instance only; retain underlying print functionality. Review exact 1.0.8 source, retain R1 anchored pagination safeguards, verify regressions and native behavior. Preserve other features, V2/AI/Analytics/OTA.",
+  "last_completed": "Owner clarified issue 03: print control only on Home, merged into existing Thể thức Văn bản group; no separate print group or dedicated-tab print control. Prior icon and label design retained. Requirements 01–03 pending implementation.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7464,5 +7464,18 @@
     "requirement": "Use same deep-orange printer artwork with a visible orange output sheet beneath, consistent with approved illustrative demo; no shield or checkmark. Show label 'in Văn bản' directly under the existing printer icon. Preserve existing group naming/layout and compact width where possible; match visual scale with neighboring large normalization and AI proofreading icons subject to Word Ribbon limits. Use one control per existing location, not an additional print command. Preserve callbacks, control identity, accessibility, print algorithms, settings/calibration/preview, all unrelated Ribbon controls and functions. Inspect exact Ribbon XML/image resource references before editing; change only needed artwork and label/display properties. Verify both tabs, Word 32/64-bit, representative DPI and native Ribbon rendering/click behavior. Demo was illustrative, not a native implementation or acceptance.",
     "next": "Combine with correction-round issues 01 and 02 when owner authorizes implementation; scoped Home/dedicated Ribbon artwork/label change, review and rebuild only affected component(s), preserve earlier six groups of fixes except explicitly requested UI refinements, keep existing installer and R1 candidate, no V2/AI/Analytics/OTA changes.",
     "limits": "Recorded design approval only; no source edits, native rendering, compilation, installer or release performed."
+  },
+  "v1_1_0_8_print_home_only_group_confirmation_20261210": {
+    "date": "2026-12-10",
+    "requirement_id": "03",
+    "supersedes": "v1_1_0_8_print_icon_label_sync_requirement_20261210",
+    "status": "OWNER_CONFIRMED_HOME_ONLY_MERGED_GROUP / IMPLEMENTATION_PENDING",
+    "owner_quotes": [
+      "bỏ tên tab nhỏ in Văn bản đi, gộp chung vào thành Thể thức Văn bản",
+      "icon in Văn bản chi có ở tab Home thôi, ko cần để trong tab Thể thức Văn bản"
+    ],
+    "requirement": "Show the existing smart print control only on Home, as part of the existing Thể thức Văn bản group. Remove the separate print group and its bottom caption; remove the print control instance from the dedicated Thể thức Văn bản tab, without removing the underlying print implementation. Preserve the approved dark orange printer and orange output paper artwork; retain the control label 'in Văn bản' directly beneath its icon as distinct from the eliminated separate group caption. Keep control functionality, callback, settings, calibration, preview, and printing behavior unchanged. Preserve other Home and dedicated tab controls and relative order. Review exact Ribbon XML/resources and control IDs before implementation; verify native layout/click behavior on both tabs, Word x86/x64 and representative DPI.",
+    "qualification": "Latest owner clarification overrides earlier request to show print on both tabs. Interpreted removal of the small tab name as removal of separate group caption, not the previously approved button label.",
+    "next": "Combine with issues 01 and 02 when owner authorizes the correction round. No source/build/installer change yet; preserve 1.0.8/R1 artifacts, AI, Analytics, V2 and OTA."
   }
 }
