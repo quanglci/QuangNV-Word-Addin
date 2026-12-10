@@ -108,8 +108,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Implement R4 only after requirements are sufficiently specified, using exact R3 cumulative TEST baseline and narrowly scoped multi-region cleanup. Keep old single-document code and routing behavior, verify serialized rule inventory including terminal cell paragraphs, native Word rendering, repeat, Undo/Redo/Stop, and regression of previously passing documents before acceptance. Keep R3 rollback; preserve V2/AI/Analytics/print/OTA.",
-  "last_completed": "Owner confirmed R4 targeted official-rule cleanup for verified compound documents and mandatory preservation of ordinary single-document processing. Requirements recorded; no R4 source/build yet.",
+  "next": "Implement narrowly scoped R4 multi-document full-format parity and verified official-rule cleanup on exact R3 baseline. Preserve old single-document routing/algorithms. Check later-region title, body, section hierarchy, recipient/signature and missing-field handling against equivalent normal-document outputs, then native Word and regression acceptance. No official OTA before acceptance.",
+  "last_completed": "Owner confirmed full presentation parity for titles, other sections, recipient and signature blocks of every later document region, in addition to R4 rule cleanup and isolation. Requirements recorded; no R4 patch/build yet.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -7804,5 +7804,20 @@
     ],
     "qualification": "Owner's unfinished phrase 'các tiêu đề' does not specify further title changes; no new title-specific requirement inferred beyond existing rules. No guarantee of regression-free runtime until tested. No source modification, build, release or OTA this turn.",
     "next": "Implement R4 only after requirements are sufficiently specified, using exact R3 cumulative TEST baseline and narrowly scoped multi-region cleanup. Keep old single-document code and routing behavior, verify serialized rule inventory including terminal cell paragraphs, native Word rendering, repeat, Undo/Redo/Stop, and regression of previously passing documents before acceptance. Keep R3 rollback; preserve V2/AI/Analytics/print/OTA."
+  },
+  "v1_1_0_8_r4_owner_full_region_format_parity_20261210": {
+    "date": "2026-12-10",
+    "parent": "v1_1_0_8_r4_owner_rule_cleanup_isolation_requirement_20261210",
+    "requirement_id": "02",
+    "status": "OWNER_CONFIRMED_FULL_REGION_FORMAT_PARITY / REQUIREMENT_ONLY / IMPLEMENTATION_PENDING",
+    "owner_quote": "nhưng tiêu đề ở các văn bản sau, các mục khác, mục nơi nhận chữ ký thì vẫn tuân thủ trình bày như văn bản bình thường khác;",
+    "requirements": [
+      "Full formatting parity with previously working ordinary single-document normalization for every verified document region, including second and subsequent regions: issuing agency, national title/motto or Party header, document number/date where present, title and multiline summary, chapters/sections/articles/clauses/points, body, recipient block, signatory title/name/signature layout, official rules and page starts.",
+      "Reuse existing profile-specific rules and formatting parameters within verified region bounds; do not invent parallel inconsistent formatting standards or limit full formatting to the first document. Distinguish genuine independent documents from attached regulations/rules; do not manufacture missing number/date/recipient/signature fields in an attachment.",
+      "Keep the ordinary single-document path and established features unchanged; new cleanup limited to identified official rules in verified multi-document regions. Preserve all text, tables, signatures/objects, Undo/Redo/Stop, previous fixes, print, AI, Ribbon, Analytics, V2 and OTA.",
+      "Acceptance: compare each region with an equivalent independently normalized fixture, verify actual Word layout and serialized structure for all present roles, including later title/recipient/signature blocks, repeat normalization, Undo/Redo/Stop, and regression of previously passing single documents. Compilation alone does not establish parity."
+    ],
+    "qualification": "Requirement clarification only; no new source/build/installer or native tests in this turn. R3 remains latest packaged TEST and issue 02 remains failed acceptance.",
+    "next": "Implement narrowly scoped R4 multi-document full-format parity and verified official-rule cleanup on exact R3 baseline. Preserve old single-document routing/algorithms. Check later-region title, body, section hierarchy, recipient/signature and missing-field handling against equivalent normal-document outputs, then native Word and regression acceptance. No official OTA before acceptance."
   }
 }
