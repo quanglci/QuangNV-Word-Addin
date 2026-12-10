@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use existing R5 local debug marker route on a copy, receive filtered TT113.log; identify phase and underlying guard before next scoped correction. Fix trace encoding contract and retain all prior regression requirements, including approved print layout. Do not release/OTA.",
-  "last_completed": "Full progress(9).log inspected: historical R4 HEADER_2 twice and page_setup once; latest three status4 attempts without detailed trace. Source confirms existing local HOME marker debug route for TT113_FAILED/PLAN. Current R5 failure phase unknown; no new build.",
+  "next": "Owner closes all Word, runs standalone PageUndo TEST under normal protections, picks the same failing date-only attachment DOCX, returns QuangNV_R5_PageUndo_KetQua.log even if blocked or incomplete. Compare CONTROL, XML_HEADER_1, XML_HEADER_LAST, PAGE_MARGIN_ONLY, XML_THEN_MARGIN, MARGIN_THEN_XML; identify first native state transition and setter/readback. Do not force-close a foreign Undo record, weaken verification, or assume the standalone probe reproduces the whole R5 path. If XML closes Undo, redesign read-only preflight/verification outside live ownership or another verified technique without losing user Undo; if margin setter closes/changes record or fails readback, isolate that call and reuse proven layout approach. Fix TT113 trace encoding in next scoped source correction and retain two/three-region and print requirements. No R6 product build or release until justified.",
+  "last_completed": "TT113.log native evidence confirms correct R5 two-region optional metadata classification and failure at page_setup. Historical R4 same phase closed Undo before paired close. Source review isolates TT112_PageProfiles(True); XML-in-transaction and page setter/guard are hypotheses, not proven. Standalone PageUndo diagnostic created and privately archived; no product source/build changes.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -8432,5 +8432,50 @@
       "detail": "Existing TT_DebugLog writes local HOME/thethuc_debug.log when HOME/thethuc_debug.on marker exists (or prepared flag captured). TT113_Trace calls it before appending filtered progress trace. TT111_FormatMulti emits TT113_FAILED <why> <hex Err.Number>; TT110_Plan emits TT113_PLAN_FAILED and TT113_PLAN. This permits a diagnostic-only reproduction using existing R5, no reinstall. Set HOME only in a fresh CMD process to a newly created temp directory, create the marker, launch Word with all existing Word instances closed; test only a document copy. Extract only lines containing TT113_ with findstr, not other log content. HOME process-scoped, no permanent env/security changes. If no output, report empty/missing file; this route is source-verified, not native-run by assistant."
     },
     "limits": "Current root cause remains unconfirmed; no new code, compilation, setup or release in this log-review turn. Retain pending 15-20% print input-width target and R4/R5 rollback. No change to V2/AI/Analytics/OTA."
+  },
+  "v1_1_0_8_r5_owner_tt113_page_setup_undo_probe_20261210": {
+    "date": "2026-12-10",
+    "status": "R5_NATIVE_FAILURE_PHASE_CONFIRMED_PAGE_SETUP / OPTIONAL_METADATA_PLAN_PASSED / NATIVE_SUBCAUSE_PENDING / STANDALONE_DIAGNOSTIC_CREATED",
+    "parent": "v1_1_0_8_r5_owner_progress9_trace_missing_native_debug_path_20261210",
+    "evidence": {
+      "file": "TT113.log",
+      "bytes": 739,
+      "sha256": "1eab6cf7d53f22239c823dce5619b590dc91759133fb1013a643a497926ad2d7",
+      "lines": 9,
+      "first": "14:42:10",
+      "last": "14:42:12 TT113_FAILED page_setup 0",
+      "plan": "Four passes each region 1 MAIN num=True date=True caption=True, region 2 ATTACHMENT num=False date=True caption=True. Confirmed existing local debug route works and classification for this case passes; not full format acceptance.",
+      "historical_r4": "2026-12-10 14:00:58 text_scope:BODY;start:OWNED;r4multi_fail:page_setup;text8:OK;u102_before_close:CLOSED:0:0:0;before_close:CLOSED;end:CLOSED;u102_after_settings:CLOSED:0:0:0;undo_available:0;. Undo closed before paired close in historical R4; no r3multi_layout trace in this run. Do not attribute that exact state to R5 without new native evidence."
+    },
+    "source_review": {
+      "archive_sha256": "4e23e40fc91c5cd00e962548a47c2cb72d950a9d251d83015573de9fa9fbd6fb",
+      "module1_sha256": "f730c5d7efc0d20d75ff05db777012a7cee224c5cbffb4ca3fa08b28897a1112",
+      "confirmed": "TT111_FormatMulti has passed TT111_Inspect and TT112_PageProfiles(False), layout stamp and anchor snapshot before setting why=page_setup and invoking TT112_PageProfiles(True). Failure code 0 is not an exception code recorded; TT112_PageProfiles has internal false paths and On Error GoTo Done, so no exact subcause from this log.",
+      "fixture": "Single A4 section, margins 20/20/30/17 mm, header/footer 10 mm; default CHINH_QUYEN target 20/20/30/15 mm and 10/10 mm. DOCX no vba/embedded objects/external relationships. A margin change is expected at right edge in this example.",
+      "hypothesis": "R4 newly added TT112_InspectRuleXML calls Range.WordOpenXML while Undo already owned. Historical R4 closed Undo before paired close. XML export or other preflight read may end empty record, or native PageSetup setter / guard may fail; unproven. TT112_PageProfiles checks TT111_Ready before edits, readback tolerances, and TT111_Ready after layout; earlier preflight passed. Do not skip checks or claim exact culprit."
+    },
+    "diagnostic": {
+      "probe": {
+        "name": "QuangNV_R5_PageUndo_TEST.exe",
+        "bytes": 2149888,
+        "sha256": "7b98098827e3e8ca6aac841cbd7394d8e8ba77f649cfcc2d01d2e7364d867aa5",
+        "drive_id": "1fKKzDEEvEWvlPKYUURNIu0wuJHp3VWX6",
+        "url": "https://drive.google.com/file/d/1fKKzDEEvEWvlPKYUURNIu0wuJHp3VWX6/view?usp=drivesdk"
+      },
+      "source": {
+        "name": "QuangNV_R5_PageUndo_TEST_Source.zip",
+        "bytes": 6565,
+        "sha256": "90821e5e6ce9499cf64925ad5faf8af571df64befc46b5f2069c5d419e4406f8",
+        "drive_id": "10iH8aHW4ibq2XSzaOBpMOq9S7xlXfvXJ",
+        "url": "https://drive.google.com/file/d/10iH8aHW4ibq2XSzaOBpMOq9S7xlXfvXJ/view?usp=drivesdk",
+        "entries": 4
+      },
+      "private_folder": "1sVAfCudKnHx2iki5bbtiLeCJZ4zD1eHM",
+      "drive_verification": "2/2 SHA-256, size, folder, owner-only verified",
+      "tests": "Go vet Windows 386/amd64 and crossbuild GUI 386 PASS, source ZIP CRC PASS; native Word/VBScript execution not run",
+      "scope": "Separate unsigned diagnostic, no Add-in installation, no network/registry/Trust Center changes; copies chosen .docx to unique temp folder, rejects macro/embedded/external rels, uses stricter automation macro disabling in fresh Word instance then restores setting, closes copies without save, never forces unknown Undo close or kills Word. Captures states/errors and numeric margin readbacks, not document text or XML. Six independent cases; range approximate header + five paragraphs, not full product transaction; user must close all Word before run."
+    },
+    "limits": "Exact R5 subcause unknown. Standalone probe itself needs Windows validation; if blocked do not disable protections. Product source/payloads unchanged, R5 remains latest private TEST, all prior regressions and unmet print-width target retained. No raw user document/log on public GitHub, no official OTA/V2/AI/Analytics changes.",
+    "next": "Owner closes all Word, runs standalone PageUndo TEST under normal protections, picks the same failing date-only attachment DOCX, returns QuangNV_R5_PageUndo_KetQua.log even if blocked or incomplete. Compare CONTROL, XML_HEADER_1, XML_HEADER_LAST, PAGE_MARGIN_ONLY, XML_THEN_MARGIN, MARGIN_THEN_XML; identify first native state transition and setter/readback. Do not force-close a foreign Undo record, weaken verification, or assume the standalone probe reproduces the whole R5 path. If XML closes Undo, redesign read-only preflight/verification outside live ownership or another verified technique without losing user Undo; if margin setter closes/changes record or fails readback, isolate that call and reuse proven layout approach. Fix TT113 trace encoding in next scoped source correction and retain two/three-region and print requirements. No R6 product build or release until justified."
   }
 }
