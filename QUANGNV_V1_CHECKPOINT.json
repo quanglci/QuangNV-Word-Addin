@@ -10865,5 +10865,53 @@
     "evidence": "Both ZIP CRC pass; exact concatenated main-story w:t text equal, 1402 characters. Body/table membership changed; screenshot shows content preservation guard abort, not successful normalization. Do not store user content, screenshots or raw document remotely.",
     "source_review": "Exact final R11 Module1: TT124_FooterLayouts calls TT124_LayoutEdit with range covering terminal page break AND paragraph mark up to table start, replacement vbCr & vbCr; TT124_LayoutEdit uses r.Text = replacement. This is a strong suspected cause of boundary migration; exact executed step unconfirmed without same-run NORMALIZE UNDO log. TT123_Inventory counts tables/rows but not substantive cell membership; do not relax raw-text or ownership guards. TT125_TryFooterPageBefore skips paragraphs containing Chr(12).",
     "next": "Request progress.log from same R11 failure. Correct isolated footer boundary editing: preserve paragraph terminator outside table, edit only verified break character and safe separate spacer; preflight and verify original body paragraph remains top-level, cell text/structure exact, preserve seven-line signing gap and existing name, fit or restore original break, handle single/multi-row and paragraph footers without crossing table/section/independent document boundaries; no shrink. Test original fixture plus no-fit, clean footer, repeat, native Undo/Redo and all prior regressions. Do not suppress safety guard. Warning dialog body clipped in screenshot; note separately. No patch/build/OTA/release/V2 changes. R11 QA has a confirmed regression; R10C rollback."
+  },
+  "v1_1_0_8_r12_six_fix_source_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12",
+    "parent": "v1_1_0_8_r11_owner_footer_boundary_regression_20261211",
+    "status": "SIX_FIX_SOURCE_BUILD_REVIEW_READY / NATIVE_VBA_CSHARP_BUILD_PENDING / NO_SETUP",
+    "owner_request": "ok, bạn đóng gói lại tôi test",
+    "base": {
+      "version": "1.0.8 R11",
+      "archive_sha256": "ea637251e9b7972b09f29b772c7bfdd21575f146caec1a5de76b95849e36f666",
+      "manifest": "420/420",
+      "crc": "PASS"
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R12_BUILD_REVIEW.zip",
+      "bytes": 583504,
+      "sha256": "4986d303f999bcb2a09f3c06377375c50d9e4f7f2aafca53ce96c0bf800124cc",
+      "manifest": "45/45",
+      "location": "Conversation artifact",
+      "module1_sha256": "94f69e7f676ca5dd3f041617ac4d5613c35817cdd065d086cab10ad5a1af27a5",
+      "progress_cs_sha256": "122487bcb169ab83a733715c7051e983783bae0ed76a9acea6cb50b8a9615b30",
+      "procedures": {
+        "base": 917,
+        "unchanged": 898,
+        "modified": 10,
+        "removed": 9,
+        "added": 6
+      },
+      "checks": "90 static/Unicode/model assertions PASS; not native",
+      "other_vba_form_files_unchanged": 8,
+      "other_CSharp_files_unchanged": "All except QuangNV.Progress.cs and input hash manifest",
+      "ribbon": "Both DOTM customUI versions use fixed 62-item gallery; native Word Symbol fallback; personal library retains custom/favorite/recent controls. Remove signer navigation only; retain other onAction bindings. Home unchanged."
+    },
+    "scope": [
+      "Footer tail edit preserves existing final paragraph mark, only edits prefix; guards raw text, ownership, inventory, anchors, body paragraph and each table cell membership; generic body reflow barred from deleting paragraph boundary at table. Fit/restore unchanged in intent. Exact fixture OOXML reference model preserves body paragraph and cell contents; same-run progress.log not provided, native production regression still pending.",
+      "Notice height measured and grown on actual font/layout; C# fixture checks fit and warning controls.",
+      "Remove explicit name-entry and navigation from VBA/C#/Ribbon, no new Content Control, keep literal yellow marker, final warning, existing signing gap and name formatting. User manually edits and clears yellow. Retain scoped cleanup of prior owned control only. Final content verification preserved.",
+      "Fixed gallery of 62 characters, native symbol dialog and separate personal library in former signer row; explicit hexadecimal Unicode decode; existing insert/Undo shared. Need native Ribbon verification.",
+      "Delete manual break at selection or nearby same Section/page; ask when not adjacent; explicit PageBreakBefore for current safe paragraph; repeated-break cleanup includes tabs/NBSP, original selection/global scope; preserve section and verify paragraph/cell membership."
+    ],
+    "build": {
+      "entry": "Build_R12.cmd",
+      "output": "QuangNV_V1_1.0.8_R12_BUILD_KetQua.zip",
+      "scope": "One combined native compile using previous builder, exact R11 baseline COM/Home audit, x86/x64 synthetic print tests and revised result/notice fixture, VBA import/compile/export. No installation, product macro invocation, forced Word termination, physical printing or security changes. No native compile available in current Linux environment.",
+      "required": "QNV125_CSHARP_BUILD_PASS, QNV125_HOME_AUDIT_PASS, QNV125_VBA_BUILD_PASS, QNV125_COMPILE_READBACK_COMPLETE, QNV125_SELFTEST_x86/x64_PASS, QNV125_RESULT_FIXTURE_x86/x64_PASS, BUILD_R12_COMPLETE"
+    },
+    "next": "Verify actual native output/readback; merge new DOTM VBA + two XML parts + QuangNVBuildVersion 1.0.8 R12 and verified Home DLL into exact cumulative R11 package; preserve all other 36 payloads, compare manifest/readback. Native user acceptance especially actual original decision, Nơi nhận, one spacer, signing gap, undo, no clipping, actual gallery, delete breaks and old functions. Do not claim fixed prior to test. R11 remains latest packaged TEST, R10C fallback, no release/OTA/V2.",
+    "limits": "No same-run log; cause supported but not proven executed branch. New gallery, Unicode, deletion and dialog tests not run natively. Do not claim EXE or complete functional fix."
   }
 }
