@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "After actual Windows build, merge new Home DLL and identifying metadata into exact R12 packaged cumulative setup; preserve VBA and both Ribbon XML, verify 38 payloads, test real Canon LBP2900 single and manual duplex mixed 11-page file; check scale, quality, dots, A4/A5/N-up, auto duplex on supported machine, wait/timeout and prior fixes. Do not ask owner to reproduce R12 failure; no official/OTA release before acceptance.",
-  "last_completed": "R13 WriterFix source patch prepared on exact R12; 62/62 manifest, 63/63 CRC, 93 source checks; C# native build pending.",
+  "next": "Extract only new CompileFix archive into a new folder, close Word normally, run Build_R13.cmd once, return QuangNV_V1_1.0.8_R13_WriterFix_CompileFix_BUILD_KetQua.zip. Verify full native C# compile, QNV125/QNV128/QNV129/QNV130 both architectures and BUILD_R13_COMPLETE before packaging on exact R12. No repeat VBA build, no install/physical printing during build. Then actual Canon LBP2900 test of R13; no repeat R12 failure.",
+  "last_completed": "R13 WriterFix returned two CS0234 compile errors; exact namespace fix verified against Microsoft documentation, 63/63 manifest and 64/64 CRC; Windows retry pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_writerfix_csharp_build_review_20261211",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_writerfix_compilefix_build_review_20261211",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11158,5 +11158,35 @@
     },
     "next": "After actual Windows build, merge new Home DLL and identifying metadata into exact R12 packaged cumulative setup; preserve VBA and both Ribbon XML, verify 38 payloads, test real Canon LBP2900 single and manual duplex mixed 11-page file; check scale, quality, dots, A4/A5/N-up, auto duplex on supported machine, wait/timeout and prior fixes. Do not ask owner to reproduce R12 failure; no official/OTA release before acceptance.",
     "limitations": "93 source/manifest checks are not native compilation. No proof driver writer succeeds or physical quality equals Word. Driver may remain blocked after UI watchdog; no force cancellation, possible residual job/temp file; check queue/paper before closing/reopening Word. Some initial Word export/settings calls still on UI; no claim all hangs eliminated. R12 latest packaged TEST with known hang; R11/R10C prior fallback. No R13 installer, V2 or OTA change."
+  },
+  "v1_1_0_8_r13_writerfix_compilefix_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R13 WriterFix CompileFix",
+    "parent": "v1_1_0_8_r13_writerfix_csharp_build_review_20261211",
+    "status": "CS0234_FIXED_IN_SOURCE / WINDOWS_NATIVE_COMPILE_PENDING / NO_SETUP",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_BUILD_KetQua.zip",
+      "bytes": 3604,
+      "sha256": "c0bb97d22c0a586a505d47ee327926fde5977630585102ef0189de488e87eaa9",
+      "crc": "2/2",
+      "input_manifest": "62/62 exact match",
+      "native": "Compiler exit 1: two CS0234 at VectorPrint.cs 168/169, invalid System.Windows.Documents.Serialization.PrintTicketLevel. SmartPrint CS0618 warning nonblocking. No successful DLL or fixture run."
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_CompileFix_BUILD_REVIEW.zip",
+      "bytes": 694675,
+      "sha256": "14733c59528e00a16fa0c779417cf3a46be74e69c9ca92420b4dd5a37e5a2d07",
+      "crc": "64/64",
+      "manifest": "63/63",
+      "parent_sha256": "067b50b0e1403a77f7287bb73b242b5b0ee52376947ef91fedfbaf864b02ecd8",
+      "unchanged_parent_manifest_entries": 58,
+      "unchanged_source_baseline_ribbon_entries": 42,
+      "vector_sha256": "4a0e9445ea5cd6398410a00e0fc414f97ab921eca5b4462de3a09f20cb9b7e4d",
+      "report_sha256": "1e7799a064664f5656a66b9c7e65baaed29eaefb9774e439a6c32d915449f988",
+      "location": "Conversation artifact; no Drive upload verified."
+    },
+    "fix": "Replace exactly two System.Windows.Documents.Serialization.PrintTicketLevel references with System.Windows.Xps.Serialization.PrintTicketLevel; keep the handler type in Documents.Serialization. Microsoft .NET Framework documentation https://learn.microsoft.com/en-us/dotnet/api/system.windows.xps.serialization.printticketlevel?view=netframework-4.8.1 . ReachFramework.dll already referenced. Only VectorPrint.cs changes in source. Distinct work/result names, metadata and readme/report refreshed, all tests and BUILD_R13.cmd unchanged. Original R13 writer and anti-hang mechanism unchanged.",
+    "next": "Extract only new CompileFix archive into a new folder, close Word normally, run Build_R13.cmd once, return QuangNV_V1_1.0.8_R13_WriterFix_CompileFix_BUILD_KetQua.zip. Verify full native C# compile, QNV125/QNV128/QNV129/QNV130 both architectures and BUILD_R13_COMPLETE before packaging on exact R12. No repeat VBA build, no install/physical printing during build. Then actual Canon LBP2900 test of R13; no repeat R12 failure.",
+    "limitations": "No Windows compile available here, no claim compiled or fixed live driver hang or physical print quality. No new installer, no V2/OTA/release."
   }
 }
