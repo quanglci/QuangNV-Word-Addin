@@ -10624,5 +10624,68 @@
       "scope": "No VBA/C# rebuild, no product macro invocation or installer, only disposable synthetic Word documents, explicit COM argument types and step logging. No security bypass or force-close. Native execution pending. Artifact delivered in chat."
     },
     "next": "Review both required and alternate outcomes; only modify product if evidence supports change, then rebuild changed VBA and reverify. Keep verified completion VBA and earlier verified C# outputs unchanged meanwhile. No Full Setup, OTA, official release or V2 changes. R10C remains latest packaged TEST; all prior implementation/production regression limits remain."
+  },
+  "v1_1_0_8_r11_native_page_pass_signer_remaining_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_native_probe_4_pass_2_fail_retry_20261211",
+    "status": "FIVE_OF_SIX_REFERENCE_CASES_PASS / SIGNER_API_FAILURE / SIGNER_CANDIDATE_PROBE_READY / SETUP_HELD",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R11_Two_Probe_KetQua_20261211_093227_856.zip",
+      "bytes": 6509,
+      "sha256": "516007af2d19b720a9193baec40b2f0847f9144a2c120b74ae433b7e8bfeea5c",
+      "crc": "4/4",
+      "output_manifest": "3/3",
+      "input_script_sha256": "5fad5b2398b808e9ebe384681093fa8f2be9332ae49c12e1510c8347e55a26f4",
+      "input_script_exact": true,
+      "word": "16.0",
+      "page": {
+        "required": "PASS",
+        "alternative": "PASS",
+        "primary_page_field_counts": [
+          1,
+          1,
+          1
+        ],
+        "adjusted_start_pages": [
+          1,
+          3,
+          1
+        ],
+        "restart": [
+          true,
+          false,
+          true
+        ]
+      },
+      "signer": {
+        "required": "FAIL",
+        "alternative": "FAIL",
+        "error": 13,
+        "message": "Type mismatch",
+        "stage": "SetPlaceholderText",
+        "cleanup": 0
+      },
+      "summary": "REQUIRED_PASS=1; REQUIRED_FAIL=1; ALTERNATE_PASS=1; ALTERNATE_FAIL=1; combined with four prior cases, five of six reference categories pass. Not full production regression."
+    },
+    "diagnosis": "Confirmed exact failing step in VBScript, before clearing placeholder/typing. Microsoft documentation specifies optional BuildingBlock object, Range object, and String. Omitted object argument marshaling is a hypothesis, not established root cause. Product uses early-bound named Range argument, so no proof product fails identically. No source change or rebuild.",
+    "probe": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Probe_ONLY.zip",
+      "bytes": 5891,
+      "sha256": "687732360df1769c91018575f6690b934fd08fcee64272d06c224611bef4ed86",
+      "script_sha256": "679f309aef2f7c5f755af90bfaef17fc2a3a95ddcde629afb23f2b95bb3cf863",
+      "manifest": "4/4",
+      "zip_crc": "5/5",
+      "entry": "Run_R11_Signer_Probe.cmd",
+      "result": "QuangNV_V1_1.0.8_R11_Signer_Probe_KetQua_*.zip",
+      "variants": [
+        "SIGNER_EXPLICIT_RANGE",
+        "SIGNER_EXPLICIT_TEXT",
+        "SIGNER_EXPLICIT_RANGE_PARAGRAPH_STYLE",
+        "SIGNER_EXPLICIT_TEXT_PARAGRAPH_STYLE"
+      ],
+      "scope": "Four independent synthetic documents; explicit Nothing object arguments and explicit String; last two test local signer paragraph style. All retain exact replacement, yellow placeholder, no yellow on input, font/alignment, unrelated highlight, Undo/Redo assertions. No repeat of five passed cases, no compile/install, no security bypass, no force-stop. A candidate pass only, not acceptance of current product. Native run pending. If no candidate passes, do not repeat unchanged; reconsider approach and report limitation. Artifact in conversation only."
+    },
+    "next": "Review exact candidate and compare to product. If different from product, modify only scoped signer logic, rebuild changed VBA and verify readback; retain C# and earlier verified components. Existing explicit name input remains fallback. No setup or release until decision. R10C latest packaged TEST; R10B rollback. V2/OTA unchanged; prior implementation and regression limits remain."
   }
 }
