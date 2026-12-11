@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use only CompileFix archive. Extract into a new folder, save/close Word normally, run Build_R12.cmd once, return QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_KetQua.zip even if failure. Verify QNV125, QNV128, QNV129 x86/x64 and BUILD_R12_COMPLETE before packaging exact R11 base and checking 38 payloads. No security changes, no print or install during build.",
-  "last_completed": "R12 QUALITY compile report failed with three C# errors. Recovered exact archive; corrected two C# files in CompileFix, verified 57/57 manifest and 58/58 CRC; native retry pending.",
+  "next": "Install R12 QUALITY TEST normally with existing security protections; no further BUILD unless source changes. Test original 11-page mixed orientation document with QuangNV 1-up Auto: pages 1 and 9, full 1-11 simplex, automatic duplex on supported printer and manual duplex as applicable. Compare against existing Ctrl+P sample on same printer/driver/media: physical size, clarity and no bottom dots. Also verify A4/A5/N-up, six other R12 fixes, ordinary/combined document normalization, Undo/Redo and previous features. If failure send same-run log and output/photo as appropriate. No official release or OTA until owner acceptance.",
+  "last_completed": "R12 QUALITY CompileFix native C#/VBA compile and synthetic x86/x64 vector/geometry fixtures pass; packaged private QA TEST from exact R11; 38/38 embedded payload verified; cumulative 431/431 manifest; live Word/physical print pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r12_quality_compilefix_build_review_20261211",
+  "latest_v1_pending_source_review": "v1_1_0_8_r12_quality_full_setup_private_qa_test_20261211",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4011,7 +4011,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_8_r6_no_live_wordopenxml_undo_full_setup_test_20261210",
+  "latest_compiled_test_history": "v1_1_0_8_r12_quality_full_setup_private_qa_test_20261211",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -11048,5 +11048,54 @@
     ],
     "next": "Use only CompileFix archive. Extract into a new folder, save/close Word normally, run Build_R12.cmd once, return QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_KetQua.zip even if failure. Verify QNV125, QNV128, QNV129 x86/x64 and BUILD_R12_COMPLETE before packaging exact R11 base and checking 38 payloads. No security changes, no print or install during build.",
     "limitations": "Native Windows compile and fixture results, Word runtime, physical print, driver compatibility remain unverified. No new EXE, R11 latest packaged TEST, R10C fallback. No release, OTA, V2 or other source changes."
+  },
+  "v1_1_0_8_r12_quality_full_setup_private_qa_test_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12 QUALITY CompileFix",
+    "parent": "v1_1_0_8_r12_quality_compilefix_build_review_20261211",
+    "status": "PRIVATE_QA_FULL_SETUP_TEST / NATIVE_COMPILE_SYNTHETIC_VECTOR_PASS / LIVE_WORD_AND_PHYSICAL_PRINT_PENDING",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_KetQua.zip",
+      "bytes": 3547954,
+      "sha256": "8c224619c2d72ccaf3c560a5de55c1d7093cae72a9cb00faa1590ad2ae9a656b",
+      "crc": "39/39",
+      "source_manifest": "57/57",
+      "output_manifest": "38/38",
+      "vba_inputs": "9/9 plus builder exact",
+      "native": "C# and VBA compile/readback PASS; Home audit old callbacks 25, added 0, COM identity unchanged; x86/x64 selftest PASS, 6000 plans each, 52 physical geometry fixture checks each, 35 vector checks each, result fixture 15 each. BUILD_R12_COMPLETE. CS0618 warning only."
+    },
+    "installer": {
+      "name": "QuangNV_Setup_1.0.8_R12_Quality_Universal_TEST.exe",
+      "bytes": 34761216,
+      "sha256": "784145070f533251d3446260bc5b5c0e1cbf78ec4c69360f495270117e4198b8",
+      "payload_verified": "38/38",
+      "unchanged_payloads": "36/38",
+      "resources": "9/9 exact R11",
+      "unsigned": true
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 63443521,
+      "sha256": "4ab24fbb35703fe835b964784ae77b30bc20414a64b5d7e874193aa92735e90b",
+      "manifest": "431/431",
+      "current_tree_files": 135
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_FullSetup_Verification.json",
+      "bytes": 21193,
+      "sha256": "34053126fae34e32a9e1b1b63826fa08ccff2940a9d37bb0d6d256d6bb5c23c8"
+    },
+    "readback": {
+      "vba_project_sha256": "4ccd411c2963f623bb5264992e0c6bdd6e34f854b8ec5d46ac5ef11c38168f31",
+      "dotm_sha256": "7fbf29600290db93238045fb3ba5236d9e01abc737c6e28aca662f2436313601",
+      "home_dll_sha256": "945b0b7fa792513b157d406e90c9d8ba8ccb4ee2eb18609ea3241f05252473ba",
+      "vba_modules": "6/6 normalized source match, ThisDocument attributes only, 39 stream inventory exact, 12/12 form streams unchanged",
+      "dotm": "44 parts, 40 unchanged; only VBA binary, both Ribbon XML and build metadata changed; 56 internal relationships; 65/66 prior actions retained (one signer removed by request), 2 symbol actions added per Ribbon; 67 each. Callback names and image relationships checked."
+    },
+    "tests": "Go Linux tests, Windows vet 386/amd64, Windows GUI 386 cross-build PASS. Read embedded bytes and original R11 38 payloads and manifest directly from both EXEs; resources exact. No independent p-code/binary equivalence or malware certification.",
+    "location": "Conversation artifacts; not uploaded to Drive; preserve source and setup.",
+    "rollback": "R11 most recent prior packaged TEST, R10C earlier fallback.",
+    "next": "Install R12 QUALITY TEST normally with existing security protections; no further BUILD unless source changes. Test original 11-page mixed orientation document with QuangNV 1-up Auto: pages 1 and 9, full 1-11 simplex, automatic duplex on supported printer and manual duplex as applicable. Compare against existing Ctrl+P sample on same printer/driver/media: physical size, clarity and no bottom dots. Also verify A4/A5/N-up, six other R12 fixes, ordinary/combined document normalization, Undo/Redo and previous features. If failure send same-run log and output/photo as appropriate. No official release or OTA until owner acceptance.",
+    "limits": "Native synthetic tests are not physical print or installed Word runtime acceptance. Actual mixed orientation/ticket/driver behavior, sharpness, physical scale and dots still unproven; unsigned TEST, installation/upgrade/rollback untested. Prior 15-20% width reduction unresolved. V2, OTA unchanged."
   }
 }
