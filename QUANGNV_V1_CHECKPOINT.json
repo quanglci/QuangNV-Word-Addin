@@ -10474,5 +10474,61 @@
     ],
     "prior_print_target": "Fixture 180 -> 174 at 125% DPI, 3.33% reduction vs prior 15–20% target; not counted as achieved or changed in R11.",
     "decision": "Respect owner request for one consolidated test, hold EXE until outstanding implementation gaps reconciled. Preserve verified outputs, no repeat native build unless source changes. No live Word execution, no independently verified p-code/C# source equivalence, no new security claim. R10C latest packaged TEST and R10B rollback. Do not alter V2, OTA or release."
+  },
+  "v1_1_0_8_r11_completion_source_and_native_probe_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_native_build_readback_and_staging_20261211",
+    "status": "COMPLETION_SOURCE_REVIEW / VBA_REBUILD_AND_NATIVE_REFERENCE_PROBES_PENDING / NOT_PACKAGED",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R11_Completion_BUILD_REVIEW.zip",
+      "bytes": 609217,
+      "sha256": "cd8078467ba18a9a653801bddde41c52e48675ba6f39200da0b84234b6711828",
+      "zip_crc": "58/58",
+      "manifest": "57/57",
+      "location": "Conversation artifact, not uploaded to Drive/repository",
+      "module1_sha256": "78db379d477943e91f67cbf65405f7c5dcadae63921c8f39cdbfec6a6a44bca0",
+      "previous_r11_procedures": 891,
+      "unchanged": 882,
+      "modified": 9,
+      "added": 26,
+      "current_procedures": 917,
+      "other_vba_form_files_unchanged": 8,
+      "static_previous": "59/59",
+      "additional_source_reference_model": "72/72",
+      "csharp_and_ribbon_unchanged": true,
+      "reuse_verified_csharp_dll_sha256": "8b3cfbbfcf723c620fa8f7790d0b99e33f9c03af860855509ac5efe7e2f9c1e1"
+    },
+    "changes": [
+      "Profile-aware late repair of verified ordinary body paragraphs; preserve configured indent override; page numbering with Arabic centered PAGE, first-page blank, restart at verified existing new-page section boundaries for independent document/appendix; continuation sections continue; header/footer preflight and main-story invariants",
+      "Complex footer recognition for unambiguous 1–4 row tables and paragraph receiver/signing blocks; seven-line marker gap and safe fit trial with restoration when not fitting",
+      "Native temporary plain-text content control candidate for yellow signer placeholder; tagged ownership and fallback to explicit name entry; direct typing highlight removal requires native verification; no global hooks",
+      "Repeated manual page breaks separated by whitespace/paragraph marks; preserve first, section boundaries and protected structure"
+    ],
+    "limitations": [
+      "No automatic splitting of independent document/appendix groups sharing a section; no overwriting non-PAGE header/footer content; uncertain layout skipped or warned; full legal audit not complete",
+      "Ambiguous/merged/signature-image/protected or complex footer cases not all supported",
+      "Native placeholder/highlight behavior not yet proven; if probe fails do not package",
+      "New VBA compilation, independent readback, native production macro/installed regression, printer and upgrade/rollback tests pending"
+    ],
+    "build": {
+      "entry": "Build_R11_Completion.cmd",
+      "result": "QuangNV_V1_1.0.8_R11_Completion_BUILD_KetQua.zip",
+      "scope": "VBA only using unchanged import/readback builder; keep previously verified C# binary, no rebuild. Six native Word reference fixture cases: page numbering groups, direct signer typing, repeated breaks Undo/Redo, paragraph footer fit, multirow footer fit, no-fit restore. No deliberate product macro execution/install, no security weakening, no user document access. Reference mechanics tests not full production regression.",
+      "markers": [
+        "QNV125_VBA_BUILD_PASS",
+        "QNV125_COMPILE_READBACK_COMPLETE",
+        "QNV126_VBA_BUILD_PASS",
+        "QNV126_WORD_REFERENCE_PROBE_PASS",
+        "BUILD_R11_COMPLETION_COMPLETE"
+      ],
+      "native_status": "NOT_RUN"
+    },
+    "latest_packaged_test": "1.0.8 R10C",
+    "rollback": "R10B",
+    "release": "NOT_RELEASED",
+    "ota": "UNCHANGED",
+    "v2": "UNCHANGED",
+    "prior_print_width_target": "Unchanged unresolved 3.33% vs 15–20%; outside authorized completion changes"
   }
 }
