@@ -10348,5 +10348,63 @@
     "release": "NOT_RELEASED",
     "ota": "UNCHANGED",
     "v2": "UNCHANGED"
+  },
+  "v1_1_0_8_r11_combined_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_integrated_source_review_20261211",
+    "status": "SOURCE_BUILD_REVIEW_READY / NATIVE_BUILD_NOT_RUN / ALL_REQUIREMENTS_NOT_ACCEPTED",
+    "base": {
+      "version": "1.0.8 R10C",
+      "sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+      "manifest": "404/404",
+      "crc": "PASS"
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R11_BUILD_REVIEW.zip",
+      "bytes": 585427,
+      "sha256": "a32414c82ed1fcaf7bd1be0c93b7a226e97a51accc85d4b7ab6e9b5da6d39365",
+      "manifest": "54/54",
+      "static_and_reference_checks": "81/81",
+      "location": "Conversation artifact, not uploaded to repository or Drive",
+      "module1_sha256": "b1a7b2f500f5a77e409647ed08c7b0b3cd603f66068c7b0e4fb92ee0e3e8dd19",
+      "progress_cs_sha256": "334b1676b6338b5c4f90076ece23d8977825de097d5c30bbbf591fa34ca8a759",
+      "original_module1_unchanged": "818/830",
+      "modified_original": 12,
+      "added_module1": 61,
+      "unchanged_other_vba_forms": 7,
+      "home_ribbon_unchanged": true,
+      "print_ai_unchanged": true,
+      "go_linux_tests": "PASS on unmodified R10C setup source"
+    },
+    "changes": [
+      "Post-core verified signer marker reconciliation; phase-5 expected key derived only from explicit validated raw text edit, not arbitrary new live content",
+      "Repair marker gap to seven blank lines; warnings for unverified signer blocks; keep result dialog open for marked/unmarked warning",
+      "Explicit Nhap ten command and controlled replacement of marked text, remove highlight on replacement, separate Undo; no automatic typing hooks",
+      "Trial footer PageBreakBefore removal only on safe recognized table or blank spacer; restore original property if fit fails",
+      "Read-only page geometry/page field/selected header role audit for administrative and Party profiles"
+    ],
+    "build": {
+      "entry": "Build_R11.cmd",
+      "result": "QuangNV_V1_1.0.8_R11_BUILD_KetQua.zip",
+      "markers": [
+        "QNV125_CSHARP_BUILD_PASS",
+        "QNV125_HOME_AUDIT_PASS",
+        "QNV125_VBA_BUILD_PASS",
+        "QNV125_COMPILE_READBACK_COMPLETE",
+        "QNV125_SELFTEST_x86_PASS",
+        "QNV125_SELFTEST_x64_PASS",
+        "QNV125_RESULT_FIXTURE_x86_PASS",
+        "QNV125_RESULT_FIXTURE_x64_PASS",
+        "BUILD_R11_COMPLETE"
+      ],
+      "scope": "Source-only compile/readback and synthetic tests. Compile exact R10C baseline and candidate C# separately, verify existing COM callbacks/Ribbon, compile VBA into new development template, synthetic print and result-window x86/x64. No inherited binaries, policy bypass, installation, product macro execution, actual print or user document edit. Native environment required; not run here."
+    },
+    "limits": "Not full N01–N15 acceptance: full compliance audit, independent multi-region/appendix page numbering, complex/paragraph footer and keep-chain cases, safe semantic reflow, symbol UI/runtime, direct typing highlight removal, native Word/Undo/Redo/printer/install regression still pending. Explicit name entry removes highlight but direct typing may retain it. No full setup built. Do not mark complete or release. Native build gate can be used for consolidated compile feedback; return ZIP even on failure. Owner wanted one consolidated QA installer, no intermediate installation.",
+    "latest_packaged_test": "1.0.8 R10C",
+    "rollback": "R10B",
+    "ota": "UNCHANGED",
+    "v2": "UNCHANGED",
+    "release": "NOT_RELEASED"
   }
 }
