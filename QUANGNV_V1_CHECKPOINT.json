@@ -10724,5 +10724,50 @@
     "release": "NOT_RELEASED",
     "ota": "UNCHANGED",
     "v2": "UNCHANGED"
+  },
+  "v1_1_0_8_r11_signer_literal_fallback_vba_build_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_signer_highlight_inheritance_mechanism_review_20261211",
+    "status": "BOTH_FINAL_SIGNER_PROBES_FAILED / LITERAL_YELLOW_MARKER_FALLBACK_SOURCE_READY / NATIVE_VBA_BUILD_PENDING / NO_SETUP",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Mechanism_KetQua_20261211_093958_370.zip",
+      "bytes": 6569,
+      "sha256": "3f3570e652d9df7435577130a528f9532cf0639355d304d5889dfc11f27a864d",
+      "crc": "4/4",
+      "manifest": "3/3",
+      "script_sha256": "2a6438821ec23b28d8a741a1a42cd051eb91a7a2623e8d036a6507071e870d54",
+      "word": "16.0",
+      "candidate_pass": 0,
+      "candidate_fail": 2,
+      "exact_product_sequence": "FAIL / Placeholder not yellow; captured highlight=0",
+      "exit_event": "FAIL / Typing did not replace only marker",
+      "cleanup": 0,
+      "previous_reference_groups": "5/6 retained"
+    },
+    "decision": "As previously disclosed, stop repeated signer probes. Retain visible literal yellow marker, existing warning, 7-line gap, navigation and explicit name-entry button. Direct typing can retain yellow and is not completed. Do not claim all 6 reference groups or N01-N15 accepted. Native production acceptance pending; owner may decide on TEST with disclosed limitation after changed VBA readback.",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Safe_VBA_BUILD.zip",
+      "bytes": 295001,
+      "sha256": "6da42f25db234fa08089e1cac8a3f81eb12f5b9a1dbd36adaf3a1343f89e7ca5",
+      "manifest": "15/15",
+      "zip_crc": "16/16",
+      "module1_sha256": "85ff9bf4e0cb7bbd28716bfa688b2ef4c55761bb813699b1911b99ed3f01378e",
+      "parent_source": "cd8078467ba18a9a653801bddde41c52e48675ba6f39200da0b84234b6711828",
+      "changes": "Only TT126_WrapSigner returns legacy fallback 0 without editing or creating controls when owned; returns -1 if ownership lost. Existing caller warning unchanged.",
+      "procedures": "916/917 unchanged, 1 changed; eight other VBA/form files identical; C#/Ribbon/numbering/footer/break/Undo handlers unchanged",
+      "static": "23/23 source/integrity checks PASS",
+      "entry": "Build_R11_Signer_Safe.cmd",
+      "result_name": "QuangNV_V1_1.0.8_R11_Signer_Safe_BUILD_KetQua.zip",
+      "required_markers": [
+        "QNV125_VBA_BUILD_PASS",
+        "QNV125_COMPILE_READBACK_COMPLETE",
+        "QNV127_SIGNER_SAFE_VBA_BUILD_PASS",
+        "BUILD_R11_SIGNER_SAFE_COMPLETE"
+      ],
+      "scope": "Compile and export only; original builder byte-identical. No probe, C# rebuild, installation, forced Word termination, policy bypass. Save/close Word normally; stop if blocked. No native execution here.",
+      "location": "Conversation artifact only"
+    },
+    "next": "Verify exact new VBA compile/readback, keep C# from prior verified build, retain five passing reference groups. Do not reuse superseded VBA binary. Evaluate one TEST packaging with limitations explicit; actual installed/Word/Undo/Redo/printer/upgrade regression remains required. R10C latest packaged TEST, R10B rollback. No V2, OTA or official release."
   }
 }
