@@ -10963,5 +10963,48 @@
     "evidence": "Owner reports native Word has correct size, no dotted line and sharper output on same printer. R12 Print BUILD REVIEW archive SHA256 e81d89d62da040390b2b134c743510a7bd44a08122242eb57f7a323ce976230a verified locally; inspected SmartPrint.cs Send: int dpi=300; Renderer.Render then Renderer.DrawPrintRaster. R12 has geometry fixes but retains raster pipeline.",
     "design_requirement": "Prefer native Word print path for compatible 1-up jobs or a vector-preserving print path where appropriate; preserve mixed orientation, original physical scale, simplex/auto/manual duplex, explicit A4/A5, N-up, page range/copies/order, blank backs, spooler wait/confirmation, configuration and one UI. Do not silently degrade quality or resubmit uncertain print jobs. A4/A5 explicitly different media and N-up intentionally scale; do not require 100% scale for N-up. Do not claim superiority to native Word independently of printer/driver/source. Compare same printer, driver, media, quality setting and document, physically measure size and margins, inspect text/lines/dotted edge; native Word quality minimum acceptance target for equivalent jobs. Source/vector paths need compile, native regression and physical output verification.",
     "next": "Hold prior R12 Print BUILD REVIEW; integrate quality requirement before next consolidated build. No new source edit, native build, installer, V2 or OTA change in this requirement turn. Preserve six previous R12 fixes and three print geometry fixes."
+  },
+  "v1_1_0_8_r12_quality_vector_combined_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12",
+    "parent": "v1_1_0_8_r12_owner_print_quality_acceptance_20261211",
+    "status": "TEN_FIX_QUALITY_VECTOR_SOURCE_BUILD_REVIEW_READY / WINDOWS_COMPILE_FIXTURES_AND_PHYSICAL_TEST_PENDING / NO_SETUP",
+    "owner_request": "ok, tạo bản sửa tất cả các lỗi cho tôi đi",
+    "evidence": "Owner already compared on identical machine, printer and driver: QuangNV blurry, lower apparent resolution, smaller output, bottom dots; Word correct. No need to repeat old version comparison.",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_BUILD_REVIEW.zip",
+      "bytes": 667647,
+      "sha256": "77ba2c0db7090fdcc5ed5254e915964dc7ef278785e82a26f73e5ddf1136306a",
+      "crc": "56/56",
+      "manifest": "55/55",
+      "base_archive_sha256": "e81d89d62da040390b2b134c743510a7bd44a08122242eb57f7a323ce976230a",
+      "base_manifest": "50/50",
+      "unchanged_base_entries": 44,
+      "source_and_manifest_checks": 117,
+      "reference_geometry_assertions": 4480,
+      "report_sha256": "bceb4a1307279d4984d81943418d5004bf28cadbc01a86d67c86ab80e9078808",
+      "source_sha256": {
+        "VectorPrintFixture.cs": "46ab768ebf37d384b3351ad7781246225354e957ef2bc9195b244632c6d69137",
+        "VectorPrint.cs": "9c7df1af6200ad2af6d6e434907c48d075368c4483350038f54243266b87de3a",
+        "SmartPrint.cs": "3dee2f1fe336debee30cf8105226f9ffb816d778908dfaace1e1abcab3c7f7f4",
+        "SelfTest.cs": "ffa7f5158e8db1fe96e43bca792e02d03b0edb95ba0bb9a3dc435c063a1c82e3"
+      },
+      "location": "Conversation artifact; not uploaded to Drive/GitHub"
+    },
+    "scope": "All previous six R11 source fixes and three print fixes retained; VBA/forms/both Ribbon/Progress/Planner/AllSheetsPreview and other sources exact from cumulative R12 Print. Only SmartPrint production Send and XpsSource path/count, new VectorPrint.cs, SelfTest integration and new VectorPrintFixture.cs; build script/manifests/docs updated.",
+    "implementation": [
+      "Use vector-preserving XPS package composition for all real document print modes rather than Word.PrintOut or full-page raster. Exact matching 1-up clones original FixedPage at original geometry, rebase internal resource references, preserve Glyphs, Path, font filenames/bytes, image/color and required-resource/restricted-font links, omit nonprinting navigation. Explicit paper/orientation change, N-up and manual 180-degree back use vector Canvas transforms. Original document not edited/saved.",
+      "Production Send routes XpsSource to VectorPrint; synthetic old raster calibration only when test flag and synthetic source, no automatic raster fallback for real Word. Image preview remains raster for display. Geometry/readback validates count and unique side sizes before submission.",
+      "Windows PrintQueue.AddJob(job,path,false,validated ticket) allows XPS path with legacy conversion where supported; per-page orientation tickets; driver job tickets validated for media, orientation, 100% or no scaling, copies=1, N-up=1, duplex and page order. Use driver quality; no global settings changed. Preserve same-orientation duplex sheet pairs, blank backs, per-orientation manual batches, existing queue monitoring/confirmation. No automatic retry if uncertain submission."
+    ],
+    "build": {
+      "entry": "Build_R12.cmd",
+      "result": "QuangNV_V1_1.0.8_R12_Quality_BUILD_KetQua.zip",
+      "supersedes": "All older R12 BUILD REVIEW packages.",
+      "scope": "One Windows VBA/C# compile/readback, existing R11 Home/COM audit, previous synthetic x86/x64 gates and QNV129_VECTOR_PRINT_FIXTURE_PASS with WPF-generated XPS text, image, paths, glyph geometry, fonts, mixed A4, A5, imposed pages, true blanks, repeat, source open simultaneously, scaling and page tickets. No physical print, install, forced-close, security changes or product macros.",
+      "required": "Prior QNV125 and QNV128 markers plus QNV129_VECTOR_PRINT_x86_PASS and QNV129_VECTOR_PRINT_x64_PASS, BUILD_R12_COMPLETE.",
+      "next": "Verify actual native compile and fixture outputs/readback; then merge verified DOTM (both XML and VBA), Home DLL and metadata R12 into cumulative R11 setup, preserve other payloads and verify all 38. Test new installed version on owner known printer with original 11-page mixed document, same native Word sample already available, simplex/auto/manual duplex, size, clarity, dots, A4/A5/N-up, six other fixes and regressions."
+    },
+    "limitations": "117 checks and 4480 geometry model assertions are offline source/reference checks, not native compile or Windows output. Driver compatibility including page tickets and private scaling/skip blank, actual print quality/dotted line not proven. No claim of equivalent/superior physical print yet. Automatic paper still A4 by design, orientation auto; intentional scaling for different media/N-up; N-up preview approximate hardware margins. Unusual XPS resource forms may fail explicitly. R11 latest packaged TEST, R10C fallback; no official release/OTA/V2."
   }
 }
