@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "When owner directs implementation: remove redundant pre-batch prompt but keep necessary reload safety. Evaluate native Word printing for compatible one-up cases with physical scale/orientation and manual duplex page ordering/blank handling; compatible vector-preserving path for other modes. Do not rely solely on backgrounding same blocked call. Isolate appropriate non-COM work with timeout/explicit unknown-submission state, guard UI/Word COM thread, trace before/after AddJob and JobIdentifier, no silent raster fallback or automatic resubmit. Preserve all R12 nonprinting fixes, one interface, quality and geometry. Test old Canon LBP2900 path on actual Windows and paper. No need to repeat known failing R12 job; check queue before further printing. No new source or installer; no OTA/V2/release.",
-  "last_completed": "R12 QUALITY CompileFix native C#/VBA compile and synthetic x86/x64 vector/geometry fixtures pass; packaged private QA TEST from exact R11; 38/38 embedded payload verified; cumulative 431/431 manifest; live Word/physical print pending.",
+  "next": "After actual Windows build, merge new Home DLL and identifying metadata into exact R12 packaged cumulative setup; preserve VBA and both Ribbon XML, verify 38 payloads, test real Canon LBP2900 single and manual duplex mixed 11-page file; check scale, quality, dots, A4/A5/N-up, auto duplex on supported machine, wait/timeout and prior fixes. Do not ask owner to reproduce R12 failure; no official/OTA release before acceptance.",
+  "last_completed": "R13 WriterFix source patch prepared on exact R12; 62/62 manifest, 63/63 CRC, 93 source checks; C# native build pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r12_quality_vector_addjob_hang_log_20261211",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_writerfix_csharp_build_review_20261211",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11119,5 +11119,44 @@
     "source_inspection": "Exact CompileFix BUILD archive SHA256 9b8c853799cbe7114657736735d1443142d036a2b4003868583cb804216c267d. VectorPrint.cs 169–185 printer ticket/Compose/XpsSource readback precede log at 187; AddJob(job,path,false,tickets[direction(0)]) at 190 then JobIdentifier read/log at 191. SmartPrint.cs 613 prompt, 621 synchronous Send, 622 PassWaitDialog only after return. Evidence narrows to AddJob/return/job-ID/logging window before pass 2; strongest suspect AddJob/legacy driver XPS conversion, not conclusive exact block or unsupported driver. Queue submission may already have occurred; cannot assume none. Same UI thread confirms risk of UI hang.",
     "proposed_direction": "When owner directs implementation: remove redundant pre-batch prompt but keep necessary reload safety. Evaluate native Word printing for compatible one-up cases with physical scale/orientation and manual duplex page ordering/blank handling; compatible vector-preserving path for other modes. Do not rely solely on backgrounding same blocked call. Isolate appropriate non-COM work with timeout/explicit unknown-submission state, guard UI/Word COM thread, trace before/after AddJob and JobIdentifier, no silent raster fallback or automatic resubmit. Preserve all R12 nonprinting fixes, one interface, quality and geometry. Test old Canon LBP2900 path on actual Windows and paper. No need to repeat known failing R12 job; check queue before further printing. No new source or installer; no OTA/V2/release.",
     "privacy": "Store only diagnostic marker summary and hash, not raw log."
+  },
+  "v1_1_0_8_r13_writerfix_csharp_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R13 WriterFix",
+    "parent": "v1_1_0_8_r12_quality_vector_addjob_hang_log_20261211",
+    "status": "OWNER_AUTHORIZED_SOURCE_FIX_READY / CSHARP_NATIVE_BUILD_PENDING / NO_SETUP",
+    "owner_authorization": "vậy bạn sửa lỗi đi, tôi ko yêu cầu hỏi tại tôi khi bạn chưa sửa xong",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_BUILD_REVIEW.zip",
+      "bytes": 695318,
+      "sha256": "067b50b0e1403a77f7287bb73b242b5b0ee52376947ef91fedfbaf864b02ecd8",
+      "crc": "63/63",
+      "manifest": "62/62",
+      "base_source_sha256": "9b8c853799cbe7114657736735d1443142d036a2b4003868583cb804216c267d",
+      "base_full_sha256": "4ab24fbb35703fe835b964784ae77b30bc20414a64b5d7e874193aa92735e90b",
+      "scope_checks": 93,
+      "unchanged_business_and_ribbon_entries": 33,
+      "source_sha256": {
+        "SmartPrint.cs": "cf69d609bc176b8b0ceb99d75f9a96a764e844a4727d000ba3e05f5178dc1718",
+        "VectorPrint.cs": "8f424922219f533224911e184495db6436f528834f2106afc1435e517a2ce713",
+        "PrintSubmission.cs": "fc1d36946b96c8f61030bd87cc4c5c5e66da349d55e8fa96a945bda819bb51",
+        "VectorPrintFixture.cs": "c19a4f1cb4e8d0f1ae318a3c4dc95f0037712c53e94492593e63bb0f661d477c"
+      },
+      "report_sha256": "59177e25c947f2f05e3a98a6883e394845d134dd3a1d5cc56fa61d1c3d8813c7",
+      "location": "Conversation artifact, no Drive upload verified"
+    },
+    "implementation": [
+      "Replace actual blocking PrintQueue.AddJob(file,false,ticket) with documented PrintQueue.CreateXpsDocumentWriter and Write(FixedDocumentSequence, PrintTicket); WPF selects XPS/GDI for queue driver; retain composed original vector resources, page geometry and validated tickets, per-page ticket event. Not Word.PrintOut. No explicit raster fallback.",
+      "PrintSubmission owns isolated background STA for ticket/compose/write; private XPS copy with lifetime independent of Word preview, capture orientation before thread; no Word COM/control access there. Modal progress pumps UI, 60–180 s watchdog with Dừng chờ. State gate arbitrates timeout vs writer entry; no late submission before guard, after entry uncertain status locks further QuangNV print in Word session. No automatic retry or pass2, no forced driver/thread/Word termination. Log phased QUEUE, COMPOSE, CREATE, WRITE_BEGIN/RETURN, job and errors. Block opening print again when unknown.",
+      "Remove redundant pre-batch Yes/No prompt; preserve actual reload/next-batch safety, plan, geometry, all R12 VBA/AI/Ribbon/templates and existing functions. 33 unchanged active/Ribbon entries; original 57/57 candidate and 431/431 cumulative manifests checked. Synthetic raster route unchanged, inaccessible to production."
+    ],
+    "build": {
+      "entry": "Build_R13.cmd",
+      "result": "QuangNV_V1_1.0.8_R13_WriterFix_BUILD_KetQua.zip",
+      "scope": "C# only, exact R12 source reflection baseline, prior x86/x64 regression fixtures and QNV130_WRITER_GATE_FIXTURE_PASS checks=15 for file-only writer mixed XPS, text/blank, gate and modal timeout. Keep R12 verified VBA, no rebuild. No install, actual print, security change or Word macros. Fixture timeout stops only synthetic executable started by build.",
+      "required": "QNV125_CSHARP_BUILD_PASS, QNV125_HOME_AUDIT_PASS, prior x86/x64 QNV125/QNV128/QNV129 and QNV130_WRITER_GATE_x86_PASS/x64_PASS, BUILD_R13_COMPLETE; verify input/output manifests and binary before packaging."
+    },
+    "next": "After actual Windows build, merge new Home DLL and identifying metadata into exact R12 packaged cumulative setup; preserve VBA and both Ribbon XML, verify 38 payloads, test real Canon LBP2900 single and manual duplex mixed 11-page file; check scale, quality, dots, A4/A5/N-up, auto duplex on supported machine, wait/timeout and prior fixes. Do not ask owner to reproduce R12 failure; no official/OTA release before acceptance.",
+    "limitations": "93 source/manifest checks are not native compilation. No proof driver writer succeeds or physical quality equals Word. Driver may remain blocked after UI watchdog; no force cancellation, possible residual job/temp file; check queue/paper before closing/reopening Word. Some initial Word export/settings calls still on UI; no claim all hangs eliminated. R12 latest packaged TEST with known hang; R11/R10C prior fallback. No R13 installer, V2 or OTA change."
   }
 }
