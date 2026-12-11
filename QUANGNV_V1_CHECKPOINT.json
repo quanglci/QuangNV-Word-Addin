@@ -10406,5 +10406,73 @@
     "ota": "UNCHANGED",
     "v2": "UNCHANGED",
     "release": "NOT_RELEASED"
+  },
+  "v1_1_0_8_r11_native_build_readback_and_staging_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_combined_build_review_20261211",
+    "status": "OWNER_NATIVE_COMPILE_SYNTHETIC_TEST_PASS / READBACK_VERIFIED / PACKAGING_STAGING_REVIEW / CONSOLIDATED_SETUP_HELD",
+    "base": {
+      "version": "1.0.8 R10C",
+      "sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+      "manifest": "404/404"
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R11_BUILD_REVIEW.zip",
+      "sha256": "a32414c82ed1fcaf7bd1be0c93b7a226e97a51accc85d4b7ab6e9b5da6d39365",
+      "manifest": "54/54"
+    },
+    "owner_build": {
+      "name": "QuangNV_V1_1.0.8_R11_BUILD_KetQua.zip",
+      "bytes": 3399665,
+      "sha256": "3b51512a2473bcd947e716d0f01878d4d5870f11a0a6186f3fd4c65a83c3870a",
+      "crc": "39/39",
+      "output_manifest": "38/38",
+      "input_manifest": "54/54 exact",
+      "vba_inputs": "9/9 exact and build VBS exact",
+      "native_markers": "All eight required build gates in main log plus QNV125_COMPILE_READBACK_COMPLETE and COMPILE_COMMAND_DISABLED_AFTER_EXECUTE in VBA log",
+      "home_audit": "25 old callbacks, COM identity/exported types/Home Ribbon unchanged",
+      "vba_readback": "6/6 normalized source and actual compressed source streams match; 12/12 UserForm streams exact; 39 stream inventory; ThisDocument attributes only",
+      "csharp": {
+        "dll": "Unified30_TT_Test.dll",
+        "bytes": 391680,
+        "sha256": "8b3cfbbfcf723c620fa8f7790d0b99e33f9c03af860855509ac5efe7e2f9c1e1",
+        "pe": "PE32 i386 IL-only AnyCPU"
+      },
+      "dev_dotm_sha256": "e937d325969e81cf24b3cba52add5972de328cafe029f3200cc02f236dd7e2ae",
+      "vba_project_sha256": "c82936e83c39e1fed3b779b90bac31c8805c6856a423ef3b1c4a026158313d63",
+      "per_arch_print": {
+        "plans": 6000,
+        "parity": 6000,
+        "ui_checks": 154,
+        "native_layout": 50
+      },
+      "per_arch_result_fixture_checks": 12,
+      "nonfatal_warning": "CS0618"
+    },
+    "staging": {
+      "archive": "QuangNV_V1_1.0.8_R11_Packaging_Staging_REVIEW.zip",
+      "bytes": 6238417,
+      "sha256": "c80ad303ab74507c2b918bd108944f6f379fea4d5f77102f404ab19791a453ba",
+      "location": "Conversation artifact; not a setup, no Drive upload",
+      "report": "QuangNV_V1_1.0.8_R11_Build_Readback_Verification.json",
+      "report_sha256": "98dd7cb99066c91ca28653136c3a27e4461fcdac009d44c8ed8b501c2608d383",
+      "payloads": "38/38 checked; 36/38 unchanged; only Home DLL and DOTM changed",
+      "dotm": "44 parts, 34 original parts unchanged; 7 modified + 3 added",
+      "internal_relationships": 56,
+      "ribbon": "60/60 old action bindings per Ribbon preserved, 66 total per Ribbon, callback names and image references found",
+      "version_property": "1.0.8 R11",
+      "changed_current_files": 7,
+      "setup_exe": "NOT BUILT"
+    },
+    "remaining": [
+      "N01/N02/N09 full role and legal-format audit; read-only page field audit does not implement missing PAGE field or separate page numbering across regions/appendices.",
+      "N04/N05/N15 footer detection only verified single-row 2/3-cell tables, not paragraph/complex keep-chain cases.",
+      "N15 explicit name-entry button removes yellow; direct typing may retain it.",
+      "N07/N11 redundant-break coverage restricted to verified adjacent manual breaks.",
+      "Live Word 32/64-bit, actual commands, Undo/Redo, print/install/upgrade/rollback and full regressions pending."
+    ],
+    "prior_print_target": "Fixture 180 -> 174 at 125% DPI, 3.33% reduction vs prior 15–20% target; not counted as achieved or changed in R11.",
+    "decision": "Respect owner request for one consolidated test, hold EXE until outstanding implementation gaps reconciled. Preserve verified outputs, no repeat native build unless source changes. No live Word execution, no independently verified p-code/C# source equivalence, no new security claim. R10C latest packaged TEST and R10B rollback. Do not alter V2, OTA or release."
   }
 }
