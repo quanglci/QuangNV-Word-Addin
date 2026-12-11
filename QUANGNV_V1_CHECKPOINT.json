@@ -10566,5 +10566,63 @@
       "scope": "Identical original six reference cases; standalone wrapper checks WINWORD absence, verifies script hash and archives output. No source edits, compile, install, force-stop, or policy bypass. Owner saves and closes Word normally; reboot after saving if process persists. New wrapper not run on Windows here."
     },
     "next": "Preserve verified completion VBA and earlier R11 C# outputs. No rebuild unless source changes. Require six probe case lines PASS, marker QNV126_WORD_REFERENCE_PROBE_PASS, PASS=6; FAIL=0, result hashes and input script identity; diagnose failures before packaging. These are reference probes, not native product regression; previous documented limitations remain. No setup built, release, V2 or OTA changes. R10C remains latest packaged TEST."
+  },
+  "v1_1_0_8_r11_native_probe_4_pass_2_fail_retry_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_completion_compile_verified_probe_only_20261211",
+    "status": "NATIVE_REFERENCE_4_PASS_2_FAIL / FOCUSED_DIAGNOSTIC_RETRY_READY / SETUP_HELD",
+    "probe_result": {
+      "name": "QuangNV_V1_1.0.8_R11_Word_Probe_KetQua_20261211_092839_556.zip",
+      "bytes": 5382,
+      "sha256": "f59164acf6489f619e021ee1aae0c76c7fba58b167f054dd36815a1679274f47",
+      "crc": "4/4",
+      "manifest": "3/3",
+      "script_sha256": "af870fd66eaef405f6aa654be55a6907ad16dd85d90ad7a2fb12ec3e379fcb5c",
+      "word": "16.0",
+      "exit": 1,
+      "passed": [
+        "REPEATED_BREAKS_UNDO",
+        "FOOTER_FIT_AND_UNDO",
+        "MULTIROW_FOOTER",
+        "FOOTER_NO_FIT_RESTORE"
+      ],
+      "failed": [
+        {
+          "case": "PAGE_NUMBER_GROUPS",
+          "code": -2147221378,
+          "message": "Missing primary PAGE field"
+        },
+        {
+          "case": "SIGNER_NATIVE_TYPING",
+          "code": 13,
+          "message": "Type mismatch"
+        }
+      ],
+      "cleanup": "No reported cleanup error",
+      "limits": "Synthetic Word reference probes only; not installed product tests."
+    },
+    "diagnosis": "Old page fixture unconditionally inserts PAGE after detaching linked headers, unlike production TT126_SetPageHeader which reuses existing PAGE; inherited duplicate is possible, not yet confirmed. Old signer test lacks per-step trace; precise Type mismatch location unconfirmed. No evidence sufficient to change or approve product code.",
+    "retry": {
+      "name": "QuangNV_V1_1.0.8_R11_Two_Probe_RETRY.zip",
+      "bytes": 6912,
+      "sha256": "293edbc696989e84b93ceba0acdbe2dae2fdbb84d322c50e7562aaea7a4fbc9f",
+      "script_sha256": "5fad5b2398b808e9ebe384681093fa8f2be9332ae49c12e1510c8347e55a26f4",
+      "manifest": "4/4",
+      "crc": "5/5",
+      "entry": "Run_R11_Two_Probe.cmd",
+      "output": "QuangNV_V1_1.0.8_R11_Two_Probe_KetQua_*.zip",
+      "required": [
+        "PAGE_NUMBER_GROUPS",
+        "SIGNER_NATIVE_TYPING"
+      ],
+      "diagnostic_alternatives": [
+        "PAGE_NUMBER_GROUPS_ALTERNATE: PageNumbers.Add",
+        "SIGNER_NATIVE_TYPING_ALTERNATE: SetPlaceholderText Text"
+      ],
+      "acceptance": "REQUIRED_PASS=2; REQUIRED_FAIL=0 and QNV126_RETRY_REQUIRED_PASS; diagnostic alternatives cannot substitute for required cases. Check exact input/output hashes and detailed step logs. Preserve original four pass results.",
+      "scope": "No VBA/C# rebuild, no product macro invocation or installer, only disposable synthetic Word documents, explicit COM argument types and step logging. No security bypass or force-close. Native execution pending. Artifact delivered in chat."
+    },
+    "next": "Review both required and alternate outcomes; only modify product if evidence supports change, then rebuild changed VBA and reverify. Keep verified completion VBA and earlier verified C# outputs unchanged meanwhile. No Full Setup, OTA, official release or V2 changes. R10C remains latest packaged TEST; all prior implementation/production regression limits remain."
   }
 }
