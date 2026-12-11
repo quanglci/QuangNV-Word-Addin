@@ -10835,5 +10835,35 @@
     "ota": "UNCHANGED",
     "v2": "UNCHANGED",
     "next": "Owner may test this private QA setup under normal protections on copies of documents, retain R10C rollback. Do not call complete or official release; verify all new and old paths, exact loaded revision, normal/complex documents, explicit signer button and warnings, repeat/Undo/Redo, configuration, install/upgrade/rollback, physical print. Collect same-run progress.log/fixture if failures; do not repeat native build unless sources change. Preserve full source/evidence. No additional probe required now."
+  },
+  "v1_1_0_8_r11_owner_footer_boundary_regression_20261211": {
+    "date": "2026-12-11",
+    "parent": "v1_1_0_8_r11_full_setup_private_qa_test_20261211",
+    "status": "OWNER_LIVE_FOOTER_BOUNDARY_REGRESSION_CONFIRMED / EXACT_RUNTIME_BRANCH_PENDING_LOG / NO_PATCH",
+    "fixtures": {
+      "before": {
+        "bytes": 36453,
+        "sha256": "cf5d796cd2ff87baefc90a4d1e86446ee2e286f45d21c8c01aac7315cd11924b",
+        "body_blocks": 19,
+        "top_level_paragraphs": 16,
+        "tables": 2,
+        "sections": 1,
+        "manual_page_breaks": 1,
+        "footer": "one row two cells, outside body paragraph followed by footer; 7 empty signing paragraphs"
+      },
+      "after": {
+        "bytes": 36347,
+        "sha256": "13c82619b72197a6ad5d9c88e6c5a630c6a5fc381f4b91d15354fe12631cf076",
+        "body_blocks": 18,
+        "top_level_paragraphs": 15,
+        "tables": 2,
+        "sections": 1,
+        "manual_page_breaks": 0,
+        "footer": "last substantive body paragraph moved into first cell ahead of recipient label; extra empty paragraph in that cell; signer title and name remain in right cell"
+      }
+    },
+    "evidence": "Both ZIP CRC pass; exact concatenated main-story w:t text equal, 1402 characters. Body/table membership changed; screenshot shows content preservation guard abort, not successful normalization. Do not store user content, screenshots or raw document remotely.",
+    "source_review": "Exact final R11 Module1: TT124_FooterLayouts calls TT124_LayoutEdit with range covering terminal page break AND paragraph mark up to table start, replacement vbCr & vbCr; TT124_LayoutEdit uses r.Text = replacement. This is a strong suspected cause of boundary migration; exact executed step unconfirmed without same-run NORMALIZE UNDO log. TT123_Inventory counts tables/rows but not substantive cell membership; do not relax raw-text or ownership guards. TT125_TryFooterPageBefore skips paragraphs containing Chr(12).",
+    "next": "Request progress.log from same R11 failure. Correct isolated footer boundary editing: preserve paragraph terminator outside table, edit only verified break character and safe separate spacer; preflight and verify original body paragraph remains top-level, cell text/structure exact, preserve seven-line signing gap and existing name, fit or restore original break, handle single/multi-row and paragraph footers without crossing table/section/independent document boundaries; no shrink. Test original fixture plus no-fit, clean footer, repeat, native Undo/Redo and all prior regressions. Do not suppress safety guard. Warning dialog body clipped in screenshot; note separately. No patch/build/OTA/release/V2 changes. R11 QA has a confirmed regression; R10C rollback."
   }
 }
