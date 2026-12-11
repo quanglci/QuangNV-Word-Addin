@@ -10292,5 +10292,61 @@
     },
     "release": "NO_RELEASE_NO_OTA",
     "V2": "UNCHANGED"
+  },
+  "v1_1_0_8_r11_integrated_source_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8",
+    "revision": "R11",
+    "status": "INTEGRATED_SOURCE_REVIEW_ONLY",
+    "baseline": {
+      "version": "1.0.8 R10C",
+      "filename": "QuangNV_V1_1.0.8_R10C_FullSetup_Source_Handover_Compact.zip",
+      "sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+      "bytes": 39987328,
+      "archive_crc": "PASS",
+      "manifest_verified": "404/404",
+      "source_origin": "Owner-uploaded exact archive; owner reports Kaspersky no virus; not independently verified; source/resource read only"
+    },
+    "source_candidate": {
+      "filename": "QuangNV_V1_1.0.8_R11_Nguon_TichHop_REVIEW.zip",
+      "sha256": "642cf52ca353de26532fc25ab0985ec1e64822cd06701ce11ebd22a9b86f1a23",
+      "bytes": 545799,
+      "manifest_verified": "47/47",
+      "storage": "Delivered in conversation, not uploaded to Drive or repository",
+      "static_checks": "59/59; no native compile/runtime",
+      "module1": {
+        "original": 830,
+        "unchanged": 818,
+        "modified": 12,
+        "added": 54,
+        "sha256": "c887948020eae0b6878b1b73abd020cabe1ba2c02e89a29a7d37200dc54f3be1"
+      },
+      "update_module": {
+        "original_unchanged": 8,
+        "added": 1
+      },
+      "unchanged_vba_form_files": 7,
+      "csharp_changes": [
+        "QuangNV.Progress.cs",
+        "BUILD_INPUTS_SHA256.json"
+      ],
+      "ribbon": {
+        "original_action_bindings_preserved_per_part": 60,
+        "parts_modified_or_added": 9,
+        "home_unchanged": true
+      },
+      "native_vba_compile": "NOT_RUN",
+      "native_csharp_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "setup": "NOT_BUILT"
+    },
+    "requirements": "N01-N15 consolidated, retain original requirement and acceptance details; source review contains REQUIREMENTS_AND_TEST_PLAN.md. Integrated ribbon callbacks/icons, version metadata, symbol config and signer result navigation; conservative body reflow/blank cleanup, footer layout candidate, partial audit. Not all requirements completed; full N01/N02/N09, complex footer pagination/section/blank cases and automatic clearing of yellow after entering name remain incomplete; all runtime acceptance pending.",
+    "regression_required": "R7 four regressions, R8-R10C and all existing V1 features, native Undo/Redo, Word 32/64-bit, new controls.",
+    "owner_constraint": "One consolidated build/test after source and gates complete, no intermediate test installer. Do not ask owner to restate requirements or locate source; if needed exact link. No new source request necessary now.",
+    "latest_packaged_test": "1.0.8 R10C",
+    "rollback": "R10B",
+    "release": "NOT_RELEASED",
+    "ota": "UNCHANGED",
+    "v2": "UNCHANGED"
   }
 }
