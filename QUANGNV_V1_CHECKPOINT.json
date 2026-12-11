@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-10",
+  "updated_date": "2026-12-11",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Owner closes Word and installs R9B TEST with existing protections in approved environment; no further BUILD or external macro harness. On disposable copies use actual Ribbon to test 12-page 3-region fixture, 2/N regions, each region starts from agency heading, all formatting, content/tables preserved, one Undo/Redo; both Party fixtures including rule under ĐẢNG CỘNG SẢN VIỆT NAM, repeat and save/reopen; single-document regression. Send same-run progress.log and output copy if failure. TT118 diagnostics identify exact failing phase. Retain R8 rollback. No official/OTA release until live acceptance and owner approval.",
-  "last_completed": "R9B owner-authorized private QA Full Setup TEST packaged on exact R8. Native VBA compile/readback PASS; 38/38 payloads verified, 37 unchanged; only original DOTM VBA project replaced. C# unchanged. 300/300 cumulative manifest and 3/3 private Drive files verified. Live Word acceptance pending. No release/OTA.",
+  "next": "Use only CompileFix archive. Extract into a new folder, save/close Word normally, run Build_R12.cmd once, return QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_KetQua.zip even if failure. Verify QNV125, QNV128, QNV129 x86/x64 and BUILD_R12_COMPLETE before packaging exact R11 base and checking 38 payloads. No security changes, no print or install during build.",
+  "last_completed": "R12 QUALITY compile report failed with three C# errors. Recovered exact archive; corrected two C# files in CompileFix, verified 57/57 manifest and 58/58 CRC; native retry pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r9b_owner_authorized_ribbon_qa_full_setup_test_20261210",
+  "latest_v1_pending_source_review": "v1_1_0_8_r12_quality_compilefix_build_review_20261211",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11006,5 +11006,47 @@
       "next": "Verify actual native compile and fixture outputs/readback; then merge verified DOTM (both XML and VBA), Home DLL and metadata R12 into cumulative R11 setup, preserve other payloads and verify all 38. Test new installed version on owner known printer with original 11-page mixed document, same native Word sample already available, simplex/auto/manual duplex, size, clarity, dots, A4/A5/N-up, six other fixes and regressions."
     },
     "limitations": "117 checks and 4480 geometry model assertions are offline source/reference checks, not native compile or Windows output. Driver compatibility including page tickets and private scaling/skip blank, actual print quality/dotted line not proven. No claim of equivalent/superior physical print yet. Automatic paper still A4 by design, orientation auto; intentional scaling for different media/N-up; N-up preview approximate hardware margins. Unusual XPS resource forms may fail explicitly. R11 latest packaged TEST, R10C fallback; no official release/OTA/V2."
+  },
+  "v1_1_0_8_r12_quality_compilefix_build_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12",
+    "parent": "v1_1_0_8_r12_quality_vector_combined_build_review_20261211",
+    "status": "COMPILE_FIX_SOURCE_VERIFIED / WINDOWS_COMPILE_PENDING / NO_SETUP",
+    "failed_result": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_BUILD_KetQua.zip",
+      "bytes": 3357,
+      "sha256": "44f09a55c836175ac21f6b9e55c599e007ca914f90923d88c96071d0daffba37",
+      "crc": "2/2",
+      "input_manifest": "55/55 matches exact recovered archive",
+      "errors": [
+        "SmartPrint.cs line 662 CS0136",
+        "VectorPrint.cs lines 159 and 161 CS0117"
+      ],
+      "warning": "CS0618 nonblocking",
+      "result": "C# exit 1; no native DLL, VBA or fixture output"
+    },
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_REVIEW.zip",
+      "bytes": 667113,
+      "sha256": "9b8c853799cbe7114657736735d1443142d036a2b4003868583cb804216c267d",
+      "crc": "58/58",
+      "manifest": "57/57",
+      "parent_sha256": "77ba2c0db7090fdcc5ed5254e915964dc7ef278785e82a26f73e5ddf1136306a",
+      "unchanged_parent_entries": 47,
+      "source_sha256": {
+        "SmartPrint.cs": "ede045d8129af3681cfb9ca67f20ef4b58f0da8eabbeef20e0862ce7a64d44dd",
+        "VectorPrint.cs": "589ea3cad833b92f2c4597caddeeef14efa15381994d129be51a725ea0567b17"
+      },
+      "reference_checks": 118,
+      "reference_geometry_assertions": 4480,
+      "location": "Conversation artifact, no Drive upload verified"
+    },
+    "changes": [
+      "Rename synthetic-only fallback lambda parameter i to sideIndex to avoid shadowing local i. No change in behavior.",
+      "Replace both invalid PageOrder.FrontToBack enum usages by PageOrder.Standard, which specifies front-to-back order on .NET Framework. Preserve ticket validation.",
+      "Refresh hashes, reference verifier, report, distinct work/result names and manifest count log. All other business source, VBA/forms, both Ribbon XML, regression fixtures and native gates unchanged."
+    ],
+    "next": "Use only CompileFix archive. Extract into a new folder, save/close Word normally, run Build_R12.cmd once, return QuangNV_V1_1.0.8_R12_Quality_CompileFix_BUILD_KetQua.zip even if failure. Verify QNV125, QNV128, QNV129 x86/x64 and BUILD_R12_COMPLETE before packaging exact R11 base and checking 38 payloads. No security changes, no print or install during build.",
+    "limitations": "Native Windows compile and fixture results, Word runtime, physical print, driver compatibility remain unverified. No new EXE, R11 latest packaged TEST, R10C fallback. No release, OTA, V2 or other source changes."
   }
 }
