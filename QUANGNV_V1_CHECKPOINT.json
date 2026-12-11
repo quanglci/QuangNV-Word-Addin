@@ -10530,5 +10530,41 @@
     "ota": "UNCHANGED",
     "v2": "UNCHANGED",
     "prior_print_width_target": "Unchanged unresolved 3.33% vs 15–20%; outside authorized completion changes"
+  },
+  "v1_1_0_8_r11_completion_compile_verified_probe_only_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_completion_source_and_native_probe_20261211",
+    "status": "COMPLETION_VBA_NATIVE_COMPILE_READBACK_VERIFIED / SIX_PROBES_NOT_RUN / PROBE_ONLY_READY / SETUP_HELD",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R11_Completion_BUILD_KetQua.zip",
+      "bytes": 2400786,
+      "sha256": "558e956046d6982b6f7bf071b39f44b65fca181e20fc6e4bc16ff96324e3adb3",
+      "crc": "24/24",
+      "output_manifest": "23/23",
+      "input_manifest": "57/57 exact",
+      "vba_inputs": "9/9 exact; builder VBS identical",
+      "native_compile": "PASS per supplied log: COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; QNV125_VBA_BUILD_PASS; QNV125_COMPILE_READBACK_COMPLETE; QNV126_VBA_BUILD_PASS",
+      "readback": "6/6 exported and embedded compressed source streams match after VBE normalization; 12/12 form streams identical to exact R10C; 39 stream inventory; ThisDocument attributes only",
+      "dev_dotm_sha256": "caf490931bb18daffef966eca72d9ecd5f8d3ce9774ced1afab7b906ff9b7fe9",
+      "vba_project_sha256": "b9bb26528513048752d2a89d876f2362413d369bd33a22c0a991d206ef4910c9",
+      "stop": "STOP: Word did not close after compile. Do not force-close or change security settings.",
+      "probe_cases_run": 0
+    },
+    "report": {
+      "name": "QuangNV_V1_R11_Completion_Readback_Verification.json",
+      "sha256": "7a142233af24c261326a5f2e749dcf9a4995abc28f820ecc9c13525562ee8ad6"
+    },
+    "probe_only": {
+      "name": "QuangNV_V1_1.0.8_R11_Word_Probe_ONLY.zip",
+      "bytes": 6614,
+      "sha256": "5ad9c06e5fac07ce86f4551dc2cdc0498260e6fd40b2572f21b57e81eca4349f",
+      "manifest": "4/4",
+      "original_probe_sha256": "af870fd66eaef405f6aa654be55a6907ad16dd85d90ad7a2fb12ec3e379fcb5c",
+      "entry": "Run_R11_Word_Probe.cmd",
+      "result_pattern": "QuangNV_V1_1.0.8_R11_Word_Probe_KetQua_*.zip",
+      "scope": "Identical original six reference cases; standalone wrapper checks WINWORD absence, verifies script hash and archives output. No source edits, compile, install, force-stop, or policy bypass. Owner saves and closes Word normally; reboot after saving if process persists. New wrapper not run on Windows here."
+    },
+    "next": "Preserve verified completion VBA and earlier R11 C# outputs. No rebuild unless source changes. Require six probe case lines PASS, marker QNV126_WORD_REFERENCE_PROBE_PASS, PASS=6; FAIL=0, result hashes and input script identity; diagnose failures before packaging. These are reference probes, not native product regression; previous documented limitations remain. No setup built, release, V2 or OTA changes. R10C remains latest packaged TEST."
   }
 }
