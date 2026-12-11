@@ -10769,5 +10769,71 @@
       "location": "Conversation artifact only"
     },
     "next": "Verify exact new VBA compile/readback, keep C# from prior verified build, retain five passing reference groups. Do not reuse superseded VBA binary. Evaluate one TEST packaging with limitations explicit; actual installed/Word/Undo/Redo/printer/upgrade regression remains required. R10C latest packaged TEST, R10B rollback. No V2, OTA or official release."
+  },
+  "v1_1_0_8_r11_full_setup_private_qa_test_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_signer_literal_fallback_vba_build_20261211",
+    "status": "PRIVATE_QA_FULL_SETUP_TEST_PACKAGED / NATIVE_COMPILE_READBACK_PASS / FIVE_REFERENCE_GROUPS_PASS / LIVE_PRODUCT_NOT_RUN",
+    "base": {
+      "version": "1.0.8 R10C",
+      "archive_sha256": "e5dbcc0e4624d4b3f98dff44e14aec3b86950f7013be54ba28ad3e3a65e766e7",
+      "manifest": "404/404",
+      "source_origin": "Exact owner-uploaded archive; prior Drive refusal not bypassed; owner reported Kaspersky no detection on R10C, not a security verdict for R11"
+    },
+    "final_vba_build": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Safe_BUILD_KetQua.zip",
+      "bytes": 2396858,
+      "sha256": "82a556572aa8f8508e964b3c84174fa7d67bf9869b06c0f31cac940cab1fbdcf",
+      "crc": "24/24",
+      "source_manifest": "15/15",
+      "output_manifest": "23/23",
+      "source_inputs": "9/9 exact plus builder",
+      "markers": "QNV125_VBA_BUILD_PASS; QNV125_COMPILE_READBACK_COMPLETE; COMPILE_COMMAND_DISABLED_AFTER_EXECUTE; QNV127_SIGNER_SAFE_VBA_BUILD_PASS; BUILD_R11_SIGNER_SAFE_COMPLETE",
+      "readback": "6/6 normalized exported and embedded source matches; 12/12 form streams unchanged; 39 streams; ThisDocument attributes only",
+      "vba_project_sha256": "42e52e9e6bb784c9fbb127ed6da983c01370231b1065547188406aa4a90fb835",
+      "dev_dotm_sha256": "73b052ed1ef322b74fa2f8cc90faca43f634848a4f66ad992b809be4a71886d4",
+      "module1_source_sha256": "85ff9bf4e0cb7bbd28716bfa688b2ef4c55761bb813699b1911b99ed3f01378e",
+      "note": "Word process remained after compile; no further automation, not a compile failure"
+    },
+    "packaging": {
+      "setup": {
+        "name": "QuangNV_Setup_1.0.8_R11_Universal_TEST.exe",
+        "bytes": 34737152,
+        "sha256": "5a8edd7364f70735ce99f8fd605761c4f2b0a6c73c7c3a50eb07bbbf929910ea",
+        "unsigned": true,
+        "machine": "i386 Windows GUI",
+        "location": "Delivered as conversation artifact; no Drive upload or OTA"
+      },
+      "source": {
+        "name": "QuangNV_V1_1.0.8_R11_FullSetup_Source_Handover_Compact.zip",
+        "bytes": 47474030,
+        "sha256": "ea637251e9b7972b09f29b772c7bfdd21575f146caec1a5de76b95849e36f666",
+        "manifest": "420/420",
+        "location": "Conversation artifact"
+      },
+      "verification": {
+        "name": "QuangNV_V1_1.0.8_R11_FullSetup_Verification.json",
+        "bytes": 21803,
+        "sha256": "90400b28baaf7066b5916362f4ea12840ce85b7e68f0da811131eb6548fb5d2a"
+      },
+      "readback_report": {
+        "name": "QuangNV_V1_R11_Signer_Safe_Readback_Verification.json",
+        "bytes": 2600,
+        "sha256": "cbe8a6f58cce5b8433eaa8a4bb119aad018804c04453d6c4aec2a38053084e66"
+      },
+      "verification_summary": "38/38 payloads and manifest read back exact from EXE; 36/38 byte-identical to R10C, only DOTM and verified C# Home DLL changed. 44 DOTM parts, 34 original unchanged, 56 valid internal relationships, 60/60 original action bindings per Ribbon and 66 total, callback names and image references checked; QuangNVBuildVersion property 1.0.8 R11. Nine PE resources equal freshly rebuilt exact R10C reference; Go linux tests, Windows 386/amd64 vet and GUI386 crossbuild PASS. Exact parent Go code unchanged; source tree 133 files, 7 differ. Earlier verified C# reused SHA256 8b3cfbbfcf723c620fa8f7790d0b99e33f9c03af860855509ac5efe7e2f9c1e1; 25 COM callbacks, synthetic print tests x86/x64 and result fixture passed; no inherited Windows binaries executed here."
+    },
+    "limits": [
+      "Five of six reference Word categories pass; direct typing automatic highlight removal failed. Visible literal yellow marker and explicit Nhap ten button retained, button path not yet live product accepted.",
+      "N01-N15 not fully accepted: legal format audit partial; independent documents sharing Section, ambiguous/complex/protected layouts may be warned or skipped; prior 15-20% print input width target remains unresolved.",
+      "No installed product runtime, real-document normalization, all Ribbon callbacks, Undo/Redo, physical printing, install/upgrade/rollback acceptance. No independent malware assessment; unsigned. Maintain normal security protections."
+    ],
+    "latest_packaged_test": "1.0.8 R11",
+    "rollback": "1.0.8 R10C",
+    "official_release": "NOT_RELEASED",
+    "ota": "UNCHANGED",
+    "v2": "UNCHANGED",
+    "next": "Owner may test this private QA setup under normal protections on copies of documents, retain R10C rollback. Do not call complete or official release; verify all new and old paths, exact loaded revision, normal/complex documents, explicit signer button and warnings, repeat/Undo/Redo, configuration, install/upgrade/rollback, physical print. Collect same-run progress.log/fixture if failures; do not repeat native build unless sources change. Preserve full source/evidence. No additional probe required now."
   }
 }
