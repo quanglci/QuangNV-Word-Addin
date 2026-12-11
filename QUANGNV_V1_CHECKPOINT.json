@@ -10687,5 +10687,42 @@
       "scope": "Four independent synthetic documents; explicit Nothing object arguments and explicit String; last two test local signer paragraph style. All retain exact replacement, yellow placeholder, no yellow on input, font/alignment, unrelated highlight, Undo/Redo assertions. No repeat of five passed cases, no compile/install, no security bypass, no force-stop. A candidate pass only, not acceptance of current product. Native run pending. If no candidate passes, do not repeat unchanged; reconsider approach and report limitation. Artifact in conversation only."
     },
     "next": "Review exact candidate and compare to product. If different from product, modify only scoped signer logic, rebuild changed VBA and verify readback; retain C# and earlier verified components. Existing explicit name input remains fallback. No setup or release until decision. R10C latest packaged TEST; R10B rollback. V2/OTA unchanged; prior implementation and regression limits remain."
+  },
+  "v1_1_0_8_r11_signer_highlight_inheritance_mechanism_review_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R11",
+    "parent": "v1_1_0_8_r11_native_page_pass_signer_remaining_20261211",
+    "status": "SIGNER_FOUR_VARIANTS_FAILED_HIGHLIGHT_INHERITANCE / DISTINCT_MECHANISM_REVIEW_READY / SETUP_HELD",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Probe_KetQua_20261211_093528_753.zip",
+      "bytes": 5165,
+      "sha256": "97b8d6d328bc3c0277a88bfc38fa061d64c69ce37959bf01c478db62459a7dc0",
+      "crc": "4/4",
+      "manifest": "3/3",
+      "script_sha256": "679f309aef2f7c5f755af90bfaef17fc2a3a95ddcde629afb23f2b95bb3cf863",
+      "word": "16.0",
+      "candidate_pass": 0,
+      "candidate_fail": 4,
+      "all_variants": "SetPlaceholderText succeeded; exact replacement and temporary control removal succeeded; failed at highlight check, Typed highlight=7, cleanup=0. Subsequent assertions not reached."
+    },
+    "diagnosis": "Explicit Nothing arguments resolved prior VBScript type mismatch. All four directly highlighted visible placeholders after emptying. Production TT126_WrapSigner instead captures formatted marker, clears highlight before emptying and does not reapply direct highlight afterward. Therefore not proof of identical product failure. Do not repeat failed variants.",
+    "review": {
+      "name": "QuangNV_V1_1.0.8_R11_Signer_Mechanism_REVIEW.zip",
+      "bytes": 7446,
+      "sha256": "297400cb8981229892d1630037e8b22f0903e20a4e876e73057ac47b5b0483b2",
+      "script_sha256": "2a6438821ec23b28d8a741a1a42cd051eb91a7a2623e8d036a6507071e870d54",
+      "manifest": "4/4",
+      "entry": "Run_R11_Signer_Mechanism.cmd",
+      "output": "QuangNV_V1_1.0.8_R11_Signer_Mechanism_KetQua_*.zip",
+      "cases": [
+        "SIGNER_EXACT_PRODUCT_SEQUENCE: actual capture/clear/default-style ordering with explicit COM object arguments and original one-step Undo/Redo assertions",
+        "SIGNER_SCOPED_EXIT_EVENT: persistent literal marker, document-only ContentControlOnExit, verify untouched marker/unrelated control unchanged, clear only tagged filled name when leaving, one or two undo records explicitly logged and all redo verified"
+      ],
+      "limits": "Native run pending. Second variant changes UX (clear on exit, possibly separate undo); not integrated, not equivalent to immediate clearing. WScript event fixture not production event architecture. No source changes, no compile, no installation, no global key hooks, no security change, no repeat of five passed reference groups. Keep verified binaries. If both fail, stop repeating and disclose direct typing unresolved; explicit name-entry fallback remains available; do not silently ship as all accepted."
+    },
+    "latest_packaged_test": "1.0.8 R10C",
+    "release": "NOT_RELEASED",
+    "ota": "UNCHANGED",
+    "v2": "UNCHANGED"
   }
 }
