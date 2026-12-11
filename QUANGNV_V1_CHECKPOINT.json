@@ -10913,5 +10913,45 @@
     },
     "next": "Verify actual native output/readback; merge new DOTM VBA + two XML parts + QuangNVBuildVersion 1.0.8 R12 and verified Home DLL into exact cumulative R11 package; preserve all other 36 payloads, compare manifest/readback. Native user acceptance especially actual original decision, Nơi nhận, one spacer, signing gap, undo, no clipping, actual gallery, delete breaks and old functions. Do not claim fixed prior to test. R11 remains latest packaged TEST, R10C fallback, no release/OTA/V2.",
     "limits": "No same-run log; cause supported but not proven executed branch. New gallery, Unicode, deletion and dialog tests not run natively. Do not claim EXE or complete functional fix."
+  },
+  "v1_1_0_8_r12_print_geometry_mixed_orientation_combined_build_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12",
+    "parent": "v1_1_0_8_r12_six_fix_source_build_review_20261211",
+    "status": "NINE_FIX_COMBINED_SOURCE_BUILD_REVIEW_READY / WINDOWS_NATIVE_COMPILE_AND_FIXTURES_PENDING / NO_SETUP",
+    "owner_request": "Repair printing and test, one QuangNV interface with simplex and duplex of equivalent size and quality; combine with six approved R11 fixes.",
+    "evidence": "Owner reports native Word on same printer has correct larger size and no dotted bottom line; QuangNV prints landscape appendix reduced into portrait and repeated bottom dotted line. Prior review of file: 11 pages, 8 A4 portrait + 3 A4 landscape. No raw document/print photo archived in GitHub.",
+    "source_diagnosis": "R11/R12-six-fix SmartPrint.Renderer had 13 DIP additional margin even 1-up, then Send scaled entire raster to VisibleClipBounds. Auto orientation derived from N-up count, one orientation per job. Canvas fractional pixel extent and alpha/resampling are plausible edge artifact contributors; physical dotted line cause not proven.",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R12_Print_BUILD_REVIEW.zip",
+      "bytes": 634362,
+      "sha256": "e81d89d62da040390b2b134c743510a7bd44a08122242eb57f7a323ce976230a",
+      "zip_crc": "51/51",
+      "manifest": "50/50",
+      "parent_source_sha256": "4986d303f999bcb2a09f3c06377375c50d9e4f7f2aafca53ce96c0bf800124cc",
+      "reference_model_and_source_assertions": 20150,
+      "report_sha256": "6b95dbf2d4d99a60770de79e698b2af438e6b9e0adc565ca1943c5254f37a823",
+      "modified_csharp": {
+        "SmartPrint.cs": "7aea2364d677143bfcde14c068b3f5d5ad16efd4025a6e3cb35a53c418b5fa54",
+        "Planner.cs": "2d824108952cefbf3313e6c2b57139df74e4ae0b0c74ab6d2fb27784c92a9b8b",
+        "AllSheetsPreview.cs": "5d42ad7128fda4dd2f16822bf8b3bc12aefdd696d30f8a7a8e520ac4937f0e2d",
+        "SelfTest.cs": "758a24ff78c7391e789aac595a9346634ecac04c6a00e83d182347023b8ebcb4"
+      },
+      "unchanged": "All R12 six-fix VBA, forms, both Ribbon XML, QuangNV.Progress.cs and other C# source files. Exact R11 baseline C# copies for reflection audit. No new build of old R12 six-fix.",
+      "location": "Conversation artifact; not uploaded to Drive or GitHub"
+    },
+    "implementation": [
+      "Auto 1-up selects actual XPS page orientation, A4 default unchanged, explicit A4/A5 honored; preview and per-side QueryPageSettings use same sheet plan.",
+      "One-up uses native physical scale at same target paper size (2 DIP rounding tolerance), no additional 13 DIP margin or fit-to-clip; compensate imageable origin/hardware margin. Explicit different paper fits, N-up retains fit-to-imageable-area behavior.",
+      "Full white integer raster canvas, opaque 24-bit Bgr24, mirrored edge sampling, clip to printable area, preserve legitimate lines and render white blank backs. Still XPS/raster at 300 DPI, not direct native Word/vector route; no claim physically equal or dotted line fixed.",
+      "Mixed duplex never change orientation within one sheet; blank back when transition after odd page; manual reload batches homogeneous <=50 sheets and per-orientation profile, existing feed/order/monitoring, no mandatory calibration. Automatic uses existing long-edge setting. Driver may reject mixed per-page orientation or skip blank sides; stop and do not resubmit blindly."
+    ],
+    "build": {
+      "entry": "Build_R12.cmd",
+      "result": "QuangNV_V1_1.0.8_R12_Print_BUILD_KetQua.zip",
+      "scope": "One combined VBA/C# native compile/export, exact R11 Home/COM audit, prior x86/x64 synthetic print and result fixture, new physical geometry/mixed XPS/opaque raster/GDI offscreen fixtures. Require QNV128_PHYSICAL_PRINT_x86_PASS and QNV128_PHYSICAL_PRINT_x64_PASS in addition to prior gates. No physical print, installation, document macro invocation, force-close or security change. Native tests not executed here.",
+      "next": "Verify hashes/logs and VBA readback, build setup from exact cumulative R11 replacing only appropriate DOTM/Home DLL; preserve 36 other payloads, verify all 38. Owner physical print acceptance with same document 1,9 and 1-11 simplex/auto/manual duplex, measure against native print, test edges, A4/A5 and N-up. Native driver and full regression pending."
+    },
+    "limitations": "Reference models/static checks not native execution; direct Word equivalent quality not proven; automatic mixed A4 orientation only, not automatic different physical paper sizes; N-up preview remains an approximation of hardware printable margins. R11 latest packaged TEST, R10C rollback. No release/OTA/V2 changes."
   }
 }
