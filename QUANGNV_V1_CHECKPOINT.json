@@ -10953,5 +10953,15 @@
       "next": "Verify hashes/logs and VBA readback, build setup from exact cumulative R11 replacing only appropriate DOTM/Home DLL; preserve 36 other payloads, verify all 38. Owner physical print acceptance with same document 1,9 and 1-11 simplex/auto/manual duplex, measure against native print, test edges, A4/A5 and N-up. Native driver and full regression pending."
     },
     "limitations": "Reference models/static checks not native execution; direct Word equivalent quality not proven; automatic mixed A4 orientation only, not automatic different physical paper sizes; N-up preview remains an approximation of hardware printable margins. R11 latest packaged TEST, R10C rollback. No release/OTA/V2 changes."
+  },
+  "v1_1_0_8_r12_owner_print_quality_acceptance_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R12",
+    "parent": "v1_1_0_8_r12_print_geometry_mixed_orientation_combined_build_20261211",
+    "status": "OWNER_PRINT_QUALITY_REQUIREMENT_CONFIRMED / PREVIOUS_BUILD_ON_HOLD / NO_NEW_SOURCE_CHANGE",
+    "owner_requirement": "in chuẩn kích thước, chất lượng in ra tương đương hoặc cao hơn in ra từ trình in mặc định của Word; one QuangNV print interface; simplex and duplex same quality",
+    "evidence": "Owner reports native Word has correct size, no dotted line and sharper output on same printer. R12 Print BUILD REVIEW archive SHA256 e81d89d62da040390b2b134c743510a7bd44a08122242eb57f7a323ce976230a verified locally; inspected SmartPrint.cs Send: int dpi=300; Renderer.Render then Renderer.DrawPrintRaster. R12 has geometry fixes but retains raster pipeline.",
+    "design_requirement": "Prefer native Word print path for compatible 1-up jobs or a vector-preserving print path where appropriate; preserve mixed orientation, original physical scale, simplex/auto/manual duplex, explicit A4/A5, N-up, page range/copies/order, blank backs, spooler wait/confirmation, configuration and one UI. Do not silently degrade quality or resubmit uncertain print jobs. A4/A5 explicitly different media and N-up intentionally scale; do not require 100% scale for N-up. Do not claim superiority to native Word independently of printer/driver/source. Compare same printer, driver, media, quality setting and document, physically measure size and margins, inspect text/lines/dotted edge; native Word quality minimum acceptance target for equivalent jobs. Source/vector paths need compile, native regression and physical output verification.",
+    "next": "Hold prior R12 Print BUILD REVIEW; integrate quality requirement before next consolidated build. No new source edit, native build, installer, V2 or OTA change in this requirement turn. Preserve six previous R12 fixes and three print geometry fixes."
   }
 }
