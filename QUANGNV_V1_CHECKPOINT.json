@@ -10233,5 +10233,64 @@
       "Compile/readback in permitted Word environment, verify manifests and non-target components, package private QA TEST only after technical gates; no official release or OTA without owner acceptance."
     ],
     "limits": "Consolidation and planning only on 10/12/2026; no new source changes, BUILD, executable or runtime tests. R10C remains latest packaged TEST, unsigned, not full compliance or independent malware acceptance. Tomorrow's work resumes when owner returns; no background work or automatic release. Previous unresolved issues remain in prior records and are not marked fixed."
+  },
+  "v1_1_0_8_r10c_n01_n15_owner_authorized_partial_source_20261211": {
+    "date": "2026-12-11",
+    "owner_authorized": true,
+    "base": "1.0.8 R10C",
+    "status": "PARTIAL_SOURCE_CANDIDATE_STATIC_ONLY",
+    "latest_packaged_test_unchanged": "R10C",
+    "rollback": "R10B",
+    "baseline_source": {
+      "drive_id": "1ZbY7_vI4h5LyVhkL8vwdLAvybPSMh3b2",
+      "sha256": "4809383e56d9964d5f8f1c48608e98f180a52b24da44569c91d1c1470819bfb8",
+      "manifest_pass": "16/16"
+    },
+    "candidate": {
+      "name": "QuangNV_V1_R10C_N01-N15_Nguon_UngVien_MotPhan.zip",
+      "sha256": "d4b6f7cdb9ce8c043351ec68db2bd557bd2d100bf6efdcfc483bc3ed42b800e4",
+      "bytes": 287410,
+      "location": "Delivered privately in owner chat; not uploaded to Drive or GitHub",
+      "module1_old_procedures": 830,
+      "module1_unchanged_procedures": 822,
+      "module1_changed_procedures": 8,
+      "new_procedures_total": 39,
+      "unchanged_other_vba_and_form_files": 7,
+      "checks_static_and_reference_model": "68/68",
+      "native_compile": "NOT_RUN",
+      "word_runtime": "NOT_RUN",
+      "setup": "NOT_BUILT"
+    },
+    "requirements": {
+      "N01": "Full NĐ30 admin format; partial source only",
+      "N02": "Separate QĐ399/HD05 Party format; partial source only",
+      "N03": "Typed basis italic QD/NQ, upright other administrative documents; candidate code",
+      "N04": "Pull footer to preceding page only if fits; pending",
+      "N05": "Exactly one TNR14 Single blank paragraph Before/After 0 before footer; existing safe blank paragraph formatted only",
+      "N06": "Join broken paragraphs without harming intended breaks; pending",
+      "N07": "Safe blank/break cleanup preserving section, appendix and document boundaries; only repeated manual page-break callback implemented",
+      "N08": "Body indent consistent, paragraph spacing minimum 6pt; partial source",
+      "N09": "Full format validation; pending",
+      "N10": "Single Undo/Redo and preserve regressions; existing ownership guards reused; runtime pending",
+      "N11": "Five break actions only on Thể thức Văn bản; callbacks and proposed XML, not integrated",
+      "N12": "Compact Thiết lập văn bản group retains all 9 existing controls; pending original Ribbon",
+      "N13": "Actual loaded version plus revision, manifest metadata property; callback only, packaging and Ribbon pending",
+      "N14": "Special symbols only on Thể thức Văn bản, Unicode, custom/recent/favorite, add/edit/delete/order, persistence and configuration import/export; callback code, XML proposal; icons/font fallback/config integration pending",
+      "N15": "Missing signer placeholder Họ và tên yellow, 7 blank lines TNR13 admin exactly 13pt/Party Single Before/After0, signer name TNR14 bold centered; final warning count and navigation; restricted verified footer table implementation and warning string; navigation, removal of highlight after entry, broad footer coverage and layout pending"
+    },
+    "regression_required": [
+      "R7 multi-document 2/3/N and optional metadata",
+      "Party line and Undo/Redo",
+      "two-sided printing without forced printer calibration",
+      "Clear Style scope"
+    ],
+    "blocker": {
+      "archive_drive_id": "1iFrNqnAOQ5NJVLBPwDvS4IPh_YwLyhr2",
+      "http": 403,
+      "reason": "cannotDownloadAbusiveFile",
+      "note": "No bypass; exact cumulative archive inaccessible. Separate source-only VBA obtained. Need clean independent matching R10C development source: actual customUI/customUI14, images, C# ribbon/bridge/result and config, build metadata and setup source/manifest."
+    },
+    "release": "NO_RELEASE_NO_OTA",
+    "V2": "UNCHANGED"
   }
 }
