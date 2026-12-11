@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Extract TestOnly ZIP into a new folder, close Word normally, run Run_R13_TestOnly.cmd, return QuangNV_V1_1.0.8_R13_WriterFix_TestOnly_KetQua.zip whether pass/fail. Recheck exact DLL and fixture hashes; require four zero exit codes, QNV125/QNV128/QNV129/QNV130 both architectures, two result fixtures checks=15, QNV131_TEST_ONLY_COMPLETE and BUILD_R13_COMPLETE. After verified native results package from exact R12 with preserved VBA/Ribbon; verify 38 payloads. No repeat C# or VBA BUILD unless source changes. Physical Canon LBP2900 acceptance remains pending, no R13 EXE, no V2/OTA/release.",
-  "last_completed": "R13 C# compile and Home audit passed; x86 stdout all pass but exit code blank stopped script. Prepared exact-binary test-only resume, 15/15 manifest and 16/16 CRC.",
+  "next": "Save/close Word normally; install new R13 private QA TEST with normal security protections. Before sending new print, check prior pending printer jobs and paper. Test original known 11-page mixed orientation file on Canon LBP2900, first small simplex and manual duplex trial, then full file, compare physical size, sharpness and bottom dots to existing Word reference. Check one UI, no pre-batch confirmation, correct reload guidance and unknown submission guard; test A4/A5/N-up, supported auto duplex, prior ten R12 fixes, Word/Undo/Redo. On issue send same-run smartprint.log; do not duplicate uncertain jobs. No repeated BUILD unless source changes. No OTA, V2 or official release before acceptance.",
+  "last_completed": "R13 WriterFix exact prior C# DLL and four native synthetic test executables verified; four exit codes zero; packaged private QA Full Setup TEST from exact R12. 38/38 payloads, 36 unchanged; 443/443 source manifest. Live Word and physical print pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_writerfix_testonly_resume_20261211",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_writerfix_full_setup_private_qa_test_20261211",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -4011,7 +4011,7 @@
     "limits": "R9 selected working base, not proven stable or accepted. No new source/build or installation changes. Need existing relevant trace to target fix. No R10 changes carried forward."
   },
   "active_v1_development_base": "fix16_r4cancel_r9_safenormalize_build_record",
-  "latest_compiled_test_history": "v1_1_0_8_r12_quality_full_setup_private_qa_test_20261211",
+  "latest_compiled_test_history": "v1_1_0_8_r13_writerfix_full_setup_private_qa_test_20261211",
   "fix16_r4cancel_r9_1_resultrepair_source_candidate": {
     "date": "2026-12-07",
     "version": "1.0.1 FIX16 R4Cancel R9.1 ResultRepair",
@@ -11215,5 +11215,47 @@
     },
     "changes": "No production source changes, no recompilation. Reuse exact compiled DLL, both selftests and both result fixtures. Direct System.Diagnostics.Process.Start with UseShellExecute=false, retained handle, async stdout/stderr capture, wait, explicit nonnull zero exit code and marker checks. Preserve 300-second timeout for own synthetic process only. Check all original result bytes and input manifest; output manifest even on test failure. No Word automation, printer submission, install, policy changes or network.",
     "next": "Extract TestOnly ZIP into a new folder, close Word normally, run Run_R13_TestOnly.cmd, return QuangNV_V1_1.0.8_R13_WriterFix_TestOnly_KetQua.zip whether pass/fail. Recheck exact DLL and fixture hashes; require four zero exit codes, QNV125/QNV128/QNV129/QNV130 both architectures, two result fixtures checks=15, QNV131_TEST_ONLY_COMPLETE and BUILD_R13_COMPLETE. After verified native results package from exact R12 with preserved VBA/Ribbon; verify 38 payloads. No repeat C# or VBA BUILD unless source changes. Physical Canon LBP2900 acceptance remains pending, no R13 EXE, no V2/OTA/release."
+  },
+  "v1_1_0_8_r13_writerfix_full_setup_private_qa_test_20261211": {
+    "date": "2026-12-11",
+    "version": "1.0.8 R13 WriterFix CompileFix",
+    "parent": "v1_1_0_8_r13_writerfix_testonly_resume_20261211",
+    "status": "PRIVATE_QA_FULL_SETUP_TEST / NATIVE_CSHARP_AND_RESUMED_SYNTHETIC_FIXTURES_PASS / LIVE_WORD_AND_PHYSICAL_PRINT_PENDING",
+    "result": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_TestOnly_KetQua.zip",
+      "bytes": 997410,
+      "sha256": "f94fbdc1b04400076ad41cfe0ec27adc1c45aa3d92f8dfaaa3a1a7ab58c9cf4e",
+      "crc": "19/19",
+      "output_manifest": "18/18",
+      "input_manifest": "15/15 matches original TestOnly",
+      "provenance": "63/63 source manifest, original compile result 11/11 bytes preserved in TestOnly, original DLL and four test EXE exact, four zero exit codes, stderr empty after BOM removal; original compile/Home audit PASS.",
+      "native": "Both architectures: QNV125, QNV128 physical fixture checks=52, QNV129 vector checks=50, QNV130 writer gate checks=15, QNV108 plans=6000 parity=6000 native_layout=50, result fixture checks=15. QNV131_TEST_ONLY_COMPLETE and BUILD_R13_COMPLETE. No physical printing."
+    },
+    "installer": {
+      "name": "QuangNV_Setup_1.0.8_R13_WriterFix_Universal_TEST.exe",
+      "bytes": 34770432,
+      "sha256": "a7ffecf753fa811dcdd833cf6f863d982fbb2c98b5636f65c45b1385dc714197",
+      "payload_verified": "38/38",
+      "unchanged_payloads": "36/38",
+      "resources": "9/9 exact R12",
+      "unsigned": true
+    },
+    "source": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_FullSetup_Source_Handover_Compact.zip",
+      "bytes": 55789577,
+      "sha256": "837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02",
+      "manifest": "443/443",
+      "current_tree_files": 136
+    },
+    "report": {
+      "name": "QuangNV_V1_1.0.8_R13_WriterFix_FullSetup_Verification.json",
+      "bytes": 19639,
+      "sha256": "38fc08651d3c4682b97495caedf050d6ee1d3cfe9245a5e2f094ea1e193dd414"
+    },
+    "packaging": "Exact R12 source and installer hashes verified, 431/431 base manifest. New Home DLL SHA256 8e754278c2cb3a8a6ede229601e9c9822af1bd2e8b81ece71467ba8e41282be8. DOTM 43/44 parts unchanged; only docProps/custom.xml revision R13. VBA project SHA256 4ccd411c2963f623bb5264992e0c6bdd6e34f854b8ec5d46ac5ef11c38168f31 and both Ribbon XML unchanged, 56 internal relationships valid. One stale nested BUILD_INPUTS_SHA256.json entry for VectorPrint.cs (pre-CompileFix digest) corrected in cumulative source only; original compile archive and its verified top-level manifest preserved. No production code edit or recompilation. Go Linux tests, Windows vet 386/amd64 and GUI386 cross-build PASS. Both EXE payload bytes and manifests read back; 9 PE resources exact. No execution of installer or product here.",
+    "location": "Conversation artifacts; no Drive upload verified.",
+    "rollback": "R12 TEST retained for comparison but known vector submission hang; R11/R10C earlier fallback.",
+    "next": "Save/close Word normally; install new R13 private QA TEST with normal security protections. Before sending new print, check prior pending printer jobs and paper. Test original known 11-page mixed orientation file on Canon LBP2900, first small simplex and manual duplex trial, then full file, compare physical size, sharpness and bottom dots to existing Word reference. Check one UI, no pre-batch confirmation, correct reload guidance and unknown submission guard; test A4/A5/N-up, supported auto duplex, prior ten R12 fixes, Word/Undo/Redo. On issue send same-run smartprint.log; do not duplicate uncertain jobs. No repeated BUILD unless source changes. No OTA, V2 or official release before acceptance.",
+    "limitations": "Synthetic Windows writer tests use file-only writer and state gates; not proof real printer or driver succeeds. Initial Word export/settings may still block; driver may remain blocked after watchdog. Physical quality, dots, orientation, compatibility, live Word, installation/upgrade/rollback and 15-20% input width target remain unverified/unresolved. Unsigned TEST, no malware certification or reproducible binary equivalence."
   }
 }
