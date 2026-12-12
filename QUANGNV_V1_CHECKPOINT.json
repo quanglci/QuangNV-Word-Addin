@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Get existing same-run %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially NORMALIZE UNDO and STATUS 13. Preserve original, do not rerun or overwrite until checked; do not disable guard or auto Undo. Diagnose exact stage and fix when authorized, combine with pending generalized single-reload printing requirement only within owner-directed scope. Preserve R13 print path and prior normalization fixes, no V2/OTA/release. No source/build changes this turn.",
+  "next": "When owner directs combined fixes, examine exact structural invariant and add per-field/stage privacy-safe diagnostic comparison around page setup, region formatting, pagination, rule replacement. Preserve actual content, table/section topology and membership, field/bookmark/control/shape identity and legitimate intended layout, permit only independently verified harmless changes if demonstrated, never disable or blindly weaken the guard. Native Word regression on failing document if available, compound administrative/Party files and existing cases, single Ctrl+Z/Y, repeat and Stop. Keep all previous R13 printing fixes and pending arbitrary orientation single reload requirement; separate patches and tests. No new source/build/installer or V2/OTA/release. Raw log and document not archived.",
   "last_completed": "R13 WriterFix exact prior C# DLL and four native synthetic test executables verified; four exit codes zero; packaged private QA Full Setup TEST from exact R12. 38/38 payloads, 36 unchanged; 443/443 source manifest. Live Word and physical print pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_normalize_status13_report_20261212",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_final_structure_log_diagnosis_20261212",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11304,5 +11304,31 @@
     "evidence": "Screenshot displays 'Chưa xác nhận bảo toàn nội dung văn bản.' and advises not overwriting original, check Undo and NORMALIZE UNDO in progress.log; no same-run log or explicit identification of failing document in this turn. Installed binary not independently verified.",
     "source_review": "Verified cumulative R13 archive SHA256 837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02. 01_CURRENT/CSharp/Home/QuangNV.Progress.cs lines 895–900,925–927 maps QNV16N_STATUS=13 to exact warning. Module1.bas lines 6921–6949 verifies protected substantive text in order and phase5 content key; 6972–6975 can return 13 if capture fails before editing; 7016–7039 pre/post layout/signer/page-number steps; 7120 content-failure priority. TT124_LayoutEdit 26931–27011 verifies exact expected text, inventory, anchors and retained table boundary; failure after edit can return 13, among multiple other guards. R12 table-boundary protection is present. Warning alone does not establish actual text loss, false alarm or exact branch; not proof repeat R11 cause.",
     "next": "Get existing same-run %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially NORMALIZE UNDO and STATUS 13. Preserve original, do not rerun or overwrite until checked; do not disable guard or auto Undo. Diagnose exact stage and fix when authorized, combine with pending generalized single-reload printing requirement only within owner-directed scope. Preserve R13 print path and prior normalization fixes, no V2/OTA/release. No source/build changes this turn."
+  },
+  "v1_1_0_8_r13_owner_final_structure_log_diagnosis_20261212": {
+    "date": "2026-12-12",
+    "parent": "v1_1_0_8_r13_owner_normalize_status13_report_20261212",
+    "status": "FINAL_STRUCTURE_GUARD_FAILURE_LOCALIZED / EXACT_MISMATCH_FIELD_UNKNOWN / IMPLEMENTATION_PENDING",
+    "evidence": {
+      "log": "progress(20261212-060847).log",
+      "sha256": "60a39037985479f9c6459764af5e5f9a8e2239647eef71cc94dafb75e0b4a82e",
+      "bytes": 990049,
+      "lines": 7005,
+      "date_status_counts": {
+        "status2": 3,
+        "status13": 2
+      },
+      "failures": [
+        "12:42:39 lines 6951–6952",
+        "13:04:21 lines 7002–7003"
+      ],
+      "trace": "Both TT118_MULTI_BEGIN_2, all TT121 preflight markers, TT115_PAGE_SETUP_OK, REGION_FORMAT_OK_1/2, PAGE_OK_2, three r9xml_create markers OK, then r7multi_fail:final_structure;r7multi_err:0; STATUS 13. Undo closed and undo_available:1, not proof one-step restoration. At 13:02:42 and 13:03:10 three-region runs show TT118_REGION_VERIFY_OK_1/2/3, TT118_MULTI_OK_3 and STATUS 2. Document identity not recorded; no assumption same fixture or installed binary hash."
+    },
+    "source_review": {
+      "archive_sha256": "837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02",
+      "file": "01_CURRENT/VBA/Module1.bas",
+      "locations": "TT111_FormatMulti lines 24345–24440; final_text immediately before final_structure at 24399, exact d.Content.Text comparison passed to reach final_structure. TT110_LayoutStamp lines 23508–23525 includes counts of tables, sections, fields, bookmarks, content controls, inline shapes; table start/end/nesting; section start/end/orientation/paper size; returns empty on exception. Snapshot captured before page setup, compared after rule replacement. Final structure mismatch or failed stamp capture localized, no specific member logged. No proof of lost text or false positive; only main Content.Text equality at this guard, not full object semantics. Err 0 is guard rejection, not COM error identification."
+    },
+    "next": "When owner directs combined fixes, examine exact structural invariant and add per-field/stage privacy-safe diagnostic comparison around page setup, region formatting, pagination, rule replacement. Preserve actual content, table/section topology and membership, field/bookmark/control/shape identity and legitimate intended layout, permit only independently verified harmless changes if demonstrated, never disable or blindly weaken the guard. Native Word regression on failing document if available, compound administrative/Party files and existing cases, single Ctrl+Z/Y, repeat and Stop. Keep all previous R13 printing fixes and pending arbitrary orientation single reload requirement; separate patches and tests. No new source/build/installer or V2/OTA/release. Raw log and document not archived."
   }
 }
