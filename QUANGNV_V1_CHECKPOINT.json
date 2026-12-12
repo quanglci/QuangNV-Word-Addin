@@ -109,8 +109,8 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Add as fourth requirement for owner-directed R14 alongside one-reload arbitrary interleaved orientations, normalization final_structure, contextual delete-page-break. No source changes/build/release in report turn; V2/OTA unchanged.",
-  "last_completed": "R13 WriterFix exact prior C# DLL and four native synthetic test executables verified; four exit codes zero; packaged private QA Full Setup TEST from exact R12. 38/38 payloads, 36 unchanged; 443/443 source manifest. Live Word and physical print pending.",
+  "next": "Extract new ZIP, save/close Word normally, run Build_R14.cmd once, return QuangNV_V1_1.0.8_R14_Integrated_BUILD_KetQua.zip regardless of result. Verify C# and VBA compiler/readback, full x86/x64 gate, hashes then package on exact R13, test two mixed orientation documents and arbitrary mixed pairs physically, one reload, no extra final prompt, final_structure and contextual delete break on copies, all prior regressions. No security changes.",
+  "last_completed": "R14 four-fix source candidate prepared from exact R13, 77/77 manifest, 78/78 CRC, 19 static checks and 8190 orientation patterns in independent reference model; native build pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
     "template_bodies_unchanged": 38,
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_pass2_confirmation_simplification_20261212",
+  "latest_v1_pending_source_review": "v1_1_0_8_r14_integrated_build_review_20261212",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11347,5 +11347,68 @@
     "source_review": "Exact R13 cumulative source verified SHA256 837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02. DuplexUi.cs 192–193 exposes Đã kiểm tra, in đủ when finalState=submitted and click triggers Yes/No Xác nhận đã in đủ. Lines 197–213 keep submitted state without auto-close when queue absent/unknown/timeout; reported/owner_confirmed auto-close after 10 seconds. SmartPrint.cs 635–645 invokes CompletionDialog after Pass2 and explicit extra confirmation for nonfinal batch even if Windows reported completion. Calibration test has separate confirmation at 636. Screenshot/same-run print log not provided, so exact observed dialog branch not proven.",
     "proposal": "Ordinary manual-duplex same-media compatible job: one reload confirmation between passes, no final printed-enough confirmation, no duplicate Yes/No. On reliable Windows completion show accurately labelled Windows-reported completion, auto-dismiss. On accepted submission without verified physical completion show nonblocking truthful message that second-side job was submitted and physical completion not verified, auto-dismiss without requiring click. Keep actual error/uncertain submission warnings, do not automatically retry, do not mislabel queued/unknown as printed enough. Never start another batch if preceding batch status unresolved; genuine capacity/media exceptions retain essential safety handling. Keep explicit calibration-test verification distinct from ordinary jobs. Test completion, absent after seen, missing job, poll timeout, stuck driver, error/cancel, multiple batches, one-reload workflow, no false success. Preserve R13 watchdog/unknown-submission lock and existing functions.",
     "next": "Add as fourth requirement for owner-directed R14 alongside one-reload arbitrary interleaved orientations, normalization final_structure, contextual delete-page-break. No source changes/build/release in report turn; V2/OTA unchanged."
+  },
+  "v1_1_0_8_r14_integrated_build_review_20261212": {
+    "date": "2026-12-12",
+    "parent": "v1_1_0_8_r13_owner_pass2_confirmation_simplification_20261212",
+    "status": "OWNER_AUTHORIZED_FOUR_FIX_SOURCE_CANDIDATE / NATIVE_BUILD_PENDING / NO_SETUP",
+    "owner_authorization": "ok, fix cho tôi 4 lỗi này luôn",
+    "candidate": {
+      "name": "QuangNV_V1_1.0.8_R14_Integrated_BUILD_REVIEW.zip",
+      "bytes": 853985,
+      "sha256": "2fb8e9c53fbd49023b95f82149d5f8fb25fd66e0066308905c33de5b777bc055",
+      "crc": "78/78",
+      "manifest": "77/77",
+      "base_archive_sha256": "837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02",
+      "base_archive_manifest": "443/443",
+      "base_compile_sha256": "14733c59528e00a16fa0c779417cf3a46be74e69c9ca92420b4dd5a37e5a2d07",
+      "base_compile_manifest": "63/63",
+      "report_sha256": "bf6fe812cbe954cda082fd9629d86aee58d675bb277b143f44018f90ea9e358a",
+      "location": "Conversation artifact, no Drive upload verified"
+    },
+    "scope": {
+      "changed_files": [
+        "AllSheetsPreview.cs",
+        "DuplexUi.cs",
+        "Planner.cs",
+        "PrintSubmission.cs",
+        "SmartPrint.cs",
+        "VectorPrint.cs",
+        "SelfTest.cs",
+        "VectorPrintFixture.cs",
+        "Module1.bas"
+      ],
+      "unchanged_current_entries": 26,
+      "vba_procedures_before": 914,
+      "vba_unchanged": 911,
+      "vba_modified": [
+        "TT111_FormatMulti",
+        "RibbonQNV123_DeleteBreak",
+        "TT128_ClearPageBefore"
+      ],
+      "vba_added": 7,
+      "static_checks": 19,
+      "reference_model": {
+        "orientation_patterns": 8190,
+        "copy_cases": 16380,
+        "face_pair_checks": 278532,
+        "rigid_geometry_cases": 16,
+        "stamp_category_reference_checks": 7,
+        "note": "Independent Python reference model, not actual C#/Word execution."
+      }
+    },
+    "implementation": [
+      "Manual 1-up same A4/A5 stock: single common physical feed; page pairing per copy in consecutive order, individual rigid CCW quarter-turn where needed, optional physical 180 back rotation; preserve preview/actual vector geometry, existing feed profile and 50-sheet safe capacity, real blank back. Mixed/unsupported auto stock refused; explicit different stock legacy resize requires warning confirmation. Simplex/auto-duplex/N-up legacy plan retained. Unknown feed still requires existing instructions; cannot guarantee universal one reload. Driver blank skip and actual paper acceptance pending.",
+      "TT129 canonical sorted table/section ranges and explicit hidden bookmark identity snapshot/restored visibility; retry failed capture once after repagination, compare exact six categories; add stage and category diagnostic codes. Retain final raw text comparison, region/anchor/Undo guards. Actual old final_structure mismatch category unknown; candidate reduces snapshot instability but does not prove root cause corrected. May still stop on real structural change or bookmark change.",
+      "Contextual DeleteBreak resolves actual physical page start via native Word range, verifies physical page/section, scans only immediately preceding whitespace/verified manual break; safe PageBreakBefore when actual paragraph head, protected titles/appendices remain protected. Selected region retains scoped deletion; no redundant prompt; unchanged native delete transaction and Section protections. Natural overflow cannot be deleted, actual pagination/Undo acceptance pending.",
+      "Ordinary final pass2 completion no printed-enough button/Yes-No, 10-second auto-close reported/submitted with truthful status. Keep real errors, uncertain writer guard, calibration-specific verification and genuine inter-batch safety; do not advance on unresolved nonfinal batch."
+    ],
+    "build": {
+      "entry": "Build_R14.cmd",
+      "result": "QuangNV_V1_1.0.8_R14_Integrated_BUILD_KetQua.zip",
+      "scope": "Combined C# and VBA compile/readback; recompile exact R13 audit baseline, existing x86/x64 tests and added QNV132_COMMON_FEED_PLAN_PASS patterns=8190 and QNV132_COMMON_FEED_XPS_PASS checks=8. Direct Process.Start handle and zero exit verification. No install, print, product macro execution or security setting changes. Verify result manifests, native markers and actual binary readback before packaging."
+    },
+    "limitations": "No native compiler/Word/printer test executed here. Exact cause of status13 remains unconfirmed. Actual one-reload geometry, driver blank behavior, final structure, delete break, Undo/Redo, all regressions pending. No R14 EXE; retain R13 packaged TEST, no V2/OTA/release.",
+    "next": "Extract new ZIP, save/close Word normally, run Build_R14.cmd once, return QuangNV_V1_1.0.8_R14_Integrated_BUILD_KetQua.zip regardless of result. Verify C# and VBA compiler/readback, full x86/x64 gate, hashes then package on exact R13, test two mixed orientation documents and arbitrary mixed pairs physically, one reload, no extra final prompt, final_structure and contextual delete break on copies, all prior regressions. No security changes."
   }
 }
