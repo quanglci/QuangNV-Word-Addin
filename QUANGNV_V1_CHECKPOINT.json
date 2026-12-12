@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/1",
-  "updated_date": "2026-12-11",
+  "updated_date": "2026-12-12",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — [yêu cầu cần sửa]",
@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "Use this requirement for the next owner-directed V1 source correction on exact R13, keeping previous fixes. No raw document uploaded.",
+  "next": "When directed to implement, work from exact R13 and treat single whole-stack reload and correct physical result as mandatory acceptance gate, not a UI-only change. Preserve one print interface, V2 and OTA. No new source/build/release yet.",
   "last_completed": "R13 WriterFix exact prior C# DLL and four native synthetic test executables verified; four exit codes zero; packaged private QA Full Setup TEST from exact R12. 38/38 payloads, 36 unchanged; 443/443 source manifest. Live Word and physical print pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_single_reload_mixed_orientation_requirement_20261211",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_mandatory_single_whole_stack_flip_20261212",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11267,5 +11267,13 @@
     "proposal": "For same physical media and stack within printer capacity, plan all sheets together regardless of logical page orientation. Keep fixed physical feed orientation and rotate landscape vector content 90 degrees at 1:1; select front/back rotations using calibrated feed and logical binding, not raster. Preserve intended pairing and blank backs at orientation boundaries when needed; sample six sheets pair 1/2,3/4,5/6,7/8,9/10,11/blank. One front pass, one reload prompt, one back pass; order determined by existing printer feed/output profile. No extra options, pre-batch prompts, separate portrait/landscape stacks or document mutation. Handle blank-back suppression explicitly; only omit trailing feed blanks when proven safe, do not risk page shifts. Keep actual original size and no auto-retry after uncertain submission. For mixed physical sizes, incompatible printer or excessive stack capacity, explain exception and use minimum safe reloads; no silent scale or arbitrary 50-sheet split removal. Auto-duplex unchanged or separately verify. Need test on real Canon LBP2900, both face-up/down and order/reverse cases, odd lengths, mixed orientation at odd boundaries, A4/A5 and N-up, multiple copies, ranges, blank handling and physical quality/scale/dots, watchdog and prior features.",
     "qualification": "This is a proposed design, not implemented or proven. R13 owner feedback is complexity of mixed-orientation manual duplex, not a complete print quality or hang acceptance. Retain R13 packaged TEST and previous rollbacks. No new source, build, OTA, V2 or release.",
     "next": "Use this requirement for the next owner-directed V1 source correction on exact R13, keeping previous fixes. No raw document uploaded."
+  },
+  "v1_1_0_8_r13_owner_mandatory_single_whole_stack_flip_20261212": {
+    "date": "2026-12-12",
+    "parent": "v1_1_0_8_r13_owner_single_reload_mixed_orientation_requirement_20261211",
+    "status": "OWNER_MANDATORY_ACCEPTANCE_REQUIREMENT / SOURCE_IMPLEMENTATION_PENDING",
+    "owner_request": "nhưng yêu cầu là chỉ cầm giấy lật mặt, lặp vào máy in 1 lần là phải in chuẩn",
+    "acceptance": "For a supported manual-duplex printer with known feed/output mapping, same physical paper size and a stack within the printer's actual capacity: one complete first-side pass, exactly one whole-stack face flip and reinsertion following a single consistent printer-specific instruction, one Continue action and one complete second-side pass. No sorting, splitting by logical portrait/landscape, reversing individual sheets, reorienting separate groups, additional reloads or per-job calibration. Automatically compute page-to-sheet pairing, output order, physical feed direction, rotations for correct front/back reading orientation and intended binding, and blank-side feeding. For the known 11-page A4 sample, six sheets, 1/2,3/4,5/6,7/8,9/10,11/blank. Preserve 1:1 physical scale, content and sharpness; no modification of original Word file, no silent raster fallback, no duplicate submission, preserve R13 watchdog and prior fixes. Verify actual printer output, including orientation changes at odd page boundaries, reverse feed, blank suppression, multiple copies/ranges and A4/A5 cases. For incompatible physical media, unknown feed mapping or genuine tray capacity limits, explicitly identify constraint; do not claim universal single-reload operation or silently sacrifice output correctness.",
+    "next": "When directed to implement, work from exact R13 and treat single whole-stack reload and correct physical result as mandatory acceptance gate, not a UI-only change. Preserve one print interface, V2 and OTA. No new source/build/release yet."
   }
 }
