@@ -109,7 +109,7 @@
     "workflow": "Read latest V1 checkpoint and specific prior evidence, verify current source hash and authority, fix only requested behavior on a private cumulative V1 copy, preserve unrelated functions. Group substantive changes; static checks and safe independent analysis only while applicable hold remains. Save private source, SHA-256 manifest/delta and actual evidence, update these two V1 documents with conflict checks. No misleading claims, public business source, keys, secrets, or document contents. Apply handover_autosave after every substantive milestone, including incomplete work, without waiting for owner reminder. Before any V1 source change, consult v1_owner_requirements_register_20261207, map changes to IDs and distinguish owner instructions from assistant proposals. No self-directed scope or parameter change; record ambiguities instead of silently resolving.",
     "release": "No build/run of affected chain while hold remains, no bypass, no release/OTA update without qualified assessment, authorized environment, Word and installer acceptance, signing and explicit owner approval. Keep current V1 installation and published OTA unchanged."
   },
-  "next": "When owner directs source implementation, use exact cumulative R13; implement generalized per-page/per-face planning, independent geometry and a common physical feed schedule, not hard-coded document cases. Complete synthetic and actual printer acceptance. No source change/build/setup/OTA/V2 in this design turn.",
+  "next": "Get existing same-run %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially NORMALIZE UNDO and STATUS 13. Preserve original, do not rerun or overwrite until checked; do not disable guard or auto Undo. Diagnose exact stage and fix when authorized, combine with pending generalized single-reload printing requirement only within owner-directed scope. Preserve R13 print path and prior normalization fixes, no V2/OTA/release. No source/build changes this turn.",
   "last_completed": "R13 WriterFix exact prior C# DLL and four native synthetic test executables verified; four exit codes zero; packaged private QA Full Setup TEST from exact R12. 38/38 payloads, 36 unchanged; 443/443 source manifest. Live Word and physical print pending.",
   "fix11_r1_review": {
     "scope": "V1-001 to V1-005 only",
@@ -808,7 +808,7 @@
     "evidence": "02_EVIDENCE/FIX15_SOURCE_REVIEW in private source archive, diff, static verification, focused regression",
     "limits": "No independent confirmation of actual Undo root cause or elapsed-time improvement. FormattedText/final paragraph sentinel, scratch close, existing and blank document undo/redo, nonwhite background, native failure rollback, all formatting/section fidelity require actual authorized Word x86/x64 validation. No VBA compile, no new binary, no installer/OTA/release, no V2/AI/Analytics changes. Existing FIX14 TEST remains the latest build. All security/release holds remain."
   },
-  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_arbitrary_interleaved_orientation_20261212",
+  "latest_v1_pending_source_review": "v1_1_0_8_r13_owner_normalize_status13_report_20261212",
   "fix15_r1_packaging_preparation": {
     "date": "2026-12-06",
     "status": "BUILD_INPUT_REVIEW_ONLY / NOT_COMPILED / NOT_INSTALLABLE / SECURITY_HOLD",
@@ -11296,5 +11296,13 @@
       "proposed_test_matrix": "All 2^n logical orientation strings for n=1..12 (8190 patterns, proposed not run), longer alternating/irregular runs, four D/D D/N N/D N/N combinations, odd/even boundaries, both binding/flip directions and feed/order profiles, selected range/copies, trailing and internal blanks, N-up/A4/A5, capacity boundaries, native duplex/simplex regression and actual paper comparison on Canon LBP2900. Verify no unwanted scaling, clipping, loss of sharpness, dots, wrong pairing or feed; no duplicate jobs and no regression to R13 fixes."
     },
     "next": "When owner directs source implementation, use exact cumulative R13; implement generalized per-page/per-face planning, independent geometry and a common physical feed schedule, not hard-coded document cases. Complete synthetic and actual printer acceptance. No source change/build/setup/OTA/V2 in this design turn."
+  },
+  "v1_1_0_8_r13_owner_normalize_status13_report_20261212": {
+    "date": "2026-12-12",
+    "parent": "v1_1_0_8_r13_owner_arbitrary_interleaved_orientation_20261212",
+    "status": "OWNER_REPORTED_RECURRENT_NORMALIZATION_STATUS13 / EXACT_RUNTIME_CAUSE_PENDING / NO_SOURCE_CHANGE",
+    "evidence": "Screenshot displays 'Chưa xác nhận bảo toàn nội dung văn bản.' and advises not overwriting original, check Undo and NORMALIZE UNDO in progress.log; no same-run log or explicit identification of failing document in this turn. Installed binary not independently verified.",
+    "source_review": "Verified cumulative R13 archive SHA256 837b445b29e55db242d655b4800ba0758210e0bf8ed4f6ffb99f84e0eaa8df02. 01_CURRENT/CSharp/Home/QuangNV.Progress.cs lines 895–900,925–927 maps QNV16N_STATUS=13 to exact warning. Module1.bas lines 6921–6949 verifies protected substantive text in order and phase5 content key; 6972–6975 can return 13 if capture fails before editing; 7016–7039 pre/post layout/signer/page-number steps; 7120 content-failure priority. TT124_LayoutEdit 26931–27011 verifies exact expected text, inventory, anchors and retained table boundary; failure after edit can return 13, among multiple other guards. R12 table-boundary protection is present. Warning alone does not establish actual text loss, false alarm or exact branch; not proof repeat R11 cause.",
+    "next": "Get existing same-run %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, especially NORMALIZE UNDO and STATUS 13. Preserve original, do not rerun or overwrite until checked; do not disable guard or auto Undo. Diagnose exact stage and fix when authorized, combine with pending generalized single-reload printing requirement only within owner-directed scope. Preserve R13 print path and prior normalization fixes, no V2/OTA/release. No source/build changes this turn."
   }
 }
