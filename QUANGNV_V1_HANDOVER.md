@@ -59,3 +59,8 @@ R36 ưu tiên đánh giá độc lập, tên riêng, tiết kiệm dung lượng
 4. Sau mỗi mốc, cập nhật hồ sơ V1 và checkpoint trên GitHub, lưu mã nguồn, kiểm thử và bộ cài trong kho riêng. Ghi rõ phần chưa kiểm thử.
 
 [Checkpoint V1 hiện tại](QUANGNV_V1_CHECKPOINT.json) · [Lịch sử sổ đến R14](https://github.com/quanglci/QuangNV-Word-Addin/blob/af37081ddf1a0f0b9c16555c7b434eb72f9e2fde/QUANGNV_V1_HANDOVER.md) · [Checkpoint lịch sử](https://github.com/quanglci/QuangNV-Word-Addin/blob/af37081ddf1a0f0b9c16555c7b434eb72f9e2fde/QUANGNV_V1_CHECKPOINT.json)
+
+
+## Khôi phục trước R36 · 13/12/2026
+
+Kiểm tra lại gói R35, dữ liệu R33, nền R32 và EXE R35 theo SHA-256. Git fsck đạt, 32 thẻ có tệp nguồn. Tái tạo delta R35 và đóng gói R34, R35 đúng bảng kê. So từng byte với bộ cài R35 lưu riêng trùng khớp. Chưa chứng minh đủ nguồn mọi biến thể hoặc biên dịch sạch. Chưa chạy Word.
