@@ -4,6 +4,10 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R37.
 
 [Lịch sử và cách khôi phục R11–R36](QUANGNV_V1_HISTORY.md) · [25 mã băm bộ cài R14–R36](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R37-dev1 · 13/12/2026
+
+Từ R36-test1, lọc 28 quy tắc trùng gợi ý, thêm 71 dạng đặt sai dấu ở mức cần xem lại. Không dùng bài người dùng để tạo luật. Mô phỏng VSEC tăng 1.595 → 1.600/3.341, vẫn 96/2.890 câu đích có cảnh báo. Bộ 32 câu đúng tự soạn trước khi sửa có 4 cảnh báo trên 2 câu ở R36. Đã tạo thẻ R37-dev1 và gói chênh lệch, chờ xác minh bản lưu tích lũy. Chưa thử trên Word.
+
 ## Đối chiếu trước R37 · 13/12/2026
 
 Đã khôi phục R36-test1 từ bản riêng. 7/7 tệp khớp SHA-256, 34 thẻ có tệp nguồn, git fsck đạt. Đóng gói lại R35 và R36 từ nền R32. R36 trùng từng byte với EXE lưu riêng. Kiểm tra 38 thành phần và 20 nhóm mô phỏng đạt. Chưa chạy Word. Đã tìm lại gói nguồn đầy đủ theo bảng kê của R2 và R3, lần lượt xác minh 137/137 và 136/136 mục. Tổng cộng đã đối chiếu 12 gói FullSetup với mã băm lịch sử và toàn bộ bảng kê bên trong. Chưa xác nhận biên dịch sạch hoặc đủ mọi biến thể.
