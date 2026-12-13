@@ -44,7 +44,6 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R35-test1 | Dựng lại từ nguồn riêng và nền R32 theo hồ sơ kỹ thuật. Chỉ đổi dữ liệu Offline và phiên bản mẫu. Bảng dùng 1.999.890 byte, còn 110 byte. Chưa ký số, chưa nghiệm thu Word, không OTA. |
 | R36-dev1 | Lọc 22 cặp trùng gợi ý và mức cảnh báo, thêm 16 dạng lặp ký tự. |
 | R36-test1 | Cùng nguồn sản phẩm với dev1. Bổ sung đối chiếu 38 thành phần và kiểm tra tên riêng. |
-
 | R37-dev1 | 28 cặp được rút gọn sau kiểm tra chỉ mục, thêm 71 trường hợp đặt dấu. |
 | R37-test1 | Giữ mã sản phẩm dev1, bổ sung đối chiếu gói và 32 câu đúng. |
 
@@ -105,7 +104,7 @@ VSEC tăng từ 1.591 lên 1.595/3.341. Cả hai có 96/2.890 câu đối chứn
 
 ## Việc còn mở
 
-- Bảng R34 đã dùng 1.997.996/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
+- Bảng R37 đã dùng 1.999.895/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
 - Nghiệm thu trên Word 32/64 bit với tài liệu mới, bảng, trường, siêu liên kết, Track Changes, màu có sẵn, hoàn tác và thời gian chạy. Offline chỉ đánh dấu, không gọi API hoặc tự thay chữ.
 - Giữ các mục nghiệm thu cũ về in trang ngang dọc xen kẽ, in hai lượt và chuẩn hóa. Chưa kết luận đã khắc phục nếu thiếu bằng chứng. Không sửa các phần này trong lượt nâng cấp Offline.
 - Lưu nguồn và đầu vào riêng theo từng phiên bản. Chỉ công khai hồ sơ tiến độ và mã băm bộ cài. Không đưa dữ liệu người dùng lên GitHub. Không thay đổi OTA, V2 hoặc phát hành.
