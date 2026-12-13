@@ -25,6 +25,10 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 > MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R34-test1 lên R35. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
 
+## R35-dev1 · 13/12/2026
+
+Đã lưu nguồn riêng kế thừa R34-test1. Lọc 179 quy tắc trùng gợi ý và 2 xung đột, bổ sung 413 trường hợp lặp ký tự. Tập chọn ngưỡng đạt 483/989 so với 477, không mất đáp án đúng. Còn đối chiếu bộ cài và bản lưu TEST. Chưa chạy Word.
+
 ## R34-test1 · Đối chiếu ngày 13/12/2026
 
 Đã khôi phục Git riêng từ R33 và gói bổ sung R34, kiểm tra git fsck, tái tạo 2.810 dòng bổ sung và dựng lại bộ cài từ nền R32. SHA-256 trùng checkpoint riêng. Chỉ bảng Offline và phiên bản mẫu thay đổi so với R33. Giữ nguyên VBA và 36 thành phần khác. Chưa thử Word Windows, chưa ký, không OTA. R35 ưu tiên xử lý xung đột giữa tiếng đơn và cụm, kiểm tra báo nhầm trên câu mới. Không công khai ngữ liệu.
