@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-13",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 24,
+  "count": 25,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -123,6 +123,11 @@
       "name": "QuangNV_Setup_1.0.8_R35_AI_Universal_TEST.exe",
       "sha256": "ff102ca93ed73cff9928b64e0fe0dcfd828057251314770bf70030615419d3f2",
       "evidence": "private storage checksum matched handover"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R36_AI_Universal_TEST.exe",
+      "sha256": "70030835a66341fd01d66d881c145b091a5dc10c09f82b631fb26ace85cd7519",
+      "evidence": "private copy read back and identical to rebuild from R36-test1 using R32 executable"
     }
   ]
 }
