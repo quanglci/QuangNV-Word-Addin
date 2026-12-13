@@ -45,6 +45,29 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R36-dev1 | Lọc 22 cặp trùng gợi ý và mức cảnh báo, thêm 16 dạng lặp ký tự. |
 | R36-test1 | Cùng nguồn sản phẩm với dev1. Bổ sung đối chiếu 38 thành phần và kiểm tra tên riêng. |
 
+| R37-dev1 | 28 cặp được rút gọn sau kiểm tra chỉ mục, thêm 71 trường hợp đặt dấu. |
+| R37-test1 | Giữ mã sản phẩm dev1, bổ sung đối chiếu gói và 32 câu đúng. |
+
+## R37-test1 · 13/12/2026
+
+Bản anh Quang xác nhận đã dùng trong Word vẫn là **R33**. R37-test1 kế thừa R36-test1, chỉ cập nhật dữ liệu Soát lỗi bằng AI → Offline và thuộc tính phiên bản trong mẫu. 36/38 thành phần giữ nguyên từng byte, VBA và Ribbon không đổi. Chưa chạy Word Windows 32/64 bit, chưa ký số, không OTA.
+
+| Kết quả mô phỏng | R36 | R37 |
+|---|---:|---:|
+| VSEC đúng vị trí và đáp án | 1.595/3.341 | 1.600/3.341 |
+| Câu đích VSEC có cảnh báo | 96/2.890 | 96/2.890 |
+| Đặt sai dấu tự động trên 32 câu | 45/88 | 53/88 |
+| Cảnh báo trên 32 câu đúng mới | 4 vị trí trong 2 câu | 4 vị trí trong 2 câu |
+
+Trong 20 nhóm không mất đáp án đúng hoặc thêm cảnh báo trên câu đích. VSEC còn 1.741 vị trí chưa khớp và 184 gợi ý ngoài đáp án. Đánh dấu nhầm trong ngữ cảnh “làm nóng” và “cập bến” vẫn còn. Kết quả mô phỏng không đại diện mọi văn bản. Bảng còn 105 byte trống. R38 ưu tiên kiểm thử Word trên bản sao và giảm báo nhầm do chỉ mục cặp từ trên tập mới. Không viết luật riêng theo mẫu. Kiểm tra màu, bảng, liên kết, Track Changes, hoàn tác, tốc độ, Ribbon, in xen kẽ và chuẩn hóa.
+
+### Khôi phục và kiểm kê
+
+- Tệp riêng QuangNV_R37_Source.zip có 45 thẻ, gồm R37-dev1 và R37-test1. Kiểm tra SHA-256 theo checkpoint, giải nén và làm theo BAN_GIAO_R37.md. Đã đọc lại gói và EXE, kiểm tra bảng kê, git fsck, tái tạo bảng, đóng gói R36 và R37 từ R32, so R37 trùng từng byte và chạy lại mô phỏng. Chưa đồng bộ gói mới lên Drive.
+- 26/26 bộ cài R14–R37 trong bảng kê đã đóng gói lại khớp SHA-256 bằng đầu ra biên dịch lưu sẵn. Có ánh xạ riêng từng thẻ. Chưa xác minh biên dịch sạch toàn bộ từ mã gốc.
+- R17-Labels-recovered phục dựng từ R16 và hai XML của gói 01. Thẻ R17 vẫn là Symbols Icons. Bốn bản thử trong gói 04 có thẻ riêng, kiểm tra đủ 82, 80, 80 và 30 mục. R1-source-recovered dùng nền 1.0.8 và bản vá 17/17, chỉ đổi Module1.bas. Đã lưu riêng ảnh chụp cây 01_CURRENT của 1.0.8, R2 và R3.
+- 24 gói FullSetup từ 1.0.2 đến R13 khớp mã băm lịch sử ở các mức xác minh khác nhau. 12 gói kiểm hết bảng kê, 3 gói 1.0.2 khớp ZIP nhưng thông tin nguồn gốc có 12/199 mục khác bản hiện hành, 9 gói chỉ khớp mã băm từ siêu dữ liệu do lỗi tải 403 (1.0.5, 1.0.7 R1, 1.0.8 R4, R5, R7, R8, R10, R10A, R10B). Chưa xác nhận đủ 100% toàn lịch sử, còn phải rà các mốc FIX, R9, bản vá và bản thử trung gian.
+
 ## R36-test1 · 13/12/2026
 
 Đã lưu cả R36-dev1 và R36-test1 trong QuangNV_R36_Source.zip ở tệp riêng ChatGPT. Chưa đồng bộ R36 lên Drive. Tải lại gói và EXE, kiểm tra SHA-256 theo checkpoint, giải nén, chạy theo BAN_GIAO_R36.md. Git fsck đạt, 34 thẻ, tái tạo bảng, đóng gói từ nền R32 trùng từng byte và chạy lại mô phỏng. Chưa xác nhận đủ nguồn lịch sử, đặc biệt trước R11 và các biến thể R17.
