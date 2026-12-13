@@ -1,12 +1,32 @@
-# QuangNV Word Add-in V1 · 1.0.8 R36 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R37 TEST
 
-Cập nhật ngày 13/12/2026. Mốc tiếp theo là R37.
+Cập nhật ngày 13/12/2026. Mốc tiếp theo là R38.
 
-[Lịch sử và cách khôi phục R11–R36](QUANGNV_V1_HISTORY.md) · [25 mã băm bộ cài R14–R36](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R37](QUANGNV_V1_HISTORY.md) · [26 mã băm bộ cài R14–R37](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R37-test1 · 13/12/2026
+
+Bản anh Quang xác nhận đã dùng trong Word vẫn là **R33**. R37-test1 kế thừa R36-test1, chỉ cập nhật dữ liệu Soát lỗi bằng AI → Offline và thuộc tính phiên bản trong mẫu. 36/38 thành phần giữ nguyên từng byte, VBA và Ribbon không đổi. Chưa chạy Word Windows 32/64 bit, chưa ký số, không OTA.
+
+| Kết quả mô phỏng | R36 | R37 |
+|---|---:|---:|
+| VSEC đúng vị trí và đáp án | 1.595/3.341 | 1.600/3.341 |
+| Câu đích VSEC có cảnh báo | 96/2.890 | 96/2.890 |
+| Đặt sai dấu tự động trên 32 câu | 45/88 | 53/88 |
+| Cảnh báo trên 32 câu đúng mới | 4 vị trí trong 2 câu | 4 vị trí trong 2 câu |
+
+Trong 20 nhóm không mất đáp án đúng hoặc thêm cảnh báo trên câu đích. VSEC còn 1.741 vị trí chưa khớp và 184 gợi ý ngoài đáp án. Đánh dấu nhầm trong ngữ cảnh “làm nóng” và “cập bến” vẫn còn. Kết quả mô phỏng không đại diện mọi văn bản. Bảng còn 105 byte trống. R38 ưu tiên kiểm thử Word trên bản sao và giảm báo nhầm do chỉ mục cặp từ trên tập mới. Không viết luật riêng theo mẫu. Kiểm tra màu, bảng, liên kết, Track Changes, hoàn tác, tốc độ, Ribbon, in xen kẽ và chuẩn hóa.
+
+### Khôi phục và kiểm kê
+
+- Tệp riêng QuangNV_R37_Source.zip có 45 thẻ, gồm R37-dev1 và R37-test1. Kiểm tra SHA-256 theo checkpoint, giải nén và làm theo BAN_GIAO_R37.md. Đã đọc lại gói và EXE, kiểm tra bảng kê, git fsck, tái tạo bảng, đóng gói R36 và R37 từ R32, so R37 trùng từng byte và chạy lại mô phỏng. Chưa đồng bộ gói mới lên Drive.
+- 26/26 bộ cài R14–R37 trong bảng kê đã đóng gói lại khớp SHA-256 bằng đầu ra biên dịch lưu sẵn. Có ánh xạ riêng từng thẻ. Chưa xác minh biên dịch sạch toàn bộ từ mã gốc.
+- R17-Labels-recovered phục dựng từ R16 và hai XML của gói 01. Thẻ R17 vẫn là Symbols Icons. Bốn bản thử trong gói 04 có thẻ riêng, kiểm tra đủ 82, 80, 80 và 30 mục. R1-source-recovered dùng nền 1.0.8 và bản vá 17/17, chỉ đổi Module1.bas. Đã lưu riêng ảnh chụp cây 01_CURRENT của 1.0.8, R2 và R3.
+- 24 gói FullSetup từ 1.0.2 đến R13 khớp mã băm lịch sử ở các mức xác minh khác nhau. 12 gói kiểm hết bảng kê, 3 gói 1.0.2 khớp ZIP nhưng thông tin nguồn gốc có 12/199 mục khác bản hiện hành, 9 gói chỉ khớp mã băm từ siêu dữ liệu do lỗi tải 403 (1.0.5, 1.0.7 R1, 1.0.8 R4, R5, R7, R8, R10, R10A, R10B). Chưa xác nhận đủ 100% toàn lịch sử, còn phải rà các mốc FIX, R9, bản vá và bản thử trung gian.
 
 ## R37-dev1 · 13/12/2026
 
-Từ R36-test1, lọc 28 quy tắc trùng gợi ý, thêm 71 dạng đặt sai dấu ở mức cần xem lại. Không dùng bài người dùng để tạo luật. Mô phỏng VSEC tăng 1.595 → 1.600/3.341, vẫn 96/2.890 câu đích có cảnh báo. Bộ 32 câu đúng tự soạn trước khi sửa có 4 cảnh báo trên 2 câu ở R36. Đã tạo thẻ R37-dev1 và gói chênh lệch, chờ xác minh bản lưu tích lũy. Chưa thử trên Word.
+Từ R36-test1, lọc 28 quy tắc trùng gợi ý, thêm 71 dạng đặt sai dấu ở mức cần xem lại. Không dùng bài người dùng để tạo luật. Mô phỏng VSEC tăng 1.595 → 1.600/3.341, vẫn 96/2.890 câu đích có cảnh báo. Bộ 32 câu đúng tự soạn trước khi sửa có 4 cảnh báo trên 2 câu ở R36. Đã tạo thẻ R37-dev1 và gói chênh lệch, đã xác minh trong gói tích lũy R37. Chưa thử trên Word.
 
 ## Đối chiếu trước R37 · 13/12/2026
 
@@ -43,7 +63,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R36-test1 lên R37. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R37-test1 lên R38. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
@@ -85,7 +105,7 @@ Kiểm tra lại gói R35, dữ liệu R33, nền R32 và EXE R35 theo SHA-256. 
 
 Bỏ 22 cặp có gợi ý và mức cảnh báo trùng với tiếng đầu, tiếng cuối nằm trong nhóm dừng. Thêm 16 dạng lặp ký tự. Bảng còn trống 411 byte. Kết quả 20 nhóm mô phỏng không đổi. Mốc này chờ kiểm tra bản lưu riêng và tên riêng. Chưa chạy Word.
 
-## Kiểm kê trước R11 · 13/12/2026
+## Kiểm kê ban đầu trước R11, xem kết quả mới ở R37 · 13/12/2026
 
 Đã đọc danh sách tệp trong 30 thư mục riêng từ 1.0.2 đến 1.0.8 R10C. Có 70 gói ZIP gồm cả kết quả biên dịch và bản vá. 19 tên gói chứa FullSetup_Source_Handover, trong đó có R10, R10A, R10B, R10C. Đây là kiểm kê tên, chưa kiểm tra từng nội dung. Với 1.0.8 R1 mới thấy gói vá trong thư mục tương ứng. Chưa xác định được gói độc lập R2, R3 tại các thư mục đã rà. Cần đối chiếu lịch sử xem từng định danh đã được dựng hay chỉ là kế hoạch, kiểm tra từng nguồn và biến thể trước khi kết luận đủ.
 
