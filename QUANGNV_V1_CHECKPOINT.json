@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R33-test1",
-  "parent": "R32-test1",
-  "last_completed": "R33 TEST rebuilt with matching SHA-256",
+  "active_v1_development_base": "R34-test1",
+  "parent": "R33-test1",
+  "last_completed": "R34 TEST rebuilt with matching SHA-256",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R34 — Improve Offline context on unseen documents. Preserve all other features.",
+  "next": "R35 — Offline only. Resolve conflicting suggestions, evaluate on unseen texts and in Word.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -32,5 +32,6 @@
     "commit": "af37081ddf1a0f0b9c16555c7b434eb72f9e2fde",
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
-  }
+  },
+  "installer_sha256": "9d384f890094e68a1b360e012ca638bf27366d9960338209e6daeb663a4f1cb5"
 }
