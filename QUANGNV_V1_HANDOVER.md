@@ -80,3 +80,5 @@ Bỏ 22 cặp có gợi ý và mức cảnh báo trùng với tiếng đầu, ti
 ## Kiểm kê trước R11 · 13/12/2026
 
 Đã đọc danh sách tệp trong 30 thư mục riêng từ 1.0.2 đến 1.0.8 R10C. Có 70 gói ZIP gồm cả kết quả biên dịch và bản vá. 19 tên gói chứa FullSetup_Source_Handover, trong đó có R10, R10A, R10B, R10C. Đây là kiểm kê tên, chưa kiểm tra từng nội dung. Với 1.0.8 R1 mới thấy gói vá trong thư mục tương ứng. Chưa xác định được gói độc lập R2, R3 tại các thư mục đã rà. Cần đối chiếu lịch sử xem từng định danh đã được dựng hay chỉ là kế hoạch, kiểm tra từng nguồn và biến thể trước khi kết luận đủ.
+
+Bản người dùng xác nhận đang thử trên Word ngày 13/12/2026 là R33. R36-test1 là mốc đã đóng gói, đang chờ nghiệm thu trên Word.
