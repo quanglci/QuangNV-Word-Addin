@@ -1,6 +1,6 @@
-# QuangNV Word Add-in V1 · 1.0.8 R34 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R35 TEST
 
-Cập nhật ngày 13/12/2026. Mốc tiếp theo là R35.
+Cập nhật ngày 13/12/2026. Mốc tiếp theo là R36.
 
 ## Làm tới đâu lưu hồ sơ tới đó · 13/12/2026
 
@@ -23,7 +23,15 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R34-test1 lên R35. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R35-test1 lên R36. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+
+## R35-test1 · 13/12/2026
+
+Đã tải lại QuangNV_R35.bundle từ thư mục riêng QuangNV Word V1 1.0.8 R35 Offline TEST, kiểm tra SHA-256 và git fsck, khôi phục thẻ R35-test1 sạch, chạy lại học, dựng R34 và R35, xác minh 38 thành phần và kết quả mô phỏng không đổi. Xem AI35/BAN_GIAO_R35.md trong nguồn riêng. Đã lưu riêng cả bản chênh lệch, bộ cài và hướng dẫn. Cần dữ liệu R33 để học và EXE nền R32 để đóng gói. Chưa kiểm chứng dựng toàn bộ từ mã gốc.
+
+Chỉ đổi dữ liệu Offline và phiên bản mẫu. VBA và 36 thành phần khác giống R34. Trong 20 nhóm mô phỏng không mất đáp án đúng. VSEC từ 1.591 lên 1.595/3.341, cảnh báo trên 96/2.890 câu đối chứng ở cả hai bản. Hai phép XQuAD cùng thêm một cảnh báo do chữ lặp trong câu gốc. Bộ mới 28 câu vẫn đúng 13/16 lỗi. Bảng 1.999.890 byte, còn 110 byte. Chưa ký, chưa thử trên Word Windows, không OTA.
+
+R36 ưu tiên đánh giá độc lập, tên riêng, tiết kiệm dung lượng và thử Word 32/64 bit trên bản sao có bảng, màu, hoàn tác, đo tốc độ, kiểm tra in xen kẽ hướng giấy, Ribbon và chuẩn hóa. Giữ nguyên các chức năng khác.
 
 ## R35-dev1 · 13/12/2026
 
