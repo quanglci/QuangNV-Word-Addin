@@ -12,6 +12,13 @@
 
 Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm vi công việc, trạng thái tạm dừng và điều kiện phát hành hiện hành.
 
+### Bắt buộc lưu mã nguồn cho 100% phiên bản · 13/12/2026
+
+- Mỗi phiên bản, kể cả TEST, bản vá, biến thể cùng số, bản biên dịch thử và mốc đang dở, phải có định danh riêng và bản nguồn chỉnh sửa được trong kho riêng. Không ghi đè mốc cũ. Nếu dùng lại nguyên nguồn, ghi rõ mã tham chiếu bất biến đã xác minh cho từng bản và lưu riêng mọi dữ liệu, cấu hình thay đổi.
+- Lưu đủ mã nguồn tích lũy, dữ liệu cần thiết, phiên bản nền, phụ thuộc, lệnh dựng và SHA-256. Gắn đúng bản nguồn với từng bộ cài. Chỉ có EXE, bản vá hoặc tài liệu là chưa đủ.
+- Trước khi giao bản, đọc lại gói đã lưu, kiểm tra tính toàn vẹn và đối chiếu đúng phiên bản. Ghi riêng kết quả khôi phục, dựng lại và chạy thử. Nếu thiếu nguồn hoặc chưa xác minh bản lưu, ghi rõ vướng mắc và chưa giao bản đó.
+- Rà soát các bản cũ theo từng định danh. Phân biệt nguồn gốc và nguồn phục dựng. Chỉ xác nhận đủ 100% khi đã đối chiếu đủ danh sách bản và nguồn tương ứng.
+
 ## 1. Mở lại V2
 
 ```text

@@ -12,6 +12,15 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R34.
 
 Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm vi công việc, trạng thái tạm dừng và điều kiện phát hành hiện hành.
 
+### Bắt buộc lưu mã nguồn cho 100% phiên bản · 13/12/2026
+
+- Mỗi phiên bản, kể cả TEST, bản vá, biến thể cùng số, bản biên dịch thử và mốc đang dở, phải có định danh riêng và bản nguồn chỉnh sửa được trong kho riêng. Không ghi đè mốc cũ. Nếu dùng lại nguyên nguồn, ghi rõ mã tham chiếu bất biến đã xác minh cho từng bản và lưu riêng mọi dữ liệu, cấu hình thay đổi.
+- Lưu đủ mã nguồn tích lũy, dữ liệu cần thiết, phiên bản nền, phụ thuộc, lệnh dựng và SHA-256. Gắn đúng bản nguồn với từng bộ cài. Chỉ có EXE, bản vá hoặc tài liệu là chưa đủ.
+- Trước khi giao bản, đọc lại gói đã lưu, kiểm tra tính toàn vẹn và đối chiếu đúng phiên bản. Ghi riêng kết quả khôi phục, dựng lại và chạy thử. Nếu thiếu nguồn hoặc chưa xác minh bản lưu, ghi rõ vướng mắc và chưa giao bản đó.
+- Rà soát các bản cũ theo từng định danh. Phân biệt nguồn gốc và nguồn phục dựng. Chỉ xác nhận đủ 100% khi đã đối chiếu đủ danh sách bản và nguồn tương ứng.
+
+**Kiểm kê V1 ngày 13/12/2026.** Gói R33 khớp SHA-256 với bản lưu riêng. Đã khôi phục Git bundle vào thư mục sạch và kiểm tra toàn vẹn bằng git fsck. Cả 29 thẻ từ R11 đến R33-test1 đều chứa tệp mã nguồn. Có mốc phục dựng. Thẻ R17 đại diện cho biến thể Symbols Icons. Chưa xác minh toàn bộ biến thể, các bản trước R11 hoặc khả năng biên dịch lại từng bản từ nguồn.
+
 ## Mở chat mới
 
 > MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R33-test1 lên R34. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.

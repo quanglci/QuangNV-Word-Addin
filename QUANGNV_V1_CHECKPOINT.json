@@ -20,7 +20,13 @@
     "public": "GitHub V1 handover and checkpoint",
     "private": "Versioned source snapshots and diffs, test evidence, available builds and SHA-256 hashes",
     "confirmation_required": false,
-    "verification": "Read back saved records, report commit and any unsaved items. Retain prior milestones."
+    "verification": "Read back saved records, report commit and any unsaved items. Retain prior milestones.",
+    "source_coverage": {
+      "required_percent": 100,
+      "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
+      "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
+      "audit": "2026-12-13: 29 Git tags with source files, R11 through R33-test1. Historical coverage not fully verified."
+    }
   },
   "historical_reference": {
     "commit": "af37081ddf1a0f0b9c16555c7b434eb72f9e2fde",
