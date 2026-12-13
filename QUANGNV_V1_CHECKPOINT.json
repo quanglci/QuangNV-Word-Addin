@@ -65,5 +65,7 @@
       "R2/R3 standalone archives not identified",
       "historical variant matching and rebuilds"
     ]
-  }
+  },
+  "field_test_version": "R33",
+  "r36_acceptance": "awaiting Windows Word feedback"
 }
