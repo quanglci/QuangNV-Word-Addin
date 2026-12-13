@@ -2,6 +2,16 @@
 
 Cập nhật ngày 13/12/2026. Mốc tiếp theo là R34.
 
+## Làm tới đâu lưu hồ sơ tới đó · 13/12/2026
+
+Áp dụng cho mọi lượt làm việc được giao của V1. Ngay khi có thay đổi đáng kể hoặc kết quả mới, kể cả khi đang làm dở, lưu mốc ngay. Trước khi kết thúc lượt, rà lại và lưu phần phát sinh. Không chờ nhắc, xin xác nhận riêng hay đợi đến khi có bộ cài.
+
+- Cập nhật sổ bàn giao và checkpoint V1 trên GitHub. Ghi ngày, phiên bản nền, thay đổi, kết quả đã kiểm chứng, phần chưa thử, vướng mắc và bước tiếp theo. Giữ lịch sử từng mốc.
+- Khi mã nguồn thay đổi, lưu bản nguồn tích lũy và phần thay đổi vào kho riêng của V1. Lưu kèm kết quả kiểm thử, bộ cài nếu có và SHA-256. Không công khai dữ liệu riêng.
+- Đọc lại bản đã lưu để xác minh. Khi báo tiến độ, dẫn liên kết commit và nêu rõ phần còn thiếu nếu lưu chưa thành công. Không tạo bản trùng khi không có tiến triển.
+
+Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm vi công việc, trạng thái tạm dừng và điều kiện phát hành hiện hành.
+
 ## Mở chat mới
 
 > MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R33-test1 lên R34. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.

@@ -16,9 +16,11 @@
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
-    "trigger": "Each milestone",
+    "trigger": "Immediately after each substantive change or result, including unfinished work. Check for outstanding changes before ending each turn.",
     "public": "GitHub V1 handover and checkpoint",
-    "private": "Source, build artifacts and test data"
+    "private": "Versioned source snapshots and diffs, test evidence, available builds and SHA-256 hashes",
+    "confirmation_required": false,
+    "verification": "Read back saved records, report commit and any unsaved items. Retain prior milestones."
   },
   "historical_reference": {
     "commit": "af37081ddf1a0f0b9c16555c7b434eb72f9e2fde",
