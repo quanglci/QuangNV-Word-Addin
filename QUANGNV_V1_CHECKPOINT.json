@@ -77,5 +77,12 @@
     "fullsetup_archives_verified": 12,
     "r2_entries_verified": 137,
     "r3_entries_verified": 136
+  },
+  "r37_dev1": {
+    "parent": "R36-test1",
+    "source": "e4cd255a399397b466951073ffec2869872040bf",
+    "status": "pending cumulative private archive verification",
+    "vsec": 1600,
+    "control_sentences_flagged": 96
   }
 }
