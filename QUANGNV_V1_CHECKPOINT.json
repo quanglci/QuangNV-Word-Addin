@@ -53,5 +53,17 @@
     "R36-dev1",
     "R36-test1"
   ],
-  "historical_coverage_verified": false
+  "historical_coverage_verified": false,
+  "legacy_inventory": {
+    "date": "2026-12-13",
+    "scope": "1.0.2 to 1.0.8 R10C, filename inventory only",
+    "folders": 30,
+    "zip_files": 70,
+    "fullsetup_source_handover_names": 19,
+    "unresolved": [
+      "R1 patch only in reviewed folder",
+      "R2/R3 standalone archives not identified",
+      "historical variant matching and rebuilds"
+    ]
+  }
 }
