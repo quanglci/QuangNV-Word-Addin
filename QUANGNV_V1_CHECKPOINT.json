@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R34-test1",
-  "parent": "R33-test1",
-  "last_completed": "R34 TEST rebuilt with matching SHA-256",
+  "active_v1_development_base": "R35-test1",
+  "parent": "R34-test1",
+  "last_completed": "R35-test1 private source restored, package rebuilt, 20 simulation groups reproduced",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R35 — Offline only. Resolve conflicting suggestions, evaluate on unseen texts and in Word.",
+  "next": "R36 — Offline only. Test in Word, check proper names and table size.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -33,6 +33,6 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "9d384f890094e68a1b360e012ca638bf27366d9960338209e6daeb663a4f1cb5",
-  "in_progress": "R35-dev1 frozen Offline rules, private Git saved"
+  "installer_sha256": "ff102ca93ed73cff9928b64e0fe0dcfd828057251314770bf70030615419d3f2",
+  "private_bundle_sha256": "5fb8f8f5684eebf1d550e7357bc32a7ccf3b8b5a52fe10e8a2369098c0a09ed9"
 }
