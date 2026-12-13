@@ -2,6 +2,10 @@
 
 Cập nhật ngày 13/12/2026. Mốc tiếp theo là R36.
 
+[Lịch sử và cách khôi phục R11–R35](QUANGNV_V1_HISTORY.md) · [24 mã băm bộ cài R14–R35](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+**Đối chiếu ngày 13/12/2026.** Bản TEST gần nhất là R35-test1. Đã kiểm tra lại 17/17 mã băm EXE R14–R28 với bảng kê cũ, gồm hai biến thể R17 và R25.1. Hai gói khôi phục 01 và 04 khớp SHA-256 và kiểm tra ZIP. Bộ cài R35 trên kho riêng có SHA-256 khớp hồ sơ R35. Chưa xác nhận đủ nguồn gốc của mọi biến thể lịch sử. Chưa nghiệm thu R35 trong Word trên Windows.
+
 ## Làm tới đâu lưu hồ sơ tới đó · 13/12/2026
 
 Áp dụng cho mọi lượt làm việc được giao của V1. Ngay khi có thay đổi đáng kể hoặc kết quả mới, kể cả khi đang làm dở, lưu mốc ngay. Trước khi kết thúc lượt, rà lại và lưu phần phát sinh. Không chờ nhắc, xin xác nhận riêng hay đợi đến khi có bộ cài.
@@ -33,9 +37,9 @@ Chỉ đổi dữ liệu Offline và phiên bản mẫu. VBA và 36 thành phầ
 
 R36 ưu tiên đánh giá độc lập, tên riêng, tiết kiệm dung lượng và thử Word 32/64 bit trên bản sao có bảng, màu, hoàn tác, đo tốc độ, kiểm tra in xen kẽ hướng giấy, Ribbon và chuẩn hóa. Giữ nguyên các chức năng khác.
 
-## R35-dev1 · 13/12/2026
+## R35-dev1 · Mốc trung gian đã được R35-test1 thay thế · 13/12/2026
 
-Đã lưu nguồn riêng kế thừa R34-test1. Lọc 179 quy tắc trùng gợi ý và 2 xung đột, bổ sung 413 trường hợp lặp ký tự. Tập chọn ngưỡng đạt 483/989 so với 477, không mất đáp án đúng. Còn đối chiếu bộ cài và bản lưu TEST. Chưa chạy Word.
+Đã lưu nguồn riêng kế thừa R34-test1. Lọc 179 quy tắc trùng gợi ý và 2 xung đột, bổ sung 413 trường hợp lặp ký tự. Tập chọn ngưỡng đạt 483/989 so với 477, không mất đáp án đúng. Tại mốc dev1 còn chờ đối chiếu bộ cài và bản lưu TEST. Chưa chạy Word.
 
 ## R34-test1 · Đối chiếu ngày 13/12/2026
 

@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 Git tags with source files, R11 through R33-test1. Historical coverage not fully verified."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed."
     }
   },
   "historical_reference": {
@@ -34,5 +34,7 @@
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
   "installer_sha256": "ff102ca93ed73cff9928b64e0fe0dcfd828057251314770bf70030615419d3f2",
-  "private_bundle_sha256": "5fb8f8f5684eebf1d550e7357bc32a7ccf3b8b5a52fe10e8a2369098c0a09ed9"
+  "private_bundle_sha256": "5fb8f8f5684eebf1d550e7357bc32a7ccf3b8b5a52fe10e8a2369098c0a09ed9",
+  "history": "QUANGNV_V1_HISTORY.md",
+  "build_manifest": "QUANGNV_V1_BUILDS.json"
 }

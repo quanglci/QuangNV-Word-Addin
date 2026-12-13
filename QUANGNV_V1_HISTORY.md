@@ -1,0 +1,78 @@
+# QuangNV Word V1 1.0.8 · Sổ đối chiếu phiên bản
+
+Cập nhật 13/12/2026. [Mở hồ sơ hiện hành](QUANGNV_V1_HANDOVER.md) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json) · [Bảng SHA-256 bộ cài](QUANGNV_V1_BUILDS.json)
+
+## Cách đọc
+
+Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói có thể vẫn chờ nghiệm thu Word. Xem trạng thái mới nhất trong sổ hiện hành. Các mã R thuộc V1. D040 và D041 là đầu vào từ dự án từ điển. V2 có hồ sơ riêng.
+
+- [Sổ gốc đến R14](https://github.com/quanglci/QuangNV-Word-Addin/blob/af37081ddf1a0f0b9c16555c7b434eb72f9e2fde/QUANGNV_V1_HANDOVER.md) và [checkpoint cùng thời điểm](https://github.com/quanglci/QuangNV-Word-Addin/blob/af37081ddf1a0f0b9c16555c7b434eb72f9e2fde/QUANGNV_V1_CHECKPOINT.json) giữ các mốc trước R11, các quyết định về thể thức, mẫu, in và phát hành. Đọc như tài liệu lịch sử.
+- Nguồn phục dựng R11–R28 được đối chiếu theo từng thẻ. Thứ tự cha con của các commit phục dựng không chứng minh thứ tự phát hành. Phải đối chiếu cả biến thể.
+- Hồ sơ gói khôi phục R14–R28 ghi nhận 17/17 bộ cài đóng gói lại trùng SHA-256 từ đầu ra biên dịch đã lưu. Chưa xác minh biên dịch sạch từ đầu cho mọi bản.
+
+## Lịch sử thay đổi
+
+| Mốc | Thay đổi và bằng chứng |
+|---|---|
+| R11 | Hoàn thiện chữ ký. Có gói nguồn Compact và thẻ phục dựng. |
+| R12 | Điều chỉnh chất lượng in. Cần phân biệt mô phỏng với đối chiếu bản in giấy. |
+| R13 WriterFix | Nền đóng gói để khôi phục các bản sau. Giữ gói Compact riêng. |
+| R14 Integrated | Xử lý in hai lượt, trang ngang dọc xen kẽ, chuẩn hóa và ngắt trang. Sổ cũ dừng ở chờ biên dịch. Đợt sau đã có EXE. |
+| R15 BreakFix | Sửa xóa ngắt trang. Còn phản ánh phải chọn đoạn. |
+| R16 Caret | Xóa ngắt theo vị trí con trỏ. Người dùng xác nhận thao tác được. |
+| R17 Labels | Đổi nhãn lệnh ngắt phần và thông tin số tờ in. Có bộ cài riêng. |
+| R17 Symbols Icons | Quản lý ký tự hay dùng và biểu tượng nhóm Ribbon khi thu nhỏ. Thẻ R17 trỏ đến biến thể này. Lưu riêng các bản thử UI, UI2, Symbols. |
+| R18 WordSymbols | Lấy ký tự từ Word và quản lý danh sách. Còn lỗi đọc ký tự. |
+| R19 SymbolFix | Sửa nhận diện ký tự. Người dùng vẫn gặp lỗi nhận diện khi chèn từ Word. |
+| R20 SymbolPicker | Thay cách chọn ký tự. Người dùng xác nhận thêm được. |
+| R21 CompactMenu | Thu gọn menu bằng XML Ribbon, giữ VBA và DLL của R20. |
+| R22 QuickGrid | Bảng chọn nhanh, mục hay dùng và cài đặt. Nền Word để gộp soát lỗi vào AI. |
+| R23 D040 | Thử nút Soát tiếng Việt riêng. Luồng mở HTML gây bất tiện. |
+| R24 D040 | Thử duyệt trong Word. Giữ làm mốc so sánh. |
+| R25 AI | Quay về nền R22, gộp Offline vào Soát lỗi bằng AI. Không nối tiếp giao diện nút riêng R23–R24. Bản thử trong Word được lưu riêng. |
+| R25.1 | Bảo vệ cụm “chuyển sang”. Có bộ cài và thẻ riêng. |
+| R26 | Mở rộng ngữ cảnh và nhận diện lỗi Telex. |
+| R27 | Chỉ mục cặp từ và dữ liệu D041. |
+| R28 | Ưu tiên cụm đã đối chiếu với nguồn Hoàng Phê. Bản vá tô từng tiếng còn tách riêng ở mốc này. |
+| R29 | Điều chỉnh ba tệp dữ liệu Offline, giữ VBA, DLL và Ribbon. Còn tô theo cụm. |
+| R30 | Giảm xung đột trong nhóm âm dễ lẫn. Mô phỏng đạt 60/68 cặp điều chỉnh, không báo trên 68 câu đối chứng của nhóm này. |
+| R31 → R31-build1 → R31-test1 → R31-field1 | VBA Offline ưu tiên cụm dài, tô tiếng khác đáp án, 105 mục ngữ cảnh. Có gói biên dịch, kết quả đọc lại Word, bộ cài TEST và đối chiếu ảnh. |
+| R32-build1 → R32-data1 → R32-test1 | 111 quy tắc và 40 cụm bảo vệ trong bước đầu. Rà lại dữ liệu, giữ mã VBA giữa bước build và data. Đã đối chiếu kết quả biên dịch Word và đóng gói. |
+| R33-test1 | Sinh và xếp hạng quy tắc từ ngữ liệu, đối chiếu từ điển. Giữ VBA R32. Dựng lại trùng mã băm. |
+| R34-test1 | Giữ bảng R33, thêm 136 mục đơn, 1.311 cặp, 677 cụm ba tiếng, 686 cặp bảo vệ. Tổng 2.810 mục. Dựng lại trùng mã băm. |
+| R35-dev1 | Mốc phát triển sau R34. Lọc 179 mục trùng và 2 xung đột, thêm 413 trường hợp lặp ký tự. Tập chọn ngưỡng tăng từ 477 lên 483/989. Đã chuyển sang TEST. |
+| R35-test1 | Dựng lại từ nguồn riêng và nền R32 theo hồ sơ kỹ thuật. Chỉ đổi dữ liệu Offline và phiên bản mẫu. Bảng dùng 1.999.890 byte, còn 110 byte. Chưa ký số, chưa nghiệm thu Word, không OTA. |
+
+## Chất lượng Offline
+
+Kết quả mô phỏng theo hồ sơ R34. Mỗi vị trí phải đúng cả vị trí và đáp án. Cảnh báo trên câu đối chứng cần được duyệt trước khi kết luận là báo nhầm.
+
+| Bộ kiểm tra | R33 | R34 | Câu đối chứng bị cảnh báo R33 → R34 |
+|---|---:|---:|---:|
+| VSEC | 1.503/3.341 | 1.591/3.341 | 112 → 96 trên 2.890 câu |
+| XQuAD bỏ dấu | 556/1.202 | 556/1.202 | 90 → 86 |
+| XQuAD âm đầu | 598/1.196 | 605/1.196 | 90 → 86 |
+| Đa chủ đề mới | 8/12 | 8/12 | 0 → 0 |
+| Sức khỏe chép từ ảnh | 32/42 | 32/42 | 2 → 2 |
+
+R34 thêm 89 vị trí đúng nhưng mất 1 so với R33 trên VSEC. Còn 1.750 vị trí chưa khớp. Mẫu nhỏ mới chưa cải thiện. Giữ tập đánh giá độc lập, đo cả lỗi mới phát sinh. Không dùng số vùng tô trong ảnh thay cho số lỗi đúng. Không dùng bài của người dùng để học hoặc viết luật riêng.
+
+### R35 so với R34
+
+VSEC tăng từ 1.591 lên 1.595/3.341. Cả hai có 96/2.890 câu đối chứng bị cảnh báo. Không mất đáp án đúng trong 20 nhóm mô phỏng, nhưng có cảnh báo mới trên XQuAD. Trên bộ 28 câu tự soạn sau khi khóa bảng, cả hai khớp 13/16 lỗi, 2/28 câu đích có cảnh báo. Bộ này thiên về lỗi lặp ký tự. Chưa có căn cứ kết luận cải thiện đồng đều trên mọi chủ đề.
+
+## Khôi phục và kiểm tra nguồn
+
+1. Đối chiếu định danh bản và SHA-256. Gói nguồn riêng R11–R13 dùng bản Compact. R14–R28 dùng gói khôi phục 01 và gói 04 cho các biến thể thử. Với R17 Labels phải đối chiếu gói phục dựng, không dùng thẻ R17 thay thế.
+2. Gói nguồn R33 đã khớp SHA-256 với bản lưu riêng. Đã clone vào thư mục sạch, chạy git fsck và thấy tệp nguồn trong cả 29 thẻ R11–R33-test1. Các thẻ cũ gồm phần phục dựng. Chưa xác nhận đạt 100% lịch sử.
+3. Để khôi phục R34, dùng gói R33 và phần bổ sung R34. Khôi phục đầy đủ các phụ thuộc của Git bundle, kiểm tra thẻ R34-test1 và git fsck. Giữ UTF-8, LF, Python 3.11 trở lên. Kiểm tra nguồn và dữ liệu theo bảng kê riêng.
+4. Khi cần tái tạo dữ liệu R34, dùng bộ dữ liệu R33, chạy lần lượt `python AI34/learn.py`, `python AI34/report.py`, `python AI34/audit.py`. Dựng bộ cài trong AI34 sạch bằng `python build.py` với EXE nền R32 đúng mã băm. Nếu đổi VBA, cần biên dịch và đọc lại trên Word theo quy trình Compile32.
+5. Với R35-test1, dùng gói Git đầy đủ QuangNV_R35.bundle trong kho riêng V1. Chạy `git clone -b R35-test1 QuangNV_R35.bundle work`, vào work và chạy `git fsck --full`. Đọc AI35/BAN_GIAO_R35.md. Giải nén dữ liệu R33 tại gốc, đặt EXE nền R32 đúng tên trong cả AI34 và AI35. Dùng thư mục sạch, Python 3.11 trở lên, UTF-8 LF, không bật tối ưu -O.
+6. Từ thư mục gốc chạy lần lượt `python AI35/learn.py`, `python AI35/test.py`, `python AI35/report.py`. Chạy `python build.py` lần lượt trong AI34 và AI35. Từ gốc chạy `python AI35/verify.py`. So khớp SHA-256 hai EXE với bảng kê. Đây là đóng gói từ nền đã biên dịch. Không coi là biên dịch mới toàn bộ.
+
+## Việc còn mở
+
+- Bảng R34 đã dùng 1.997.996/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
+- Nghiệm thu trên Word 32/64 bit với tài liệu mới, bảng, trường, siêu liên kết, Track Changes, màu có sẵn, hoàn tác và thời gian chạy. Offline chỉ đánh dấu, không gọi API hoặc tự thay chữ.
+- Giữ các mục nghiệm thu cũ về in trang ngang dọc xen kẽ, in hai lượt và chuẩn hóa. Chưa kết luận đã khắc phục nếu thiếu bằng chứng. Không sửa các phần này trong lượt nâng cấp Offline.
+- Lưu nguồn và đầu vào riêng theo từng phiên bản. Chỉ công khai hồ sơ tiến độ và mã băm bộ cài. Không đưa dữ liệu người dùng lên GitHub. Không thay đổi OTA, V2 hoặc phát hành.

@@ -1,0 +1,128 @@
+{
+  "project": "QuangNV Word V1 1.0.8",
+  "as_of": "2026-12-13",
+  "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
+  "count": 24,
+  "installers": [
+    {
+      "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
+      "sha256": "70d2f852852549075cb857c379eb6387649c29c9ef25c4229b44cf690ecec6d7",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R15_BreakFix_Universal_TEST.exe",
+      "sha256": "812f671de268d964b07256363d4c1a282f20653fe4cf06ce919cb4486992c725",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R16_Caret_Universal_TEST.exe",
+      "sha256": "f701c6b666d12507c9f3c7e18df5c2d5a8a0ca2713290abf039f4c4e85645fb1",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R17_Labels_Universal_TEST.exe",
+      "sha256": "024034855260b05384807a3fefa8d2e85c208d4b21cc4dc5a0d53e0482dc79a9",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R17_Symbols_Icons_Universal_TEST.exe",
+      "sha256": "d03aef90ed45219a55c930e4912ecb7c1f96d3e9c2b0049cbbf4fca7d908d20b",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R18_WordSymbols_Universal_TEST.exe",
+      "sha256": "224bf21bf8438d8296dd7dee1d16941e2b2007c41d84972cffeec5283a981225",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R19_SymbolFix_Universal_TEST.exe",
+      "sha256": "8ea5610890cf30f64c4bc9c6070bc05416e46582b6517046489c84fcba8b20fb",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R20_SymbolPicker_Universal_TEST.exe",
+      "sha256": "332406af9044262157a0af972e8cc310bcd33e7cbd23a41ba7eb18199dd19e86",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R21_CompactMenu_Universal_TEST.exe",
+      "sha256": "dc19d7bba5be3fd9b76e30cc3df0dc1c362ab7e7c86de85da90e6e05e6b2f5ac",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R22_QuickGrid_Universal_TEST.exe",
+      "sha256": "e4226f711c34736712165314fd0d95a8a0fe4ce2be13e0460ba7d31a45f41d6f",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R23_D040_Universal_TEST.exe",
+      "sha256": "d7bab8c5c1d90068011c728b82a7a3b570ad4cdb4c226cf222eb81f7a1841848",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R24_D040_Universal_TEST.exe",
+      "sha256": "9a407f65add6770d2cb7050095b54a72dbaaa449c287d6123092802158fee1ab",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R25_1_AI_Universal_TEST.exe",
+      "sha256": "9b0e86615cb224948a744043c1485708ecd1029f19d7e924f17bd1446dd7b945",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R25_AI_Universal_TEST.exe",
+      "sha256": "bc2f65870d7ae5c95cadd25f05741b29166a0cd340dc415f705a69daff542ff9",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R26_AI_Universal_TEST.exe",
+      "sha256": "102c967d85fe0f9322714c13ef6d414932c28aaf2eb79939cb0879901ca649a4",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R27_AI_Universal_TEST.exe",
+      "sha256": "82263ecddf73084586afefaea6544604936e86a1c9336fbddfacf32d41200f64",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R28_AI_Universal_TEST.exe",
+      "sha256": "d949dfb7a6a027bcfb648a0563df7bd4fe3e7534c00ad30ee2aa991d977aa259",
+      "evidence": "local hash matched repack record"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R29_AI_Universal_TEST.exe",
+      "sha256": "1a8ae22fd202c3c82d5b633cca58b3f5379640ddb3774ab50679d50ebe0807d6",
+      "evidence": "local hash"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R30_AI_Universal_TEST.exe",
+      "sha256": "4d72d1836e9a1407f661fd3895a8de033a9ecc45f6e125f907ed9fa012fc86ef",
+      "evidence": "local hash"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R31_AI_Universal_TEST.exe",
+      "sha256": "06ca50c52b655a9ceda70213f832d05bfff409eff8c0f0215c48d05dab3049d5",
+      "evidence": "local hash"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R32_AI_Universal_TEST.exe",
+      "sha256": "430ace95ebc5e51bfd268c42fcbcf7b58caf972e7c61596c9494cc9b783378b8",
+      "evidence": "local hash"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R33_AI_Universal_TEST.exe",
+      "sha256": "dd35e484235d4a19c4eb94630f4abd82bffe06cbc3176f609dc798923d53f867",
+      "evidence": "local hash"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R34_AI_Universal_TEST.exe",
+      "sha256": "9d384f890094e68a1b360e012ca638bf27366d9960338209e6daeb663a4f1cb5",
+      "evidence": "verified R34 checkpoint"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R35_AI_Universal_TEST.exe",
+      "sha256": "ff102ca93ed73cff9928b64e0fe0dcfd828057251314770bf70030615419d3f2",
+      "evidence": "private storage checksum matched handover"
+    }
+  ]
+}
