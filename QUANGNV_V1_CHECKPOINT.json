@@ -33,5 +33,6 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "9d384f890094e68a1b360e012ca638bf27366d9960338209e6daeb663a4f1cb5"
+  "installer_sha256": "9d384f890094e68a1b360e012ca638bf27366d9960338209e6daeb663a4f1cb5",
+  "in_progress": "R35-dev1 frozen Offline rules, private Git saved"
 }
