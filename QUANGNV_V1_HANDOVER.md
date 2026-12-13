@@ -1,10 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R35 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R36 TEST
 
-Cập nhật ngày 13/12/2026. Mốc tiếp theo là R36.
+Cập nhật ngày 13/12/2026. Mốc tiếp theo là R37.
 
-[Lịch sử và cách khôi phục R11–R35](QUANGNV_V1_HISTORY.md) · [24 mã băm bộ cài R14–R35](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R36](QUANGNV_V1_HISTORY.md) · [25 mã băm bộ cài R14–R36](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
-**Đối chiếu ngày 13/12/2026.** Bản TEST gần nhất là R35-test1. Đã kiểm tra lại 17/17 mã băm EXE R14–R28 với bảng kê cũ, gồm hai biến thể R17 và R25.1. Hai gói khôi phục 01 và 04 khớp SHA-256 và kiểm tra ZIP. Bộ cài R35 trên kho riêng có SHA-256 khớp hồ sơ R35. Chưa xác nhận đủ nguồn gốc của mọi biến thể lịch sử. Chưa nghiệm thu R35 trong Word trên Windows.
+## R36-test1 · 13/12/2026
+
+Đã lưu cả R36-dev1 và R36-test1 trong QuangNV_R36_Source.zip ở tệp riêng ChatGPT. Chưa đồng bộ R36 lên Drive. Tải lại gói và EXE, kiểm tra SHA-256 theo checkpoint, giải nén, chạy theo BAN_GIAO_R36.md. Git fsck đạt, 34 thẻ, tái tạo bảng, đóng gói từ nền R32 trùng từng byte và chạy lại mô phỏng. Chưa xác nhận đủ nguồn lịch sử, đặc biệt trước R11 và các biến thể R17.
+
+Giữ VBA và 36 thành phần khác. Chỉ đổi bảng Offline và phiên bản mẫu. Bảng 1.999.589 byte. 20 nhóm không mất đáp án đúng hay thêm cảnh báo trên câu đối chứng. VSEC giữ 1.595/3.341 và 96/2.890 câu đối chứng có cảnh báo. Bộ bổ sung sau khi khóa bảng có 5 lỗi lặp chủ đích (3 lên 5), 7 lỗi khác (6 ở cả hai bản), 16 câu đúng có tên riêng, địa danh và mã (không cảnh báo). Chưa chứng minh tăng chất lượng chung. Chưa ký, chưa thử Word, không OTA.
+
+R37 ưu tiên kiểm tra Word 32/64 bit trên bản sao, bảng, màu và hoàn tác, tốc độ, Ribbon, in xen kẽ và chuẩn hóa. Chỉ nâng cấp Offline sau khi đối chiếu báo nhầm trên tập mới.
+
+**Đối chiếu trước R36.** Khi đó bản TEST gần nhất là R35-test1. Đã kiểm tra lại 17/17 mã băm EXE R14–R28 với bảng kê cũ, gồm hai biến thể R17 và R25.1. Hai gói khôi phục 01 và 04 khớp SHA-256 và kiểm tra ZIP. Bộ cài R35 trên kho riêng có SHA-256 khớp hồ sơ R35. Chưa xác nhận đủ nguồn gốc của mọi biến thể lịch sử. Chưa nghiệm thu R35 trong Word trên Windows.
 
 ## Làm tới đâu lưu hồ sơ tới đó · 13/12/2026
 
@@ -27,7 +35,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R35-test1 lên R36. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R36-test1 lên R37. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
@@ -65,6 +73,6 @@ R36 ưu tiên đánh giá độc lập, tên riêng, tiết kiệm dung lượng
 
 Kiểm tra lại gói R35, dữ liệu R33, nền R32 và EXE R35 theo SHA-256. Git fsck đạt, 32 thẻ có tệp nguồn. Tái tạo delta R35 và đóng gói R34, R35 đúng bảng kê. So từng byte với bộ cài R35 lưu riêng trùng khớp. Chưa chứng minh đủ nguồn mọi biến thể hoặc biên dịch sạch. Chưa chạy Word.
 
-## R36-dev1 · 13/12/2026
+## R36-dev1 · Đã chuyển sang R36-test1 · 13/12/2026
 
 Bỏ 22 cặp có gợi ý và mức cảnh báo trùng với tiếng đầu, tiếng cuối nằm trong nhóm dừng. Thêm 16 dạng lặp ký tự. Bảng còn trống 411 byte. Kết quả 20 nhóm mô phỏng không đổi. Mốc này chờ kiểm tra bản lưu riêng và tên riêng. Chưa chạy Word.
