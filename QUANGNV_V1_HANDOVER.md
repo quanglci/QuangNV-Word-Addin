@@ -4,6 +4,10 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R37.
 
 [Lịch sử và cách khôi phục R11–R36](QUANGNV_V1_HISTORY.md) · [25 mã băm bộ cài R14–R36](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## Đối chiếu trước R37 · 13/12/2026
+
+Đã khôi phục R36-test1 từ bản riêng. 7/7 tệp khớp SHA-256, 34 thẻ có tệp nguồn, git fsck đạt. Đóng gói lại R35 và R36 từ nền R32. R36 trùng từng byte với EXE lưu riêng. Kiểm tra 38 thành phần và 20 nhóm mô phỏng đạt. Chưa chạy Word. Đã tìm lại gói nguồn đầy đủ theo bảng kê của R2 và R3, lần lượt xác minh 137/137 và 136/136 mục. Tổng cộng đã đối chiếu 12 gói FullSetup với mã băm lịch sử và toàn bộ bảng kê bên trong. Chưa xác nhận biên dịch sạch hoặc đủ mọi biến thể.
+
 ## R36-test1 · 13/12/2026
 
 Đã lưu cả R36-dev1 và R36-test1 trong QuangNV_R36_Source.zip ở tệp riêng ChatGPT. Chưa đồng bộ R36 lên Drive. Tải lại gói và EXE, kiểm tra SHA-256 theo checkpoint, giải nén, chạy theo BAN_GIAO_R36.md. Git fsck đạt, 34 thẻ, tái tạo bảng, đóng gói từ nền R32 trùng từng byte và chạy lại mô phỏng. Chưa xác nhận đủ nguồn lịch sử, đặc biệt trước R11 và các biến thể R17.
