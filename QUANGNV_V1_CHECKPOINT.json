@@ -62,10 +62,20 @@
     "fullsetup_source_handover_names": 19,
     "unresolved": [
       "R1 patch only in reviewed folder",
-      "R2/R3 standalone archives not identified",
+      "R2/R3 found and verified by archive and internal checksums. Native rebuilds pending.",
       "historical variant matching and rebuilds"
     ]
   },
   "field_test_version": "R33",
-  "r36_acceptance": "awaiting Windows Word feedback"
+  "r36_acceptance": "awaiting Windows Word feedback",
+  "recheck_r36": {
+    "date": "2026-12-13",
+    "fsck": true,
+    "source_tags": 34,
+    "identical_repack": true,
+    "simulation_groups": 20,
+    "fullsetup_archives_verified": 12,
+    "r2_entries_verified": 137,
+    "r3_entries_verified": 136
+  }
 }
