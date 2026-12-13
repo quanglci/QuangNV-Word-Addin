@@ -64,3 +64,7 @@ R36 ưu tiên đánh giá độc lập, tên riêng, tiết kiệm dung lượng
 ## Khôi phục trước R36 · 13/12/2026
 
 Kiểm tra lại gói R35, dữ liệu R33, nền R32 và EXE R35 theo SHA-256. Git fsck đạt, 32 thẻ có tệp nguồn. Tái tạo delta R35 và đóng gói R34, R35 đúng bảng kê. So từng byte với bộ cài R35 lưu riêng trùng khớp. Chưa chứng minh đủ nguồn mọi biến thể hoặc biên dịch sạch. Chưa chạy Word.
+
+## R36-dev1 · 13/12/2026
+
+Bỏ 22 cặp có gợi ý và mức cảnh báo trùng với tiếng đầu, tiếng cuối nằm trong nhóm dừng. Thêm 16 dạng lặp ký tự. Bảng còn trống 411 byte. Kết quả 20 nhóm mô phỏng không đổi. Mốc này chờ kiểm tra bản lưu riêng và tên riêng. Chưa chạy Word.
