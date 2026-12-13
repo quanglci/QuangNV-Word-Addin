@@ -42,6 +42,16 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R34-test1 | Giữ bảng R33, thêm 136 mục đơn, 1.311 cặp, 677 cụm ba tiếng, 686 cặp bảo vệ. Tổng 2.810 mục. Dựng lại trùng mã băm. |
 | R35-dev1 | Mốc phát triển sau R34. Lọc 179 mục trùng và 2 xung đột, thêm 413 trường hợp lặp ký tự. Tập chọn ngưỡng tăng từ 477 lên 483/989. Đã chuyển sang TEST. |
 | R35-test1 | Dựng lại từ nguồn riêng và nền R32 theo hồ sơ kỹ thuật. Chỉ đổi dữ liệu Offline và phiên bản mẫu. Bảng dùng 1.999.890 byte, còn 110 byte. Chưa ký số, chưa nghiệm thu Word, không OTA. |
+| R36-dev1 | Lọc 22 cặp trùng gợi ý và mức cảnh báo, thêm 16 dạng lặp ký tự. |
+| R36-test1 | Cùng nguồn sản phẩm với dev1. Bổ sung đối chiếu 38 thành phần và kiểm tra tên riêng. |
+
+## R36-test1 · 13/12/2026
+
+Đã lưu cả R36-dev1 và R36-test1 trong QuangNV_R36_Source.zip ở tệp riêng ChatGPT. Chưa đồng bộ R36 lên Drive. Tải lại gói và EXE, kiểm tra SHA-256 theo checkpoint, giải nén, chạy theo BAN_GIAO_R36.md. Git fsck đạt, 34 thẻ, tái tạo bảng, đóng gói từ nền R32 trùng từng byte và chạy lại mô phỏng. Chưa xác nhận đủ nguồn lịch sử, đặc biệt trước R11 và các biến thể R17.
+
+Giữ VBA và 36 thành phần khác. Chỉ đổi bảng Offline và phiên bản mẫu. Bảng 1.999.589 byte. 20 nhóm không mất đáp án đúng hay thêm cảnh báo trên câu đối chứng. VSEC giữ 1.595/3.341 và 96/2.890 câu đối chứng có cảnh báo. Bộ bổ sung sau khi khóa bảng có 5 lỗi lặp chủ đích (3 lên 5), 7 lỗi khác (6 ở cả hai bản), 16 câu đúng có tên riêng, địa danh và mã (không cảnh báo). Chưa chứng minh tăng chất lượng chung. Chưa ký, chưa thử Word, không OTA.
+
+R37 ưu tiên kiểm tra Word 32/64 bit trên bản sao, bảng, màu và hoàn tác, tốc độ, Ribbon, in xen kẽ và chuẩn hóa. Chỉ nâng cấp Offline sau khi đối chiếu báo nhầm trên tập mới.
 
 ## Chất lượng Offline
 
