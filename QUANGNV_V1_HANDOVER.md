@@ -1,6 +1,6 @@
-# QuangNV Word Add-in V1 · 1.0.8 R33 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R34 TEST
 
-Cập nhật ngày 13/12/2026. Mốc tiếp theo là R34.
+Cập nhật ngày 13/12/2026. Mốc tiếp theo là R35.
 
 ## Làm tới đâu lưu hồ sơ tới đó · 13/12/2026
 
@@ -23,7 +23,11 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R33-test1 lên R34. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R34-test1 lên R35. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+
+## R34-test1 · Đối chiếu ngày 13/12/2026
+
+Đã khôi phục Git riêng từ R33 và gói bổ sung R34, kiểm tra git fsck, tái tạo 2.810 dòng bổ sung và dựng lại bộ cài từ nền R32. SHA-256 trùng checkpoint riêng. Chỉ bảng Offline và phiên bản mẫu thay đổi so với R33. Giữ nguyên VBA và 36 thành phần khác. Chưa thử Word Windows, chưa ký, không OTA. R35 ưu tiên xử lý xung đột giữa tiếng đơn và cụm, kiểm tra báo nhầm trên câu mới. Không công khai ngữ liệu.
 
 ## Trạng thái R33
 
@@ -31,7 +35,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 - Phần Offline dùng quy tắc ngữ cảnh ngắn. Chỉ đánh dấu vị trí nghi lỗi, không tự thay chữ hoặc gọi API. Vàng dành cho lỗi có độ tin cậy cao, xanh nhạt dành cho trường hợp cần xem lại.
 - Khôi phục bằng gói nguồn và hồ sơ kỹ thuật R33 trong kho riêng của dự án. Đối chiếu phiên bản và mã băm theo hồ sơ riêng trước khi sửa. Giữ nguyên bản gốc từng mốc.
 
-## Công việc R34
+## Kế hoạch gốc R34
 
 1. Đánh giá trên văn bản mới thuộc nhiều lĩnh vực. Tách tập học, tập chọn ngưỡng và tập kiểm thử. Không viết quy tắc riêng theo từng bài mẫu.
 2. Xét từ ở cả hai phía, ranh giới cụm và câu. Kiểm tra tên riêng, thuật ngữ và các câu đúng dễ bị báo nhầm. So sánh số lỗi bắt đúng, bỏ sót và báo nhầm với R33.
