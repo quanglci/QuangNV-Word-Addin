@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R36-test1",
-  "parent": "R35-test1",
-  "last_completed": "R36-test1 restored from private archive, repacked identically, verified 38 payloads and reran simulations",
+  "active_v1_development_base": "R37-test1",
+  "parent": "R36-test1",
+  "last_completed": "R37-test1 private restore, byte-identical repack, 38 payload checks, 20 regression groups and separate controls",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R37 Offline only. Prioritize Word 32/64 acceptance, independent tests and false positives.",
+  "next": "R38 Offline only. Prioritize Word 32/64 acceptance, false positives in folded phrase index and historical source audit.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete."
     }
   },
   "historical_reference": {
@@ -33,8 +33,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "70030835a66341fd01d66d881c145b091a5dc10c09f82b631fb26ace85cd7519",
-  "private_bundle_sha256": "d238a81c102a2681ce548dd6b6c5bb5921f7a61346b299bfc02cb9ed25fdbd3a",
+  "installer_sha256": "1152aff969b005e0a99d34092351e9740a392acece6e083ae44a5181d7facbd5",
+  "private_bundle_sha256": "75a41a9a479393f76278e9192e0d082d818e46defed11d96d444e28dc7f4e0b2",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -47,11 +47,11 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R36_Source.zip",
-  "archive_sha256": "ec1f52a9cf28f0f06e454abb4f86cbf8fcd53dea32f0d915511c9fbda12d1717",
+  "archive": "QuangNV_R37_Source.zip",
+  "archive_sha256": "343a498b43e6be16bd723ccc365faae26f4c22e5e18243c9cff5e9d1a9568af9",
   "new_source_tags": [
-    "R36-dev1",
-    "R36-test1"
+    "R37-dev1",
+    "R37-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -61,10 +61,19 @@
     "zip_files": 70,
     "fullsetup_source_handover_names": 19,
     "unresolved": [
-      "R1 patch only in reviewed folder",
-      "R2/R3 found and verified by archive and internal checksums. Native rebuilds pending.",
-      "historical variant matching and rebuilds"
-    ]
+      "Nine archives verified by metadata only (403)",
+      "Three 1.0.2 origin records differ from current files",
+      "Earlier FIX, R9, interim variants, native builds"
+    ],
+    "recheck": {
+      "archives": 24,
+      "internal_manifests_verified": 12,
+      "zip_and_outer_hash": 3,
+      "metadata_only": 9,
+      "R1": "source recovered with verified 1.0.8 parent",
+      "R2_R3": "verified all 137 and 136 entries",
+      "R17": "Labels recovered from R16. R17 remains Symbols Icons. UI/UI2/Symbols experiments retained."
+    }
   },
   "field_test_version": "R33",
   "r36_acceptance": "awaiting Windows Word feedback",
@@ -81,8 +90,45 @@
   "r37_dev1": {
     "parent": "R36-test1",
     "source": "e4cd255a399397b466951073ffec2869872040bf",
-    "status": "pending cumulative private archive verification",
+    "status": "saved and read back in R37 cumulative archive",
     "vsec": 1600,
     "control_sentences_flagged": 96
+  },
+  "r36_snapshot": {
+    "archive": "QuangNV_R36_Source.zip",
+    "archive_sha256": "ec1f52a9cf28f0f06e454abb4f86cbf8fcd53dea32f0d915511c9fbda12d1717",
+    "private_bundle_sha256": "d238a81c102a2681ce548dd6b6c5bb5921f7a61346b299bfc02cb9ed25fdbd3a",
+    "installer_sha256": "70030835a66341fd01d66d881c145b091a5dc10c09f82b631fb26ace85cd7519",
+    "source_tags": [
+      "R36-dev1",
+      "R36-test1"
+    ]
+  },
+  "r37_verified": {
+    "commit": "4d5a71e848281f9ad1b6c88323dd699f80eb2cd8",
+    "bytes_in_rules": 1999895,
+    "fsck": true,
+    "tags_with_source": 45,
+    "source_location": "Private ChatGPT files. Not synced to Drive.",
+    "exes_matching_repack": 26,
+    "clean_build_all": false,
+    "controls_32_flagged": 2,
+    "control_alerts": 4,
+    "synthetic_tone": [
+      45,
+      53,
+      88
+    ],
+    "vsec": [
+      1595,
+      1600,
+      3341
+    ],
+    "vsec_control_sentences_flagged": [
+      96,
+      96,
+      2890
+    ],
+    "word_acceptance": "pending"
   }
 }
