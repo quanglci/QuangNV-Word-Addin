@@ -36,5 +36,15 @@
   "installer_sha256": "ff102ca93ed73cff9928b64e0fe0dcfd828057251314770bf70030615419d3f2",
   "private_bundle_sha256": "5fb8f8f5684eebf1d550e7357bc32a7ccf3b8b5a52fe10e8a2369098c0a09ed9",
   "history": "QUANGNV_V1_HISTORY.md",
-  "build_manifest": "QUANGNV_V1_BUILDS.json"
+  "build_manifest": "QUANGNV_V1_BUILDS.json",
+  "recovery_20261213": {
+    "tags_with_source": 32,
+    "base": "R35-test1",
+    "fsck": true,
+    "rebuilt_identical": [
+      "R34",
+      "R35"
+    ],
+    "historical_coverage_verified": false
+  }
 }
