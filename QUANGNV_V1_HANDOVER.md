@@ -1,12 +1,21 @@
-# QuangNV Word Add-in V1 · 1.0.8 R38 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R39-build1
 
-Cập nhật ngày 14/12/2026. Mốc tiếp theo là R39.
+Cập nhật ngày 14/12/2026. Đang chờ kiểm tra R39 trên Windows.
 
-[Lịch sử và cách khôi phục R11–R38](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
-## R39 đang phát triển · 14/12/2026
+## R39-build1 · 14/12/2026
 
-Chủ dự án đã báo XONG và yêu cầu sửa cả 5 nhóm từ R38-test1. R39-print1 (`965281a78da5`) bỏ chia tập 50 tờ, chọn tờ kéo trước theo trang thực dù máy đã lưu chiều. R39-clear1 (`42651a98283b`) thêm Xóa màu soát lỗi ở cả hai thẻ, chỉ gỡ dấu QuangNV còn nhận dạng được, kể cả nền xanh nhạt và màu xanh lá. Chưa chạy Word hay in giấy. Bộ cài TEST gần nhất vẫn là R38. Đang kiểm tra bố cục quốc hiệu, tên cơ quan, UBND và dữ liệu Offline.
+Đã nhận lệnh sửa 5 nhóm sau khi chủ dự án báo XONG. Tiếp tục từ mã riêng R39-build1 (`d9afd5906c7f956e68c39b224f70dbd79b18f9c8`). Bộ cài đã đối chiếu gần nhất là R38-test1. Gói tạo TEST trên Windows đã chuẩn bị, chưa có EXE R39 xác nhận, chưa nghiệm thu Word hay in thật. Không phát hành OTA.
+
+- In thủ công cả tập cùng khổ, một lần lật nếu khay đủ chỗ. Chọn theo tờ máy kéo trước kể cả máy lưu cấu hình. Với 11 trang dọc và ngang, giữ các cặp 1/2 đến 9/10 và 11/trắng. Cần tắt bỏ trang trắng và đảo thứ tự trên máy. Mô phỏng 3.840 tổ hợp và hai trường hợp cụ thể.
+- Bảng hành chính hai ô căn hai mép, đo lại dòng thực. Giữ tên đủ nếu vừa, rút gọn Trung tâm Y tế khu vực thành TTYT KHU VỰC trong tên cơ quan ban hành nếu cần, sau đó mới chia hai dòng. UBND có mẫu hai dòng. Không tự xóa đoạn cấp trên không xác định.
+- Xóa màu soát lỗi trên hai thẻ, chỉ xóa màu trùng dấu QuangNV còn nhận biết, kể cả nền xanh nhạt. Kiểm tra Ctrl+Z và màu tự tô khi thử thật.
+- Offline bổ sung 15.072 mục xét ngữ cảnh, gõ nhầm và bảo vệ. Giữ nguyên nội dung. Mô phỏng trên 20 nhóm không mất đáp án cũ. VSEC khớp 1.608/3.341 so với 1.604, cả hai còn 183 gợi ý ngoài đáp án. Mô phỏng chỉ vị trí có dò gần đúng đạt 1.890 so với 1.889. Dò lặp riêng phát hiện một cụm cần xem lại trên 2.890 câu đích. Không cộng các phép đo này với nhau.
+
+Gói riêng QuangNV_R39_Tao_bo_cai_TEST.zip dùng TAO_R39.cmd trên Windows có Word, biên dịch C# và VBA, kiểm tra mã đọc lại và tạo EXE riêng khi đủ điều kiện. Không đổi bảo mật, không tự cài. Cần đối chiếu GUI_LAI_R39.zip cùng bộ cài thực trước khi cập nhật sổ EXE. Giữ cấu hình và chức năng đã ổn định. Xem SHA-256, mã các thẻ và trạng thái ở checkpoint.
+
+Đã đọc lại hai ZIP riêng và khôi phục từ QuangNV_R39_Source.zip. Kiểm tra git fsck, 54 thẻ nguồn gồm đủ 6 mốc R39, 27 ánh xạ bộ cài, dựng lại R38 và gói tạo R39 trùng từng byte. Chưa xác minh đủ 100% lịch sử các bản cũ. Mô phỏng bố trí 38 mục tài nguyên đã qua. Chưa thực thi trình biên dịch native.
 
 ## R38-test1 · 14/12/2026
 
@@ -102,7 +111,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R38-test1 lên R39. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R39-build1. Đối chiếu gói kiểm tra Windows và nghiệm thu 5 nhóm đã chốt. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
