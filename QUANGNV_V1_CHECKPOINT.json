@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R40-build1",
   "parent": "R40-proof1",
-  "last_completed": "R40-build1 · Đã lưu riêng nguồn, kiểm tra khôi phục và đọc lại hai gói R40. Chưa có EXE R40 được xác minh.",
+  "last_completed": "R40-repack1 · Đã nhận ZIP, kiểm tra 38 tài nguyên và tái tạo EXE đúng SHA-256 của Windows.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Nhận GUI_LAI_R40.zip hoặc LOI_R40.zip. Kiểm tra nhật ký, source đọc lại, 38 tài nguyên và SHA-256 EXE trước khi lưu mốc R40-test1. Nghiệm thu 5 nhóm, không OTA.",
+  "next": "Lưu mốc nguồn riêng và xác minh khôi phục R40-test1. Chưa OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -547,9 +547,14 @@
         "tag": "R40-build1",
         "commit": "9cb69ec3286da87d1354a91cf1721feb24ca3c47",
         "note": "Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật."
+      },
+      {
+        "tag": "R40-repack1",
+        "commit": "ee86174a34d3add9c90672ffd84290faf71fbe5d",
+        "note": "Đồng bộ thứ tự ghi tài nguyên của công cụ phục hồi với bộ đóng gói Windows. Đã khớp SHA-256 EXE, không đổi mã chức năng."
       }
     ],
-    "native_verified": false,
+    "native_verified": true,
     "kits": [
       {
         "name": "QuangNV_R40_Tao_EXE_TEST.zip",
@@ -586,6 +591,18 @@
       "windows_word": false,
       "live_ai": false,
       "physical_print": false
+    },
+    "native_return": {
+      "date": "2026-12-14",
+      "zip_sha256": "654a457b104a8640c5b8417de0895b348c2038c77a129eeba395b8e4c4393e98",
+      "input_files": 49,
+      "modules": 8,
+      "x86": true,
+      "x64": true,
+      "setup_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
+      "native_log_verified": true,
+      "physical_print_tested": false,
+      "installed_word_acceptance": false
     }
   },
   "r39_test_snapshot": {
