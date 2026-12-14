@@ -266,6 +266,10 @@ Nhánh bảo toàn biểu mẫu hành chính trên nền R42-test1. Nguồn riê
 
 Kết quả Windows đạt, 49 đầu vào và 19 đầu ra khớp, 8 thành phần VBA đọc lại khớp mã nguồn, x86/x64 đạt theo log. Dựng lại EXE từ R42 và Installed43.dotm đúng SHA-256 Windows, chỉ mẫu đổi, 37 tài nguyên khác giữ nguyên. Nguồn riêng `7936e3e7468a6a61ce1dc5b01f016cfc97219f70`, 72 thẻ. Nguồn và EXE đã lưu và đọc lại. Chờ nghiệm thu chuẩn hóa trên Word và in giấy. Không OTA.
 
+## R44-build1 · 14/12/2026
+
+Sửa trực tiếp bố cục biểu mẫu đã nhận diện: từng dòng trong bảng, sáu tỷ lệ cột, lề an toàn, tiêu đề và kiểm tra trường PAGE. Giữ chữ, đường kẻ hiện có, bảng số liệu và bảng ký; cảnh báo trường hợp chưa xác minh, không khôi phục chữ đã mất. Nguồn riêng `72ffba0bf608312dc225f5599efeeab1a4c8d8cf`, 73 thẻ; cả ba gói đã lưu, đọc lại và dựng kit trùng byte. Kiểm tra mô hình đạt; Word Windows chưa biên dịch hoặc nghiệm thu. R43-test1 vẫn là EXE đã xác minh. Chưa OTA; in giấy còn chờ.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
