@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R39-test1",
-  "parent": "R39-classic2",
-  "last_completed": "R39-test1 · Đã lưu và đọc lại bộ cài TEST và nguồn riêng. Khôi phục EXE khớp từng byte.",
+  "active_v1_development_base": "R40-ui1",
+  "parent": "R39-test1",
+  "last_completed": "R40-ui1 · Đưa nút xóa màu vào dòng 3 Tiện ích văn bản, bỏ nút trên Home. Dùng lại thứ tự hiệu chỉnh cho máy in có cấu hình khớp. Chưa kiểm tra Windows.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Nghiệm thu trong Word sau cài. Thử tên cơ quan và quốc hiệu, UBND, Offline, xóa màu, in hai mặt thủ công cùng khổ một lần nạp lại. Chưa OTA.",
+  "next": "Tiếp tục R40. Đối chiếu R39 và kiểm tra bản Windows trước khi phát hành. Không OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b",
-  "private_bundle_sha256": "041adff61e2b9e4e33f80285d5cebd3f75b3c5084b6871462447ce6d2296f9f9",
+  "installer_sha256": null,
+  "private_bundle_sha256": null,
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R39_TEST_Source.zip",
-  "archive_sha256": "2268fed6a440922d74d85b0a79d6ab55e9b5fc658c8e43db577c6c461443519b",
+  "archive": null,
+  "archive_sha256": null,
   "new_source_tags": [
-    "R39-test1"
+    "R40-ui1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -521,5 +521,25 @@
       "scope": "Sửa lỗi khi có nhiều lần xuất hiện",
       "observations": "Ảnh sau lệnh Sửa lỗi trên cùng bài cho thấy 7 vị trí màu vàng còn nguyên, gồm “chường” 2 lần, “noại” 2 lần và “xáng” 3 lần. Trong 7 cụm màu xanh nhạt, 3 cụm cần sửa là “đồi chọc” → “đồi trọc”, “sạt nở” → “sạt lở”, “nạ thường” → “lạ thường”. Bốn cụm đang dùng đúng trong ngữ cảnh là “xả thải”, “khí độc”, “trồng cây” và “chung tay”. Hai lỗi bị bỏ sót lúc soát Offline đã được sửa thành “bão lũ” và “nỗi lo ô nhiễm”. Trong R39, QNV24_EditAllowed cho phép đánh dấu nhiều kết quả khớp nhưng bỏ qua khi sửa nếu chuỗi xuất hiện nhiều lần trong đoạn. Dấu hiệu phù hợp với 7 chỗ màu vàng, chưa có dữ liệu đề xuất từng đoạn để khẳng định nguyên nhân. Cần xác minh theo ngữ cảnh từng vị trí, tránh thay đồng loạt và giữ nguyên từ đúng, định dạng, tên riêng. Đây là phản hồi riêng về lệnh sửa, chưa thay mã."
     }
-  ]
+  ],
+  "r40_dev": {
+    "base": "R39-test1",
+    "milestones": [
+      {
+        "tag": "R40-ui1",
+        "commit": "f47246d1964dad5f56366950b303c75577bb1be7",
+        "note": "Đưa nút xóa màu vào dòng 3 Tiện ích văn bản, bỏ nút trên Home. Dùng lại thứ tự hiệu chỉnh cho máy in có cấu hình khớp. Chưa kiểm tra Windows."
+      }
+    ],
+    "native_verified": false
+  },
+  "r39_test_snapshot": {
+    "archive": "QuangNV_R39_TEST_Source.zip",
+    "archive_sha256": "2268fed6a440922d74d85b0a79d6ab55e9b5fc658c8e43db577c6c461443519b",
+    "private_bundle_sha256": "041adff61e2b9e4e33f80285d5cebd3f75b3c5084b6871462447ce6d2296f9f9",
+    "installer_sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b",
+    "source_tags": [
+      "R39-test1"
+    ]
+  }
 }
