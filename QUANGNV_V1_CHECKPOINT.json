@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Kiểm tra cách tránh mặt trắng đệm khi in thủ công số trang lẻ. Giữ nguyên bộ cài R40-test1 làm mốc.",
+  "next": "Đóng gói kiểm thử Windows cho R41. R40-test1 vẫn là EXE gần nhất đã kiểm tra.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -662,6 +662,20 @@
       "sheets": 6
     },
     "reproduced_in_model": "Với cấu hình kéo tờ cuối trước, nếu trình điều khiển bỏ qua mặt trắng đầu lượt hai thì cả 5 mặt có chữ lệch một tờ.",
-    "physical_cause_confirmed": false
+    "physical_cause_confirmed": false,
+    "mode": "Hai mặt thủ công do người dùng xác nhận"
+  },
+  "r41_dev": {
+    "base": "R40-test1",
+    "milestones": [
+      {
+        "tag": "R41-print1",
+        "commit": "217f87ecadb91f9251012ef2237d8473954c1d37",
+        "note": "In các mặt sau có đôi theo thứ tự ngược, nạp lại một lần trên giấy mới, in các mặt trước theo thứ tự đọc. Một bản lẻ từ 3 trang, 1 trang/mặt."
+      }
+    ],
+    "independent_model_cases": 5070,
+    "native_verified": false,
+    "physical_print_tested": false
   }
 }
