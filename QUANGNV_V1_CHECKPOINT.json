@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R44-test1",
-  "parent": "R44-build1",
-  "last_completed": "R44-test1: verified Windows compilation, source readback, and byte-identical installer reconstruction; runtime acceptance pending.",
+  "active_v1_development_base": "R45-build1",
+  "parent": "R44-test1",
+  "last_completed": "R45-build1 source and Windows kits saved, read back and rebuilt; native compile and runtime pending.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Test original reports on Word, first click, repeat, Undo, header layout, margins, page numbering, normal and Party documents. Physical duplex pending.",
+  "next": "Run TAO_R45.cmd and return GUI_LAI_R45.zip; test original report margins, page numbering, columns, content, signatures, repeat/Undo and other document types; return new trace if any skip. Physical duplex pending.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain. R45-build1: 75 source tags and 33 earlier installer mappings, all three private files read back; restored bundle regenerates kits; native compile pending, historical gaps remain."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602",
-  "private_bundle_sha256": "bf65771b4b763bb1b2172f5f3ebba7388b6461baab6f9e76260b712977b24e2d",
+  "installer_sha256": null,
+  "private_bundle_sha256": "7070327ac52cf11c606fdd9ecc16223cc79b582bc53fa2254980d4b3e5412962",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R44_TEST_Source.zip",
-  "archive_sha256": "0a41531e909429d793a12e8ade8ac84088795311cc5418cb429d3b1f7218051e",
+  "archive": "QuangNV_R45_Source.zip",
+  "archive_sha256": "07a257ad999fe8b340d9fdd5be6932c416cb59ac39280bcd3e66daae8fdb05d5",
   "new_source_tags": [
-    "R44-test1"
+    "R45-build1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -1125,5 +1125,54 @@
     "signed": false,
     "ota": false,
     "handover_commit": "55d558bd20cac5c8309dc1fc84b2a3eb9458378e"
+  },
+  "r44_test_snapshot": {
+    "active_v1_development_base": "R44-test1",
+    "parent": "R44-build1",
+    "archive": "QuangNV_R44_TEST_Source.zip",
+    "archive_sha256": "0a41531e909429d793a12e8ade8ac84088795311cc5418cb429d3b1f7218051e",
+    "private_bundle_sha256": "bf65771b4b763bb1b2172f5f3ebba7388b6461baab6f9e76260b712977b24e2d",
+    "installer_sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602",
+    "last_completed": "R44-test1: verified Windows compilation, source readback, and byte-identical installer reconstruction; runtime acceptance pending."
+  },
+  "r44_feedback": {
+    "date": "2026-12-14",
+    "status": "still_failing",
+    "evidence": "R44:34 screenshot reports skipped margins and unverified page numbers; exact Word property remains unknown.",
+    "prior_report_table_width_cm": [
+      16.5,
+      16.68
+    ],
+    "latest_docx_or_log_received": false
+  },
+  "r45_build1": {
+    "source_commit": "88a9c75603911fde4466d2c63a83ecb8871d2c77",
+    "base": "R44-test1",
+    "source_tags": 75,
+    "installer_mappings": 33,
+    "full_kit": "QuangNV_R45_Tao_EXE_TEST.zip",
+    "full_kit_sha256": "b369caeef7db6782934606586fb36428e55583fa614365f55b7d5068a552dc01",
+    "small_kit": "QuangNV_R45_Bien_dich.zip",
+    "small_kit_sha256": "6d0043094fbd4d6aa06435fa64b23dd557cc78342bcbb127ac09570f66b82510",
+    "source_readback": true,
+    "git_fsck": true,
+    "kit_rebuilt_identical": true,
+    "static_scope": "Only form branch and call in Module1.bas; all other VBA modules, Home and Ribbon unchanged.",
+    "simulation": {
+      "table_cases": 7,
+      "page_story_cases": 10,
+      "guard": 6,
+      "headings": 11,
+      "reports": 3,
+      "ordinary_letter_selected": 0,
+      "orientation": 16380,
+      "print_pairs": 5070
+    },
+    "native_compiled": false,
+    "word_runtime_tested": false,
+    "installer_created": false,
+    "physical_print_tested": false,
+    "limitations": "Native margins and PAGE properties not confirmed; complex tables and meaningful stories may still be preserved with warnings; output caption unchanged, body result warns incomplete.",
+    "handover_commit": "e85d1398a8e6620b6de80a8760ff4b3763c89337"
   }
 }
