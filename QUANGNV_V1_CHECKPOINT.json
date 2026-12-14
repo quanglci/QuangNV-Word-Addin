@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R40-build1",
   "parent": "R40-proof1",
-  "last_completed": "R40-build1 · Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật.",
+  "last_completed": "R40-build1 · Đã lưu riêng nguồn, kiểm tra khôi phục và đọc lại hai gói R40. Chưa có EXE R40 được xác minh.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Tiếp tục R40. Đối chiếu R39 và kiểm tra bản Windows trước khi phát hành. Không OTA.",
+  "next": "Nhận GUI_LAI_R40.zip hoặc LOI_R40.zip. Kiểm tra nhật ký, source đọc lại, 38 tài nguyên và SHA-256 EXE trước khi lưu mốc R40-test1. Nghiệm thu 5 nhóm, không OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -41,7 +41,7 @@
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
   "installer_sha256": null,
-  "private_bundle_sha256": null,
+  "private_bundle_sha256": "f86457393e83f66b85ddec849466f8d41e7d3e0965d5af8dfc9d936905a41d7a",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,8 +54,8 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": null,
-  "archive_sha256": null,
+  "archive": "QuangNV_R40_Source.zip",
+  "archive_sha256": "e9706f820673b21fbe9d1cac5eda83b83249b98a710519d4a2b566b4dc53fbf0",
   "new_source_tags": [
     "R40-ui1",
     "R40-word1",
@@ -549,7 +549,44 @@
         "note": "Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật."
       }
     ],
-    "native_verified": false
+    "native_verified": false,
+    "kits": [
+      {
+        "name": "QuangNV_R40_Tao_EXE_TEST.zip",
+        "sha256": "eaa98f0bbd7103fa5e6c7511cc68ea6287494db547962f989fabbf3fc6fd0728",
+        "bytes": 27363797,
+        "inputs": 49
+      },
+      {
+        "name": "QuangNV_R40_Bien_dich.zip",
+        "sha256": "5c116c2818968b8d542bbc3ff7bdb821ba1ea95f49b80f95ded069d371546269",
+        "bytes": 610429,
+        "inputs": 43
+      }
+    ],
+    "verification": {
+      "private_artifacts_read_back": 3,
+      "git_fsck": true,
+      "source_tags": 62,
+      "installer_mappings": 28,
+      "all_kits_rebuilt_identical": true,
+      "offline_results_reproduced": true,
+      "offline_rules": 79724,
+      "vsec_r39_r40_total": [
+        1608,
+        1613,
+        3341
+      ],
+      "xquad_sound_r39_r40_total": [
+        605,
+        681,
+        1196
+      ],
+      "simulated_resources": 38,
+      "windows_word": false,
+      "live_ai": false,
+      "physical_print": false
+    }
   },
   "r39_test_snapshot": {
     "archive": "QuangNV_R39_TEST_Source.zip",
