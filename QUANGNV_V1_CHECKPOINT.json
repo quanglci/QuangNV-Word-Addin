@@ -153,5 +153,18 @@
       42
     ],
     "vsec": 1604
+  },
+  "r38_dev2": {
+    "source": "8ba50bdd083a62f87fbb280eb028e6fda5d69ee0",
+    "parent": "R38-dev1",
+    "status": "pending private restore and verification",
+    "health": [
+      32,
+      38,
+      42
+    ],
+    "vsec": 1604,
+    "old_groups": 20,
+    "lost": 0
   }
 }
