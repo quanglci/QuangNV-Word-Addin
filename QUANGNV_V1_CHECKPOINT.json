@@ -1352,5 +1352,21 @@
     "word_ui_tested": false,
     "ota": false,
     "signed": false
+  },
+  "v1_pause_20261214": {
+    "date": "2026-12-14",
+    "requested_resume_date": "2026-12-15",
+    "setup_milestone": "R47-setup1",
+    "setup_source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
+    "normalization_milestone": "R46-build1",
+    "uninstall_entry": "Control Panel > Programs and Features > QuangNV Word Add-in V1 > Uninstall",
+    "removal_scope": "Word Startup template, V1 COM registration, verified V1 program files, Control Panel entry",
+    "retained": "backups, personal settings and modified files",
+    "windows_runtime_verified": false,
+    "next": [
+      "Verify fresh install and registration of existing eligible V1 installations on Windows.",
+      "Uninstall from Control Panel, reopen Word, verify Ribbon is absent, then reinstall.",
+      "Resume R46 native formatting acceptance separately on a copy of the achievement report."
+    ]
   }
 }

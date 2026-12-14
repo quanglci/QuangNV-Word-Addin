@@ -4,6 +4,13 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## Mốc dừng V1 · 14/12/2026
+
+- Bộ cài dừng ở **R47-setup1 TEST**. Dùng một EXE để cài hoặc thêm mục gỡ cho V1 đã có hồ sơ hợp lệ. Khi gỡ, đóng Word rồi chọn **QuangNV Word Add-in V1 → Uninstall** trong **Control Panel → Programs and Features**. Windows tự gọi trình gỡ đã được cài cùng V1.
+- Khi gỡ thành công, Word ngừng nạp QuangNV. Trình gỡ xóa mẫu khởi động, đăng ký COM, các tệp chương trình V1 đã xác minh và mục trong Control Panel. Bản sao lưu, cấu hình cá nhân và các tệp đã chỉnh sửa được giữ lại.
+- Khi mở lại dự án, tiếp tục từ **R47-setup1** để kiểm cài mới, thêm mục gỡ trên máy đã có V1, gỡ từ Control Panel, mở lại Word kiểm Ribbon và thử cài lại. Đây là các ca chưa nghiệm thu trên Windows. Phần chuẩn hóa tiếp tục từ **R46-build1** và chờ kết quả trên bản sao báo cáo thành tích.
+- Dùng bộ cài và gói nguồn theo mã SHA-256 ở mục R47-setup1 dưới đây.
+
 ## R47-setup1 · Cài một EXE, gỡ từ Control Panel · 14/12/2026
 
 QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe, 60,806,656 byte, SHA-256 `c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c`. Đây là bản TEST của bộ cài. Phần Word dùng khi cài mới là R45-test1 nguyên bản. Nếu máy đã có V1 với hồ sơ hợp lệ, bộ cài chỉ thêm mục bảo trì cho người dùng hiện tại. R46-build1 tiếp tục chờ nghiệm thu độc lập trên Word Windows.
