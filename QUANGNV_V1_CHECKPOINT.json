@@ -8,7 +8,7 @@
   "version": "1.0.8",
   "active_v1_development_base": "R41-build1",
   "parent": "R41-print1",
-  "last_completed": "R41-build1 · Đã lưu và đọc lại 2 bộ biên dịch và nguồn riêng, kiểm khôi phục. Chưa có EXE R41.",
+  "last_completed": "R41-build1 · Ảnh Windows cho thấy đã tạo EXE TEST và ZIP kết quả. Chờ nhận ZIP để kiểm chứng độc lập.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
@@ -756,6 +756,15 @@
         "R41_MANUAL_PLAN",
         "R41_PASS2"
       ]
+    },
+    "windows_build_observed": {
+      "date": "2026-12-14",
+      "evidence": "Ảnh thư mục kết quả do người dùng gửi",
+      "installer": "QuangNV_Setup_1.0.8_R41_Universal_TEST.exe",
+      "return_zip": "GUI_LAI_R41.zip",
+      "return_zip_received": false,
+      "independent_verification": false,
+      "handover_commit": "b8f4f27116fa07c056d7b5e986c13895c0d87da3"
     }
   },
   "r40_test_snapshot": {
