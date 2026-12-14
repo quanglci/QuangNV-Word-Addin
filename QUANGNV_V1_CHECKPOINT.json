@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/2",
-  "updated_date": "2026-12-13",
+  "updated_date": "2026-12-14",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "handover": "QUANGNV_V1_HANDOVER.md",
@@ -130,5 +130,17 @@
       2890
     ],
     "word_acceptance": "pending"
+  },
+  "field_20261214": {
+    "version": null,
+    "mode": "Offline",
+    "scanned": 1909,
+    "total": 1909,
+    "parts": 5,
+    "skipped": 0,
+    "yellow": 14,
+    "blue": 33,
+    "green": 0,
+    "observed": "Both omissions and false positives. No exact ground truth. No source document or user text used for training."
   }
 }
