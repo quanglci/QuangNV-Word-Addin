@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Compile and test R39 on Word Windows. Verify returned EXE and GUI_LAI_R39.zip, compare all 38 resources, test mixed physical duplex once, header, offline and undo. No OTA.",
+  "next": "Sửa đường dẫn Windows khi gọi trình biên dịch C# cho R39. Giữ nguyên mã chức năng.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -300,5 +300,14 @@
   "latest_verified_installer": {
     "version": "R38-test1",
     "sha256": "742064682f7923226933865804bec9bfbc2d6156d144e227006afcc298e23154"
+  },
+  "r39_build1_return": {
+    "date": "2026-12-14",
+    "sha256": "8b53d052f5c273671dd9c53ef1a84db108631105b607e8dee4e2a9d5a32f606b",
+    "crc_ok": true,
+    "stage": "2/4",
+    "error": "CS1504 (11 source paths)",
+    "native_word_started": false,
+    "installer_created": false
   }
 }
