@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Diagnose R43 failed report with latest progress.log; R44 normalize header safely and preserve form structure; regression and native testing. R42/R43 physical duplex pending.",
+  "next": "R44: implement region-specific in-place form header and page layout normalization with measured wrapping, preserved text/tables, and explicit page numbering diagnostics; native tests and regression. Physical duplex still pending.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -997,7 +997,7 @@
     "handover_commit": "27b234b585efb82093fb415451bb2390e09e3b07"
   },
   "r43_normalization_feedback_20261214": {
-    "status": "still_failing_reported",
+    "status": "runtime_route_confirmed_layout_incomplete",
     "base": "R43-test1",
     "observations": {
       "zip_crc_ok": true,
@@ -1020,6 +1020,22 @@
     "diagnostics_required": "Latest progress.log at %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log; NORMALIZE PROFILE READY, NORMALIZE UNDO, NORMALIZE STATUS/NOT STARTED.",
     "root_cause_confirmed": false,
     "code_changed": false,
-    "handover_commit": "032b64c3245d532e82976d337dfb86a44d3d60ab"
+    "handover_commit": "032b64c3245d532e82976d337dfb86a44d3d60ab",
+    "runtime_log": {
+      "source": "progress(20261214-123417).log",
+      "date": "2026-12-14",
+      "interval": "19:26:44–19:27:58",
+      "form_route_runs": 8,
+      "form_text_ok": 8,
+      "status_2": 8,
+      "undo_record_closed": 8,
+      "undo_available": 8,
+      "macro_returned": 8,
+      "layout_verified": false,
+      "page_number_trace_present": false,
+      "document_identity_in_trace": false,
+      "diagnosis": "Native R43 form branch executes; it deliberately preserves existing header geometry and omits normal layout postprocessing. Status 2 checks text preservation, not full layout compliance. Exact reason page numbering absent remains unconfirmed.",
+      "handover_commit": "bab7f480f890b18fac0a8cdb0a23ccfbdb4ba961"
+    }
   }
 }
