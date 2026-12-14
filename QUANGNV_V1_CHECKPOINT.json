@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R43-test1",
-  "parent": "R43-build1",
-  "last_completed": "R43-test1: verified Windows build and exact repack, private archive and EXE read back.",
+  "active_v1_development_base": "R44-build1",
+  "parent": "R43-test1",
+  "last_completed": "R44-build1: form layout source and Windows kit saved, verified and restored; native compilation and runtime pending.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R44: implement region-specific in-place form header and page layout normalization with measured wrapping, preserved text/tables, and explicit page numbering diagnostics; native tests and regression. Physical duplex still pending.",
+  "next": "Run TAO_R44.cmd and return GUI_LAI_R44.zip; test original reports first click, margins, header ratios, rules and page fields, Undo, repeat, ordinary and Party documents. Physical duplex pending.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "80e38133e20e1a531b01fda2cf00a81e19d694f7777152f670b32b937cd70a11",
-  "private_bundle_sha256": "877db10ca88250624d37f584dcea7d98f7b696b35decfdcfd11355f3c7a6e1c1",
+  "installer_sha256": null,
+  "private_bundle_sha256": "2c9488ed5187a9a6bf3d1b647a8afd192e7c11cf110e724d9cb9f8cd467ee04f",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R43_TEST_Source.zip",
-  "archive_sha256": "adea66f7223a3da63fa24ea7e5bc3616c1a62263aaddce523c7319095f6d9538",
+  "archive": "QuangNV_R44_Source.zip",
+  "archive_sha256": "fc0ed0684223c2fe59790062b2182e5d05e1b37829acb26fa6a1fc489ec6a023",
   "new_source_tags": [
-    "R43-test1"
+    "R44-build1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -1037,5 +1037,58 @@
       "diagnosis": "Native R43 form branch executes; it deliberately preserves existing header geometry and omits normal layout postprocessing. Status 2 checks text preservation, not full layout compliance. Exact reason page numbering absent remains unconfirmed.",
       "handover_commit": "bab7f480f890b18fac0a8cdb0a23ccfbdb4ba961"
     }
+  },
+  "r43_test_snapshot": {
+    "active_v1_development_base": "R43-test1",
+    "parent": "R43-build1",
+    "archive": "QuangNV_R43_TEST_Source.zip",
+    "archive_sha256": "adea66f7223a3da63fa24ea7e5bc3616c1a62263aaddce523c7319095f6d9538",
+    "private_bundle_sha256": "877db10ca88250624d37f584dcea7d98f7b696b35decfdcfd11355f3c7a6e1c1",
+    "installer_sha256": "80e38133e20e1a531b01fda2cf00a81e19d694f7777152f670b32b937cd70a11",
+    "last_completed": "R43-test1: verified Windows build and exact repack, private archive and EXE read back."
+  },
+  "r44_build1": {
+    "source_commit": "72ffba0bf608312dc225f5599efeeab1a4c8d8cf",
+    "base": "R43-test1",
+    "source_tags": 73,
+    "installer_mappings": 32,
+    "source_archive": "QuangNV_R44_Source.zip",
+    "archive_sha256": "fc0ed0684223c2fe59790062b2182e5d05e1b37829acb26fa6a1fc489ec6a023",
+    "full_kit": "QuangNV_R44_Tao_EXE_TEST.zip",
+    "full_kit_sha256": "3ee20b5878d05c997f00d6c7767e061d5fd1d658bbc2b568f8bbc5ca9d961a29",
+    "small_kit": "QuangNV_R44_Bien_dich.zip",
+    "small_kit_sha256": "11700f8b9da3fcc44a2cbcb5cb4bdf2d1e819072a54d57f56dd1688caa4f8eae",
+    "source_readback": true,
+    "git_fsck": true,
+    "kit_rebuilt_identical": true,
+    "static_scope": "Form functions and call site only; other modules/Home/Ribbon identical",
+    "simulation": {
+      "guard": 6,
+      "headings": 11,
+      "report_inputs": 3,
+      "ordinary_letter_selected": 0,
+      "orphan_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "orientation": 16380,
+      "print_pairs": 5070
+    },
+    "native_compiled": false,
+    "word_runtime_tested": false,
+    "installer_created": false,
+    "physical_print_tested": false,
+    "limitations": "No native layout verification; preserve missing rules and warn, do not recreate deleted text; special geometry or nontrivial stories retained with warnings.",
+    "handover_commit": "1cff6438aa1b6fcdfabb8943805f4eb0f1240728"
   }
 }
