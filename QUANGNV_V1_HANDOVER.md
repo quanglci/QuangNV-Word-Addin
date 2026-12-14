@@ -4,6 +4,10 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 · Phản hồi 03 ngày 14/12/2026
+
+Chủ dự án xác nhận nút Xóa màu soát lỗi hoạt động tốt. Trong tab Thể thức Văn bản, chuyển nút từ nhóm Thể thức Văn bản sang dòng thứ ba của nhóm Tiện ích văn bản, dưới Thêm ký tự đặc biệt. Giữ nguyên chức năng. Theo phạm vi ảnh, dự kiến giữ nút trên Home. Cần kiểm tra cả hai định nghĩa Ribbon của mẫu Word và tránh trùng nút với Ribbon COM trên tab đích. Đang tổng hợp, chưa sửa mã.
+
 ## R39 · Phản hồi 02 ngày 14/12/2026
 
 In hai mặt thủ công trên máy có cấu hình đã lưu vẫn yêu cầu chọn tờ kéo trước và chiều mặt sau. Tệp kiểm tra có 11 trang A4, gồm hai phần dọc và ngang, lượt đầu 6 tờ. SmartPrint.cs mở UnprofiledReloadDialog cho mọi lệnh in thủ công thông thường có mặt sau, kể cả khi đã có cấu hình. DuplexUi.cs để trống thứ tự khi có nhiều tờ. Cấu hình lưu cách đặt mặt giấy, cạnh nạp và góc xoay, chưa có trường thứ tự tờ. Bước hiệu chỉnh hiện hành dùng tờ cuối trước. Chưa có bằng chứng về thứ tự nạp thực tế của lượt in này.
