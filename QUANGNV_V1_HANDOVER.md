@@ -1,15 +1,17 @@
 # QuangNV Word Add-in V1 · 1.0.8 R41-build1
 
-Cập nhật ngày 14/12/2026. Đã đóng gói bộ tạo R41 để thử in thủ công. EXE gần nhất đã xác minh là R40-test1.
+Cập nhật ngày 14/12/2026. Ảnh kết quả trên Windows cho thấy đã tạo bộ cài R41 TEST. EXE gần nhất đã xác minh là R40-test1.
 
 [Lịch sử và cách khôi phục R11–R41](QUANGNV_V1_HISTORY.md) · [29 mã băm bộ cài R14–R40](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
 ## R41-build1 · 14/12/2026
 
+Ảnh người dùng gửi ngày 14/12/2026 cho thấy đã có `QuangNV_Setup_1.0.8_R41_Universal_TEST.exe` cùng `GUI_LAI_R41.zip`. Có thể dùng EXE này để cài thử sau khi đóng Word. Trình tạo chỉ hoàn tất ZIP thành công sau khi kiểm tra bộ cài. Chờ nhận ZIP để đối chiếu nhật ký, mã băm và khôi phục độc lập. Chưa xác nhận kết quả in giấy.
+
 Phản hồi R40 về in hai mặt thủ công sai thứ tự với 11 trang A4, 8 dọc và 3 ngang. Mô phỏng tái hiện lệch cả 5 cặp nếu máy bỏ mặt trắng đầu lượt hai. Chưa có xác nhận nguyên nhân trên giấy.
 
 - R41-print1 (`217f87ecadb91f9251012ef2237d8473954c1d37`) áp dụng cho một bản thủ công, một trang mỗi mặt, số trang chọn lẻ từ 3 trở lên. Với mẫu 11 trang, lượt đầu in 10, 8, 6, 4, 2. Nạp lại nguyên tập một lần lên giấy mới cùng khổ, tờ có trang 2 vào trước. Lượt hai in 1, 3, 5, 7, 9, 11. Cần máy kéo tờ cuối lượt đầu trước và còn giấy mới trong cùng khay. Tắt đảo thứ tự. Giữ hồ sơ hiệu chỉnh. Hàng đợi Canon LBP2900 A4 dọc chưa có hồ sơ dùng mặc định thử nghiệm mặt trắng lên, đầu trang trước. Máy khác chưa có hồ sơ vẫn có thể cần chọn chiều. Chưa kiểm tra trên máy thật.
-- R41-build1 (`28f44b379f8b55dd91a7c9a69876fe6018ad8b1b`) giữ nguyên VBA, Ribbon, từ điển, chế độ một mặt, tự động và cách ghép nhiều bản. Mô phỏng độc lập 2.535 lựa chọn trang với hai chế độ giữ và bỏ mặt trắng. Kiểm tra mô phỏng 38 tài nguyên. Đã khôi phục nguồn riêng gồm 66 thẻ, đủ hai mốc R41 và 29 ánh xạ bộ cài cũ. Hai ZIP tạo lại trùng từng byte. Chưa biên dịch Windows, chưa OTA. R40-test1 là EXE gần nhất đã xác minh.
+- R41-build1 (`28f44b379f8b55dd91a7c9a69876fe6018ad8b1b`) giữ nguyên VBA, Ribbon, từ điển, chế độ một mặt, tự động và cách ghép nhiều bản. Mô phỏng độc lập 2.535 lựa chọn trang với hai chế độ giữ và bỏ mặt trắng. Kiểm tra mô phỏng 38 tài nguyên. Đã khôi phục nguồn riêng gồm 66 thẻ, đủ hai mốc R41 và 29 ánh xạ bộ cài cũ. Hai ZIP tạo lại trùng từng byte. Chưa đối chiếu kết quả Windows độc lập, chưa OTA. R40-test1 là EXE gần nhất đã xác minh.
 
 **Tệp riêng và SHA-256**
 
