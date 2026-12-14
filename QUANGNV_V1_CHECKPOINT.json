@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R39-classic2",
   "parent": "R39-build2",
-  "last_completed": "R39-classic2 · Đã kiểm tra và khôi phục gói biên dịch nhỏ. Giữ riêng khâu đóng gói TEST.",
+  "last_completed": "R39-classic2 · Đã nhận ZIP hợp lệ, đối chiếu Word, DLL và đóng gói ứng viên EXE TEST.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Nhận GUI_LAI_R39.zip mới sau khi chạy BIEN_DICH_R39.cmd. Đọc nhật ký, đối chiếu mã, kiểm tra DLL và VBA. Xem hướng dẫn R39/Classic trước khi đóng gói EXE riêng. Không OTA.",
+  "next": "Lưu mốc nguồn R39-test1 và kiểm tra khôi phục EXE trước khi bàn giao riêng. Không OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -409,7 +409,7 @@
     "kit": "QuangNV_R39_Bien_dich.zip",
     "kit_sha256": "79a2a89e0287131f43a0e23c3947adeb8e99d73a809a4bc7988d578842e809b9",
     "bytes": 607979,
-    "windows_verified": false,
+    "windows_verified": true,
     "returned_zip": "GUI_LAI_R39.zip",
     "failure_zip": "LOI_R39.zip",
     "packaging_commit": "5f4d0767aec44ba3ca59ff0be6607a10e20be1e1",
@@ -422,8 +422,20 @@
       "kit_byte_match": true,
       "old_failure_rejected": true,
       "simulated_resources": 38,
-      "windows_return_received": false
-    }
+      "windows_return_received": true
+    },
+    "native_result": {
+      "scope": "Nhật ký biên dịch Word và kiểm thử tự động, chưa nghiệm thu giao diện và in thật.",
+      "zip_sha256": "fcb1407b7caae58bb884766a97882aca5662f1cf1b4b7aa5bf3a3ce3f048c7ee",
+      "inputs": 43,
+      "outputs": 17,
+      "modules": 8,
+      "x86": true,
+      "x64": true,
+      "plans_per_architecture": 6000,
+      "feed_patterns_per_architecture": 8190
+    },
+    "candidate_sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b"
   },
   "r39_build2_snapshot": {
     "active_v1_development_base": "R39-build2",
