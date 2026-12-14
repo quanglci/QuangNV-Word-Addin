@@ -4,6 +4,10 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 · Phản hồi 04 ngày 14/12/2026
+
+Ảnh kết quả R39 trên bài về môi trường ghi 2.401/2.401 ký tự, 5 phần, 0 phần bỏ qua, 21 vị trí vàng, 29 vị trí xanh nghi ngờ và 0 vị trí sửa. Không coi 50 vị trí là 50 lỗi chính tả. Hai chỗ bỏ sót thấy trên ảnh và tái hiện bằng mô phỏng cụm từ là “bão nũ” → “bão lũ” và “nỗi no ô nhiễm” → “nỗi lo ô nhiễm”. Mô phỏng cũng cảnh báo nhầm ở “xả thải” và “khí độc”. Ảnh có tô từ “chung” trong “chung tay”, chưa tái hiện được ở mô phỏng riêng. Các lỗi như “môi chường”, “chở thành”, “sử lý”, “sạt nở” đã được đánh dấu xanh, cần xét độ tin cậy theo ngữ cảnh. Kiểm thử cả cụm sai lẫn cụm đúng trên văn bản khác, giữ nguyên chữ khi soát Offline. Chưa sửa mã, chưa có kiểm thử mới trên Word.
+
 ## R39 · Phản hồi 03 ngày 14/12/2026
 
 Chủ dự án xác nhận chức năng Xóa màu soát lỗi hoạt động tốt. Bỏ nút này khỏi tab Home. Chỉ hiển thị một nút Xóa màu soát lỗi tại tab Thể thức Văn bản, dòng thứ ba trong nhóm Tiện ích văn bản, dưới Thêm ký tự đặc biệt. Giữ nguyên chức năng. Kiểm tra cả hai định nghĩa Ribbon của mẫu Word và Ribbon COM để tránh hiển thị trùng. Đang tổng hợp, chưa sửa mã.
