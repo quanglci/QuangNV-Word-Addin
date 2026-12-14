@@ -4,6 +4,12 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 · Phản hồi 02 ngày 14/12/2026
+
+In hai mặt thủ công trên máy có cấu hình đã lưu vẫn yêu cầu chọn tờ kéo trước và chiều mặt sau. Tệp kiểm tra có 11 trang A4, gồm hai phần dọc và ngang, lượt đầu 6 tờ. SmartPrint.cs mở UnprofiledReloadDialog cho mọi lệnh in thủ công thông thường có mặt sau, kể cả khi đã có cấu hình. DuplexUi.cs để trống thứ tự khi có nhiều tờ. Cấu hình lưu cách đặt mặt giấy, cạnh nạp và góc xoay, chưa có trường thứ tự tờ. Bước hiệu chỉnh hiện hành dùng tờ cuối trước. Chưa có bằng chứng về thứ tự nạp thực tế của lượt in này.
+
+Tự tính thứ tự và chiều mặt sau theo cấu hình máy in đã kiểm chứng. Không hỏi người dùng các thông số kỹ thuật. Chỉ hướng dẫn lật nguyên tập một lần và xác nhận đã nạp giấy khi cần. Không tự gửi lượt hai khi chưa biết giấy đã sẵn sàng. Kiểm tra 1/2 đến 9/10 và 11/trắng. Chưa sửa mã, chờ tổng hợp.
+
 ## R39 · Phản hồi 01 ngày 14/12/2026
 
 Đối chiếu một cặp tài liệu trước và sau chuẩn hóa. Hai đường kẻ dưới cơ quan ban hành và tiêu ngữ bị mất. Bản gốc dùng viền dưới của hai đoạn trống, bản sau thiếu cả hai đoạn và không có đường kẻ thay thế. Ô trái thu từ 7,30 xuống 6,55 cm. Tên cơ quan và số văn bản thụt phải 614 twip, trích yếu không thụt tương ứng nên lệch tâm khoảng 5,4 mm. Bản xem trước có một từ đứng riêng dòng cuối trích yếu, cần xác nhận trong Word. Viết tắt đúng vùng cơ quan, giữ tên đầy đủ trong thân bài. Ghi nhận thêm thay đổi dấu chấm cuối dòng kính gửi. Chưa kết luận nguyên nhân trong mã, chưa sửa hoặc tạo bản mới.
