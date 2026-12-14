@@ -219,5 +219,17 @@
       16
     ],
     "word_acceptance": "pending"
+  },
+  "r39_dev": {
+    "parent": "R38-test1",
+    "status": "Đã nhận lệnh sửa 5 nhóm ngày 14/12/2026. Đang sửa mã nguồn, chưa có bộ cài R39.",
+    "print": "R39-print1 965281a78da5aeb7a41dcc8ca024315c9853c58f",
+    "scope": [
+      "In thủ công một lần lật, đối chiếu tờ kéo trước",
+      "Bố cục cơ quan và quốc hiệu",
+      "TTYT chỉ tại cơ quan ban hành và UBND hai dòng",
+      "Xóa màu đánh dấu toàn văn bản",
+      "Tăng khả năng soát Offline"
+    ]
   }
 }
