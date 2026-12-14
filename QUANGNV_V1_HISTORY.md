@@ -55,6 +55,15 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R39-offline1 | Bổ sung quy tắc ngữ cảnh, gõ nhầm, kiểm tra 20 nhóm. |
 | R39-offline2 | Dò từ và cụm lặp riêng, chỉ đánh dấu. |
 | R39-build1 | Gói tạo TEST bằng Word Windows, chờ kiểm tra bản biên dịch. |
+| R39-build2 | Sửa đường dẫn khi gọi csc sau 11 lỗi CS1504, chờ chạy lại trên Windows. |
+
+## R39-build2 · 14/12/2026
+
+R39-build1 dừng ở bước 2/4 trên Windows. Nhật ký ghi 11 lỗi CS1504, cả 11 tệp đều có trong Bo_dich\\Home. Chưa chạy đến Word và chưa tạo bộ cài R39.
+
+Mốc riêng R39-build2 (`15a32a432c539e647742355311c7535927788b3e`) dùng đường dẫn tuyệt đối theo vị trí trình tạo, kiểm tra từng tệp trước khi gọi csc và đặt thư mục làm việc của csc tại thư mục mã Home. Gói QuangNV_R39_Build2_TEST.zip có đủ 36 tệp đầu vào khớp SHA-256. Chỉ Build39.cs thay đổi trong nhóm này. Giữ nguyên mã chức năng, VBA và từ điển. Đã đối chiếu 11 tên trong nhật ký và mô phỏng bốn đường dẫn Windows.
+
+Giải nén riêng, đóng Word, chạy TAO_R39.cmd và đối chiếu GUI_LAI_R39.zip mới. Chưa xác nhận biên dịch trên Windows, chưa in thật. EXE gần nhất đã kiểm tra vẫn là R38. Chưa có bản OTA.
 
 ## R39-build1 · 14/12/2026
 
