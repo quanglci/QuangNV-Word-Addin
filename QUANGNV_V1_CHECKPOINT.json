@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R39-build2",
-  "parent": "R39-build1",
-  "last_completed": "R39-build2 · đã sửa đường dẫn csc, lưu và dựng lại hai gói riêng. Đã đối chiếu CS1504 trong log build1, chưa xác nhận biên dịch mới trên Windows.",
+  "active_v1_development_base": "R39-classic2",
+  "parent": "R39-build2",
+  "last_completed": "R39-classic2 · Đã kiểm tra và khôi phục gói biên dịch nhỏ. Giữ riêng khâu đóng gói TEST.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Chờ kết quả R39-classic1. Kiểm tra và đóng gói sau khi nhận kết quả Word và C#.",
+  "next": "Nhận GUI_LAI_R39.zip mới sau khi chạy BIEN_DICH_R39.cmd. Đọc nhật ký, đối chiếu mã, kiểm tra DLL và VBA. Xem hướng dẫn R39/Classic trước khi đóng gói EXE riêng. Không OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain."
     }
   },
   "historical_reference": {
@@ -34,7 +34,7 @@
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
   "installer_sha256": null,
-  "private_bundle_sha256": "461769b305b6572a30a6eb5e31ec0782b4a571a816a01acc17e2c31451aceede",
+  "private_bundle_sha256": "700de023a0f784b61cb2b65f2796134b3c3b80ff25f206f345b53f850ef0c0f6",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -47,10 +47,11 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R39_Build2_Source.zip",
-  "archive_sha256": "6fb39d065e02e3d59cfb5ce8e4ac969ad8681d59abcafd49fd0330d4aa72ac05",
+  "archive": "QuangNV_R39_Classic_Source.zip",
+  "archive_sha256": "daa726df15363c9c82dc545f6e9d3878664e539dc240262c743d505acdb099a3",
   "new_source_tags": [
-    "R39-build2"
+    "R39-classic1",
+    "R39-classic2"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -410,6 +411,29 @@
     "bytes": 607979,
     "windows_verified": false,
     "returned_zip": "GUI_LAI_R39.zip",
-    "failure_zip": "LOI_R39.zip"
+    "failure_zip": "LOI_R39.zip",
+    "packaging_commit": "5f4d0767aec44ba3ca59ff0be6607a10e20be1e1",
+    "validated": {
+      "archive_readback": true,
+      "kit_readback": true,
+      "fsck": true,
+      "source_tags": 57,
+      "inputs": 43,
+      "kit_byte_match": true,
+      "old_failure_rejected": true,
+      "simulated_resources": 38,
+      "windows_return_received": false
+    }
+  },
+  "r39_build2_snapshot": {
+    "active_v1_development_base": "R39-build2",
+    "parent": "R39-build1",
+    "last_completed": "R39-build2 · đã sửa đường dẫn csc, lưu và dựng lại hai gói riêng. Đã đối chiếu CS1504 trong log build1, chưa xác nhận biên dịch mới trên Windows.",
+    "private_bundle_sha256": "461769b305b6572a30a6eb5e31ec0782b4a571a816a01acc17e2c31451aceede",
+    "archive": "QuangNV_R39_Build2_Source.zip",
+    "archive_sha256": "6fb39d065e02e3d59cfb5ce8e4ac969ad8681d59abcafd49fd0330d4aa72ac05",
+    "new_source_tags": [
+      "R39-build2"
+    ]
   }
 }
