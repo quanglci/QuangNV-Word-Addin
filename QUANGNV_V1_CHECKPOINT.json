@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R40-test1",
-  "parent": "R40-repack1",
-  "last_completed": "R40-test1 · Đã lưu và đọc lại bộ cài TEST và nguồn riêng. Khôi phục EXE khớp SHA-256 bản Windows.",
+  "active_v1_development_base": "R41-build1",
+  "parent": "R41-print1",
+  "last_completed": "R41-build1 · Đã lưu và đọc lại 2 bộ biên dịch và nguồn riêng, kiểm khôi phục. Chưa có EXE R41.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Đóng gói kiểm thử Windows cho R41. R40-test1 vẫn là EXE gần nhất đã kiểm tra.",
+  "next": "Nhận GUI_LAI_R41.zip từ Windows rồi đối chiếu. Kiểm tra giấy thực tế với 5, 11, 12 trang. Chưa OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -41,7 +41,7 @@
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
   "installer_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
-  "private_bundle_sha256": "497ad993d6a8183a99af0b78ad4df3dd84cadcc5404542efb2670bb4b1add4e8",
+  "private_bundle_sha256": "453f924fc2f4c6eb404d81acafbb4cff0b4d4409872d674b339265f706a7fc38",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,11 +54,11 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R40_TEST_Source.zip",
-  "archive_sha256": "128bda4b38c385471b14eed2b87131821a48f08515f4e6fb3e019604f6c99311",
+  "archive": "QuangNV_R41_Source.zip",
+  "archive_sha256": "e8f35424d4809ba120d3e373f6720776593c8463d6bbf3a61068a90871f6efd1",
   "new_source_tags": [
-    "R40-repack1",
-    "R40-test1"
+    "R41-print1",
+    "R41-build1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -672,10 +672,40 @@
         "tag": "R41-print1",
         "commit": "217f87ecadb91f9251012ef2237d8473954c1d37",
         "note": "In các mặt sau có đôi theo thứ tự ngược, nạp lại một lần trên giấy mới, in các mặt trước theo thứ tự đọc. Một bản lẻ từ 3 trang, 1 trang/mặt."
+      },
+      {
+        "tag": "R41-build1",
+        "commit": "28f44b379f8b55dd91a7c9a69876fe6018ad8b1b",
+        "note": "R41-build1 · Đã lưu và đọc lại 2 bộ biên dịch và nguồn riêng, kiểm khôi phục. Chưa có EXE R41."
       }
     ],
     "independent_model_cases": 5070,
     "native_verified": false,
-    "physical_print_tested": false
+    "physical_print_tested": false,
+    "kits": {
+      "QuangNV_R41_Tao_EXE_TEST.zip": "a71eb3fa0cf2bfa31d3110dd8616a9a68503daea26a9026cd96c438eeb4df5fc",
+      "QuangNV_R41_Bien_dich.zip": "cdc82b42eb58383d25c4eb2aff73a032e3553e905f6e3d715317e6f6aff3b76a"
+    },
+    "verification": {
+      "private_artifacts_read_back": 3,
+      "git_fsck": true,
+      "source_tags": 66,
+      "installer_mappings": 29,
+      "all_kits_rebuilt_identical": true,
+      "simulated_resources": 38,
+      "windows_word": false,
+      "physical_print": false
+    },
+    "scope": "Manual duplex, one copy, 1-up, odd selection of 3+ pages, last sheet feeds first, fresh paper below. Canon LBP2900 A4 portrait preset when unprofiled requires physical verification."
+  },
+  "r40_test_snapshot": {
+    "archive": "QuangNV_R40_TEST_Source.zip",
+    "archive_sha256": "128bda4b38c385471b14eed2b87131821a48f08515f4e6fb3e019604f6c99311",
+    "private_bundle_sha256": "497ad993d6a8183a99af0b78ad4df3dd84cadcc5404542efb2670bb4b1add4e8",
+    "source_tags": [
+      "R40-repack1",
+      "R40-test1"
+    ],
+    "installer_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1"
   }
 }
