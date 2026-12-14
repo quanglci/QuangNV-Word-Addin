@@ -4,6 +4,10 @@ Cập nhật 14/12/2026. R45-build2 đã biên dịch Windows thành công; bộ
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46 · Đối chiếu đầu vào · 14/12/2026
+
+Tiếp tục từ R45-test1. Báo cáo đối chiếu có một section A4, 5 bảng, lề trên/dưới 1134 twip, trái 1701, phải 964, đã bật titlePg và có PAGE ở header thường. Nhật ký ghi trạng thái 2 nhưng thiếu kết quả theo bước. Khi thử cần có cả trường hợp thiết lập đã đúng và bản sao có lề sai, thiếu PAGE; kiểm tra dòng tên cơ quan và bảo toàn nội dung. Đây là mốc khảo sát trước khi sửa mã.
+
 ## R45-test1 · Phản hồi chưa đạt · 14/12/2026
 
 Ảnh R45:34 xác nhận vẫn bỏ qua lề và số trang. Nhật ký mới đến 20:32:32 có NORMALIZE STATUS 2 và ORIGINAL RETURNED, nhưng không có bất kỳ trace R45_ hoặc NORMALIZE UNDO trong các lượt cuối; không đủ dữ liệu xác định điều kiện cụ thể. Đọc lại QNV45_TablePlan và QNV45_Pages: vẫn có nhiều nhánh thoát khi gặp thuộc tính bảng/ story không phù hợp hoặc lỗi COM. R46 cần kiểm thử thực thi Word trên bản sao tài liệu, xuất kết quả từng bước ra log độc lập (không phụ thuộc trace Undo), xác minh lề, bảng và PAGE trước khi đóng gói; không chỉ mô phỏng hoặc bỏ cảnh báo. Chưa sửa mã R46 trong lượt này. R45-test1 chưa nghiệm thu; giữ V2 và OTA nguyên trạng.

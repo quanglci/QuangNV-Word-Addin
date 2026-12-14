@@ -1234,5 +1234,13 @@
     "signed": false,
     "ota": false,
     "handover_commit": "53977cd223c3f6c08a45e8ff965d4e78093b1331"
+  },
+  "r46_input_review": {
+    "base": "R45-test1",
+    "source": "unchanged at this milestone",
+    "sections": 1,
+    "tables": 5,
+    "existing_page_field": true,
+    "needs_word_runtime": true
   }
 }
