@@ -63,6 +63,17 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R40-word1 | Chuẩn hóa tiêu đề, căn trích yếu và xác minh đổi tên cơ quan. |
 | R40-proof1 | Kiểm thử Offline và xử lý từng vị trí lỗi lặp. |
 | R40-build1 | Hai gói biên dịch Windows, chờ kết quả thực tế. |
+| R40-repack1 | Khớp thứ tự tài nguyên khi phục hồi bằng Python. |
+| R40-test1 | Đã kiểm tra EXE, nguồn và khôi phục đúng bản Windows. |
+
+## R40-test1 · 14/12/2026
+
+Đã xác minh bộ cài `QuangNV_Setup_1.0.8_R40_Universal_TEST.exe` (54.477.312 byte) và đọc lại cả EXE lẫn gói nguồn riêng. SHA-256 bộ cài `6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1` trùng kết quả Windows. Nếu đã cài đúng bản này thì không cần cài lại.
+
+- R40-repack1 (`ee86174a34d3add9c90672ffd84290faf71fbe5d`) đồng bộ thứ tự ghép ba tài nguyên của công cụ phục hồi Python với Windows. Giữ nguyên mã ứng dụng R40-build1.
+- R40-test1 (`6a7901f728f8126f85ff42c46f0b61453008d6c2`) kiểm 49 đầu vào, 19 mã băm đầu ra, 8 mô-đun đọc lại và 38 tài nguyên. Có 35 tài nguyên giữ nguyên so với R39. Ba tệp thay đổi là QuangNV.Home.dll, QuangNV.dotm và vi_rules.tsv. Nhật ký kiểm thử x86 và x64 đạt. Còn cảnh báo CS0618 về FormattedText.
+- Gói nguồn riêng `QuangNV_R40_TEST_Source.zip` có SHA-256 `128bda4b38c385471b14eed2b87131821a48f08515f4e6fb3e019604f6c99311`. Bên trong có 64 thẻ nguồn, đủ 6/6 mốc R40 và bảng đối chiếu 29 bộ cài. Đã kiểm Git và phục hồi R38, R39, R40 dùng đầu ra biên dịch lưu sẵn. R40 khớp từng byte. Chưa xác minh đủ mọi phiên bản cũ. Xem BAN_GIAO_R40_TEST.md trong gói để khôi phục.
+- Mô phỏng so với R39 cải thiện gợi ý đúng VSEC từ 1.608 lên 1.613 trên 3.341 lỗi, XQuAD đổi phụ âm từ 605 lên 681 trên 1.196 lỗi. Còn cảnh báo nhầm. Kiểm tra 3.840 phương án ghép mặt và hai mẫu. Chờ thử Word sau cài, sửa bằng AI thực tế và in giấy. Hồ sơ máy in khớp dùng một lần nạp lại và bấm Tiếp tục in. Cấu hình chưa khớp vẫn cần chọn thủ công. Chưa ký số, chưa OTA.
 
 ## R40-build1 · 14/12/2026
 
