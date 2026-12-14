@@ -1,12 +1,35 @@
-# QuangNV Word Add-in V1 · 1.0.8 R37 TEST
+# QuangNV Word Add-in V1 · 1.0.8 R38 TEST
 
-Cập nhật ngày 13/12/2026. Mốc tiếp theo là R38.
+Cập nhật ngày 14/12/2026. Mốc tiếp theo là R39.
 
-[Lịch sử và cách khôi phục R11–R37](QUANGNV_V1_HISTORY.md) · [26 mã băm bộ cài R14–R37](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R38](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R38-test1 · 14/12/2026
+
+Đã đóng gói bản TEST riêng từ R37-test1 qua R38-dev1 và R38-dev2. Chỉ cập nhật bảng Offline và phiên bản mẫu. VBA, Ribbon và 36 thành phần ngoài bảng và mẫu giữ nguyên. Nhánh Offline chỉ đánh dấu. Chưa nghiệm thu Word Windows 32/64 bit, chưa ký, không OTA. Ảnh ngày 14/12 không hiện phiên bản. R33 vẫn là mốc người dùng đã xác nhận thử.
+
+Thuật toán tạo bảng xét nhóm thời gian, trạng thái, cụm ba tiếng và các âm dễ lẫn. Chọn thủ công một số nhóm theo loại lỗi quan sát được. Tập học và từ điển không nhập văn bản người dùng. Lọc 1.681 cặp trùng gợi ý khi xét riêng cặp. Thêm 1.356 mục cần xem lại và 228 mục bảo vệ. Bảng còn 1.026 byte trống.
+
+| Phép đo mô phỏng | R37 | R38 |
+|---|---:|---:|
+| Bản chép cũ, đúng vị trí và đáp án | 32/42 | 38/42 |
+| Bản chép cũ, chỉ xét vị trí khi thêm bước dò gần đúng | 36/42 | 42/42 |
+| VSEC, đúng vị trí và đáp án | 1.600/3.341 | 1.604/3.341 |
+| Câu đích VSEC có cảnh báo | 96/2.890 | 95/2.890 |
+| 16 câu sai mới, đúng vị trí và đáp án | 11/16 | 12/16 |
+| 32 câu đúng mới, số vị trí bị cảnh báo | 6 | 6 |
+
+Không mất đáp án đúng trong 20 nhóm cũ. Vẫn còn 1.737 vị trí VSEC chưa khớp và 183 gợi ý ngoài đáp án. Bản chép cũ khác ảnh mới, từng dùng để phân tích lỗi. Phép đếm vị trí bổ sung mô phỏng dò âm cuối và từ gần giống, không xác nhận sửa đúng hoặc tô màu thực tế. Chưa đủ căn cứ suy rộng cho mọi văn bản.
+
+### Khôi phục R38
+
+Tệp riêng QuangNV_R38_Source.zip kèm 48 thẻ và ánh xạ 27 bộ cài. Đã đọc lại gói nguồn và EXE, kiểm đủ 10 mục SHA-256, kiểm tra git fsck, dựng R37 và R38 từ nền R32, đối chiếu R38 trùng từng byte và chạy lại mô phỏng theo BAN_GIAO_R38.md. Cả ba mốc R38 đều có nguồn và mã tham chiếu riêng. Chưa chứng minh đủ 100% lịch sử hoặc biên dịch sạch từ đầu. Các giới hạn kiểm kê cũ vẫn còn.
+
+R39 ưu tiên kiểm tra trực tiếp trên bản sao trong Word 32/64 bit, loại bỏ cảnh báo nhầm do ngữ cảnh ngắn trên tập mới, đo tốc độ, kiểm tra màu, bảng, từ điển cá nhân, hoàn tác, Ribbon, chuẩn hóa và in xen kẽ. Giữ nguyên các chức năng khác.
 
 ## R38-dev2 · 14/12/2026
 
-Giới hạn bảo vệ cụm có từ chỉ hướng, bổ sung ngữ cảnh chỉ thời gian và cụm ba tiếng. Khôi phục đáp án từng mất ở XQuAD. Giữ đáp án cũ trong 20 nhóm mô phỏng. Bản chép cũ đạt 38/42 vị trí, chưa thử Word. Chờ kiểm tra gói lưu.
+Giới hạn bảo vệ cụm có từ chỉ hướng, bổ sung ngữ cảnh chỉ thời gian và cụm ba tiếng. Khôi phục đáp án từng mất ở XQuAD. Giữ đáp án cũ trong 20 nhóm mô phỏng. Bản chép cũ đạt 38/42 vị trí, chưa thử Word. Đã kiểm tra gói nguồn ở R38-test1.
 
 ## R38-dev1 · 14/12/2026
 
@@ -75,7 +98,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R37-test1 lên R38. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R38-test1 lên R39. Chỉ nâng cấp Soát lỗi bằng AI → Offline cho nhiều loại văn bản. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
