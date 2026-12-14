@@ -4,6 +4,10 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R38.
 
 [Lịch sử và cách khôi phục R11–R37](QUANGNV_V1_HISTORY.md) · [26 mã băm bộ cài R14–R37](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## Phản hồi Offline · 14/12/2026
+
+Ảnh không hiện phiên bản. Quét 1.909/1.909 ký tự, 5 phần, bỏ qua 0. Có 14 vàng, 33 xanh nhạt và 0 xanh lá. Còn bỏ sót và báo nhầm. Không coi số vùng tô là số lỗi đúng. Không đưa ảnh hoặc nội dung riêng vào dữ liệu học. Tiếp tục từ R37-test1 đã xác minh.
+
 ## R37-test1 · 13/12/2026
 
 Bản anh Quang xác nhận đã dùng trong Word vẫn là **R33**. R37-test1 kế thừa R36-test1, chỉ cập nhật dữ liệu Soát lỗi bằng AI → Offline và thuộc tính phiên bản trong mẫu. 36/38 thành phần giữ nguyên từng byte, VBA và Ribbon không đổi. Chưa chạy Word Windows 32/64 bit, chưa ký số, không OTA.
