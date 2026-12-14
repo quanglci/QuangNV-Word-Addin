@@ -1,8 +1,19 @@
-# QuangNV Word Add-in V1 · 1.0.8 R39-build2
+# QuangNV Word Add-in V1 · 1.0.8 R39-classic2
 
-Cập nhật ngày 14/12/2026. Đang chờ kết quả Windows của R39-build2.
+Cập nhật ngày 14/12/2026. Đang chờ ZIP từ BIEN_DICH_R39.cmd.
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R39-classic2 · 14/12/2026
+
+Theo yêu cầu chủ dự án, quay về cách biên dịch rồi gửi kết quả như R32. Dùng QuangNV_R39_Bien_dich.zip (607.979 byte) và BIEN_DICH_R39.cmd. Bước Word vẫn dùng trình biên dịch của R32 với mã phiên bản mới. R39 đổi cả Ribbon và in nên cần thêm bước C# trong cùng lần chạy. Không kèm bộ cài nền. Giữ nguyên năm nhóm chức năng của R39-build2.
+
+- R39-classic1 (`1c08d8e5782b527360247c1cb8ba32b5cd799860`) tạo gói nhỏ, kiểm 43 đầu vào và thu kết quả biên dịch. Gửi riêng GUI_LAI_R39.zip, hoặc LOI_R39.zip nếu lỗi. Nếu chưa có ZIP, lấy Start.txt.
+- R39-classic2 (`5f4d0767aec44ba3ca59ff0be6607a10e20be1e1`) tách công cụ tiếp nhận và đóng gói EXE TEST. Đã thử phát hiện ZIP lỗi cũ chỉ có hai tệp và mô phỏng kiểm tra 38 tài nguyên. Sau khi nhận kết quả mới, đối chiếu nguồn xuất lại, nhật ký, DLL và mẫu Word trước khi đóng gói. Không chạy tệp nhận lại. Xem R39/Classic/BAN_GIAO_R39_CLASSIC.md trong kho riêng.
+
+Chưa nhận kết quả Windows mới, chưa có bộ cài R39 được xác minh. R38 vẫn là EXE gần nhất đã đối chiếu. Chưa nghiệm thu in giấy và Word 32/64 bit, không OTA.
+
+Đã đọc lại QuangNV_R39_Classic_Source.zip và gói biên dịch, kiểm git fsck, 57 thẻ gồm 9 mốc R39, tái tạo đúng từng byte của R38 và ZIP biên dịch. Xem checkpoint để đối chiếu SHA-256. Chưa chứng minh đủ lịch sử các phiên bản cũ.
 
 ## R39-build2 · 14/12/2026
 
@@ -123,7 +134,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R39-build2. Đối chiếu gói kiểm tra Windows và nghiệm thu 5 nhóm đã chốt. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R39-classic2. Kiểm tra GUI_LAI_R39.zip của bước biên dịch mới, đóng gói EXE TEST khi có đủ kết quả và nghiệm thu 5 nhóm. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
