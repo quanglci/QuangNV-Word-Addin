@@ -1,8 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R45-build2
+# QuangNV Word Add-in V1 · 1.0.8 R45-test1
 
-Cập nhật 14/12/2026. R45-build1 dừng ở xác minh Compile VBA. Đã sửa lỗi tên dành riêng, bổ sung chẩn đoán và lưu gói R45-build2. R44-test1 vẫn là EXE mới nhất đã xác minh; chưa nghiệm thu chuẩn hóa.
+Cập nhật 14/12/2026. R45-build2 đã biên dịch Windows thành công; bộ cài tái tạo khớp SHA-256. Chờ nghiệm thu chuẩn hóa báo cáo trên Word và in giấy.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [33 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R45-test1 · Xác minh Windows · 14/12/2026
+
+GUI_LAI_R45.zip SHA-256 47ded456924167c11cc5a4518a2730ba858e6c3bdb6c16ac2c1af0fb96ac7b24, CRC đạt. KetQua.txt xác nhận R45-build2, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE, QNV125_VBA_BUILD_PASS và QNV125_COMPILE_READBACK_COMPLETE. Đối chiếu độc lập 49 đầu vào với kit build2, 19 đầu ra với bảng băm, 8 thành phần VBA với quy tắc chuẩn hóa mã của trình build đều khớp. Log x86/x64, HomeAudit, R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS đạt; 6 cảnh báo CS0618. Không chạy chuẩn hóa thực tế trong build.
+
+EXE tái tạo từ R44 và Installed45.dotm khớp SHA-256 Windows d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3; tên QuangNV_Setup_1.0.8_R45_Universal_TEST.exe, 60.600.832 byte. 38 tài nguyên kiểm tra, 37 giữ nguyên từng byte; chỉ QuangNV.dotm đổi; trong mẫu chỉ word/vbaProject.bin và docProps/custom.xml đổi, VBA khớp mẫu native readback. ZIP trả về không chứa EXE gốc. Tái tạo đúng mã băm, không ký số.
+
+Nguồn riêng R45-test1 f3c412511e24a422303bfbe7f660bb02615addd6, kế thừa R45-build2 b80be51c0463ad9e6bf16e8eb74bbe6003b3b815, giữ cả mốc lỗi build1. 77 thẻ, git fsck đạt. QuangNV_R45_TEST_Source.zip SHA-256 004ae9c25d092a0e0b2c4812f7edcc34f5697eba1d07ab60d72e239f2c7c0127; bundle SHA-256 6371b94232855325e75735289d2a641fbfdc5f708d38fb54d1f1c6fba4c17be5. Gói chứa bundle, nguồn build2, kit build2, EXE nền R44, ZIP Windows, báo cáo và repack.py. Nguồn và EXE đã lưu riêng và tải lại trùng SHA-256. Chưa xác nhận 100% nguồn lịch sử hoặc biên dịch sạch mọi bản.
+
+Nghiệm thu: thử báo cáo gốc một lần, kiểm lề, số trang từ trang 2, tên cơ quan/quốc hiệu, đường kẻ, bảng/chữ ký, Ctrl+Z và lần chạy lại. Nếu cảnh báo, gửi DOCX và progress.log có trace R45; không coi compile là nghiệm thu chuẩn hóa. Vẫn chờ nghiệm thu in giấy. Không OTA, không thay đổi V2.
 
 ## R45-build2 · Sửa lỗi biên dịch · 14/12/2026
 
