@@ -4,6 +4,12 @@ Cập nhật ngày 14/12/2026. Đã xác minh bộ cài Windows R42 TEST. Chờ 
 
 [Lịch sử và cách khôi phục R11–R42](QUANGNV_V1_HISTORY.md) · [31 mã băm bộ cài R14–R42](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R42 · Phản hồi chuẩn hóa báo cáo thành tích · 14/12/2026
+
+Chủ dự án báo không chuẩn hóa được một báo cáo thành tích trên luồng thử R42. Kiểm tra trực tiếp OOXML: ZIP CRC đạt, một section A4 dọc, không khóa chỉnh sửa, không tracked changes, không drawing; 36 đoạn cấp thân và 5 bảng. Bảng đầu 1 hàng 2 ô, chứa 2 đoạn cơ quan và 3 đoạn quốc hiệu/tiêu ngữ/ngày tháng; hai khối dài tự xuống dòng, không có viền đoạn. Ba đoạn tiếp theo ở ngoài bảng: tên loại báo cáo thành tích, trích yếu đề nghị danh hiệu và dòng ký tự gạch ngang. Thân có đề mục I/II/III, các cấp 1/2 và a/b, ba bảng dữ liệu ba cột, một bảng ký hai cột và xác nhận cuối ngoài bảng. Tệp không có dấu hiệu hỏng cấu trúc. Chưa tái hiện trong Word hoặc có nhật ký lỗi nên chưa xác định nguyên nhân mã.
+
+Yêu cầu bản sửa kế tiếp: nhận diện phần đầu kết hợp bảng và đoạn ngoài bảng, phân biệt bảng dữ liệu/bảng ký với bảng thể thức, xử lý tên loại và trích yếu nhiều dòng, đường kẻ ký tự, bảo toàn biểu mẫu, bảng, chữ ký, nội dung, phân cấp và đánh số trang. Không viết quy tắc riêng theo tên cơ quan, người hay một báo cáo. Kiểm tra một lần bấm, lần chạy thứ hai không sinh thay đổi ngoài dự kiến, Undo và hồi quy các mẫu đã chạy ổn. Không đưa tài liệu hoặc thông tin cá nhân lên GitHub. Mới ghi nhận lỗi, chưa sửa mã, chưa tạo R43; giữ R42-test1 và điều kiện nghiệm thu in giấy.
+
 ## R42-test1 · Bộ cài Windows đã xác minh · 14/12/2026
 
 Đã nhận GUI_LAI_R42.zip. Bộ cài `QuangNV_Setup_1.0.8_R42_Universal_TEST.exe` có 54.481.920 byte và SHA-256 `8f9143eb65684fba64add8cfebabac8e9b0e87836bd8b4778bb512a0f2a4337b`, trùng với SHA256.txt và Build.log trên máy người dùng.
