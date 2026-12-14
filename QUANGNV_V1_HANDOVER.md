@@ -1,8 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R43-build1
+# QuangNV Word Add-in V1 · 1.0.8 R43-test1
 
-Cập nhật ngày 14/12/2026. Đã sửa mã chuẩn hóa biểu mẫu, đóng gói gói tạo EXE TEST và lưu nguồn riêng. R42-test1 vẫn là bộ cài Windows mới nhất đã xác minh; chờ biên dịch R43 và nghiệm thu thực tế.
+Cập nhật 14/12/2026. Đã xác minh kết quả biên dịch và dựng lại bộ cài Windows R43 trùng SHA-256. Chờ nghiệm thu chuẩn hóa biểu mẫu và in giấy.
 
-[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [31 mã băm bộ cài R14–R42](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [32 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R43-test1 · Xác minh kết quả Windows · 14/12/2026
+
+Nhận GUI_LAI_R43.zip, SHA-256 ef2fe80021d658606befb3379d165c4fecd91c90b814f6820580c4d9269e369d; CRC đạt. Đối chiếu 49 đầu vào với kit R43, 19 đầu ra với bảng băm, 8 thành phần VBA đọc lại với nguồn theo chuẩn so mã của trình build. Word báo COMPILE_COMMAND_DISABLED_AFTER_EXECUTE và QNV125_VBA_BUILD_PASS. C# x86/x64, HomeAudit, R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS đều đạt theo log; 6 cảnh báo CS0618. Chưa chạy chuẩn hóa thực tế.
+
+Dựng lại EXE từ R42 đã xác minh và Installed43.dotm trong ZIP trả về, khớp SHA-256 Windows: 80e38133e20e1a531b01fda2cf00a81e19d694f7777152f670b32b937cd70a11; tên QuangNV_Setup_1.0.8_R43_Universal_TEST.exe, 56.507.904 byte. 38 tài nguyên được kiểm tra, 37 giữ nguyên từng byte; chỉ QuangNV.dotm thay đổi, trong mẫu chỉ VBA và thuộc tính phiên bản đổi. Hai XML Ribbon giữ nguyên. Không có EXE gốc Windows trong ZIP; EXE giao lại được phục dựng đúng mã băm.
+
+Nguồn riêng R43-test1: 7936e3e7468a6a61ce1dc5b01f016cfc97219f70, kế thừa R43-build1. 72 thẻ trong bundle, git fsck và kiểm tra bundle đạt. Gói QuangNV_R43_TEST_Source.zip SHA-256 adea66f7223a3da63fa24ea7e5bc3616c1a62263aaddce523c7319095f6d9538; bundle SHA-256 877db10ca88250624d37f584dcea7d98f7b696b35decfdcfd11355f3c7a6e1c1. Lưu nguồn, ZIP Windows và EXE trong thư viện riêng, tải lại nguồn và EXE khớp SHA-256. Có script repack.py, kiểm tra khôi phục trùng byte; chưa chứng minh biên dịch sạch mọi phiên bản cũ.
+
+Nghiệm thu: nếu đã cài EXE R43 đúng mã băm không cần cài lại. Mở bản gốc chưa chuẩn hóa, chạy một lần, kiểm mã mẫu, đường kẻ, chỗ điền ngày, đề mục, bảng và chữ ký; Ctrl+Z, chạy lại, thử văn bản thông thường và văn bản Đảng. Nhánh bảo toàn chưa tự sửa mọi sai sót vốn có ở đầu biểu mẫu. Kiểm lại in giấy cặp 9/10 và 11 trang. Chưa ký số, chưa OTA, không thay đổi V2.
 
 ## R43-build1 · Bảo toàn báo cáo và biểu mẫu · 14/12/2026
 
@@ -293,7 +303,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R43-build1; nhận GUI_LAI_R43.zip và thử báo cáo gốc trên Word. R42-test1 vẫn là EXE đã xác minh, chờ nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R43-test1 đã xác minh bộ cài; thử báo cáo gốc trên Word và nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
 
 ## R35-test1 · 13/12/2026
 
