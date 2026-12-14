@@ -290,6 +290,10 @@ Build2 biên dịch Windows thành công theo log. 49 đầu vào, 19 đầu ra 
 
 Đã lưu mốc khảo sát và bản nguồn triển khai trên nền R45-test1. Nguồn riêng `1bfa58b6cf2a30e667175de753cca41f111e3ae6`, 78 thẻ. Đối chiếu 49 đầu vào bộ dựng, dựng lại ZIP trùng byte. Đã bổ sung kiểm thử Word trên bản sao báo cáo trước đóng gói, chờ kết quả Windows. Chưa có EXE R46. Xem mã băm và quy trình trong hồ sơ V1 hiện hành.
 
+## R47-setup1 · 14/12/2026
+
+Đã đóng gói một EXE cài theo người dùng và gỡ qua Control Panel. Cài mới dùng nguyên R45-test1, máy có V1 hợp lệ chỉ được thêm mục gỡ. Lưu 4 mốc dev và 1 mốc TEST, dựng lại 5/5 EXE trùng byte, 83 thẻ nguồn tích lũy. Giữ mốc R46-build1 để nghiệm thu trên Word. Chưa chạy cài/gỡ thật trên Windows. Mã nguồn riêng của mốc giao `9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c`.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.

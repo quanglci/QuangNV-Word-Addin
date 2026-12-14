@@ -1,8 +1,26 @@
-# QuangNV Word Add-in V1 · 1.0.8 R46-build1
+# QuangNV Word Add-in V1 · R47-setup1 / R46-build1
 
-Cập nhật 14/12/2026. Đã lưu nguồn và bộ dựng R46. Chờ kiểm thử trên Word Windows. EXE đã xác minh gần nhất là R45-test1.
+Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. Phần Word cài mới là R45-test1. Chuẩn hóa R46 và nghiệm thu Windows thực tế vẫn đang mở.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R47-setup1 · Cài một EXE, gỡ từ Control Panel · 14/12/2026
+
+QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe, 60,806,656 byte, SHA-256 `c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c`. Đây là bản TEST của bộ cài. Phần Word dùng khi cài mới là R45-test1 nguyên bản. Nếu máy đã có V1 với hồ sơ hợp lệ, bộ cài chỉ thêm mục bảo trì cho người dùng hiện tại. R46-build1 tiếp tục chờ nghiệm thu độc lập trên Word Windows.
+
+- Mục **QuangNV Word Add-in V1** trong Programs and Features gọi trình gỡ riêng. Kiểm tra Word đã đóng, biên nhận DOTM, đường dẫn và phiên bản đăng ký COM. Gỡ hai ProgID/CLSID và mục Word Add-ins ở các view 32/64 phù hợp, xóa mẫu đã nhận diện khỏi Word Startup, dọn các tệp thuộc phạm vi V1. Giữ bản sao lưu, cấu hình cá nhân và dữ liệu đã sửa. Nút khôi phục snapshot của bộ cài cũ không được dùng để gỡ từ Control Panel.
+- Đối chiếu 38/38 tài nguyên với manifest và byte của bộ cài Word R45-test1, tính lại SHA-256 của toàn bộ EXE nền. Đã chạy 21 phép kiểm tra thuật toán gỡ với tệp/Registry mô phỏng, kiểm riêng duyệt Registry hai view, xung đột CodeBase của phiên bản con, gỡ lặp lại, giữ mục khác và trường hợp 32-bit.
+- Chưa thử cài/gỡ, xem danh sách Control Panel và mở lại Word trên Windows thật. Chưa ký số, không OTA. Nghiệm thu trên máy sạch, máy đang có V1, Word 32/64 bit, tệp tùy chỉnh và gỡ rồi cài lại.
+- Đã lưu, tải lại EXE và gói nguồn riêng, so SHA-256. Gói nguồn chứa bundle tích lũy (83 thẻ), EXE nền, nguồn Go lịch sử của bộ cài, bộ dựng, kiểm tra và dữ liệu để khôi phục đúng từng EXE trung gian. Khôi phục Git sạch, git fsck đạt, 5/5 phiên bản dựng lại trùng từng byte. Các khoảng trống lịch sử đã ghi trước đây chưa được tái kiểm kê.
+- QuangNV_V1_ControlPanel_Source.zip — `f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6`. Bundle — `11a6e552c3310f325eb9e08c1864d9574e888c5b1489591395c929f5e9011097`.
+
+| Thẻ nguồn riêng | Commit nguồn | SHA-256 EXE |
+| --- | --- | --- |
+| R47-setup-dev1 | `898223764a39` | `64c83c1cab7f9ff2d6ceea19703e518186eb6c5444f102286ad202d77262efa2` |
+| R47-setup-dev2 | `d4da69288acd` | `cb61970604b8d8cac43215cc1efe75fa9019ede37b7fbafd18fbe12d6f56de6c` |
+| R47-setup-dev3 | `fbd672359da9` | `b968eefaee1e01502f1b860fc352b7205492605f073ae25bcfb079c209d32844` |
+| R47-setup-dev4 | `207298bc2bb7` | `e6c60144d7fdd1404ac760d703b0752f6966d782c8afd44f7a0fa9fb36a01557` |
+| R47-setup1 | `9797ae0837b6` | `c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c` |
 
 ## V1 · Mốc khảo sát bộ cài Control Panel · 14/12/2026
 
@@ -401,7 +419,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R46-build1, nhận GUI_LAI_R46.zip hoặc LOI_R46.zip, đối chiếu kết quả Word trước khi ghi nhận mốc TEST. Lưu mã nguồn và hồ sơ từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R47-setup1 cho bộ cài/gỡ Control Panel và từ R46-build1 cho chuẩn hóa. Đối chiếu kết quả Windows trước khi phát hành. Lưu nguồn và hồ sơ từng mốc.
 
 ## R35-test1 · 13/12/2026
 

@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-14",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 34,
+  "count": 35,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -207,6 +207,12 @@
       "sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3",
       "evidence": "Repacked from verified R44 and Windows Installed45.dotm; Windows SHA-256 match; private EXE and source read back.",
       "source_tag": "R45-test1"
+    },
+    {
+      "name": "QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe",
+      "sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
+      "evidence": "Standalone Control Panel maintenance TEST, byte-identical recovery, 38/38 R45 resources unchanged. Native Windows install/uninstall not yet tested.",
+      "source_tag": "R47-setup1"
     }
   ],
   "repack_verification": {

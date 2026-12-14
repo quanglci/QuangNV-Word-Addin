@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R46-build1",
-  "parent": "R45-test1",
-  "last_completed": "R46-build1: adaptive report source and Windows build kit restored and verified. Microsoft Word build and runtime results pending.",
+  "active_v1_development_base": "R47-setup1",
+  "parent": "R46-build1",
+  "last_completed": "R47-setup1: standalone per-user Control Panel installer packaged; five build milestones restored byte-identically; unchanged R45 Word runtime. Windows acceptance pending.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd on Windows and select the original multipage report. Verify native compilation and runtime checks on original-like and perturbed disposable copies. Receive GUI_LAI_R46.zip or LOI_R46.zip; retain R45-test1 as latest verified installer until R46 succeeds.",
+  "next": "On Windows verify fresh install and enrollment of an existing V1, Control Panel removal, Word restart and reinstall, Office 32/64. R46 native normalization remains pending separately.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": null,
-  "private_bundle_sha256": "a98a636240f04eb3c4d3f94e013c868aacb7180dde2ed2b4070eb645ff55fc61",
+  "installer_sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
+  "private_bundle_sha256": "11a6e552c3310f325eb9e08c1864d9574e888c5b1489591395c929f5e9011097",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,14 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R46_Source.zip",
-  "archive_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
+  "archive": "QuangNV_V1_ControlPanel_Source.zip",
+  "archive_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
   "new_source_tags": [
-    "R46-build1"
+    "R47-setup-dev1",
+    "R47-setup-dev2",
+    "R47-setup-dev3",
+    "R47-setup-dev4",
+    "R47-setup1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -1281,5 +1285,72 @@
     "existing_uninstall": "manualRestore of last snapshot",
     "word_runtime_base": "R45-test1",
     "pending_normalization": "R46-build1"
+  },
+  "r46_build1_snapshot": {
+    "date": "2026-12-14",
+    "source_parent": "f3c412511e24a422303bfbe7f660bb02615addd6",
+    "source_commit": "1bfa58b6cf2a30e667175de753cca41f111e3ae6",
+    "source_tag": "R46-build1",
+    "source_archive": "QuangNV_R46_Source.zip",
+    "source_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
+    "bundle_sha256": "a98a636240f04eb3c4d3f94e013c868aacb7180dde2ed2b4070eb645ff55fc61",
+    "kit": "QuangNV_R46_Tao_EXE_TEST.zip",
+    "kit_sha256": "338caf9f512149d0f2368cea50d7b4f4c093ba5290999077f001e04a414f584d",
+    "verified_input_count": 49,
+    "unchanged_build_inputs": 44,
+    "source_tags": 78,
+    "restored_kit_byte_identical": true,
+    "git_fsck": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "field_test": false
+  },
+  "word_normalization_development_base": "R46-build1",
+  "r47_setup1": {
+    "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
+    "source_parent": "R46-build1",
+    "word_payload": "R45-test1",
+    "existing_install": "enroll only after V1 receipts and Word template/COM ownership checks",
+    "setup": "QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe",
+    "exe_sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
+    "source_archive": "QuangNV_R46_Source.zip",
+    "source_archive_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
+    "bundle_sha256": "11a6e552c3310f325eb9e08c1864d9574e888c5b1489591395c929f5e9011097",
+    "helper_sha256": "5b2313538a6bb123dca03efb728455ccd40425f4f09dad345e53a6c1999bdfa6",
+    "unchanged_runtime_assets": 38,
+    "bundle_tags": 83,
+    "restored_exact_builds": 5,
+    "source_milestones": [
+      {
+        "tag": "R47-setup-dev1",
+        "commit": "898223764a3920f814b571757078e0aae118f6da",
+        "sha256": "64c83c1cab7f9ff2d6ceea19703e518186eb6c5444f102286ad202d77262efa2"
+      },
+      {
+        "tag": "R47-setup-dev2",
+        "commit": "d4da69288acd02128b5d0aa0dfea03a2a6402993",
+        "sha256": "cb61970604b8d8cac43215cc1efe75fa9019ede37b7fbafd18fbe12d6f56de6c"
+      },
+      {
+        "tag": "R47-setup-dev3",
+        "commit": "fbd672359da98793b65ffb1538a1739edbac09cc",
+        "sha256": "b968eefaee1e01502f1b860fc352b7205492605f073ae25bcfb079c209d32844"
+      },
+      {
+        "tag": "R47-setup-dev4",
+        "commit": "207298bc2bb7fa35210135271539f4739ef4ea2d",
+        "sha256": "e6c60144d7fdd1404ac760d703b0752f6966d782c8afd44f7a0fa9fb36a01557"
+      },
+      {
+        "tag": "R47-setup1",
+        "commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
+        "sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c"
+      }
+    ],
+    "real_windows_tested": false,
+    "word_ui_tested": false,
+    "ota": false,
+    "signed": false
   }
 }
