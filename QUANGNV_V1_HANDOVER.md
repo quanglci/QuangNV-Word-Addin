@@ -4,6 +4,12 @@ Cập nhật 14/12/2026. Đã xác minh kết quả biên dịch và dựng lạ
 
 [Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [32 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R43-test1 · Phản hồi chuẩn hóa chưa đạt · 14/12/2026
+
+Chủ dự án báo vẫn không chuẩn hóa được và gửi DOCX mới. Kiểm trực tiếp ZIP CRC đạt, một section, 39 đoạn cấp thân, 5 bảng, không documentProtection, bookmark hoặc field; không có phần header đánh số trang. Bảng đầu vẫn có hai đường kẻ ký tự, ngày có dấu chấm, hai tiêu đề ngoài bảng căn giữa, đề mục chính hiển thị căn trái; tên cơ quan còn một tiếng xuống dòng riêng. So các khối chữ trong thân (kể cả bảng) với bản gốc đã nhận ở lượt trước: chỉ thiếu dòng mã mẫu ở đầu; không xác định được mất ở lần nào, vì chưa có cặp trước/sau riêng của lượt R43. Mô hình check_form.py chọn nhánh (4,42), 9 đề mục, không phải thực thi VBA. Đã đọc mã QNV43_FormPlan và QNV43_FormatForm: nhánh bảo toàn chủ động không chỉnh bảng đầu, lề hoặc khối ký; kiểm tra an toàn header/footer có thể bỏ qua đánh số trang. Đây là hạn chế thiết kế đã xác định, chưa xác định mã lỗi thực thi hay nhánh Word đã chọn.
+
+Cần progress.log mới nhất tại %LOCALAPPDATA%\\QuangNV\\ProgressPilot\\progress.log, đặc biệt NORMALIZE PROFILE READY, NORMALIZE UNDO, NORMALIZE STATUS hoặc NOT STARTED, để phân biệt preflight, nhận diện, lỗi trong nhánh, bỏ qua đánh số trang và Undo. R44 ưu tiên chuẩn hóa thực sự phần đầu biểu mẫu theo vùng đã nhận diện, bảo toàn mã mẫu/chỗ điền và đường kẻ; dùng nhật ký xác định lỗi trước khi đóng gói, bổ sung ca có/không mã mẫu và chạy lại, không suy đoán đã khắc phục. Không công khai tài liệu hoặc dữ liệu cá nhân. Chưa đổi mã, chưa tạo R44, R43-test1 là bộ cài mới nhất đã xác minh nhưng lỗi chuẩn hóa chưa nghiệm thu; giữ nguyên các điều kiện in giấy, V2 và OTA.
+
 ## R43-test1 · Xác minh kết quả Windows · 14/12/2026
 
 Nhận GUI_LAI_R43.zip, SHA-256 ef2fe80021d658606befb3379d165c4fecd91c90b814f6820580c4d9269e369d; CRC đạt. Đối chiếu 49 đầu vào với kit R43, 19 đầu ra với bảng băm, 8 thành phần VBA đọc lại với nguồn theo chuẩn so mã của trình build. Word báo COMPILE_COMMAND_DISABLED_AFTER_EXECUTE và QNV125_VBA_BUILD_PASS. C# x86/x64, HomeAudit, R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS đều đạt theo log; 6 cảnh báo CS0618. Chưa chạy chuẩn hóa thực tế.
