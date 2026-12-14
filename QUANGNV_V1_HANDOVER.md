@@ -1,8 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R39-build1
+# QuangNV Word Add-in V1 · 1.0.8 R39-build2
 
-Cập nhật ngày 14/12/2026. Đang chờ kiểm tra R39 trên Windows.
+Cập nhật ngày 14/12/2026. Đang chờ kết quả Windows của R39-build2.
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R39-build2 · 14/12/2026
+
+R39-build1 dừng ở bước 2/4 trên Windows. Nhật ký ghi 11 lỗi CS1504, cả 11 tệp đều có trong Bo_dich\\Home. Chưa chạy đến Word và chưa tạo bộ cài R39.
+
+Mốc riêng R39-build2 (`15a32a432c539e647742355311c7535927788b3e`) dùng đường dẫn tuyệt đối theo vị trí trình tạo, kiểm tra từng tệp trước khi gọi csc và đặt thư mục làm việc của csc tại thư mục mã Home. Gói QuangNV_R39_Build2_TEST.zip có đủ 36 tệp đầu vào khớp SHA-256. Chỉ Build39.cs thay đổi trong nhóm này. Giữ nguyên mã chức năng, VBA và từ điển. Đã đối chiếu 11 tên trong nhật ký và mô phỏng bốn đường dẫn Windows.
+
+Giải nén riêng, đóng Word, chạy TAO_R39.cmd và đối chiếu GUI_LAI_R39.zip mới. Chưa xác nhận biên dịch trên Windows, chưa in thật. EXE gần nhất đã kiểm tra vẫn là R38. Chưa có bản OTA.
+
+Đã đọc lại gói tạo TEST và QuangNV_R39_Build2_Source.zip. Kiểm tra git fsck, 55 thẻ nguồn gồm 7 mốc R39, tái tạo R38 và ZIP Build2 trùng từng byte. Chưa xác minh đầy đủ lịch sử cũ. Xem checkpoint để kiểm tra mã SHA-256.
 
 ## R39-build1 · 14/12/2026
 
@@ -111,7 +121,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R39-build1. Đối chiếu gói kiểm tra Windows và nghiệm thu 5 nhóm đã chốt. Giữ nguyên các chức năng khác.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R39-build2. Đối chiếu gói kiểm tra Windows và nghiệm thu 5 nhóm đã chốt. Giữ nguyên các chức năng khác.
 
 ## R35-test1 · 13/12/2026
 
