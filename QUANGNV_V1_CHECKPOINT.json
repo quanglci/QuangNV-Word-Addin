@@ -222,7 +222,7 @@
   },
   "r39_dev": {
     "parent": "R38-test1",
-    "status": "Đã nhận lệnh sửa 5 nhóm ngày 14/12/2026. Đang sửa mã nguồn, chưa có bộ cài R39.",
+    "status": "Đã sửa 5 nhóm ở mã nguồn. Đang chuẩn bị gói biên dịch và kiểm tra trên Windows.",
     "print": "R39-print1 965281a78da5aeb7a41dcc8ca024315c9853c58f",
     "scope": [
       "In thủ công một lần lật, đối chiếu tờ kéo trước",
@@ -230,6 +230,29 @@
       "TTYT chỉ tại cơ quan ban hành và UBND hai dòng",
       "Xóa màu đánh dấu toàn văn bản",
       "Tăng khả năng soát Offline"
-    ]
+    ],
+    "clear": "R39-clear1 42651a98283bd0c79db610f532c983df994f16bb",
+    "header": "R39-word1 95fdb38e90e2a8891b85ba0cb84084b5f8296986",
+    "offline": "R39-offline1 54ad0002d961e095bfffcf5f8c00185894f8bc2f",
+    "simulation": {
+      "vsec_exact": [
+        1604,
+        1608,
+        3341
+      ],
+      "vsec_position": [
+        1889,
+        1890,
+        3341
+      ],
+      "extra": [
+        183,
+        183
+      ],
+      "lost_across_20_groups": 0,
+      "added_rules": 15072,
+      "bytes": 2541168
+    },
+    "windows_build_verified": false
   }
 }
