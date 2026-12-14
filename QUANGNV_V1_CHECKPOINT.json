@@ -907,5 +907,21 @@
     "warning": "6 x CS0618 FormattedText",
     "signed": false,
     "ota": false
+  },
+  "r42_normalization_feedback_20261214": {
+    "status": "reported_and_structurally_inspected",
+    "base": "R42-test1",
+    "scope": "Achievement report: mixed header table and external title/subtitle, character rule, data tables and signature table",
+    "observations": {
+      "zip_crc_ok": true,
+      "protected": false,
+      "body_paragraphs": 36,
+      "tables": 5,
+      "sections": 1
+    },
+    "root_cause_confirmed": false,
+    "code_changed": false,
+    "acceptance": "One-click normalization, repeat stability, preserve content, tables and signatures, Undo, regression tests",
+    "handover_commit": "016d56979b33c12d18bfb5e7ccb48d2fce6fcf95"
   }
 }
