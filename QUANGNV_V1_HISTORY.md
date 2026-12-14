@@ -262,6 +262,10 @@ VSEC tăng từ 1.591 lên 1.595/3.341. Cả hai có 96/2.890 câu đối chứn
 
 Nhánh bảo toàn biểu mẫu hành chính trên nền R42-test1. Nguồn riêng `f20120a0800d44f036dab210bdaa4d798bacc400`, 71 thẻ; lưu và đọc lại nguồn cùng hai kit. Mô hình chọn cả hai báo cáo gốc, không chọn công văn đối chứng. Giữ bố cục gốc, định dạng thân bài an toàn. Chưa biên dịch hoặc thử trên Word; R42-test1 vẫn là EXE mới nhất đã xác minh. [Hồ sơ R43](QUANGNV_V1_HANDOVER.md) và checkpoint có SHA-256 và cách khôi phục. Chưa OTA, còn chờ nghiệm thu in giấy R42.
 
+## R43-test1 · 14/12/2026
+
+Kết quả Windows đạt, 49 đầu vào và 19 đầu ra khớp, 8 thành phần VBA đọc lại khớp mã nguồn, x86/x64 đạt theo log. Dựng lại EXE từ R42 và Installed43.dotm đúng SHA-256 Windows, chỉ mẫu đổi, 37 tài nguyên khác giữ nguyên. Nguồn riêng `7936e3e7468a6a61ce1dc5b01f016cfc97219f70`, 72 thẻ. Nguồn và EXE đã lưu và đọc lại. Chờ nghiệm thu chuẩn hóa trên Word và in giấy. Không OTA.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
