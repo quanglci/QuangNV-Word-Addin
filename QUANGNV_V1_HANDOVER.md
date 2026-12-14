@@ -1,8 +1,22 @@
-# QuangNV Word Add-in V1 · 1.0.8 R43-test1
+# QuangNV Word Add-in V1 · 1.0.8 R44-build1
 
-Cập nhật 14/12/2026. Đã xác minh kết quả biên dịch và dựng lại bộ cài Windows R43 trùng SHA-256. Chờ nghiệm thu chuẩn hóa biểu mẫu và in giấy.
+Cập nhật 14/12/2026. Đã sửa mã chuẩn hóa bố cục biểu mẫu, dựng và lưu gói tạo EXE TEST R44. R43-test1 vẫn là bộ cài Windows mới nhất đã xác minh; chờ biên dịch và nghiệm thu R44.
 
 [Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [32 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R44-build1 · Chuẩn hóa tại chỗ phần đầu biểu mẫu · 14/12/2026
+
+Nguồn riêng 72ffba0bf608312dc225f5599efeeab1a4c8d8cf, kế thừa R43-test1 7936e3e7468a6a61ce1dc5b01f016cfc97219f70. Nhật ký R43 xác nhận nhánh biểu mẫu thực thi nhưng không chỉnh phần đầu. R44 giữ bộ nhận diện R43 và thay xử lý định dạng: tách phạm vi từng dòng theo paragraph và Shift+Enter hiện có, chuẩn hóa tên cơ quan/quốc hiệu/tiêu ngữ/ngày theo cấu hình, giữ chữ và đường kẻ ký tự, thử sáu tỷ lệ cột với thống kê dòng Word và điểm phạt từ lẻ/không đo được. Không thu nhỏ cỡ chữ để ép dòng. Căn tiêu đề và trích yếu, dùng lại bộ cân dòng tiêu đề. Áp dụng lề A4 dọc nếu mọi hàng bảng khác vừa khổ dự kiến; giữ lề và cảnh báo nếu quá rộng hoặc không kiểm tra được. Không trực tiếp sửa bảng dữ liệu và ký. Có thể thay đổi phân trang khi chỉnh lề. Không tự tạo chữ đường kẻ còn thiếu hoặc khôi phục mã mẫu đã mất. Phân biệt Header/Footer không tồn tại với nội dung cần bảo toàn; kiểm tra trường PAGE và ẩn trang đầu, ghi trace đã xử lý/bỏ qua. Ghi R44_HEADER_BEGIN, R44_MARGINS_APPLIED/SKIPPED, R44_RULES_PRESERVED hoặc R44_RULE_CHECK, R44_HEADER_RATIO, R44_PAGE_FIELD_OK/SKIPPED_EXISTING_STORY, R44_FORM_TEXT_OK. Nếu không xác minh được bố cục, có cảnh báo; kiểm tra chữ và số bảng vẫn giữ. Không suy diễn nguyên nhân chính xác của thiếu số trang R43 từ log.
+
+Kiểm tra tĩnh xác nhận chỉ thay hàm định dạng biểu mẫu và điểm gọi trong Module1.bas; các module khác, Home và Ribbon trùng từng byte. Mô hình nhận diện R43: 6 ca tổng hợp, 11 ca đề mục, 3 báo cáo vào đúng nhánh, công văn đối chứng không vào. Mô hình độ rộng chữ Tinos (không phải Word): từ lẻ cuối dòng 0->0, 1->0, 1->0, phương án 50/50. Không khẳng định kết quả Word. 16.380 tổ hợp hướng và 5.070 trường hợp ghép mặt mô phỏng đạt. 73 thẻ, 32 ánh xạ EXE cũ; git fsck đạt; khôi phục bundle sạch và dựng lại cả hai kit trùng từng byte. Chưa biên dịch native, chưa kiểm thử Ctrl+Z, lần hai, số trang hay in giấy. Không OTA hoặc đổi V2.
+
+- QuangNV_R44_Source.zip — SHA-256 fc0ed0684223c2fe59790062b2182e5d05e1b37829acb26fa6a1fc489ec6a023; bundle SHA-256 2c9488ed5187a9a6bf3d1b647a8afd192e7c11cf110e724d9cb9f8cd467ee04f.
+- QuangNV_R44_Tao_EXE_TEST.zip — SHA-256 3ee20b5878d05c997f00d6c7767e061d5fd1d658bbc2b568f8bbc5ca9d961a29.
+- QuangNV_R44_Bien_dich.zip — SHA-256 11700f8b9da3fcc44a2cbcb5cb4bdf2d1e819072a54d57f56dd1688caa4f8eae.
+
+Cả ba lưu thư viện riêng, tải lại và so từng byte. Gói nguồn có bundle, EXE R43 và kit R43 đã xác minh để dựng lại R44; đầu vào cũ hơn nằm ở gói R43-test1 lưu riêng, các khoảng trống lịch sử vẫn còn. Không công khai tài liệu cá nhân.
+
+Windows: đóng Word, giải nén gói chính, chạy TAO_R44.cmd, cài EXE R44 ở thư mục kết quả, gửi GUI_LAI_R44.zip hoặc LOI_R44.zip/Start.txt nếu lỗi. Không chạy R43.exe nền. Thử bản sao báo cáo gốc, kiểm tra ngay lần đầu và lần hai, Ctrl+Z, số trang, cột, đường kẻ, bảng và chữ ký, công văn và văn bản Đảng. Giữ nghiệm thu in giấy R42. 
 
 ## R43-test1 · Nhật ký thực thi xác nhận giới hạn nhánh biểu mẫu · 14/12/2026
 
@@ -315,7 +329,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R43-test1 đã xác minh bộ cài; thử báo cáo gốc trên Word và nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R44-build1, nhận GUI_LAI_R44.zip và nghiệm thu báo cáo trên Word; R43-test1 vẫn là EXE mới nhất đã xác minh. Nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
 
 ## R35-test1 · 13/12/2026
 
