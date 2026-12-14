@@ -49,6 +49,23 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R38-dev1 | Thử ngữ cảnh mới, mất một đáp án XQuAD âm đầu. |
 | R38-dev2 | Giới hạn bảo vệ cụm từ, giữ đủ đáp án cũ trong 20 nhóm. |
 | R38-test1 | Dữ liệu dev2, thêm mô phỏng theo vị trí, kiểm tra và bàn giao. |
+| R39-print1 | In cùng khổ một tập, chọn tờ kéo trước theo trang. |
+| R39-clear1 | Xóa màu có dấu của QuangNV toàn văn bản. |
+| R39-word1 | Cân đối hai khối đầu văn bản, TTYT và UBND. |
+| R39-offline1 | Bổ sung quy tắc ngữ cảnh, gõ nhầm, kiểm tra 20 nhóm. |
+| R39-offline2 | Dò từ và cụm lặp riêng, chỉ đánh dấu. |
+| R39-build1 | Gói tạo TEST bằng Word Windows, chờ kiểm tra bản biên dịch. |
+
+## R39-build1 · 14/12/2026
+
+Đã nhận lệnh sửa 5 nhóm sau khi chủ dự án báo XONG. Tiếp tục từ mã riêng R39-build1 (`d9afd5906c7f956e68c39b224f70dbd79b18f9c8`). Bộ cài đã đối chiếu gần nhất là R38-test1. Gói tạo TEST trên Windows đã chuẩn bị, chưa có EXE R39 xác nhận, chưa nghiệm thu Word hay in thật. Không phát hành OTA.
+
+- In thủ công cả tập cùng khổ, một lần lật nếu khay đủ chỗ. Chọn theo tờ máy kéo trước kể cả máy lưu cấu hình. Với 11 trang dọc và ngang, giữ các cặp 1/2 đến 9/10 và 11/trắng. Cần tắt bỏ trang trắng và đảo thứ tự trên máy. Mô phỏng 3.840 tổ hợp và hai trường hợp cụ thể.
+- Bảng hành chính hai ô căn hai mép, đo lại dòng thực. Giữ tên đủ nếu vừa, rút gọn Trung tâm Y tế khu vực thành TTYT KHU VỰC trong tên cơ quan ban hành nếu cần, sau đó mới chia hai dòng. UBND có mẫu hai dòng. Không tự xóa đoạn cấp trên không xác định.
+- Xóa màu soát lỗi trên hai thẻ, chỉ xóa màu trùng dấu QuangNV còn nhận biết, kể cả nền xanh nhạt. Kiểm tra Ctrl+Z và màu tự tô khi thử thật.
+- Offline bổ sung 15.072 mục xét ngữ cảnh, gõ nhầm và bảo vệ. Giữ nguyên nội dung. Mô phỏng trên 20 nhóm không mất đáp án cũ. VSEC khớp 1.608/3.341 so với 1.604, cả hai còn 183 gợi ý ngoài đáp án. Mô phỏng chỉ vị trí có dò gần đúng đạt 1.890 so với 1.889. Dò lặp riêng phát hiện một cụm cần xem lại trên 2.890 câu đích. Không cộng các phép đo này với nhau.
+
+Gói riêng QuangNV_R39_Tao_bo_cai_TEST.zip dùng TAO_R39.cmd trên Windows có Word, biên dịch C# và VBA, kiểm tra mã đọc lại và tạo EXE riêng khi đủ điều kiện. Không đổi bảo mật, không tự cài. Cần đối chiếu GUI_LAI_R39.zip cùng bộ cài thực trước khi cập nhật sổ EXE. Giữ cấu hình và chức năng đã ổn định. Xem SHA-256, mã các thẻ và trạng thái ở checkpoint.
 
 ## R38-test1 · 14/12/2026
 
