@@ -58,6 +58,19 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R39-build2 | Sửa đường dẫn khi gọi csc sau 11 lỗi CS1504, chờ chạy lại trên Windows. |
 | R39-classic1 | Trở lại gói biên dịch nhỏ, nhận kết quả trong một ZIP. |
 | R39-classic2 | Kiểm tra ZIP nhận lại và chuẩn bị bước đóng gói EXE riêng. |
+| R39-test1 | Đã đối chiếu kết quả Word và C#, đóng gói và khôi phục EXE Universal TEST. |
+
+## R39-test1 · 14/12/2026
+
+Đã đóng gói riêng **QuangNV_Setup_1.0.8_R39_Universal_TEST.exe** (54.403.584 byte) từ kết quả biên dịch Word và C# của R39-classic1, bằng quy trình R39-classic2. Giữ nguyên mã chức năng. Đây là TEST chưa ký, chưa phát hành OTA. Các mục chờ ZIP dưới đây ghi lại lịch sử trước khi có kết quả này.
+
+- SHA-256 EXE `7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b`.
+- Thẻ nguồn riêng R39-test1 tại `3842fe917aa1ec0d8a9c8c8923675ced78b95a96`. Gói QuangNV_R39_TEST_Source.zip có SHA-256 `2268fed6a440922d74d85b0a79d6ab55e9b5fc658c8e43db577c6c461443519b`.
+- Đã đối chiếu 43 đầu vào, 17 mã băm đầu ra, 8 mô-đun VBA xuất lại và 5 biểu mẫu. Các tệp FRX chỉ khác thời điểm cập nhật. Nhật ký xác nhận biên dịch Word và kiểm tra COM. Bài tự kiểm tra x86 và x64 đều đạt, mỗi nền tảng có 6.000 kế hoạch in và 8.190 mẫu nạp giấy.
+- Kiểm đủ 38 thành phần của EXE. Giữ 35 thành phần của R38, thay QuangNV.Home.dll, QuangNV.dotm và vi_rules.tsv. Kiểm thử độc lập 3.840 trường hợp ghép mặt và hai mẫu cụ thể. Bộ quy tắc Offline có 78.807 dòng.
+- Đã đọc lại EXE và gói nguồn, kiểm SHA-256, git fsck, 58 thẻ có tệp nguồn và ánh xạ 28 bộ cài R14–R39. Tái tạo EXE khớp từng byte bằng nền R32, R38 và đầu ra biên dịch đã lưu. Xem restore.sh và R39/Release trong gói riêng. Chưa xác nhận đủ nguồn cho mọi phiên bản lịch sử.
+
+**Tiếp theo** — Nghiệm thu trên bản sao trong Word sau cài. Kiểm tra bảng tên cơ quan và quốc hiệu, UBND hai dòng, soát Offline, xóa màu có dấu của QuangNV trên cả tài liệu và in hai mặt thủ công. Với 11 trang cùng khổ, một trang mỗi mặt, nạp lại cả tập một lần và chọn đúng tờ máy kéo trước. Kiểm tra cặp 1/2 đến 9/10 và 11/trắng, kể cả các trang ngang xen dọc. Chưa có kết quả in giấy hay nghiệm thu Word 32/64 bit. Không thay đổi V2.
 
 ## R39-classic2 · 14/12/2026
 
