@@ -1,8 +1,22 @@
-# QuangNV Word Add-in V1 · 1.0.8 R42-test1
+# QuangNV Word Add-in V1 · 1.0.8 R43-build1
 
-Cập nhật ngày 14/12/2026. Đã xác minh bộ cài Windows R42 TEST. Chờ nghiệm thu hai mặt trang 9/10 trên giấy.
+Cập nhật ngày 14/12/2026. Đã sửa mã chuẩn hóa biểu mẫu, đóng gói gói tạo EXE TEST và lưu nguồn riêng. R42-test1 vẫn là bộ cài Windows mới nhất đã xác minh; chờ biên dịch R43 và nghiệm thu thực tế.
 
-[Lịch sử và cách khôi phục R11–R42](QUANGNV_V1_HISTORY.md) · [31 mã băm bộ cài R14–R42](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [31 mã băm bộ cài R14–R42](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R43-build1 · Bảo toàn báo cáo và biểu mẫu · 14/12/2026
+
+Nguồn riêng f20120a0800d44f036dab210bdaa4d798bacc400, kế thừa R42-test1 a40627b4f9f7f4af80958eddfbd8c9f343acb393. Khôi phục nguồn R42 từ kho riêng, kiểm SHA-256 và git fsck. Chỉ thêm nhánh VBA QNV43_FormPlan/QNV43_FormatForm vào giao dịch Undo đang có. Nhận diện biểu mẫu một section có bảng thể thức hai ô, tiêu đề ngoài bảng, đề mục và các bảng tiếp theo. Có hoặc không có mã mẫu; không có mã mẫu cần thêm bằng chứng cấu trúc. Loại trừ số văn bản, kính gửi và khối mở đầu lặp. Bỏ qua bước tái tạo đầu/cuối văn bản đối với nhánh này, giữ nguyên nội dung, ngắt dòng mềm, lề, bảng, tiêu đề, khối ký và định dạng có ý nghĩa. Căn trái đề mục, định dạng thân bài an toàn, số trang khi header/footer đủ điều kiện. So toàn bộ chữ và số bảng trước/sau. Đây là phương án bảo toàn cấu trúc gốc, chưa tự cân lại phần đầu hoặc sửa mọi thể thức vốn sai. Dùng bản gốc chưa chuẩn hóa, không phục hồi nội dung đã mất từ tệp sau chuẩn hóa.
+
+Mô hình OOXML độc lập: 6 ca nhận diện tổng hợp, 11 ca phân cấp, hai báo cáo gốc chọn đúng nhánh, một công văn đối chứng giữ nhánh cũ, một báo cáo đã bị sửa cũng được nhận diện nhưng không thể khôi phục chữ mất. Đây không phải chạy VBA trên Word. So byte toàn bộ Home/Ribbon; chạy lại 16.380 tổ hợp hướng in và 5.070 trường hợp ghép mặt. Nguồn mới 71 thẻ; 31 ánh xạ EXE cũ giữ nguyên. Gói tạo EXE dùng nền R42 đã xác minh và chỉ thay QuangNV.dotm, yêu cầu 37 tài nguyên còn lại khớp từng byte. Chưa biên dịch Windows, chưa có EXE R43, chưa xác nhận Undo, bố cục, lần chạy thứ hai hoặc in giấy. Không OTA, không thay đổi V2.
+
+- QuangNV_R43_Source.zip — SHA-256 3669523fbaf0eb7dfa81a3b6d9858c588bc16a95f1f59e5667fb32dd6c2932b4; bundle SHA-256 78688d058ec48f46d1b8a6b937440c83d59a3c6de984cb5c93dbba24334b159c.
+- QuangNV_R43_Tao_EXE_TEST.zip — SHA-256 0145d4c4071a19aed29ed83f49328005cc5995db27a43d543192f96a693d5f23.
+- QuangNV_R43_Bien_dich.zip — SHA-256 852f2c30d4ac755e229e9858b5c95c7744bd421c6b1e617043c7310fe5f16bd5.
+
+Cả ba gói đã lưu thư viện riêng, tải lại và so từng byte. Git bundle khôi phục sạch, fsck đạt, tái tạo cả hai kit trùng byte. Các khoảng trống nguồn lịch sử trước đây vẫn còn. Không lưu nội dung tài liệu cá nhân trong kho công khai hoặc gói nguồn.
+
+Trên Windows đóng Word, giải nén toàn bộ gói chính, chạy TAO_R43.cmd. Nếu thành công, cài QuangNV_Setup_1.0.8_R43_Universal_TEST.exe trong thư mục kết quả, gửi GUI_LAI_R43.zip. Nếu lỗi gửi LOI_R43.zip hoặc Start.txt. Không chạy R42.exe nền trong Bo_dich. Thử cả hai báo cáo gốc, bấm một lần, kiểm tra các thành phần giữ nguyên, Ctrl+Z, chạy lại, kiểm tra công văn và văn bản Đảng. Vẫn giữ điều kiện nghiệm thu cặp 9/10 R42 trên giấy.
 
 ## R42 · Đối chiếu trước/sau chuẩn hóa báo cáo thành tích · 14/12/2026
 
@@ -279,7 +293,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R42-test1. Kiểm tra nghiệm thu cặp 9/10 theo gáy trái và cả văn bản 11 trang trên giấy. Lưu nguồn và hồ sơ theo từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R43-build1; nhận GUI_LAI_R43.zip và thử báo cáo gốc trên Word. R42-test1 vẫn là EXE đã xác minh, chờ nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
 
 ## R35-test1 · 13/12/2026
 
