@@ -4,6 +4,10 @@ Cập nhật ngày 14/12/2026. Mốc tiếp theo là R39.
 
 [Lịch sử và cách khôi phục R11–R38](QUANGNV_V1_HISTORY.md) · [27 mã băm bộ cài R14–R38](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 đang phát triển · 14/12/2026
+
+Chủ dự án đã báo XONG và yêu cầu sửa cả 5 nhóm từ R38-test1. R39-print1 (`965281a78da5`) bỏ chia tập 50 tờ, chọn tờ kéo trước theo trang thực dù máy đã lưu chiều. R39-clear1 (`42651a98283b`) thêm Xóa màu soát lỗi ở cả hai thẻ, chỉ gỡ dấu QuangNV còn nhận dạng được, kể cả nền xanh nhạt và màu xanh lá. Chưa chạy Word hay in giấy. Bộ cài TEST gần nhất vẫn là R38. Đang kiểm tra bố cục quốc hiệu, tên cơ quan, UBND và dữ liệu Offline.
+
 ## R38-test1 · 14/12/2026
 
 Đã đóng gói bản TEST riêng từ R37-test1 qua R38-dev1 và R38-dev2. Chỉ cập nhật bảng Offline và phiên bản mẫu. VBA, Ribbon và 36 thành phần ngoài bảng và mẫu giữ nguyên. Nhánh Offline chỉ đánh dấu. Chưa nghiệm thu Word Windows 32/64 bit, chưa ký, không OTA. Ảnh ngày 14/12 không hiện phiên bản. R33 vẫn là mốc người dùng đã xác nhận thử.
