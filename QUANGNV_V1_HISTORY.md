@@ -270,6 +270,10 @@ Kết quả Windows đạt, 49 đầu vào và 19 đầu ra khớp, 8 thành ph�
 
 Sửa trực tiếp bố cục biểu mẫu đã nhận diện: từng dòng trong bảng, sáu tỷ lệ cột, lề an toàn, tiêu đề và kiểm tra trường PAGE. Giữ chữ, đường kẻ hiện có, bảng số liệu và bảng ký; cảnh báo trường hợp chưa xác minh, không khôi phục chữ đã mất. Nguồn riêng `72ffba0bf608312dc225f5599efeeab1a4c8d8cf`, 73 thẻ; cả ba gói đã lưu, đọc lại và dựng kit trùng byte. Kiểm tra mô hình đạt; Word Windows chưa biên dịch hoặc nghiệm thu. R43-test1 vẫn là EXE đã xác minh. Chưa OTA; in giấy còn chờ.
 
+## R44-test1 · 14/12/2026
+
+Kết quả Windows đạt theo log, 49 đầu vào, 19 đầu ra và 8 thành phần VBA đối chiếu khớp. EXE tái tạo đúng SHA-256 Windows; 37/38 tài nguyên giữ nguyên so với R43. Nguồn riêng `104a33b397c8d40b2737ad9d09052972e0409711`, 74 thẻ, 33 ánh xạ EXE. Nguồn và EXE đã lưu và tải lại trùng byte; khôi phục bundle và tái tạo EXE đạt. Chờ nghiệm thu chuẩn hóa Word và in giấy; không OTA.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
