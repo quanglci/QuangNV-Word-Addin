@@ -18,9 +18,9 @@
     "scope": "V1_ONLY",
     "trigger": "Immediately after each substantive change or result, including unfinished work. Check for outstanding changes before ending each turn.",
     "public": "GitHub V1 handover and checkpoint",
-    "private": "Versioned source snapshots and diffs, test evidence, available builds and SHA-256 hashes",
+    "private": "Google Drive QuangNV_V1. Versioned source, build inputs, handover copies, test evidence and installers.",
     "confirmation_required": false,
-    "verification": "Read back saved records, report commit and any unsaved items. Retain prior milestones.",
+    "verification": "Verify Google Drive file hashes and record links and SHA-256 in GitHub. Verify the resulting GitHub commit.",
     "source_coverage": {
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
@@ -1368,5 +1368,60 @@
       "Uninstall from Control Panel, reopen Word, verify Ribbon is absent, then reinstall.",
       "Resume R46 native formatting acceptance separately on a copy of the achievement report."
     ]
+  },
+  "storage": {
+    "effective_date": "2026-12-14",
+    "primary": "Google Drive",
+    "github_role": "Handover, checkpoints, history, checksums and references",
+    "folder": {
+      "id": "1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS",
+      "url": "https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS"
+    },
+    "archive_index": "QUANGNV_PROJECT_ARCHIVES.md",
+    "r46": {
+      "folder": "https://drive.google.com/drive/folders/1jJdy0XefLWAE9xFLMzZuCR4FL2c0pJZN",
+      "source": {
+        "id": "1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab",
+        "url": "https://drive.google.com/file/d/1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab/view?usp=drivesdk",
+        "name": "QuangNV_R46_Source.zip",
+        "bytes": 103494900,
+        "sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c"
+      },
+      "build_kit": {
+        "id": "177r_LcAmZocubOp4V9L2KgcI7O5R6mvY",
+        "url": "https://drive.google.com/file/d/177r_LcAmZocubOp4V9L2KgcI7O5R6mvY/view?usp=drivesdk",
+        "name": "QuangNV_R46_Tao_EXE_TEST.zip",
+        "bytes": 36254231,
+        "sha256": "338caf9f512149d0f2368cea50d7b4f4c093ba5290999077f001e04a414f584d"
+      }
+    },
+    "r47": {
+      "folder": "https://drive.google.com/drive/folders/1iEDwSBlQE56ZV2l_Hwe3ezWRwtCkfKKN",
+      "installer": {
+        "id": "1aafe078ThCL-1eV2HoDi1ccWNHen9I48",
+        "url": "https://drive.google.com/file/d/1aafe078ThCL-1eV2HoDi1ccWNHen9I48/view?usp=drivesdk",
+        "name": "QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe",
+        "bytes": 60806656,
+        "sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c"
+      },
+      "source_parts": [
+        {
+          "id": "1dGSyG34JGJSW2TyeLcn2MJaVgY26_aMf",
+          "url": "https://drive.google.com/file/d/1dGSyG34JGJSW2TyeLcn2MJaVgY26_aMf/view?usp=drivesdk",
+          "name": "QuangNV_V1_ControlPanel_Source.zip.part00",
+          "bytes": 67108864,
+          "sha256": "848aadbec6bce46ebdc7ac3429ca39ce0a1713c0f5e736d013d346d3d1ad2d7a"
+        },
+        {
+          "id": "10Ex3UYkC6h2_tjyxycWx2KeGM7uwpFsH",
+          "url": "https://drive.google.com/file/d/10Ex3UYkC6h2_tjyxycWx2KeGM7uwpFsH/view?usp=drivesdk",
+          "name": "QuangNV_V1_ControlPanel_Source.zip.part01",
+          "bytes": 58831227,
+          "sha256": "81677a0974211550199216acc512b25a02e8356e0372afe29b9fffe12abe25b4"
+        }
+      ],
+      "source_reassembled_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
+      "verified_original_reassembly": true
+    }
   }
 }

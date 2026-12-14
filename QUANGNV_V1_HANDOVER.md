@@ -4,6 +4,21 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## Lưu trữ dự án trên Google Drive · 14/12/2026
+
+Theo yêu cầu của chủ dự án, Google Drive là nơi lưu chính cho 100% tệp dự án. Với mỗi mốc V1, lưu mã nguồn, cấu hình và đầu vào dựng, kết quả kiểm thử, hồ sơ bàn giao và bộ cài nếu có tại [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). GitHub giữ sổ bàn giao, checkpoint, lịch sử, mã SHA-256 và đường dẫn Drive. Kiểm tra lại tệp đã tải lên trước khi đánh dấu mốc đã lưu. Áp dụng quy ước này từ 14/12/2026.
+
+- **R46-build1** lưu [QuangNV_R46_Source.zip](https://drive.google.com/file/d/1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab/view?usp=drivesdk) và [QuangNV_R46_Tao_EXE_TEST.zip](https://drive.google.com/file/d/177r_LcAmZocubOp4V9L2KgcI7O5R6mvY/view?usp=drivesdk). Drive xác nhận SHA-256 đúng với hồ sơ R46. [Thư mục R46](https://drive.google.com/drive/folders/1jJdy0XefLWAE9xFLMzZuCR4FL2c0pJZN)
+- **R47-setup1** lưu [QuangNV_V1_Setup_ControlPanel_1.0.8_TEST.exe](https://drive.google.com/file/d/1aafe078ThCL-1eV2HoDi1ccWNHen9I48/view?usp=drivesdk) và gói nguồn theo hai phần [QuangNV_V1_ControlPanel_Source.zip.part00](https://drive.google.com/file/d/1dGSyG34JGJSW2TyeLcn2MJaVgY26_aMf/view?usp=drivesdk), [QuangNV_V1_ControlPanel_Source.zip.part01](https://drive.google.com/file/d/10Ex3UYkC6h2_tjyxycWx2KeGM7uwpFsH/view?usp=drivesdk). Drive xác nhận SHA-256 của EXE và cả hai phần. Ghép hai phần theo thứ tự 00 rồi 01 tạo lại ZIP có SHA-256 `f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6`. [Thư mục R47](https://drive.google.com/drive/folders/1iEDwSBlQE56ZV2l_Hwe3ezWRwtCkfKKN)
+
+Để khôi phục gói nguồn R47 trên Windows, tải cả hai phần về cùng thư mục rồi chạy lệnh sau trong Command Prompt.
+
+```cmd
+copy /b "QuangNV_V1_ControlPanel_Source.zip.part00"+"QuangNV_V1_ControlPanel_Source.zip.part01" "QuangNV_V1_ControlPanel_Source.zip"
+```
+
+[Chỉ mục lưu trữ V1 và V2](QUANGNV_PROJECT_ARCHIVES.md)
+
 ## Mốc dừng V1 · 14/12/2026
 
 - Bộ cài dừng ở **R47-setup1 TEST**. Dùng một EXE để cài hoặc thêm mục gỡ cho V1 đã có hồ sơ hợp lệ. Khi gỡ, đóng Word rồi chọn **QuangNV Word Add-in V1 → Uninstall** trong **Control Panel → Programs and Features**. Windows tự gọi trình gỡ đã được cài cùng V1.
@@ -410,7 +425,7 @@ R37 ưu tiên kiểm tra Word 32/64 bit trên bản sao, bảng, màu và hoàn 
 Áp dụng cho mọi lượt làm việc được giao của V1. Ngay khi có thay đổi đáng kể hoặc kết quả mới, kể cả khi đang làm dở, lưu mốc ngay. Trước khi kết thúc lượt, rà lại và lưu phần phát sinh. Không chờ nhắc, xin xác nhận riêng hay đợi đến khi có bộ cài.
 
 - Cập nhật sổ bàn giao và checkpoint V1 trên GitHub. Ghi ngày, phiên bản nền, thay đổi, kết quả đã kiểm chứng, phần chưa thử, vướng mắc và bước tiếp theo. Giữ lịch sử từng mốc.
-- Khi mã nguồn thay đổi, lưu bản nguồn tích lũy và phần thay đổi vào kho riêng của V1. Lưu kèm kết quả kiểm thử, bộ cài nếu có và SHA-256. Không công khai dữ liệu riêng.
+- Khi mã nguồn thay đổi, lưu bản nguồn tích lũy và phần thay đổi vào thư mục Google Drive riêng QuangNV_V1. Lưu kèm kết quả kiểm thử, bộ cài nếu có và SHA-256. Không công khai dữ liệu riêng.
 - Đọc lại bản đã lưu để xác minh. Khi báo tiến độ, dẫn liên kết commit và nêu rõ phần còn thiếu nếu lưu chưa thành công. Không tạo bản trùng khi không có tiến triển.
 
 Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm vi công việc, trạng thái tạm dừng và điều kiện phát hành hiện hành.
