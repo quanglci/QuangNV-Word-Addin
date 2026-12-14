@@ -1,8 +1,20 @@
-# QuangNV Word Add-in V1 · 1.0.8 R45-test1
+# QuangNV Word Add-in V1 · 1.0.8 R46-build1
 
-Cập nhật 14/12/2026. R45-build2 đã biên dịch Windows thành công; bộ cài tái tạo khớp SHA-256. Chờ nghiệm thu chuẩn hóa báo cáo trên Word và in giấy.
+Cập nhật 14/12/2026. Đã lưu nguồn và bộ dựng R46. Chờ kiểm thử trên Word Windows. EXE đã xác minh gần nhất là R45-test1.
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R46-build1 · Chuẩn hóa thích ứng · 14/12/2026
+
+Đã triển khai từ R45-test1. Trong nhánh báo cáo, nhận diện tiêu đề dù lệch căn khi có đủ cấu trúc, xét lề theo hồ sơ đang chọn, kiểm từng bảng và đo lại sau khi co. Nếu phải thu hẹp vùng chữ nhưng có bảng chưa đo được, giữ lề ngang và ghi số bảng. Kiểm trường PAGE trong các đầu/chân trang đang sử dụng và số hiển thị ở trang vật lý thứ hai. Áp dụng quy tắc V1 cho dòng cơ quan ban hành, gồm thu gọn tiền tố tên cơ quan y tế khi xuống dòng, giữ phần địa danh, kiểm toàn văn theo phép sửa được phép và cân lại hai cột. Có nhật ký riêng normalize-r46.log.
+
+Kiểm tra tại mốc này: đối chiếu cấu trúc DOCX được cung cấp, 49 đầu vào của bộ dựng, 44 đầu vào chung trùng từng byte, VBA ngoài phần nhận diện và định dạng biểu mẫu trùng R45. Chạy lại 16.380 trường hợp hướng giấy và 5.070 trường hợp thứ tự in mô phỏng. Khôi phục nguồn tích lũy, git fsck đạt, 78 thẻ, dựng lại ZIP trùng từng byte. Đã đối chiếu lại hai gói lưu riêng bằng SHA-256. Phần mã nguồn mới có một thẻ R46-build1, kế thừa toàn bộ lịch sử nguồn đã lưu của R45. Các khoảng trống lịch sử trong hồ sơ cũ vẫn còn.
+
+- Nguồn riêng `1bfa58b6cf2a30e667175de753cca41f111e3ae6`. QuangNV_R46_Source.zip — `9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c`.
+- Bundle tích lũy — `a98a636240f04eb3c4d3f94e013c868aacb7180dde2ed2b4070eb645ff55fc61`.
+- QuangNV_R46_Tao_EXE_TEST.zip — `338caf9f512149d0f2368cea50d7b4f4c093ba5290999077f001e04a414f584d`.
+
+Chờ Word Windows. Giải nén gói dựng, đóng Word, chạy TAO_R46.cmd, chọn báo cáo nhiều trang đã dùng để thử. Bộ dựng chạy đường gọi chuẩn hóa của Ribbon trên hai bản sao, gồm ca lề sai, thiếu PAGE, tên cơ quan dài, chạy lại và Undo/Redo. Chỉ tạo EXE TEST khi các điều kiện kiểm tra đạt. Gửi lại GUI_LAI_R46.zip hoặc LOI_R46.zip. Chưa biên dịch hoặc nghiệm thu R46 trên Word, chưa có EXE R46. EXE V1 đã đối chiếu gần nhất là R45-test1. Chưa phát hành OTA.
 
 ## R46 · Đối chiếu đầu vào · 14/12/2026
 
@@ -385,7 +397,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R44-build1, nhận GUI_LAI_R44.zip và nghiệm thu báo cáo trên Word; R43-test1 vẫn là EXE mới nhất đã xác minh. Nghiệm thu cặp 9/10 trên giấy. Lưu nguồn và hồ sơ từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R46-build1, nhận GUI_LAI_R46.zip hoặc LOI_R46.zip, đối chiếu kết quả Word trước khi ghi nhận mốc TEST. Lưu mã nguồn và hồ sơ từng mốc.
 
 ## R35-test1 · 13/12/2026
 

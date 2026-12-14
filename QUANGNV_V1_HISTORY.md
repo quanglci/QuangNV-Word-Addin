@@ -286,6 +286,10 @@ R45-build1 import 8 VBA thành phần nhưng Compile không xác minh được. 
 
 Build2 biên dịch Windows thành công theo log. 49 đầu vào, 19 đầu ra và 8 thành phần VBA đối chiếu khớp. EXE tái tạo trùng SHA-256, 37/38 tài nguyên giữ nguyên từ R44. Nguồn riêng `f3c412511e24a422303bfbe7f660bb02615addd6`, 77 thẻ, 34 ánh xạ EXE. Nguồn và EXE lưu riêng, đọc lại đúng mã băm. Chờ nghiệm thu thực tế chuẩn hóa và in giấy. Không OTA.
 
+## R46-build1 · 14/12/2026
+
+Đã lưu mốc khảo sát và bản nguồn triển khai trên nền R45-test1. Nguồn riêng `1bfa58b6cf2a30e667175de753cca41f111e3ae6`, 78 thẻ. Đối chiếu 49 đầu vào bộ dựng, dựng lại ZIP trùng byte. Đã bổ sung kiểm thử Word trên bản sao báo cáo trước đóng gói, chờ kết quả Windows. Chưa có EXE R46. Xem mã băm và quy trình trong hồ sơ V1 hiện hành.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.

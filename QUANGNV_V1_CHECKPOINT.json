@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R45-test1",
-  "parent": "R45-build2",
-  "last_completed": "R45-test1: Windows compilation verified from logs, source readback and byte-identical installer reconstruction, archive and EXE readback matched.",
+  "active_v1_development_base": "R46-build1",
+  "parent": "R45-test1",
+  "last_completed": "R46-build1: adaptive report source and Windows build kit restored and verified. Microsoft Word build and runtime results pending.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Test original achievement reports on Word once and repeat, Ctrl+Z, margins, page field from page 2, content and signatures, ordinary and Party documents. If warning return updated progress.log and DOCX. Physical duplex pending.",
+  "next": "Run TAO_R46.cmd on Windows and select the original multipage report. Verify native compilation and runtime checks on original-like and perturbed disposable copies. Receive GUI_LAI_R46.zip or LOI_R46.zip; retain R45-test1 as latest verified installer until R46 succeeds.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3",
-  "private_bundle_sha256": "6371b94232855325e75735289d2a641fbfdc5f708d38fb54d1f1c6fba4c17be5",
+  "installer_sha256": null,
+  "private_bundle_sha256": "a98a636240f04eb3c4d3f94e013c868aacb7180dde2ed2b4070eb645ff55fc61",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R45_TEST_Source.zip",
-  "archive_sha256": "004ae9c25d092a0e0b2c4812f7edcc34f5697eba1d07ab60d72e239f2c7c0127",
+  "archive": "QuangNV_R46_Source.zip",
+  "archive_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
   "new_source_tags": [
-    "R45-test1"
+    "R46-build1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -1242,5 +1242,38 @@
     "tables": 5,
     "existing_page_field": true,
     "needs_word_runtime": true
+  },
+  "r45_test_snapshot": {
+    "source_tag": "R45-test1",
+    "source_commit": "f3c412511e24a422303bfbe7f660bb02615addd6",
+    "source_archive": "QuangNV_R45_TEST_Source.zip",
+    "sha256": "004ae9c25d092a0e0b2c4812f7edcc34f5697eba1d07ab60d72e239f2c7c0127",
+    "bundle_sha256": "6371b94232855325e75735289d2a641fbfdc5f708d38fb54d1f1c6fba4c17be5",
+    "verified_installer": {
+      "version": "R45-test1",
+      "name": "QuangNV_Setup_1.0.8_R45_Universal_TEST.exe",
+      "bytes": 60600832,
+      "sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3"
+    }
+  },
+  "r46_build1": {
+    "date": "2026-12-14",
+    "source_parent": "f3c412511e24a422303bfbe7f660bb02615addd6",
+    "source_commit": "1bfa58b6cf2a30e667175de753cca41f111e3ae6",
+    "source_tag": "R46-build1",
+    "source_archive": "QuangNV_R46_Source.zip",
+    "source_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
+    "bundle_sha256": "a98a636240f04eb3c4d3f94e013c868aacb7180dde2ed2b4070eb645ff55fc61",
+    "kit": "QuangNV_R46_Tao_EXE_TEST.zip",
+    "kit_sha256": "338caf9f512149d0f2368cea50d7b4f4c093ba5290999077f001e04a414f584d",
+    "verified_input_count": 49,
+    "unchanged_build_inputs": 44,
+    "source_tags": 78,
+    "restored_kit_byte_identical": true,
+    "git_fsck": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "field_test": false
   }
 }
