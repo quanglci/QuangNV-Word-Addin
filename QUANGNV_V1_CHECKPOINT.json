@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R41-build1",
-  "parent": "R41-print1",
-  "last_completed": "Đã kiểm tra ZIP Windows và dựng lại EXE R41 trùng SHA-256. Chờ hoàn tất kiểm tra gói lưu nguồn R41-test1.",
+  "active_v1_development_base": "R41-test1",
+  "parent": "R41-build1",
+  "last_completed": "R41-test1 · bộ cài và nguồn trùng bản Windows, đã đọc lại.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Kiểm tra khôi phục nguồn R41-test1 và lưu kết quả. Thử in giấy 5, 11, 12 trang.",
+  "next": "Sửa chiều mặt sau của cặp trang ngang trong tài liệu xen hướng và đóng gói lại.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
-  "private_bundle_sha256": "453f924fc2f4c6eb404d81acafbb4cff0b4d4409872d674b339265f706a7fc38",
+  "installer_sha256": "2624d31feceaa9902881a8fe46f69219d20f46d814eed9f9edf50d6e527646fd",
+  "private_bundle_sha256": "72e2566c26e269d1140adc3d98779c581c60fcedaec463172f59609f5e3af9bb",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,11 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R41_Source.zip",
-  "archive_sha256": "e8f35424d4809ba120d3e373f6720776593c8463d6bbf3a61068a90871f6efd1",
+  "archive": "QuangNV_R41_TEST_Source.zip",
+  "archive_sha256": "f65f456cebb0fb7f0216f90bda3c46c8d8a2f05e7fbb704ed5124b32b6ecc488",
   "new_source_tags": [
-    "R41-print1",
-    "R41-build1"
+    "R41-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -321,10 +320,10 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R40-test1",
-    "name": "QuangNV_Setup_1.0.8_R40_Universal_TEST.exe",
-    "sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
-    "bytes": 54477312
+    "version": "R41-test1",
+    "name": "QuangNV_Setup_1.0.8_R41_Universal_TEST.exe",
+    "bytes": 54480384,
+    "sha256": "2624d31feceaa9902881a8fe46f69219d20f46d814eed9f9edf50d6e527646fd"
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -790,5 +789,25 @@
       "R40-test1"
     ],
     "installer_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1"
+  },
+  "r41_build1_snapshot": {
+    "archive": "QuangNV_R41_Source.zip",
+    "sha256": "e8f35424d4809ba120d3e373f6720776593c8463d6bbf3a61068a90871f6efd1",
+    "tags": [
+      "R41-print1",
+      "R41-build1"
+    ]
+  },
+  "r41_verified": {
+    "tag": "R41-test1",
+    "commit": "e59e18ff9fdc2ef3fb7036f658ccac7f50755669",
+    "resources": 38,
+    "unchanged_from_r40": 36,
+    "source_tags": 67,
+    "installer_mappings": 30,
+    "win_x86_x64": true,
+    "restored": true,
+    "readback": true,
+    "field_report": "Khi in thủ công theo phản hồi mới, trang 10 bị ngược chiều so với 9 và 11."
   }
 }
