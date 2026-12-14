@@ -6,9 +6,9 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R40-proof1",
-  "parent": "R40-word1",
-  "last_completed": "R40-proof1 · 79.724 quy tắc Offline. So sánh mô phỏng VSEC đạt 1.613 so với 1.608, phụ âm 681 so với 605. Bổ sung kiểm tra ngữ cảnh từng chỗ lặp cho cặp đã được AI xác minh.",
+  "active_v1_development_base": "R40-build1",
+  "parent": "R40-proof1",
+  "last_completed": "R40-build1 · Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
@@ -59,7 +59,8 @@
   "new_source_tags": [
     "R40-ui1",
     "R40-word1",
-    "R40-proof1"
+    "R40-proof1",
+    "R40-build1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -541,6 +542,11 @@
         "tag": "R40-proof1",
         "commit": "7f42279a56f5e57af4effab9536a80e5d6524d01",
         "note": "79.724 quy tắc Offline. So sánh mô phỏng VSEC đạt 1.613 so với 1.608, phụ âm 681 so với 605. Bổ sung kiểm tra ngữ cảnh từng chỗ lặp cho cặp đã được AI xác minh."
+      },
+      {
+        "tag": "R40-build1",
+        "commit": "9cb69ec3286da87d1354a91cf1721feb24ca3c47",
+        "note": "Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật."
       }
     ],
     "native_verified": false
