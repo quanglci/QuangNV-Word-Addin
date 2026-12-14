@@ -142,5 +142,16 @@
     "blue": 33,
     "green": 0,
     "observed": "Both omissions and false positives. No exact ground truth. No source document or user text used for training."
+  },
+  "r38_dev1": {
+    "source": "6e57b1b4df4b3b1722274817bf5290fef2e9ec51",
+    "parent": "R37-test1",
+    "status": "experimental hold, one XQuAD sound regression, awaiting cumulative archive",
+    "health": [
+      32,
+      35,
+      42
+    ],
+    "vsec": 1604
   }
 }
