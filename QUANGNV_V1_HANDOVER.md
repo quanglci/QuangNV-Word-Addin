@@ -1,8 +1,20 @@
-# QuangNV Word Add-in V1 · 1.0.8 R45-build1
+# QuangNV Word Add-in V1 · 1.0.8 R45-build2
 
-Cập nhật 14/12/2026. R44 chưa nghiệm thu vì cảnh báo bỏ qua lề và số trang. Đã sửa hai điều kiện bảo toàn quá rộng, dựng và lưu gói tạo EXE R45; R44-test1 vẫn là EXE mới nhất đã xác minh. Chờ biên dịch và thử Word.
+Cập nhật 14/12/2026. R45-build1 dừng ở xác minh Compile VBA. Đã sửa lỗi tên dành riêng, bổ sung chẩn đoán và lưu gói R45-build2. R44-test1 vẫn là EXE mới nhất đã xác minh; chưa nghiệm thu chuẩn hóa.
 
-[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [33 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [33 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R45-build2 · Sửa lỗi biên dịch · 14/12/2026
+
+LOI_R45.zip SHA-256 6af5e6770e8abc8ba84f7226f9a11b87b98cfa752e3bb61389d1f4e2f34ce75a, ZIP có Build.log, Start.txt, Inputs.txt, KetQua.txt. Đã nhập 8 thành phần VBA, lưu candidate, reference VBA/Word/stdole/Office/MSForms không báo hỏng. Compile không xác minh được, cscript trả lỗi; chưa đóng gói EXE. Nhật ký không chứa thông báo gốc của trình biên dịch. Phân tích tĩnh xác định QNV45_TablePlan khai báo và dùng biến scale, trùng reserved-name Scale theo đặc tả MS-VBAL. R45-build2 đổi thành fitRatio trong khai báo và tất cả nơi sử dụng, không đổi phép tính. Chưa xác nhận đây là lỗi duy nhất bằng Word. Build.vbs bổ sung thu thập vị trí code pane của đúng project candidate khi compile lỗi; vẫn dừng nếu compile không xác minh, không bỏ qua lỗi hoặc đổi bảo mật. C# build chỉ đổi nhãn build2; thuật toán in, Ribbon, AI, Offline giữ nguyên. Thêm kiểm tra tĩnh tên biến trong mô hình; 7 ca bảng, 10 ca stories, 6 guard, 11 heading, 16.380 orientation và 5.070 mô hình ghép mặt đạt. Hai báo cáo đối chiếu mô hình co bảng đạt; không phải Word native.
+
+Nguồn riêng b80be51c0463ad9e6bf16e8eb74bbe6003b3b815, kế thừa R45-build1 88a9c75603911fde4466d2c63a83ecb8871d2c77. 76 thẻ, 33 ánh xạ EXE cũ; git fsck, clone bundle, dựng lại kit và đọc lại cả ba file thư viện trùng byte. R45-build1 giữ riêng.
+- QuangNV_R45_Build2_Source.zip: SHA-256 961c6e7406275f37a77ed9138d36580b31436af03de78b3d11a1274db6b82689
+- bundle: SHA-256 559c09bf0ca5977e75967b3f63895411fda21d34e349011ae50af6d0a1d63184
+- QuangNV_R45_Build2_Tao_EXE_TEST.zip: SHA-256 939a5e0ab9159c53ea17a564a781eb574a67f8ce0d9b39fd1b2702f848d38678
+- QuangNV_R45_Build2_Bien_dich.zip: SHA-256 ff81de7ff6c15f6767379c584020cb69b0692c12b9143ddc09e43cda285795f4
+
+Đóng Word (đóng candidate lỗi không lưu nếu đang mở), giải nén ZIP build2 vào thư mục mới, chạy TAO_R45.cmd. Khi thành công gửi GUI_LAI_R45.zip; nếu lỗi gửi LOI_R45.zip và ảnh lỗi Compile cùng dòng code chọn. EXE vẫn mang tên R45 vì build1 chưa có EXE. Chưa xác nhận compile, runtime, Undo hay in giấy; không OTA, không đổi V2. Không công khai log thô.
 
 ## R45-build1 · Xử lý bảng vượt lề và vùng số trang · 14/12/2026
 
