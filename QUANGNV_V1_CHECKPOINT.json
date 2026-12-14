@@ -281,7 +281,22 @@
       "kit_input_hashes": 36,
       "identical_inputs": 35
     },
-    "actual_printer_tested": false
+    "actual_printer_tested": false,
+    "patch_from_build1": {
+      "name": "R39_Build2_Patch.zip",
+      "sha256": "56d5118984ce28ef00e0178e22d913bec3d7f68195626c46ca6a0960b3b90a90",
+      "bytes": 7918,
+      "files": [
+        "Bo_dich/Build39.cs",
+        "Bo_dich/SHA256SUMS",
+        "DOC_TRUOC.txt",
+        "TAO_R39.cmd"
+      ],
+      "source_commit": "15a32a432c539e647742355311c7535927788b3e",
+      "matched_files_after_overlay": 39,
+      "checked_inputs": 36,
+      "version_change": false
+    }
   },
   "r38_snapshot": {
     "active_v1_development_base": "R38-test1",
