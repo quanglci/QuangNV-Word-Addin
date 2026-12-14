@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R45-build2",
-  "parent": "R45-build1",
-  "last_completed": "R45-build2: reserved VBA name Scale renamed fitRatio; compile diagnostic and kits saved/read back; native pending.",
+  "active_v1_development_base": "R45-test1",
+  "parent": "R45-build2",
+  "last_completed": "R45-test1: Windows compilation verified from logs, source readback and byte-identical installer reconstruction, archive and EXE readback matched.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R45.cmd from new Build2 kit; return GUI_LAI_R45.zip or LOI_R45.zip plus screenshot of compiler error and selected line. Word runtime/physical print pending.",
+  "next": "Test original achievement reports on Word once and repeat, Ctrl+Z, margins, page field from page 2, content and signatures, ordinary and Party documents. If warning return updated progress.log and DOCX. Physical duplex pending.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain. R45-build1: 75 source tags and 33 earlier installer mappings, all three private files read back; restored bundle regenerates kits; native compile pending, historical gaps remain. R45-build2: preserve failed R45-build1, 76 source tags, 33 installer mappings, both kits and source read back. Native compile pending."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain. R45-build1: 75 source tags and 33 earlier installer mappings, all three private files read back; restored bundle regenerates kits; native compile pending, historical gaps remain. R45-build2: preserve failed R45-build1, 76 source tags, 33 installer mappings, both kits and source read back. Native compile pending. R45-test1: 77 source tags including failed R45-build1, 34 installer mappings pending index write; source and reconstructed EXE read back matched. Historical gaps remain."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": null,
-  "private_bundle_sha256": "559c09bf0ca5977e75967b3f63895411fda21d34e349011ae50af6d0a1d63184",
+  "installer_sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3",
+  "private_bundle_sha256": "6371b94232855325e75735289d2a641fbfdc5f708d38fb54d1f1c6fba4c17be5",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R45_Build2_Source.zip",
-  "archive_sha256": "961c6e7406275f37a77ed9138d36580b31436af03de78b3d11a1274db6b82689",
+  "archive": "QuangNV_R45_TEST_Source.zip",
+  "archive_sha256": "004ae9c25d092a0e0b2c4812f7edcc34f5697eba1d07ab60d72e239f2c7c0127",
   "new_source_tags": [
-    "R45-build2"
+    "R45-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -320,10 +320,10 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R44-test1",
-    "name": "QuangNV_Setup_1.0.8_R44_Universal_TEST.exe",
-    "bytes": 58547712,
-    "sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602"
+    "version": "R45-test1",
+    "name": "QuangNV_Setup_1.0.8_R45_Universal_TEST.exe",
+    "bytes": 60600832,
+    "sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3"
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -1199,5 +1199,40 @@
     "word_runtime_tested": false,
     "limitations": "Reserved name identified statically; exact native error missing, further compile errors possible. R44 latest verified EXE.",
     "handover_commit": "615b379669897040535baf8a269bf8309a52b573"
+  },
+  "r45_build2_snapshot": {
+    "active_v1_development_base": "R45-build2",
+    "parent": "R45-build1",
+    "archive": "QuangNV_R45_Build2_Source.zip",
+    "archive_sha256": "961c6e7406275f37a77ed9138d36580b31436af03de78b3d11a1274db6b82689",
+    "private_bundle_sha256": "559c09bf0ca5977e75967b3f63895411fda21d34e349011ae50af6d0a1d63184",
+    "last_completed": "R45-build2: reserved VBA name Scale renamed fitRatio; compile diagnostic and kits saved/read back; native pending."
+  },
+  "r45_verified": {
+    "source_commit": "f3c412511e24a422303bfbe7f660bb02615addd6",
+    "zip_sha256": "47ded456924167c11cc5a4518a2730ba858e6c3bdb6c16ac2c1af0fb96ac7b24",
+    "inputs": 49,
+    "outputs": 19,
+    "modules": 8,
+    "resources": 38,
+    "unchanged_from_r44": 37,
+    "changed": [
+      "word_startup/QuangNV.dotm"
+    ],
+    "word_compile": true,
+    "x86": true,
+    "x64": true,
+    "source_tags": 77,
+    "installer_mappings": 34,
+    "source_readback": true,
+    "exe_readback": true,
+    "restore_byte_match": true,
+    "git_fsck": true,
+    "physical_print_tested": false,
+    "word_runtime_tested": false,
+    "warnings": 6,
+    "signed": false,
+    "ota": false,
+    "handover_commit": "53977cd223c3f6c08a45e8ff965d4e78093b1331"
   }
 }
