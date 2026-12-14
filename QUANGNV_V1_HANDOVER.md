@@ -4,6 +4,10 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 · Phản hồi 05 ngày 14/12/2026
+
+Ảnh sau lệnh Sửa lỗi trên cùng bài cho thấy 7 vị trí màu vàng còn nguyên, gồm “chường” 2 lần, “noại” 2 lần và “xáng” 3 lần. Trong 7 cụm màu xanh nhạt, 3 cụm cần sửa là “đồi chọc” → “đồi trọc”, “sạt nở” → “sạt lở”, “nạ thường” → “lạ thường”. Bốn cụm đang dùng đúng trong ngữ cảnh là “xả thải”, “khí độc”, “trồng cây” và “chung tay”. Hai lỗi bị bỏ sót lúc soát Offline đã được sửa thành “bão lũ” và “nỗi lo ô nhiễm”. Trong R39, QNV24_EditAllowed cho phép đánh dấu nhiều kết quả khớp nhưng bỏ qua khi sửa nếu chuỗi xuất hiện nhiều lần trong đoạn. Dấu hiệu phù hợp với 7 chỗ màu vàng, chưa có dữ liệu đề xuất từng đoạn để khẳng định nguyên nhân. Cần xác minh theo ngữ cảnh từng vị trí, tránh thay đồng loạt và giữ nguyên từ đúng, định dạng, tên riêng. Đây là phản hồi riêng về lệnh sửa, chưa thay mã.
+
 ## R39 · Phản hồi 04 ngày 14/12/2026
 
 Ảnh kết quả R39 trên bài về môi trường ghi 2.401/2.401 ký tự, 5 phần, 0 phần bỏ qua, 21 vị trí vàng, 29 vị trí xanh nghi ngờ và 0 vị trí sửa. Không coi 50 vị trí là 50 lỗi chính tả. Hai chỗ bỏ sót thấy trên ảnh và tái hiện bằng mô phỏng cụm từ là “bão nũ” → “bão lũ” và “nỗi no ô nhiễm” → “nỗi lo ô nhiễm”. Mô phỏng cũng cảnh báo nhầm ở “xả thải” và “khí độc”. Ảnh có tô từ “chung” trong “chung tay”, chưa tái hiện được ở mô phỏng riêng. Các lỗi như “môi chường”, “chở thành”, “sử lý”, “sạt nở” đã được đánh dấu xanh, cần xét độ tin cậy theo ngữ cảnh. Kiểm thử cả cụm sai lẫn cụm đúng trên văn bản khác, giữ nguyên chữ khi soát Offline. Chưa sửa mã, chưa có kiểm thử mới trên Word.
