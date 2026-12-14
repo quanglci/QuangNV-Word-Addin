@@ -6,9 +6,9 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R40-ui1",
-  "parent": "R39-test1",
-  "last_completed": "R40-ui1 · Đưa nút xóa màu vào dòng 3 Tiện ích văn bản, bỏ nút trên Home. Dùng lại thứ tự hiệu chỉnh cho máy in có cấu hình khớp. Chưa kiểm tra Windows.",
+  "active_v1_development_base": "R40-word1",
+  "parent": "R40-ui1",
+  "last_completed": "R40-word1 · Xác minh đúng thay đổi tên cơ quan trước bước vẽ kẻ. Căn trích yếu, xử lý dòng lẻ không đổi cỡ chữ và giữ dấu chấm Kính gửi.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
@@ -57,7 +57,8 @@
   "archive": null,
   "archive_sha256": null,
   "new_source_tags": [
-    "R40-ui1"
+    "R40-ui1",
+    "R40-word1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -529,6 +530,11 @@
         "tag": "R40-ui1",
         "commit": "f47246d1964dad5f56366950b303c75577bb1be7",
         "note": "Đưa nút xóa màu vào dòng 3 Tiện ích văn bản, bỏ nút trên Home. Dùng lại thứ tự hiệu chỉnh cho máy in có cấu hình khớp. Chưa kiểm tra Windows."
+      },
+      {
+        "tag": "R40-word1",
+        "commit": "cb973e0539d757f4eba0c7707afefacac2f73fe0",
+        "note": "Xác minh đúng thay đổi tên cơ quan trước bước vẽ kẻ. Căn trích yếu, xử lý dòng lẻ không đổi cỡ chữ và giữ dấu chấm Kính gửi."
       }
     ],
     "native_verified": false
