@@ -6,6 +6,8 @@ Cập nhật ngày 14/12/2026. Đang chờ kết quả Windows của R39-build2.
 
 ## R39-build2 · 14/12/2026
 
+Nếu không tải được gói đầy đủ, dùng R39_Build2_Patch.zip (7.918 byte) trên một bản sao thư mục R39-build1. Giải nén ngay tại thư mục chứa TAO_R39.cmd, chấp nhận thay 4 tệp. Đã kiểm tra cả 39 tệp sau khi ghép trùng nội dung Build 2. Mã nguồn đã lưu ở cùng mốc R39-build2. Chưa xác nhận tải xuống trên máy người dùng.
+
 R39-build1 dừng ở bước 2/4 trên Windows. Nhật ký ghi 11 lỗi CS1504, cả 11 tệp đều có trong Bo_dich\\Home. Chưa chạy đến Word và chưa tạo bộ cài R39.
 
 Mốc riêng R39-build2 (`15a32a432c539e647742355311c7535927788b3e`) dùng đường dẫn tuyệt đối theo vị trí trình tạo, kiểm tra từng tệp trước khi gọi csc và đặt thư mục làm việc của csc tại thư mục mã Home. Gói QuangNV_R39_Build2_TEST.zip có đủ 36 tệp đầu vào khớp SHA-256. Chỉ Build39.cs thay đổi trong nhóm này. Giữ nguyên mã chức năng, VBA và từ điển. Đã đối chiếu 11 tên trong nhật ký và mô phỏng bốn đường dẫn Windows.
