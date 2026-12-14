@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R41-build1",
   "parent": "R41-print1",
-  "last_completed": "R41-build1 · Ảnh Windows cho thấy đã tạo EXE TEST và ZIP kết quả. Chờ nhận ZIP để kiểm chứng độc lập.",
+  "last_completed": "Đã kiểm tra ZIP Windows và dựng lại EXE R41 trùng SHA-256. Chờ hoàn tất kiểm tra gói lưu nguồn R41-test1.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Nhận GUI_LAI_R41.zip từ Windows rồi đối chiếu. Kiểm tra giấy thực tế với 5, 11, 12 trang. Chưa OTA.",
+  "next": "Kiểm tra khôi phục nguồn R41-test1 và lưu kết quả. Thử in giấy 5, 11, 12 trang.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -680,7 +680,7 @@
       }
     ],
     "independent_model_cases": 5070,
-    "native_verified": false,
+    "native_verified": true,
     "physical_print_tested": false,
     "kits": {
       "QuangNV_R41_Tao_EXE_TEST.zip": "a71eb3fa0cf2bfa31d3110dd8616a9a68503daea26a9026cd96c438eeb4df5fc",
@@ -762,9 +762,23 @@
       "evidence": "Ảnh thư mục kết quả do người dùng gửi",
       "installer": "QuangNV_Setup_1.0.8_R41_Universal_TEST.exe",
       "return_zip": "GUI_LAI_R41.zip",
-      "return_zip_received": false,
-      "independent_verification": false,
+      "return_zip_received": true,
+      "independent_verification": true,
       "handover_commit": "b8f4f27116fa07c056d7b5e986c13895c0d87da3"
+    },
+    "native_return": {
+      "date": "2026-12-14",
+      "zip_sha256": "e764c9b2968c99f1629c6b9a1cfab5e06a5a52683c2879439070ca5c7405a6a5",
+      "setup_sha256": "2624d31feceaa9902881a8fe46f69219d20f46d814eed9f9edf50d6e527646fd",
+      "source_inputs": 49,
+      "product_hashes": 19,
+      "modules": 8,
+      "resources": 38,
+      "unchanged_from_r40": 36,
+      "x86": true,
+      "x64": true,
+      "physical_print_tested": false,
+      "installed_word_acceptance": false
     }
   },
   "r40_test_snapshot": {
