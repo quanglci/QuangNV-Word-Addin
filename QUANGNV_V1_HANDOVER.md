@@ -4,6 +4,10 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R38.
 
 [Lịch sử và cách khôi phục R11–R37](QUANGNV_V1_HISTORY.md) · [26 mã băm bộ cài R14–R37](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R38-dev1 · 14/12/2026
+
+Đã tạo thẻ riêng, chưa giao. Mô phỏng trên bản chép cũ tăng 32 lên 35/42, VSEC lên 1.604/3.341. XQuAD âm đầu mất một đáp án đúng. Cần kiểm tra xung đột trước khi đóng gói. Bản chép khác ảnh mới, không suy ra tỷ lệ đúng của ảnh.
+
 ## Phản hồi Offline · 14/12/2026
 
 Ảnh không hiện phiên bản. Quét 1.909/1.909 ký tự, 5 phần, bỏ qua 0. Có 14 vàng, 33 xanh nhạt và 0 xanh lá. Còn bỏ sót và báo nhầm. Không coi số vùng tô là số lỗi đúng. Không đưa ảnh hoặc nội dung riêng vào dữ liệu học. Tiếp tục từ R37-test1 đã xác minh.
