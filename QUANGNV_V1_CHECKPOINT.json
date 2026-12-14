@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R39-classic2",
-  "parent": "R39-build2",
-  "last_completed": "R39-classic2 · Đã nhận ZIP hợp lệ, đối chiếu Word, DLL và đóng gói ứng viên EXE TEST.",
+  "active_v1_development_base": "R39-test1",
+  "parent": "R39-classic2",
+  "last_completed": "R39-test1 · Đã lưu và đọc lại bộ cài TEST và nguồn riêng. Khôi phục EXE khớp từng byte.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Lưu mốc nguồn R39-test1 và kiểm tra khôi phục EXE trước khi bàn giao riêng. Không OTA.",
+  "next": "Nghiệm thu trong Word sau cài. Thử tên cơ quan và quốc hiệu, UBND, Offline, xóa màu, in hai mặt thủ công cùng khổ một lần nạp lại. Chưa OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -33,8 +33,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": null,
-  "private_bundle_sha256": "700de023a0f784b61cb2b65f2796134b3c3b80ff25f206f345b53f850ef0c0f6",
+  "installer_sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b",
+  "private_bundle_sha256": "041adff61e2b9e4e33f80285d5cebd3f75b3c5084b6871462447ce6d2296f9f9",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -47,11 +47,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R39_Classic_Source.zip",
-  "archive_sha256": "daa726df15363c9c82dc545f6e9d3878664e539dc240262c743d505acdb099a3",
+  "archive": "QuangNV_R39_TEST_Source.zip",
+  "archive_sha256": "2268fed6a440922d74d85b0a79d6ab55e9b5fc658c8e43db577c6c461443519b",
   "new_source_tags": [
-    "R39-classic1",
-    "R39-classic2"
+    "R39-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -314,8 +313,10 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R38-test1",
-    "sha256": "742064682f7923226933865804bec9bfbc2d6156d144e227006afcc298e23154"
+    "version": "R39-test1",
+    "name": "QuangNV_Setup_1.0.8_R39_Universal_TEST.exe",
+    "sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b",
+    "bytes": 54403584
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -447,5 +448,36 @@
     "new_source_tags": [
       "R39-build2"
     ]
+  },
+  "r39_classic_snapshot": {
+    "archive": "QuangNV_R39_Classic_Source.zip",
+    "archive_sha256": "daa726df15363c9c82dc545f6e9d3878664e539dc240262c743d505acdb099a3",
+    "private_bundle_sha256": "700de023a0f784b61cb2b65f2796134b3c3b80ff25f206f345b53f850ef0c0f6",
+    "source_tags": [
+      "R39-classic1",
+      "R39-classic2"
+    ]
+  },
+  "r39_verified": {
+    "commit": "3842fe917aa1ec0d8a9c8c8923675ced78b95a96",
+    "private_source_archive_readback": true,
+    "private_installer_readback": true,
+    "fsck": true,
+    "tags_with_source": 58,
+    "installers_mapped": 28,
+    "repack_byte_match": true,
+    "clean_build_all": false,
+    "resources": 38,
+    "unchanged_from_r38": 35,
+    "changed": [
+      "QuangNV.Home.dll",
+      "QuangNV.dotm",
+      "vi_rules.tsv"
+    ],
+    "rules": 78807,
+    "print_model_cases": 3840,
+    "extra_print_cases": 2,
+    "word_acceptance": "pending",
+    "physical_print_tested": false
   }
 }
