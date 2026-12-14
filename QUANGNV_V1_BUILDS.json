@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-14",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 29,
+  "count": 30,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -177,14 +177,20 @@
       "sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
       "evidence": "Windows SHA-256 matched restored installer and private readback",
       "source_tag": "R40-test1"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R41_Universal_TEST.exe",
+      "sha256": "2624d31feceaa9902881a8fe46f69219d20f46d814eed9f9edf50d6e527646fd",
+      "source_tag": "R41-test1",
+      "evidence": "EXE restored and matched to Windows SHA-256. Private source archived and read back."
     }
   ],
   "repack_verification": {
     "date": "2026-12-14",
-    "matched": 29,
-    "source_archive": "QuangNV_R40_TEST_Source.zip",
+    "matched": 30,
+    "source_archive": "QuangNV_R41_TEST_Source.zip",
     "method": "Repack using stored compiled outputs and base installers. See repack.json in the private archive for source commit mapping.",
     "clean_build_verified": false,
-    "scope": "R14-R39 previously verified. R38, R39 and R40 repacked again on 2026-12-14."
+    "scope": "R14–R41. R38–R41 restored again on 2026-12-14."
   }
 }
