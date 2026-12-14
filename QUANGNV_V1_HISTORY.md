@@ -67,6 +67,24 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R40-test1 | Đã kiểm tra EXE, nguồn và khôi phục đúng bản Windows. |
 | R41-print1 | Bỏ mặt đệm đầu lượt hai cho bản in thủ công lẻ, 1 trang/mặt. |
 | R41-build1 | Khôi phục hai bộ biên dịch, chờ kiểm thử Windows và giấy. |
+| R41-test1 | Đối chiếu bộ cài với kết quả Windows. Nhận phản hồi chiều mặt sau trang ngang. |
+| R42-layout1 | Sửa chiều mặt sau của cặp trang ngang. |
+| R42-build1 | Đồng bộ hướng từ gáy giữa bản in và xem trước, đóng gói cho Windows. |
+
+## R42-build1 · Chiều trang ngang theo gáy · 14/12/2026
+
+Người dùng báo khi in hai mặt thủ công, trang 10 ngược chiều so với trang 9 và 11. Tiêu chí nghiệm thu là **lật tờ 9/10 theo gáy và đọc được cả hai mặt cùng hướng**. Trang ngang ưu tiên đầu trang về gáy trái của văn bản. Cần kiểm tra trên máy và với chiều lật thực tế.
+
+- R42-layout1 (`1745cb1649a3484e6524e88302082f7b03ab25d6`) xử lý mặt sau cặp ngang trong luồng in và xem trước.
+- R42-build1 (`d17021d4d3e1cb577884e6e193458d32fc03511e`) xác định mặt theo tờ đã ghép, kể cả một trang ngang đứng riêng và in phạm vi tùy chọn. Với chế độ hai mặt thủ công, 1 trang/mặt, A4/A5 tự động, chương trình dùng hướng nạp dọc. Ở mẫu 11 trang, lượt đầu vẫn là 10, 8, 6, 4, 2, lượt hai là 1, 3, 5, 7, 9, 11. Chỉ trang 10 nhận thêm phép xoay 180°. Nạp lại nguyên tập một lần.
+- Mô phỏng 16.380 tổ hợp hướng và hiệu chỉnh, chạy lại 5.070 trường hợp thứ tự in. Trên hai PDF dùng để in ngay, ảnh trang 10 khớp phép xoay 180° so với R41 và ảnh 10 trang khác trùng bản trước. Gói Windows có phép thử XPS bằng dấu góc ở hai hướng hiệu chỉnh, chờ kết quả khi chạy gói trên Windows.
+- Nguồn và bản biên dịch giữ riêng. Gói chính `QuangNV_R42_Tao_EXE_TEST.zip` có SHA-256 `4f041c2d48d416660bde9277cce4875fc3acc327fd9b45a052fbe0680db6a2aa`. Gói nhỏ `QuangNV_R42_Bien_dich.zip` có SHA-256 `f93f2e45a8c5f23550237e30bf3879163796edd495c8387b2c0202b345b65f25`. Gói `QuangNV_R42_Source.zip` có SHA-256 `3d2ed690dfe03b275a46b2cd444ac7a1c0c770ddf60a06040414ab886b29405c`. Đã lưu 2/2 mốc R42. Kiểm tra lại bộ cài sau khi nhận `GUI_LAI_R42.zip`.
+
+Đóng Word, giải nén gói chính và chạy TAO_R42.cmd. Thử riêng trang 9–10 với khổ tự động, sau đó thử toàn bộ 11 trang trên cùng máy, khay và cách lật như lần trước. Ghi nhận chiều mặt trước, mặt sau và số lần nạp lại. Bản R42 đang ở bước tạo EXE trên Windows và thử in giấy.
+
+## R41-test1 · Kết quả bộ cài Windows
+
+Đã nhận GUI_LAI_R41.zip và dựng lại QuangNV_Setup_1.0.8_R41_Universal_TEST.exe đúng SHA-256 `2624d31feceaa9902881a8fe46f69219d20f46d814eed9f9edf50d6e527646fd`. Đã kiểm 38 tài nguyên, trong đó 36 trùng R40. Nhật ký kiểm thử x86 và x64 đạt, có cảnh báo CS0618. Thẻ nguồn riêng `e59e18ff9fdc2ef3fb7036f658ccac7f50755669`. Gói QuangNV_R41_TEST_Source.zip đã được khôi phục và đối chiếu. R41-test1 là bộ cài gần nhất có mã băm Windows được xác minh. Ghi nhận phản hồi về chiều trang 10 dẫn tới R42.
 
 ## R41-build1 · 14/12/2026
 
