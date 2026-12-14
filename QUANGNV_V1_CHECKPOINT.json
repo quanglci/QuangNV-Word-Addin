@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Đối chiếu GUI_LAI_R39.zip của R39-build2, kiểm tra bộ cài, Word và máy in trước khi cập nhật bảng EXE. Không OTA.",
+  "next": "Chờ kết quả R39-classic1. Kiểm tra và đóng gói sau khi nhận kết quả Word và C#.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -400,5 +400,16 @@
       },
       "actual_printer_tested": false
     }
+  },
+  "r39_classic": {
+    "parent": "R39-build2",
+    "status": "Đổi theo yêu cầu chủ dự án về cách R32. Chỉ biên dịch trên Word và thu kết quả, đóng gói EXE riêng sau khi nhận ZIP.",
+    "compile_commit": "1c08d8e5782b527360247c1cb8ba32b5cd799860",
+    "kit": "QuangNV_R39_Bien_dich.zip",
+    "kit_sha256": "79a2a89e0287131f43a0e23c3947adeb8e99d73a809a4bc7988d578842e809b9",
+    "bytes": 607979,
+    "windows_verified": false,
+    "returned_zip": "GUI_LAI_R39.zip",
+    "failure_zip": "LOI_R39.zip"
   }
 }
