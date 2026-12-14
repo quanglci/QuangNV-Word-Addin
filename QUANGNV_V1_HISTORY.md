@@ -70,6 +70,17 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R41-test1 | Đối chiếu bộ cài với kết quả Windows. Nhận phản hồi chiều mặt sau trang ngang. |
 | R42-layout1 | Sửa chiều mặt sau của cặp trang ngang. |
 | R42-build1 | Đồng bộ hướng từ gáy giữa bản in và xem trước, đóng gói cho Windows. |
+| R42-test1 | Khớp bộ cài Windows, kiểm tra chiều mặt sau XPS trên x86 và x64. Chờ in giấy. |
+
+## R42-test1 · Bộ cài Windows đã xác minh · 14/12/2026
+
+Đã nhận GUI_LAI_R42.zip. Bộ cài `QuangNV_Setup_1.0.8_R42_Universal_TEST.exe` có 54.481.920 byte và SHA-256 `8f9143eb65684fba64add8cfebabac8e9b0e87836bd8b4778bb512a0f2a4337b`, trùng với SHA256.txt và Build.log trên máy người dùng.
+
+- Nhật ký x86 và x64 đều đạt R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS. Kiểm tra thứ tự in từ 1 đến 1.000 trang cũng đạt. Ứng dụng được biên dịch với 6 cảnh báo CS0618 về FormattedText.
+- Đã kiểm 49 đầu vào, 19 mã băm đầu ra, 8 mô-đun, 5 biểu mẫu và 38 tài nguyên. Hai tệp thay đổi so với R41 là QuangNV.Home.dll và QuangNV.dotm. Kiểm tra độc lập trên mô hình gồm 16.380 tổ hợp hướng và 5.070 trường hợp ghép tờ.
+- Mốc nguồn riêng `a40627b4f9f7f4af80958eddfbd8c9f343acb393`. Mã SHA-256 gói `QuangNV_R42_TEST_Source.zip` là `a97c2017dd37653586714e905e57e7d2a275ba19dca64f2acc79473910583011`. Đã kiểm Git, khôi phục từ bản nền và đầu ra Windows, đối chiếu từng byte của EXE và đọc lại tệp đã lưu. Gói chứa đủ 3/3 mốc R42 trong 70 thẻ có mã nguồn và bảng ánh xạ 31 bộ cài. Phạm vi các bản cũ theo hồ sơ kiểm kê.
+
+**Nghiệm thu giấy đang chờ kết quả.** In trong Word với hai mặt thủ công, một trang/mặt, A4 tự động. Thử cặp 9–10 và lật theo gáy trái. Hai mặt ngang đạt khi đọc được cùng hướng mà không phải xoay lại tập giấy. Sau đó kiểm tra đủ 11 trang với một lần nạp lại. Chưa ký số, chưa phát hành OTA.
 
 ## R42-build1 · Chiều trang ngang theo gáy · 14/12/2026
 
