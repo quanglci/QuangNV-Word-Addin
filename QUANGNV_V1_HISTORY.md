@@ -274,6 +274,10 @@ Sửa trực tiếp bố cục biểu mẫu đã nhận diện: từng dòng tro
 
 Kết quả Windows đạt theo log, 49 đầu vào, 19 đầu ra và 8 thành phần VBA đối chiếu khớp. EXE tái tạo đúng SHA-256 Windows; 37/38 tài nguyên giữ nguyên so với R43. Nguồn riêng `104a33b397c8d40b2737ad9d09052972e0409711`, 74 thẻ, 33 ánh xạ EXE. Nguồn và EXE đã lưu và tải lại trùng byte; khôi phục bundle và tái tạo EXE đạt. Chờ nghiệm thu chuẩn hóa Word và in giấy; không OTA.
 
+## R45-build1 · 14/12/2026
+
+Ảnh R44 cho thấy bước lề và số trang bị bỏ qua. R45 thêm preflight co cột theo tỷ lệ cho bảng đơn giản vượt nhẹ vùng in, phân loại Header/Footer trống, PAGE-only và phức tạp, giữ nội dung khác, xác minh trường PAGE và ghi nguyên nhân cụ thể. Nguồn riêng `88a9c75603911fde4466d2c63a83ecb8871d2c77`, 75 thẻ và 33 ánh xạ EXE cũ. 7 ca bảng, 10 ca stories, mô hình 3 báo cáo và hồi quy in đạt; các module ngoài nhánh biểu mẫu giữ nguyên. Gói đã lưu và đọc lại; dựng kit trùng byte. Chưa biên dịch Word hoặc nghiệm thu, R44-test1 vẫn là EXE mới nhất đã xác minh. Không OTA, không đổi V2.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
