@@ -59,6 +59,29 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R39-classic1 | Trở lại gói biên dịch nhỏ, nhận kết quả trong một ZIP. |
 | R39-classic2 | Kiểm tra ZIP nhận lại và chuẩn bị bước đóng gói EXE riêng. |
 | R39-test1 | Đã đối chiếu kết quả Word và C#, đóng gói và khôi phục EXE Universal TEST. |
+| R40-ui1 | Chuyển nút xóa màu và dùng hồ sơ máy in đã hiệu chỉnh. |
+| R40-word1 | Chuẩn hóa tiêu đề, căn trích yếu và xác minh đổi tên cơ quan. |
+| R40-proof1 | Kiểm thử Offline và xử lý từng vị trí lỗi lặp. |
+| R40-build1 | Hai gói biên dịch Windows, chờ kết quả thực tế. |
+
+## R40-build1 · 14/12/2026
+
+Đã lưu 4 mốc nguồn R40 và hai gói biên dịch Windows. Chưa có EXE R40 đã xác minh. R39-test1 vẫn là bộ cài gần nhất đã đối chiếu. Không OTA. Giữ riêng nguồn và các tệp kết quả.
+
+- R40-ui1 (`f47246d1964dad5f56366950b303c75577bb1be7`) Đưa nút xóa màu vào dòng 3 Tiện ích văn bản, bỏ nút trên Home. Dùng lại thứ tự hiệu chỉnh cho máy in có cấu hình khớp. Chưa kiểm tra Windows.
+- R40-word1 (`cb973e0539d757f4eba0c7707afefacac2f73fe0`) Xác minh đúng thay đổi tên cơ quan trước bước vẽ kẻ. Căn trích yếu, xử lý dòng lẻ không đổi cỡ chữ và giữ dấu chấm Kính gửi.
+- R40-proof1 (`7f42279a56f5e57af4effab9536a80e5d6524d01`) 79.724 quy tắc Offline. So sánh mô phỏng VSEC đạt 1.613 so với 1.608, phụ âm 681 so với 605. Bổ sung kiểm tra ngữ cảnh từng chỗ lặp cho cặp đã được AI xác minh.
+- R40-build1 (`9cb69ec3286da87d1354a91cf1721feb24ca3c47`) Gói Windows tự tạo EXE TEST và gói biên dịch nhỏ. Kiểm tra biên đoạn, điều kiện lặp, hai XML và 38 tài nguyên mô phỏng. Chờ Word thật.
+
+**Cách tạo bản TEST** — Dùng QuangNV_R40_Tao_EXE_TEST.zip, đóng Word, giải nén toàn bộ rồi chạy TAO_R40.cmd. Khi thành công thư mục kết quả sẽ chọn EXE R40. Nếu không tải được gói chính, dùng QuangNV_R40_Bien_dich.zip và BIEN_DICH_R40.cmd để biên dịch như R39. Cả hai quy trình cần lưu riêng GUI_LAI_R40.zip để tiếp nhận, đối chiếu và lưu bằng chứng. Trường hợp dừng kiểm tra LOI_R40.zip hoặc Start.txt. Không chạy bộ cài nền trong Bo_dich.
+
+**Kết quả mô phỏng so với R39** — Số gợi ý đúng trên VSEC tăng từ 1.608 lên 1.613 trong 3.341 lỗi. XQuAD biến đổi phụ âm tăng từ 605 lên 681 trong 1.196 lỗi. Tập bỏ dấu giữ 556/1.202. Không phát sinh cảnh báo mới trên câu đối chứng đã kiểm tra, vẫn còn cảnh báo cũ. Mô hình kiểm tra ngữ cảnh khớp 7 vị trí lặp và giữ hai ví dụ đúng. Mô phỏng ghép trang đạt 3.840 trường hợp và 2 mẫu cụ thể. Chưa nghiệm thu trực tiếp trong Word, qua AI hay in giấy. Máy chưa có hồ sơ hiệu chỉnh phù hợp vẫn cần chọn cách nạp thủ công. Kiểm phần đầu công văn ngay lượt chuẩn hóa đầu và so với lượt hai.
+
+**Khôi phục** — Gói nguồn riêng có 62 thẻ có tệp nguồn, 28 ánh xạ bộ cài cũ. Đã kiểm tra git fsck, khôi phục R39 và dựng lại hai gói R40 khớp từng byte. Xem R40/BAN_GIAO_R40.md và restore.sh. Chưa xác nhận đủ nguồn cho toàn bộ phiên bản lịch sử.
+
+- QuangNV_R40_Tao_EXE_TEST.zip — SHA-256 `eaa98f0bbd7103fa5e6c7511cc68ea6287494db547962f989fabbf3fc6fd0728`
+- QuangNV_R40_Bien_dich.zip — SHA-256 `5c116c2818968b8d542bbc3ff7bdb821ba1ea95f49b80f95ded069d371546269`
+- QuangNV_R40_Source.zip — SHA-256 `e9706f820673b21fbe9d1cac5eda83b83249b98a710519d4a2b566b4dc53fbf0`
 
 ## R39-test1 · 14/12/2026
 
