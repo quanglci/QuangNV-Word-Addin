@@ -1,6 +1,6 @@
 # QuangNV Word V1 1.0.8 · Sổ đối chiếu phiên bản
 
-Cập nhật 13/12/2026. [Mở hồ sơ hiện hành](QUANGNV_V1_HANDOVER.md) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json) · [Bảng SHA-256 bộ cài](QUANGNV_V1_BUILDS.json)
+Cập nhật 14/12/2026. [Mở hồ sơ hiện hành](QUANGNV_V1_HANDOVER.md) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json) · [Bảng SHA-256 bộ cài](QUANGNV_V1_BUILDS.json)
 
 ## Cách đọc
 
@@ -46,6 +46,32 @@ Mỗi dòng mô tả công việc ở mốc đó. Một bản đã đóng gói c
 | R36-test1 | Cùng nguồn sản phẩm với dev1. Bổ sung đối chiếu 38 thành phần và kiểm tra tên riêng. |
 | R37-dev1 | 28 cặp được rút gọn sau kiểm tra chỉ mục, thêm 71 trường hợp đặt dấu. |
 | R37-test1 | Giữ mã sản phẩm dev1, bổ sung đối chiếu gói và 32 câu đúng. |
+| R38-dev1 | Thử ngữ cảnh mới, mất một đáp án XQuAD âm đầu. |
+| R38-dev2 | Giới hạn bảo vệ cụm từ, giữ đủ đáp án cũ trong 20 nhóm. |
+| R38-test1 | Dữ liệu dev2, thêm mô phỏng theo vị trí, kiểm tra và bàn giao. |
+
+## R38-test1 · 14/12/2026
+
+Đã đóng gói bản TEST riêng từ R37-test1 qua R38-dev1 và R38-dev2. Chỉ cập nhật bảng Offline và phiên bản mẫu. VBA, Ribbon và 36 thành phần ngoài bảng và mẫu giữ nguyên. Nhánh Offline chỉ đánh dấu. Chưa nghiệm thu Word Windows 32/64 bit, chưa ký, không OTA. Ảnh ngày 14/12 không hiện phiên bản. R33 vẫn là mốc người dùng đã xác nhận thử.
+
+Thuật toán tạo bảng xét nhóm thời gian, trạng thái, cụm ba tiếng và các âm dễ lẫn. Chọn thủ công một số nhóm theo loại lỗi quan sát được. Tập học và từ điển không nhập văn bản người dùng. Lọc 1.681 cặp trùng gợi ý khi xét riêng cặp. Thêm 1.356 mục cần xem lại và 228 mục bảo vệ. Bảng còn 1.026 byte trống.
+
+| Phép đo mô phỏng | R37 | R38 |
+|---|---:|---:|
+| Bản chép cũ, đúng vị trí và đáp án | 32/42 | 38/42 |
+| Bản chép cũ, chỉ xét vị trí khi thêm bước dò gần đúng | 36/42 | 42/42 |
+| VSEC, đúng vị trí và đáp án | 1.600/3.341 | 1.604/3.341 |
+| Câu đích VSEC có cảnh báo | 96/2.890 | 95/2.890 |
+| 16 câu sai mới, đúng vị trí và đáp án | 11/16 | 12/16 |
+| 32 câu đúng mới, số vị trí bị cảnh báo | 6 | 6 |
+
+Không mất đáp án đúng trong 20 nhóm cũ. Vẫn còn 1.737 vị trí VSEC chưa khớp và 183 gợi ý ngoài đáp án. Bản chép cũ khác ảnh mới, từng dùng để phân tích lỗi. Phép đếm vị trí bổ sung mô phỏng dò âm cuối và từ gần giống, không xác nhận sửa đúng hoặc tô màu thực tế. Chưa đủ căn cứ suy rộng cho mọi văn bản.
+
+### Khôi phục R38
+
+Tệp riêng QuangNV_R38_Source.zip kèm 48 thẻ và ánh xạ 27 bộ cài. Đã đọc lại gói nguồn và EXE, kiểm đủ 10 mục SHA-256, kiểm tra git fsck, dựng R37 và R38 từ nền R32, đối chiếu R38 trùng từng byte và chạy lại mô phỏng theo BAN_GIAO_R38.md. Cả ba mốc R38 đều có nguồn và mã tham chiếu riêng. Chưa chứng minh đủ 100% lịch sử hoặc biên dịch sạch từ đầu. Các giới hạn kiểm kê cũ vẫn còn.
+
+R39 ưu tiên kiểm tra trực tiếp trên bản sao trong Word 32/64 bit, loại bỏ cảnh báo nhầm do ngữ cảnh ngắn trên tập mới, đo tốc độ, kiểm tra màu, bảng, từ điển cá nhân, hoàn tác, Ribbon, chuẩn hóa và in xen kẽ. Giữ nguyên các chức năng khác.
 
 ## R37-test1 · 13/12/2026
 
@@ -104,7 +130,7 @@ VSEC tăng từ 1.591 lên 1.595/3.341. Cả hai có 96/2.890 câu đối chứn
 
 ## Việc còn mở
 
-- Bảng R37 đã dùng 1.999.895/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
+- Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
 - Nghiệm thu trên Word 32/64 bit với tài liệu mới, bảng, trường, siêu liên kết, Track Changes, màu có sẵn, hoàn tác và thời gian chạy. Offline chỉ đánh dấu, không gọi API hoặc tự thay chữ.
 - Giữ các mục nghiệm thu cũ về in trang ngang dọc xen kẽ, in hai lượt và chuẩn hóa. Chưa kết luận đã khắc phục nếu thiếu bằng chứng. Không sửa các phần này trong lượt nâng cấp Offline.
 - Lưu nguồn và đầu vào riêng theo từng phiên bản. Chỉ công khai hồ sơ tiến độ và mã băm bộ cài. Không đưa dữ liệu người dùng lên GitHub. Không thay đổi OTA, V2 hoặc phát hành.
