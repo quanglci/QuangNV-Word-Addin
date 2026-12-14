@@ -4,6 +4,10 @@ Cập nhật ngày 13/12/2026. Mốc tiếp theo là R38.
 
 [Lịch sử và cách khôi phục R11–R37](QUANGNV_V1_HISTORY.md) · [26 mã băm bộ cài R14–R37](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R38-dev2 · 14/12/2026
+
+Giới hạn bảo vệ cụm có từ chỉ hướng, bổ sung ngữ cảnh chỉ thời gian và cụm ba tiếng. Khôi phục đáp án từng mất ở XQuAD. Giữ đáp án cũ trong 20 nhóm mô phỏng. Bản chép cũ đạt 38/42 vị trí, chưa thử Word. Chờ kiểm tra gói lưu.
+
 ## R38-dev1 · 14/12/2026
 
 Đã tạo thẻ riêng, chưa giao. Mô phỏng trên bản chép cũ tăng 32 lên 35/42, VSEC lên 1.604/3.341. XQuAD âm đầu mất một đáp án đúng. Cần kiểm tra xung đột trước khi đóng gói. Bản chép khác ảnh mới, không suy ra tỷ lệ đúng của ảnh.
