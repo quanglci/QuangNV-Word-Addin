@@ -8,7 +8,7 @@
   "version": "1.0.8",
   "active_v1_development_base": "R42-build1",
   "parent": "R42-layout1",
-  "last_completed": "R42-build1 · Đã lưu hai mốc nguồn, khôi phục hai gói Windows trùng từng byte. Chờ biên dịch và thử hai mặt cùng chiều trên giấy.",
+  "last_completed": "Đã đối chiếu GUI_LAI_R42.zip, dựng lại bộ cài khớp SHA-256 Windows. Đang kiểm gói nguồn R42-test1.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
@@ -844,6 +844,21 @@
     "kits": {
       "QuangNV_R42_Tao_EXE_TEST.zip": "4f041c2d48d416660bde9277cce4875fc3acc327fd9b45a052fbe0680db6a2aa",
       "QuangNV_R42_Bien_dich.zip": "f93f2e45a8c5f23550237e30bf3879163796edd495c8387b2c0202b345b65f25"
+    },
+    "native_return": {
+      "date": "2026-12-14",
+      "zip_sha256": "4c94572833d9e51b7692a926a6180f70e89317f463cb0e317ee9155f4c81b040",
+      "installer_sha256": "8f9143eb65684fba64add8cfebabac8e9b0e87836bd8b4778bb512a0f2a4337b",
+      "inputs": 49,
+      "products": 19,
+      "modules": 8,
+      "resources": 38,
+      "unchanged_from_r41": 36,
+      "x86": true,
+      "x64": true,
+      "xps_rotation_pass": true,
+      "landscape_pair_pass": true,
+      "physical_print_tested": false
     }
   },
   "r41_test_snapshot": {
