@@ -282,6 +282,10 @@ Kết quả Windows đạt theo log, 49 đầu vào, 19 đầu ra và 8 thành p
 
 R45-build1 import 8 VBA thành phần nhưng Compile không xác minh được. Sửa tên dành riêng Scale thành fitRatio, bổ sung chẩn đoán vị trí lỗi, giữ nguyên thuật toán. Nguồn riêng `b80be51c0463ad9e6bf16e8eb74bbe6003b3b815`, 76 thẻ; gói đã lưu, đọc lại, dựng trùng byte. Chưa biên dịch native, R44-test1 vẫn là EXE đã xác minh. Không OTA.
 
+## R45-test1 · 14/12/2026
+
+Build2 biên dịch Windows thành công theo log. 49 đầu vào, 19 đầu ra và 8 thành phần VBA đối chiếu khớp. EXE tái tạo trùng SHA-256, 37/38 tài nguyên giữ nguyên từ R44. Nguồn riêng `f3c412511e24a422303bfbe7f660bb02615addd6`, 77 thẻ, 34 ánh xạ EXE. Nguồn và EXE lưu riêng, đọc lại đúng mã băm. Chờ nghiệm thu thực tế chuẩn hóa và in giấy. Không OTA.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
