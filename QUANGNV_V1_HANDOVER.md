@@ -19,6 +19,22 @@ Phản hồi R40 về in hai mặt thủ công sai thứ tự với 11 trang A4,
 
 Trên Windows giải nén gói tạo EXE, đóng Word và chạy TAO_R41.cmd. Đối chiếu GUI_LAI_R41.zip với nguồn trước khi nâng mốc TEST. Thử tài liệu 5, 11 và 12 trang trước khi in số lượng lớn. Không đưa tài liệu người dùng lên kho công khai. Phạm vi nguồn các phiên bản cũ vẫn còn khoảng trống.
 
+### Nghiệm thu in hai mặt thủ công R41
+
+Người dùng xác nhận lỗi xảy ra khi **in hai mặt thủ công**. Yêu cầu là phần mềm tự xếp thứ tự trang và chỉ cần nạp lại nguyên tập **một lần**, không rút tờ cuối hoặc sắp lại từng tờ. Khi đã có cấu hình phù hợp, người dùng chỉ cần nạp giấy rồi bấm **Tiếp tục in**.
+
+**Kết quả hiện có** gồm 5.070 trường hợp mô phỏng đạt khi máy kéo tờ cuối của lượt đầu trước. Chưa có kết quả in giấy. Dùng cùng máy in, khay, trình điều khiển và thiết lập A4 khi so sánh R40 với R41. In một bản, một trang mỗi mặt.
+
+| Mẫu | Mặt trước / mặt sau cần thu được | Mục đích |
+|---|---|---|
+| 5 trang | 1/2, 3/4, 5/trắng | Kiểm tra thứ tự và chiều trên 3 tờ |
+| 11 trang, 8 dọc rồi 3 ngang | 1/2, 3/4, 5/6, 7/8, 9/10, 11/trắng | Kiểm tra chuyển hướng, trang cuối và thứ tự đủ 6 tờ |
+| 12 trang | 1/2, 3/4, 5/6, 7/8, 9/10, 11/12 | Kiểm tra lại cách in số trang chẵn của R40 |
+
+Hai PDF đã giao riêng dùng để in tạm mẫu 11 trang. In từng PDF ở chế độ một mặt. Thử trực tiếp từ Word bằng QuangNV mới kiểm chứng được chức năng của Add-in.
+
+Nếu còn lệch, ghi tên máy, tờ được kéo đầu tiên sau khi nạp lại, cặp trang thực tế trên mỗi tờ và chiều chữ. Đối chiếu với hai dòng nhật ký `R41_MANUAL_PLAN` và `R41_PASS2`. Giữ riêng tài liệu và nhật ký. Tiếp tục từ R41-build1 khi nhận `GUI_LAI_R41.zip`, chưa chuyển sang bản phát hành.
+
 ## R40-test1 · 14/12/2026
 
 Đã xác minh bộ cài `QuangNV_Setup_1.0.8_R40_Universal_TEST.exe` (54.477.312 byte) và đọc lại cả EXE lẫn gói nguồn riêng. SHA-256 bộ cài `6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1` trùng kết quả Windows. Nếu đã cài đúng bản này thì không cần cài lại.
