@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R40-build1",
-  "parent": "R40-proof1",
-  "last_completed": "R40-repack1 · Đã nhận ZIP, kiểm tra 38 tài nguyên và tái tạo EXE đúng SHA-256 của Windows.",
+  "active_v1_development_base": "R40-test1",
+  "parent": "R40-repack1",
+  "last_completed": "R40-test1 · Đã lưu và đọc lại bộ cài TEST và nguồn riêng. Khôi phục EXE khớp SHA-256 bản Windows.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Lưu mốc nguồn riêng và xác minh khôi phục R40-test1. Chưa OTA.",
+  "next": "Nghiệm thu trên Word sau cài. Thử chuẩn hóa một lần và lần hai, giao diện xóa màu, soát và sửa lỗi, in giấy một lần nạp lại. Chưa OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,14 +25,14 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain."
     },
     "quality_comparison": {
       "scope": "V1",
       "effective_date": "2026-12-14",
       "initial_baseline": "R39-test1",
       "baseline": "Bản trước của từng lần sửa",
-      "criteria": "Theo yêu cầu của chủ dự án ngày 14/12/2026, mỗi bản sửa V1 phải có cải thiện cụ thể so với bản trước và giữ các chức năng đã chạy ổn định. Bản kế tiếp lấy R39-test1 làm mốc. So hai bản trên cùng dữ liệu và điều kiện, kiểm tra lại lỗi cũ và bổ sung mẫu độc lập. Lưu kết quả trước và sau, lỗi còn lại, phần chưa kiểm chứng và mã nguồn từng mốc.\n\n- Soát Offline theo dõi riêng số lỗi phát hiện đúng, bỏ sót và cảnh báo nhầm trên văn bản đúng. Sửa lỗi theo dõi số vị trí sửa đúng, bỏ sót và sửa nhầm, kể cả từ lặp ở các ngữ cảnh khác nhau. Kiểm tra bảo toàn nội dung và định dạng.\n- Chuẩn hóa kiểm tra kết quả ngay lần bấm đầu và độ ổn định khi chạy lại. Không giảm cỡ chữ tiêu đề. Kiểm tra đường kẻ, căn chỉnh và trích yếu.\n- In thủ công kiểm tra đúng cặp trang, chiều và số lần nạp lại, kể cả tài liệu xen ngang dọc. Phân biệt mô phỏng với in trên giấy. Kiểm thử lại Ribbon, xóa màu và các chức năng ổn định.\n- Chỉ kết luận bản mới tốt hơn khi đã chứng minh cải thiện ở mục tiêu sửa và không phát hiện suy giảm trong phạm vi kiểm thử. Nếu phát hiện lỗi mới, giữ mốc ổn định và sửa tiếp. Ghi rõ phần cần nghiệm thu thực tế, không coi bản TEST là đã nghiệm thu."
+      "criteria": "Theo yêu cầu của chủ dự án ngày 14/12/2026, mỗi bản sửa V1 phải có cải thiện cụ thể so với bản trước và giữ các chức năng đã chạy ổn định. Đối chiếu R40 với R39-test1. Bản kế tiếp lấy R40-test1 làm mốc. So hai bản trên cùng dữ liệu và điều kiện, kiểm tra lại lỗi cũ và bổ sung mẫu độc lập. Lưu kết quả trước và sau, lỗi còn lại, phần chưa kiểm chứng và mã nguồn từng mốc.\n\n- Soát Offline theo dõi riêng số lỗi phát hiện đúng, bỏ sót và cảnh báo nhầm trên văn bản đúng. Sửa lỗi theo dõi số vị trí sửa đúng, bỏ sót và sửa nhầm, kể cả từ lặp ở các ngữ cảnh khác nhau. Kiểm tra bảo toàn nội dung và định dạng.\n- Chuẩn hóa kiểm tra kết quả ngay lần bấm đầu và độ ổn định khi chạy lại. Không giảm cỡ chữ tiêu đề. Kiểm tra đường kẻ, căn chỉnh và trích yếu.\n- In thủ công kiểm tra đúng cặp trang, chiều và số lần nạp lại, kể cả tài liệu xen ngang dọc. Phân biệt mô phỏng với in trên giấy. Kiểm thử lại Ribbon, xóa màu và các chức năng ổn định.\n- Chỉ kết luận bản mới tốt hơn khi đã chứng minh cải thiện ở mục tiêu sửa và không phát hiện suy giảm trong phạm vi kiểm thử. Nếu phát hiện lỗi mới, giữ mốc ổn định và sửa tiếp. Ghi rõ phần cần nghiệm thu thực tế, không coi bản TEST là đã nghiệm thu."
     }
   },
   "historical_reference": {
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": null,
-  "private_bundle_sha256": "f86457393e83f66b85ddec849466f8d41e7d3e0965d5af8dfc9d936905a41d7a",
+  "installer_sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
+  "private_bundle_sha256": "497ad993d6a8183a99af0b78ad4df3dd84cadcc5404542efb2670bb4b1add4e8",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,13 +54,11 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R40_Source.zip",
-  "archive_sha256": "e9706f820673b21fbe9d1cac5eda83b83249b98a710519d4a2b566b4dc53fbf0",
+  "archive": "QuangNV_R40_TEST_Source.zip",
+  "archive_sha256": "128bda4b38c385471b14eed2b87131821a48f08515f4e6fb3e019604f6c99311",
   "new_source_tags": [
-    "R40-ui1",
-    "R40-word1",
-    "R40-proof1",
-    "R40-build1"
+    "R40-repack1",
+    "R40-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -323,10 +321,10 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R39-test1",
-    "name": "QuangNV_Setup_1.0.8_R39_Universal_TEST.exe",
-    "sha256": "7eecfbfe9f494c1722c8c245f7a3e3584f8b1a4de2e898182808ab94bbd64e7b",
-    "bytes": 54403584
+    "version": "R40-test1",
+    "name": "QuangNV_Setup_1.0.8_R40_Universal_TEST.exe",
+    "sha256": "6efdf93efb0cc41b5213feac221be7dc1a7c4ae539746b02d61d6570b857beb1",
+    "bytes": 54477312
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -552,6 +550,11 @@
         "tag": "R40-repack1",
         "commit": "ee86174a34d3add9c90672ffd84290faf71fbe5d",
         "note": "Đồng bộ thứ tự ghi tài nguyên của công cụ phục hồi với bộ đóng gói Windows. Đã khớp SHA-256 EXE, không đổi mã chức năng."
+      },
+      {
+        "tag": "R40-test1",
+        "commit": "6a7901f728f8126f85ff42c46f0b61453008d6c2",
+        "note": "R40-test1 · Đã lưu và đọc lại bộ cài TEST và nguồn riêng. Khôi phục EXE khớp SHA-256 bản Windows."
       }
     ],
     "native_verified": true,
@@ -613,5 +616,40 @@
     "source_tags": [
       "R39-test1"
     ]
+  },
+  "r40_build1_snapshot": {
+    "archive": "QuangNV_R40_Source.zip",
+    "archive_sha256": "e9706f820673b21fbe9d1cac5eda83b83249b98a710519d4a2b566b4dc53fbf0",
+    "private_bundle_sha256": "f86457393e83f66b85ddec849466f8d41e7d3e0965d5af8dfc9d936905a41d7a",
+    "source_tags": [
+      "R40-ui1",
+      "R40-word1",
+      "R40-proof1",
+      "R40-build1"
+    ]
+  },
+  "r40_verified": {
+    "commit": "6a7901f728f8126f85ff42c46f0b61453008d6c2",
+    "private_source_archive_readback": true,
+    "private_installer_readback": true,
+    "fsck": true,
+    "tags_with_source": 64,
+    "installers_mapped": 29,
+    "repack_byte_match": true,
+    "clean_build_all": false,
+    "resources": 38,
+    "unchanged_from_r39": 35,
+    "changed": [
+      "QuangNV.Home.dll",
+      "QuangNV.dotm",
+      "vi_rules.tsv"
+    ],
+    "rules": 79724,
+    "print_model_cases": 3840,
+    "extra_print_cases": 2,
+    "word_acceptance": "pending",
+    "physical_print_tested": false,
+    "live_ai_tested": false,
+    "build_warning": "CS0618 FormattedText"
   }
 }
