@@ -4,6 +4,10 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## R39 · Phản hồi 01 ngày 14/12/2026
+
+Đối chiếu một cặp tài liệu trước và sau chuẩn hóa. Hai đường kẻ dưới cơ quan ban hành và tiêu ngữ bị mất. Bản gốc dùng viền dưới của hai đoạn trống, bản sau thiếu cả hai đoạn và không có đường kẻ thay thế. Ô trái thu từ 7,30 xuống 6,55 cm. Tên cơ quan và số văn bản thụt phải 614 twip, trích yếu không thụt tương ứng nên lệch tâm khoảng 5,4 mm. Bản xem trước có một từ đứng riêng dòng cuối trích yếu, cần xác nhận trong Word. Viết tắt đúng vùng cơ quan, giữ tên đầy đủ trong thân bài. Ghi nhận thêm thay đổi dấu chấm cuối dòng kính gửi. Chưa kết luận nguyên nhân trong mã, chưa sửa hoặc tạo bản mới.
+
 ## R39-test1 · 14/12/2026
 
 Đã đóng gói riêng **QuangNV_Setup_1.0.8_R39_Universal_TEST.exe** (54.403.584 byte) từ kết quả biên dịch Word và C# của R39-classic1, bằng quy trình R39-classic2. Giữ nguyên mã chức năng. Đây là TEST chưa ký, chưa phát hành OTA. Các mục chờ ZIP dưới đây ghi lại lịch sử trước khi có kết quả này.
