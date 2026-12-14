@@ -1,8 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R42-build1
+# QuangNV Word Add-in V1 · 1.0.8 R42-test1
 
-Cập nhật ngày 14/12/2026. Đã đóng gói bộ tạo R42 để thử chiều trang ngang. R41-test1 là bộ cài Windows gần nhất đã đối chiếu.
+Cập nhật ngày 14/12/2026. Đã xác minh bộ cài Windows R42 TEST. Chờ nghiệm thu hai mặt trang 9/10 trên giấy.
 
-[Lịch sử và cách khôi phục R11–R42](QUANGNV_V1_HISTORY.md) · [30 mã băm bộ cài R14–R41](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R42](QUANGNV_V1_HISTORY.md) · [31 mã băm bộ cài R14–R42](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R42-test1 · Bộ cài Windows đã xác minh · 14/12/2026
+
+Đã nhận GUI_LAI_R42.zip. Bộ cài `QuangNV_Setup_1.0.8_R42_Universal_TEST.exe` có 54.481.920 byte và SHA-256 `8f9143eb65684fba64add8cfebabac8e9b0e87836bd8b4778bb512a0f2a4337b`, trùng với SHA256.txt và Build.log trên máy người dùng.
+
+- Nhật ký x86 và x64 đều đạt R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS. Kiểm tra thứ tự in từ 1 đến 1.000 trang cũng đạt. Ứng dụng được biên dịch với 6 cảnh báo CS0618 về FormattedText.
+- Đã kiểm 49 đầu vào, 19 mã băm đầu ra, 8 mô-đun, 5 biểu mẫu và 38 tài nguyên. Hai tệp thay đổi so với R41 là QuangNV.Home.dll và QuangNV.dotm. Kiểm tra độc lập trên mô hình gồm 16.380 tổ hợp hướng và 5.070 trường hợp ghép tờ.
+- Mốc nguồn riêng `a40627b4f9f7f4af80958eddfbd8c9f343acb393`. Mã SHA-256 gói `QuangNV_R42_TEST_Source.zip` là `a97c2017dd37653586714e905e57e7d2a275ba19dca64f2acc79473910583011`. Đã kiểm Git, khôi phục từ bản nền và đầu ra Windows, đối chiếu từng byte của EXE và đọc lại tệp đã lưu. Gói chứa đủ 3/3 mốc R42 trong 70 thẻ có mã nguồn và bảng ánh xạ 31 bộ cài. Phạm vi các bản cũ theo hồ sơ kiểm kê.
+
+**Nghiệm thu giấy đang chờ kết quả.** In trong Word với hai mặt thủ công, một trang/mặt, A4 tự động. Thử cặp 9–10 và lật theo gáy trái. Hai mặt ngang đạt khi đọc được cùng hướng mà không phải xoay lại tập giấy. Sau đó kiểm tra đủ 11 trang với một lần nạp lại. Chưa ký số, chưa phát hành OTA.
 
 ## R42-build1 · Chiều trang ngang theo gáy · 14/12/2026
 
@@ -257,7 +267,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R42-build1. Kiểm tra kết quả Windows, thử hai mặt trang 9/10 theo gáy và sau đó cả 11 trang. Lưu nguồn và hồ sơ theo từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R42-test1. Kiểm tra nghiệm thu cặp 9/10 theo gáy trái và cả văn bản 11 trang trên giấy. Lưu nguồn và hồ sơ theo từng mốc.
 
 ## R35-test1 · 13/12/2026
 
