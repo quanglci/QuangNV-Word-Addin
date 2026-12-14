@@ -6,13 +6,13 @@
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R44-build1",
-  "parent": "R43-test1",
-  "last_completed": "R44-build1: form layout source and Windows kit saved, verified and restored; native compilation and runtime pending.",
+  "active_v1_development_base": "R44-test1",
+  "parent": "R44-build1",
+  "last_completed": "R44-test1: verified Windows compilation, source readback, and byte-identical installer reconstruction; runtime acceptance pending.",
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R44.cmd and return GUI_LAI_R44.zip; test original reports first click, margins, header ratios, rules and page fields, Undo, repeat, ordinary and Party documents. Physical duplex pending.",
+  "next": "Test original reports on Word, first click, repeat, Undo, header layout, margins, page numbering, normal and Party documents. Physical duplex pending.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": null,
-  "private_bundle_sha256": "2c9488ed5187a9a6bf3d1b647a8afd192e7c11cf110e724d9cb9f8cd467ee04f",
+  "installer_sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602",
+  "private_bundle_sha256": "bf65771b4b763bb1b2172f5f3ebba7388b6461baab6f9e76260b712977b24e2d",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,10 +54,10 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_R44_Source.zip",
-  "archive_sha256": "fc0ed0684223c2fe59790062b2182e5d05e1b37829acb26fa6a1fc489ec6a023",
+  "archive": "QuangNV_R44_TEST_Source.zip",
+  "archive_sha256": "0a41531e909429d793a12e8ade8ac84088795311cc5418cb429d3b1f7218051e",
   "new_source_tags": [
-    "R44-build1"
+    "R44-test1"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -320,10 +320,10 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R43-test1",
-    "name": "QuangNV_Setup_1.0.8_R43_Universal_TEST.exe",
-    "bytes": 56507904,
-    "sha256": "80e38133e20e1a531b01fda2cf00a81e19d694f7777152f670b32b937cd70a11"
+    "version": "R44-test1",
+    "name": "QuangNV_Setup_1.0.8_R44_Universal_TEST.exe",
+    "bytes": 58547712,
+    "sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602"
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -1090,5 +1090,40 @@
     "physical_print_tested": false,
     "limitations": "No native layout verification; preserve missing rules and warn, do not recreate deleted text; special geometry or nontrivial stories retained with warnings.",
     "handover_commit": "1cff6438aa1b6fcdfabb8943805f4eb0f1240728"
+  },
+  "r44_build1_snapshot": {
+    "active_v1_development_base": "R44-build1",
+    "parent": "R43-test1",
+    "archive": "QuangNV_R44_Source.zip",
+    "archive_sha256": "fc0ed0684223c2fe59790062b2182e5d05e1b37829acb26fa6a1fc489ec6a023",
+    "private_bundle_sha256": "2c9488ed5187a9a6bf3d1b647a8afd192e7c11cf110e724d9cb9f8cd467ee04f",
+    "last_completed": "R44-build1: form layout source and Windows kit saved, verified and restored; native compilation and runtime pending."
+  },
+  "r44_verified": {
+    "source_commit": "104a33b397c8d40b2737ad9d09052972e0409711",
+    "zip_sha256": "f059324bff109167f781421d58eed062cfa6ca94da6c45f16ad936c574468896",
+    "inputs": 49,
+    "outputs": 19,
+    "modules": 8,
+    "resources": 38,
+    "unchanged_from_r43": 37,
+    "changed": [
+      "QuangNV.dotm"
+    ],
+    "word_compile": true,
+    "x86": true,
+    "x64": true,
+    "source_tags": 74,
+    "installer_mappings": 33,
+    "source_readback": true,
+    "exe_readback": true,
+    "restore_byte_match": true,
+    "git_fsck": true,
+    "physical_print_tested": false,
+    "word_runtime_tested": false,
+    "warnings": 6,
+    "signed": false,
+    "ota": false,
+    "handover_commit": "55d558bd20cac5c8309dc1fc84b2a3eb9458378e"
   }
 }
