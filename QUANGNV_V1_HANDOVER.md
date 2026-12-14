@@ -12,6 +12,8 @@ Tự tính thứ tự và chiều mặt sau theo cấu hình máy in đã kiểm
 
 ## R39 · Phản hồi 01 ngày 14/12/2026
 
+**Bổ sung về ngắt dòng.** Áp dụng cho tiêu đề văn bản và trích yếu công văn. Khi dòng cuối chỉ có một tiếng, ưu tiên đưa lên dòng trên, giữ nguyên cỡ chữ và nội dung. Đo lại sau khi căn hai khối đầu trang. Tận dụng bề rộng còn trống nếu không ảnh hưởng quốc hiệu, sau đó thử thu nhẹ khoảng cách ký tự riêng trong tiêu đề hoặc trích yếu. Kiểm tra lại số dòng thực trong Word. Nếu không đủ chỗ thì cân lại dòng để giữ cụm từ liền nhau, tránh ép chữ. Mẫu 12 pt có thể giảm từ 4 xuống 3 dòng trong mô phỏng độ rộng ký tự. Chưa xác nhận trực tiếp trong Word, chưa sửa mã.
+
 Đối chiếu một cặp tài liệu trước và sau chuẩn hóa. Hai đường kẻ dưới cơ quan ban hành và tiêu ngữ bị mất. Bản gốc dùng viền dưới của hai đoạn trống, bản sau thiếu cả hai đoạn và không có đường kẻ thay thế. Ô trái thu từ 7,30 xuống 6,55 cm. Tên cơ quan và số văn bản thụt phải 614 twip, trích yếu không thụt tương ứng nên lệch tâm khoảng 5,4 mm. Bản xem trước có một từ đứng riêng dòng cuối trích yếu, cần xác nhận trong Word. Viết tắt đúng vùng cơ quan, giữ tên đầy đủ trong thân bài. Ghi nhận thêm thay đổi dấu chấm cuối dòng kính gửi. Chưa kết luận nguyên nhân trong mã, chưa sửa hoặc tạo bản mới.
 
 ## R39-test1 · 14/12/2026
