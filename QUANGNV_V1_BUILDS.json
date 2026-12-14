@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-14",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 33,
+  "count": 34,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -201,14 +201,20 @@
       "sha256": "983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602",
       "evidence": "Repacked from verified R43 and Windows Installed44.dotm, matching Windows SHA-256; private EXE and source read back, restored bundle repack identical.",
       "source_tag": "R44-test1"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R45_Universal_TEST.exe",
+      "sha256": "d7680f34e4178da4ed6a3dcf390e0b067c736cb8e6c6694c33b4fffdcac534b3",
+      "evidence": "Repacked from verified R44 and Windows Installed45.dotm; Windows SHA-256 match; private EXE and source read back.",
+      "source_tag": "R45-test1"
     }
   ],
   "repack_verification": {
     "date": "2026-12-14",
-    "matched": 33,
-    "source_archive": "QuangNV_R44_TEST_Source.zip",
+    "matched": 34,
+    "source_archive": "QuangNV_R45_TEST_Source.zip",
     "method": "Repack using stored compiled outputs and base installers. See repack.json in the private archive for source commit mapping.",
     "clean_build_verified": false,
-    "scope": "R14–R44; R44 restored using Windows compiled outputs; earlier mappings retained."
+    "scope": "R14–R45; R45 restored using Windows compiled outputs; earlier mappings retained."
   }
 }
