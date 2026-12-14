@@ -4,6 +4,15 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 [Lịch sử và cách khôi phục R11–R39](QUANGNV_V1_HISTORY.md) · [28 mã băm bộ cài R14–R39](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
 
+## Tiêu chí nghiệm thu cho mỗi bản sửa V1
+
+Theo yêu cầu của chủ dự án ngày 14/12/2026, mỗi bản sửa V1 phải có cải thiện cụ thể so với bản trước và giữ các chức năng đã chạy ổn định. Bản kế tiếp lấy R39-test1 làm mốc. So hai bản trên cùng dữ liệu và điều kiện, kiểm tra lại lỗi cũ và bổ sung mẫu độc lập. Lưu kết quả trước và sau, lỗi còn lại, phần chưa kiểm chứng và mã nguồn từng mốc.
+
+- Soát Offline theo dõi riêng số lỗi phát hiện đúng, bỏ sót và cảnh báo nhầm trên văn bản đúng. Sửa lỗi theo dõi số vị trí sửa đúng, bỏ sót và sửa nhầm, kể cả từ lặp ở các ngữ cảnh khác nhau. Kiểm tra bảo toàn nội dung và định dạng.
+- Chuẩn hóa kiểm tra kết quả ngay lần bấm đầu và độ ổn định khi chạy lại. Không giảm cỡ chữ tiêu đề. Kiểm tra đường kẻ, căn chỉnh và trích yếu.
+- In thủ công kiểm tra đúng cặp trang, chiều và số lần nạp lại, kể cả tài liệu xen ngang dọc. Phân biệt mô phỏng với in trên giấy. Kiểm thử lại Ribbon, xóa màu và các chức năng ổn định.
+- Chỉ kết luận bản mới tốt hơn khi đã chứng minh cải thiện ở mục tiêu sửa và không phát hiện suy giảm trong phạm vi kiểm thử. Nếu phát hiện lỗi mới, giữ mốc ổn định và sửa tiếp. Ghi rõ phần cần nghiệm thu thực tế, không coi bản TEST là đã nghiệm thu.
+
 ## R39 · Phản hồi 05 ngày 14/12/2026
 
 Ảnh sau lệnh Sửa lỗi trên cùng bài cho thấy 7 vị trí màu vàng còn nguyên, gồm “chường” 2 lần, “noại” 2 lần và “xáng” 3 lần. Trong 7 cụm màu xanh nhạt, 3 cụm cần sửa là “đồi chọc” → “đồi trọc”, “sạt nở” → “sạt lở”, “nạ thường” → “lạ thường”. Bốn cụm đang dùng đúng trong ngữ cảnh là “xả thải”, “khí độc”, “trồng cây” và “chung tay”. Hai lỗi bị bỏ sót lúc soát Offline đã được sửa thành “bão lũ” và “nỗi lo ô nhiễm”. Trong R39, QNV24_EditAllowed cho phép đánh dấu nhiều kết quả khớp nhưng bỏ qua khi sửa nếu chuỗi xuất hiện nhiều lần trong đoạn. Dấu hiệu phù hợp với 7 chỗ màu vàng, chưa có dữ liệu đề xuất từng đoạn để khẳng định nguyên nhân. Cần xác minh theo ngữ cảnh từng vị trí, tránh thay đồng loạt và giữ nguyên từ đúng, định dạng, tên riêng. Đây là phản hồi riêng về lệnh sửa, chưa thay mã.
