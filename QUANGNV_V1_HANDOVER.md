@@ -1,8 +1,24 @@
-# QuangNV Word Add-in V1 · 1.0.8 R44-test1
+# QuangNV Word Add-in V1 · 1.0.8 R45-build1
 
-Cập nhật 14/12/2026. Đã xác minh biên dịch Windows và tái tạo EXE R44 đúng SHA-256. Chờ nghiệm thu thực tế chuẩn hóa biểu mẫu và in giấy.
+Cập nhật 14/12/2026. R44 chưa nghiệm thu vì cảnh báo bỏ qua lề và số trang. Đã sửa hai điều kiện bảo toàn quá rộng, dựng và lưu gói tạo EXE R45; R44-test1 vẫn là EXE mới nhất đã xác minh. Chờ biên dịch và thử Word.
 
 [Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [33 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R45-build1 · Xử lý bảng vượt lề và vùng số trang · 14/12/2026
+
+Ảnh R44:34 xác nhận nhánh biểu mẫu trả kết quả nhưng có hai cảnh báo: giữ lề do bảng/khổ giấy, giữ Header/Footer và chưa xác nhận số trang. Chưa có DOCX sau R44 hoặc log mới nên không xác định chính xác thuộc tính Word nào gây chặn. Đối chiếu ba báo cáo trước đó: 5 bảng/mẫu, A4 dọc, bảng dữ liệu khoảng 16,5 cm, bảng ký 16,5–16,68 cm; hai tệp không có header/footer parts. Không suy ra cấu hình thực tế từ ảnh. R44 chỉ cần một bảng không vừa bề rộng dự kiến là bỏ cả bước lề; kiểm tất cả stories với điều kiện PAGE-only một đoạn nghiêm ngặt.
+
+Nguồn riêng R45-build1 88a9c75603911fde4466d2c63a83ecb8871d2c77, nền R44-test1 104a33b397c8d40b2737ad9d09052972e0409711. Nhận A4 theo kích thước thực và hướng. Preflight toàn bộ bảng; bảng chữ nhật đơn giản vượt nhẹ vùng in được co cột tỷ lệ, hệ số tối thiểu 0,85, cột ít nhất 24 pt; không giảm cỡ chữ trong bảng. Bảo vệ bảng nổi, lồng, không đều, có ảnh/neo/content control khi cần co. Kiểm tra kích thước từng cột sau xử lý, bảo toàn chữ và số bảng. Nếu không thể xác minh thì giữ lề, ghi nguyên nhân. Có thể thay đổi phân trang. Phân biệt story không tồn tại, trống (kể cả nhiều đoạn), PAGE-only, nội dung phức tạp hoặc lỗi COM; bỏ qua story trang chẵn nếu không dùng; di chuyển PAGE-only footer khi an toàn, kiểm trường PAGE, ẩn trang đầu, bắt đầu 1, không trùng ở footer. Nội dung header/footer phức tạp vẫn được bảo vệ; ghi rõ story và mã lỗi, không tự xóa nội dung khác. Chuẩn hóa phông/cỡ chữ đoạn thân có nhấn mạnh xen kẽ, giữ kiểu đậm/nghiêng; giữ cải tiến R44. Nếu còn cảnh báo, nội dung kết quả báo chưa hoàn tất toàn bộ (tiêu đề cửa sổ host cũ giữ nguyên). Không phục hồi chữ đã mất từ trước.
+
+Kiểm tra tĩnh: chỉ nhánh biểu mẫu và điểm gọi Module1.bas đổi, các module còn lại/Home/Ribbon byte-identical. 7 ca mô hình co bảng, 10 ca kế hoạch stories; mô hình ba báo cáo với lề minh họa 30/17 mm cho kết quả các bảng đơn giản vừa vùng in; 3 báo cáo vào đúng nhánh, công văn đối chứng không vào, 6 ca guard, 11 ca heading. 16.380 tổ hợp hướng và 5.070 mô hình ghép mặt đạt. Không phải chạy VBA/Word. 75 thẻ, 33 ánh xạ EXE cũ. Git fsck và clone bundle đạt, tái tạo kit trùng từng byte. Chưa có EXE R45, chưa biên dịch Word, chưa xác nhận số trang hiển thị thực tế, Undo, chạy lại hoặc in giấy. Không OTA, không đổi V2.
+
+- QuangNV_R45_Source.zip — SHA-256 07a257ad999fe8b340d9fdd5be6932c416cb59ac39280bcd3e66daae8fdb05d5; bundle SHA-256 7070327ac52cf11c606fdd9ecc16223cc79b582bc53fa2254980d4b3e5412962.
+- QuangNV_R45_Tao_EXE_TEST.zip — SHA-256 b369caeef7db6782934606586fb36428e55583fa614365f55b7d5068a552dc01.
+- QuangNV_R45_Bien_dich.zip — SHA-256 6d0043094fbd4d6aa06435fa64b23dd557cc78342bcbb127ac09570f66b82510.
+
+Cả ba gói lưu thư viện riêng và tải lại trùng byte. Gói nguồn gồm bundle, EXE nền và kit R44, hai kit R45 và hướng dẫn. Nguồn native/hồ sơ cũ hơn lưu riêng trong R44-test1 archive; khoảng trống lịch sử vẫn còn. Không đưa tài liệu cá nhân hay ảnh/log lên GitHub công khai.
+
+Windows: đóng Word, giải nén toàn bộ, chạy TAO_R45.cmd. Gửi GUI_LAI_R45.zip (hoặc LOI_R45.zip/Start.txt nếu lỗi); cài EXE kết quả, không chạy R44.exe nền. Thử bản sao báo cáo gốc, kiểm cả lề, cột, chữ, số trang từ trang 2, bảng ký, Undo, lần thứ hai, công văn và văn bản Đảng. Nếu vẫn cảnh báo gửi cả DOCX sau chuẩn hóa và progress.log mới có R45_STORY, R45_MARGINS_SKIPPED/TABLE_FIT, R45_PAGE_FIELD_OK/SKIPPED để xác định đúng thuộc tính. In giấy R42 vẫn chờ nghiệm thu.
 
 ## R44-test1 · Xác minh kết quả Windows · 14/12/2026
 
