@@ -1275,5 +1275,11 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "field_test": false
+  },
+  "control_panel_review": {
+    "date": "2026-12-14",
+    "existing_uninstall": "manualRestore of last snapshot",
+    "word_runtime_base": "R45-test1",
+    "pending_normalization": "R46-build1"
   }
 }

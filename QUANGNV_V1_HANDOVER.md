@@ -4,6 +4,10 @@ Cập nhật 14/12/2026. Đã lưu nguồn và bộ dựng R46. Chờ kiểm th�
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## V1 · Mốc khảo sát bộ cài Control Panel · 14/12/2026
+
+Đã đối chiếu mã Go FullSetup 1.0.8 và EXE R45. Nút gỡ cũ gọi manualRestore, khôi phục snapshot gần nhất và có thể trả lại một bản V1 trước đó. R46-build1 vẫn chờ Word Windows. Triển khai bảo trì cài/gỡ V1 riêng, giữ gói Word R45 đã xác minh làm đầu vào cài mới và giữ nhánh chuẩn hóa R46 để nghiệm thu. Chưa có EXE bảo trì ở mốc khảo sát.
+
 ## R46-build1 · Chuẩn hóa thích ứng · 14/12/2026
 
 Đã triển khai từ R45-test1. Trong nhánh báo cáo, nhận diện tiêu đề dù lệch căn khi có đủ cấu trúc, xét lề theo hồ sơ đang chọn, kiểm từng bảng và đo lại sau khi co. Nếu phải thu hẹp vùng chữ nhưng có bảng chưa đo được, giữ lề ngang và ghi số bảng. Kiểm trường PAGE trong các đầu/chân trang đang sử dụng và số hiển thị ở trang vật lý thứ hai. Áp dụng quy tắc V1 cho dòng cơ quan ban hành, gồm thu gọn tiền tố tên cơ quan y tế khi xuống dòng, giữ phần địa danh, kiểm toàn văn theo phép sửa được phép và cân lại hai cột. Có nhật ký riêng normalize-r46.log.
