@@ -809,5 +809,16 @@
     "restored": true,
     "readback": true,
     "field_report": "Khi in thủ công theo phản hồi mới, trang 10 bị ngược chiều so với 9 và 11."
+  },
+  "r42_dev": {
+    "base": "R41-test1",
+    "milestones": [
+      {
+        "tag": "R42-layout1",
+        "commit": "1745cb1649a3484e6524e88302082f7b03ab25d6"
+      }
+    ],
+    "field_report": "Trang 10 ngược so với 9 và 11.",
+    "acceptance": "Trang ngang ưu tiên đọc từ gáy trái ra mép ngoài. Hai mặt ngang của cùng tờ phải cùng chiều đọc sau khi lật theo gáy. Đối chiếu 9/10 trên giấy, giữ một lần nạp lại."
   }
 }
