@@ -4,6 +4,10 @@ Cập nhật 14/12/2026. R45-build2 đã biên dịch Windows thành công; bộ
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [34 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R45-test1 · Phản hồi chưa đạt · 14/12/2026
+
+Ảnh R45:34 xác nhận vẫn bỏ qua lề và số trang. Nhật ký mới đến 20:32:32 có NORMALIZE STATUS 2 và ORIGINAL RETURNED, nhưng không có bất kỳ trace R45_ hoặc NORMALIZE UNDO trong các lượt cuối; không đủ dữ liệu xác định điều kiện cụ thể. Đọc lại QNV45_TablePlan và QNV45_Pages: vẫn có nhiều nhánh thoát khi gặp thuộc tính bảng/ story không phù hợp hoặc lỗi COM. R46 cần kiểm thử thực thi Word trên bản sao tài liệu, xuất kết quả từng bước ra log độc lập (không phụ thuộc trace Undo), xác minh lề, bảng và PAGE trước khi đóng gói; không chỉ mô phỏng hoặc bỏ cảnh báo. Chưa sửa mã R46 trong lượt này. R45-test1 chưa nghiệm thu; giữ V2 và OTA nguyên trạng.
+
 ## R45-test1 · Xác minh Windows · 14/12/2026
 
 GUI_LAI_R45.zip SHA-256 47ded456924167c11cc5a4518a2730ba858e6c3bdb6c16ac2c1af0fb96ac7b24, CRC đạt. KetQua.txt xác nhận R45-build2, COMPILE_COMMAND_DISABLED_AFTER_EXECUTE, QNV125_VBA_BUILD_PASS và QNV125_COMPILE_READBACK_COMPLETE. Đối chiếu độc lập 49 đầu vào với kit build2, 19 đầu ra với bảng băm, 8 thành phần VBA với quy tắc chuẩn hóa mã của trình build đều khớp. Log x86/x64, HomeAudit, R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS đạt; 6 cảnh báo CS0618. Không chạy chuẩn hóa thực tế trong build.
