@@ -1,8 +1,23 @@
-# QuangNV Word Add-in V1 · 1.0.8 R40-test1
+# QuangNV Word Add-in V1 · 1.0.8 R41-build1
 
-Cập nhật ngày 14/12/2026. Đã xác minh EXE R40 Universal TEST. Chờ nghiệm thu thực tế.
+Cập nhật ngày 14/12/2026. Đã đóng gói bộ tạo R41 để thử in thủ công. EXE gần nhất đã xác minh là R40-test1.
 
-[Lịch sử và cách khôi phục R11–R40](QUANGNV_V1_HISTORY.md) · [29 mã băm bộ cài R14–R40](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử và cách khôi phục R11–R41](QUANGNV_V1_HISTORY.md) · [29 mã băm bộ cài R14–R40](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R41-build1 · 14/12/2026
+
+Phản hồi R40 về in hai mặt thủ công sai thứ tự với 11 trang A4, 8 dọc và 3 ngang. Mô phỏng tái hiện lệch cả 5 cặp nếu máy bỏ mặt trắng đầu lượt hai. Chưa có xác nhận nguyên nhân trên giấy.
+
+- R41-print1 (`217f87ecadb91f9251012ef2237d8473954c1d37`) áp dụng cho một bản thủ công, một trang mỗi mặt, số trang chọn lẻ từ 3 trở lên. Với mẫu 11 trang, lượt đầu in 10, 8, 6, 4, 2. Nạp lại nguyên tập một lần lên giấy mới cùng khổ, tờ có trang 2 vào trước. Lượt hai in 1, 3, 5, 7, 9, 11. Cần máy kéo tờ cuối lượt đầu trước và còn giấy mới trong cùng khay. Tắt đảo thứ tự. Giữ hồ sơ hiệu chỉnh. Hàng đợi Canon LBP2900 A4 dọc chưa có hồ sơ dùng mặc định thử nghiệm mặt trắng lên, đầu trang trước. Máy khác chưa có hồ sơ vẫn có thể cần chọn chiều. Chưa kiểm tra trên máy thật.
+- R41-build1 (`28f44b379f8b55dd91a7c9a69876fe6018ad8b1b`) giữ nguyên VBA, Ribbon, từ điển, chế độ một mặt, tự động và cách ghép nhiều bản. Mô phỏng độc lập 2.535 lựa chọn trang với hai chế độ giữ và bỏ mặt trắng. Kiểm tra mô phỏng 38 tài nguyên. Đã khôi phục nguồn riêng gồm 66 thẻ, đủ hai mốc R41 và 29 ánh xạ bộ cài cũ. Hai ZIP tạo lại trùng từng byte. Chưa biên dịch Windows, chưa OTA. R40-test1 là EXE gần nhất đã xác minh.
+
+**Tệp riêng và SHA-256**
+
+- QuangNV_R41_Tao_EXE_TEST.zip — `a71eb3fa0cf2bfa31d3110dd8616a9a68503daea26a9026cd96c438eeb4df5fc`
+- QuangNV_R41_Bien_dich.zip — `cdc82b42eb58383d25c4eb2aff73a032e3553e905f6e3d715317e6f6aff3b76a`
+- QuangNV_R41_Source.zip — `e8f35424d4809ba120d3e373f6720776593c8463d6bbf3a61068a90871f6efd1`
+
+Trên Windows giải nén gói tạo EXE, đóng Word và chạy TAO_R41.cmd. Đối chiếu GUI_LAI_R41.zip với nguồn trước khi nâng mốc TEST. Thử tài liệu 5, 11 và 12 trang trước khi in số lượng lớn. Không đưa tài liệu người dùng lên kho công khai. Phạm vi nguồn các phiên bản cũ vẫn còn khoảng trống.
 
 ## R40-test1 · 14/12/2026
 
@@ -209,7 +224,7 @@ Quy định này chỉ áp dụng cho việc lưu hồ sơ. Giữ nguyên phạm
 
 ## Mở chat mới
 
-> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R40-test1. Đối chiếu bộ cài, nguồn riêng và kết quả nghiệm thu Word, AI, in trên giấy. Giữ chức năng ổn định, lưu nguồn riêng và hồ sơ GitHub theo từng mốc.
+> MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md — Tiếp tục từ R41-build1. Đối chiếu ZIP Windows, thử in hai mặt thủ công. Giữ nguyên chức năng ổn định và lưu nguồn riêng cùng hồ sơ GitHub theo từng mốc.
 
 ## R35-test1 · 13/12/2026
 
