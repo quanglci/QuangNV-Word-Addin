@@ -6,7 +6,7 @@ Cập nhật ngày 14/12/2026. Đã đóng gói R39 Universal TEST. Chờ nghi�
 
 ## R39 · Phản hồi 03 ngày 14/12/2026
 
-Chủ dự án xác nhận nút Xóa màu soát lỗi hoạt động tốt. Trong tab Thể thức Văn bản, chuyển nút từ nhóm Thể thức Văn bản sang dòng thứ ba của nhóm Tiện ích văn bản, dưới Thêm ký tự đặc biệt. Giữ nguyên chức năng. Theo phạm vi ảnh, dự kiến giữ nút trên Home. Cần kiểm tra cả hai định nghĩa Ribbon của mẫu Word và tránh trùng nút với Ribbon COM trên tab đích. Đang tổng hợp, chưa sửa mã.
+Chủ dự án xác nhận chức năng Xóa màu soát lỗi hoạt động tốt. Bỏ nút này khỏi tab Home. Chỉ hiển thị một nút Xóa màu soát lỗi tại tab Thể thức Văn bản, dòng thứ ba trong nhóm Tiện ích văn bản, dưới Thêm ký tự đặc biệt. Giữ nguyên chức năng. Kiểm tra cả hai định nghĩa Ribbon của mẫu Word và Ribbon COM để tránh hiển thị trùng. Đang tổng hợp, chưa sửa mã.
 
 ## R39 · Phản hồi 02 ngày 14/12/2026
 
