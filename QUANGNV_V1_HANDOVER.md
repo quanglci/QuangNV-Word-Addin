@@ -1,8 +1,18 @@
-# QuangNV Word Add-in V1 · 1.0.8 R44-build1
+# QuangNV Word Add-in V1 · 1.0.8 R44-test1
 
-Cập nhật 14/12/2026. Đã sửa mã chuẩn hóa bố cục biểu mẫu, dựng và lưu gói tạo EXE TEST R44. R43-test1 vẫn là bộ cài Windows mới nhất đã xác minh; chờ biên dịch và nghiệm thu R44.
+Cập nhật 14/12/2026. Đã xác minh biên dịch Windows và tái tạo EXE R44 đúng SHA-256. Chờ nghiệm thu thực tế chuẩn hóa biểu mẫu và in giấy.
 
-[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [32 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử phiên bản](QUANGNV_V1_HISTORY.md) · [33 mã băm bộ cài](QUANGNV_V1_BUILDS.json) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## R44-test1 · Xác minh kết quả Windows · 14/12/2026
+
+Nhận GUI_LAI_R44.zip, SHA-256 f059324bff109167f781421d58eed062cfa6ca94da6c45f16ad936c574468896; CRC đạt. Đối chiếu 49 đầu vào với kit R44 và 19 đầu ra với bảng băm. 8 thành phần VBA đọc lại khớp theo quy tắc so mã của build. Nhật ký Word COMPILE_COMMAND_DISABLED_AFTER_EXECUTE, QNV125_VBA_BUILD_PASS; x86/x64, HomeAudit, R42_LANDSCAPE_PAIR_PASS và R42_XPS_BACK_ROTATION_PASS đạt; 6 cảnh báo CS0618. Không thực thi chuẩn hóa trong build.
+
+Tái tạo EXE từ R43 đã xác minh và Installed44.dotm, khớp SHA-256 Windows: 983a1d52c53c01ea62764c7f0544b2ecdf90ae0de786325b7623748bd9cf7602; QuangNV_Setup_1.0.8_R44_Universal_TEST.exe, 58.547.712 byte. Kiểm tra 38 tài nguyên, 37 giữ nguyên từng byte; chỉ QuangNV.dotm thay đổi, trong mẫu chỉ VBA và thuộc tính phiên bản; hai XML Ribbon giữ nguyên. ZIP trả về không chứa EXE, EXE giao lại là bản tái tạo trùng byte theo SHA-256 Windows.
+
+Nguồn riêng R44-test1: 104a33b397c8d40b2737ad9d09052972e0409711, kế thừa R44-build1. 74 thẻ. QuangNV_R44_TEST_Source.zip SHA-256 0a41531e909429d793a12e8ade8ac84088795311cc5418cb429d3b1f7218051e; bundle SHA-256 bf65771b4b763bb1b2172f5f3ebba7388b6461baab6f9e76260b712977b24e2d. Gói nguồn gồm bundle, gói nguồn R44-build1, kit R44, EXE nền R43, ZIP Windows và báo cáo xác minh. Nguồn và EXE lưu thư viện riêng, tải lại trùng byte, clone bundle sạch và git fsck đạt, chạy R44/Verified/repack.py tái tạo EXE trùng byte. Các khoảng trống lịch sử vẫn còn; không khẳng định biên dịch sạch toàn bộ phiên bản cũ.
+
+Nếu đã cài EXE R44 trên máy có đúng mã băm thì không cần cài lại. Thử báo cáo gốc chưa chuẩn hóa, kiểm tra phần đầu, cột, lề, đường kẻ, mã mẫu nếu có, số trang, bảng ký, lần chạy thứ hai và Ctrl+Z; thử công văn và văn bản Đảng. Khi lỗi gửi DOCX sau chuẩn hóa và progress.log. Chưa nghiệm thu Word, chưa nghiệm thu in giấy, chưa ký số hoặc OTA. Không đổi V2.
 
 ## R44-build1 · Chuẩn hóa tại chỗ phần đầu biểu mẫu · 14/12/2026
 
