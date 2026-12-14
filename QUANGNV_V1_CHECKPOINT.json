@@ -696,7 +696,67 @@
       "windows_word": false,
       "physical_print": false
     },
-    "scope": "Manual duplex, one copy, 1-up, odd selection of 3+ pages, last sheet feeds first, fresh paper below. Canon LBP2900 A4 portrait preset when unprofiled requires physical verification."
+    "scope": "Manual duplex, one copy, 1-up, odd selection of 3+ pages, last sheet feeds first, fresh paper below. Canon LBP2900 A4 portrait preset when unprofiled requires physical verification.",
+    "manual_duplex_acceptance": {
+      "updated": "2026-12-14",
+      "handover_commit": "cc8d7806f1bba4505b505a52a2911181939ae4c4",
+      "status": "Chờ đối chiếu GUI_LAI_R41.zip và in từ Word",
+      "mode": "Hai mặt thủ công",
+      "copies": 1,
+      "pages_per_side": 1,
+      "required_reloads": 1,
+      "manual_sorting": false,
+      "tests": [
+        {
+          "pages": 5,
+          "sheets": 3,
+          "last_pair": [
+            5,
+            null
+          ]
+        },
+        {
+          "pages": 11,
+          "portrait": 8,
+          "landscape": 3,
+          "sheets": 6,
+          "pass1": [
+            10,
+            8,
+            6,
+            4,
+            2
+          ],
+          "first_refed_page": 2,
+          "pass2": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11
+          ],
+          "last_pair": [
+            11,
+            null
+          ]
+        },
+        {
+          "pages": 12,
+          "sheets": 6,
+          "last_pair": [
+            11,
+            12
+          ],
+          "regression": true
+        }
+      ],
+      "pdf_workaround_counts_as_addin_test": false,
+      "diagnostic_lines": [
+        "R41_MANUAL_PLAN",
+        "R41_PASS2"
+      ]
+    }
   },
   "r40_test_snapshot": {
     "archive": "QuangNV_R40_TEST_Source.zip",
