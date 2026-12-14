@@ -258,6 +258,10 @@ VSEC tăng từ 1.591 lên 1.595/3.341. Cả hai có 96/2.890 câu đối chứn
 5. Với R35-test1, dùng gói Git đầy đủ QuangNV_R35.bundle trong kho riêng V1. Chạy `git clone -b R35-test1 QuangNV_R35.bundle work`, vào work và chạy `git fsck --full`. Đọc AI35/BAN_GIAO_R35.md. Giải nén dữ liệu R33 tại gốc, đặt EXE nền R32 đúng tên trong cả AI34 và AI35. Dùng thư mục sạch, Python 3.11 trở lên, UTF-8 LF, không bật tối ưu -O.
 6. Từ thư mục gốc chạy lần lượt `python AI35/learn.py`, `python AI35/test.py`, `python AI35/report.py`. Chạy `python build.py` lần lượt trong AI34 và AI35. Từ gốc chạy `python AI35/verify.py`. So khớp SHA-256 hai EXE với bảng kê. Đây là đóng gói từ nền đã biên dịch. Không coi là biên dịch mới toàn bộ.
 
+## R43-build1 · 14/12/2026
+
+Nhánh bảo toàn biểu mẫu hành chính trên nền R42-test1. Nguồn riêng `f20120a0800d44f036dab210bdaa4d798bacc400`, 71 thẻ; lưu và đọc lại nguồn cùng hai kit. Mô hình chọn cả hai báo cáo gốc, không chọn công văn đối chứng. Giữ bố cục gốc, định dạng thân bài an toàn. Chưa biên dịch hoặc thử trên Word; R42-test1 vẫn là EXE mới nhất đã xác minh. [Hồ sơ R43](QUANGNV_V1_HANDOVER.md) và checkpoint có SHA-256 và cách khôi phục. Chưa OTA, còn chờ nghiệm thu in giấy R42.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
