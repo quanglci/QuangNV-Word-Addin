@@ -1,8 +1,8 @@
 {
   "project": "QuangNV Word V1 1.0.8",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 35,
+  "count": 38,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -213,6 +213,30 @@
       "sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
       "evidence": "Standalone Control Panel maintenance TEST, byte-identical recovery, 38/38 R45 resources unchanged. Native Windows install/uninstall not yet tested.",
       "source_tag": "R47-setup1"
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R46_Universal_TEST.exe",
+      "sha256": "1cb22fd19cda4aac2fca523b95038d6e7f4b70fb9907532b723e64c9fa4337c4",
+      "version": "R46-test1",
+      "source_kit_drive_id": "15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf",
+      "drive_id": "1DJnOtxqJhFpPutgOnl25uW5i5YnGit-P",
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R46_test2_Universal_TEST.exe",
+      "sha256": "bc4f2d11d2291e98da171f79bf1c549bb61e4240af5b9f208b4336252390bfd1",
+      "version": "R46-test2",
+      "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
+      "drive_id": "1y3Fmv9-y3S2lFJZNVoZKGQVWvG9hNisH",
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R46_test3_Universal_TEST.exe",
+      "sha256": "39f635661005bc123992b982773065433c29bf5129ec28771e4d4196d8802f59",
+      "version": "R46-test3",
+      "source_kit_drive_id": "1LW43dyscQHjeE8XpAy6mVpdMvoViT_kW",
+      "drive_id": "1rInz0UiL7tqvhy24VpzJxt2w3y9NLUAL",
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
     }
   ],
   "repack_verification": {
