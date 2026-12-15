@@ -4,6 +4,15 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build4 · Thu chẩn đoán chuẩn hóa · 15/12/2026
+
+Build3: LOI_R46(3).zip SHA-256 `84c693de5682df6a7c0b32049d3197cbeba8b7055307b4b33a8b2bf8fa2fb84e`, CRC và 49 đầu vào khớp. VBA compile, prepare và normalize đã trả kết quả dài 908 ký tự; gate dừng tại FORM_TEXT_OK, case=0 pass=1. Không có trace trả về trong log cũ; chưa biết đây là lỗi nội dung, nhận diện nhánh hay thiếu marker. Build4 bổ sung thu trace Undo/mã trạng thái, marker, phép đối chiếu nội dung/bảng/chữ ký/lề/PAGE và mã bước mới của normalize-r46.log vào KetQua.txt; không ghi văn bản tài liệu. Giữ toàn bộ gate, VBA nghiệp vụ, Ribbon, AI, Offline, in, R47 và V2 nguyên byte. 48/52 tệp không đổi, 49/49 SHA-256 đầu vào và CRC ZIP đạt. Chưa chạy build4 trên Word Windows, chưa có EXE.
+
+- [Gói build4 đầy đủ đầu vào dựng](https://drive.google.com/file/d/1elQizfW_qi8d7GdzGXHq5e6Jtff3f6SW/view?usp=drivesdk), SHA-256 `bfb1aa5b79003a14557149ab6133f97fac8861c6f62e7858c3f07b12f1df6fb4`, 36.319.207 byte, metadata Drive khớp. Bốn tệp đổi: Build.vbs, Build46.cs, SHA256SUMS, DOC_TRUOC.txt. Mã VBA tích lũy vẫn theo R46-build1; chưa tạo tag bundle mới.
+- [Log build3 lưu riêng](https://drive.google.com/file/d/1TGablp3KK817uQVRsDdvg8QdvSBiPhiH/view?usp=drivesdk).
+
+Tiếp theo: giải nén build4 riêng, đóng Word, chạy TAO_R46.cmd, chọn báo cáo gốc, gửi ZIP trả về một lần. Không bỏ gate hoặc phát hành OTA.
+
 ## R46-build3 · Sửa bộ kiểm thử gọi macro · 15/12/2026
 
 R46-build1 và build2 đều biên dịch VBA thành công nhưng kiểm thử dừng trước chuẩn hóa. LOI_R46(1).zip SHA-256 `66e453cf10bb530e14f0f373fe3a834e7d4804dde6f469aaadcbeb9954e50075`: case 0 pass 1, stage prepare, macro theo tên tệp candidate, VBScript error 438 (Hex 1B6). Không có kết quả chuẩn hóa. Đối chiếu COM Ribbon ổn định: gọi tên thủ tục công khai không kèm project/template. Build3 dùng cùng tên cho ba lệnh prepare, normalize, TT_N; kiểm lại tài liệu và mẫu candidate trước khi gọi, giữ các điều kiện R46-specific và không hạ bảo mật. Đây là sửa đường dispatch dựa trên mã và log, chưa xác nhận nguyên nhân duy nhất trên Windows. Không đổi VBA nghiệp vụ, AI, Offline, in, Ribbon, R47 hoặc V2. 48/52 tệp giống build2 từng byte, 49/49 mã băm đầu vào và CRC ZIP đạt. Không bỏ gate kiểm thử.
