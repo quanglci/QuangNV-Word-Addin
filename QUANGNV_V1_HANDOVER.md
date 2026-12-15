@@ -4,6 +4,15 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build9 · Sửa giao thức xác minh kết quả · 15/12/2026
+
+Build8 Word native: cả hai ca pass=1 biên dịch và thực thi, FORM_TEXT_OK, MARGINS_OK, PAGE_VERIFY_OK, PAGE_OK, ISSUER_CHECKED đều có; ca 1 ISSUER_EDIT, text_allowed=True, cấu trúc bảng và chữ ký giữ nguyên, lề 56.7/56.7/85.05/48.2 pt, primary_PAGE=1 footer_PAGE=0, first_distinct=-1, Undo record đóng và undo_available=1. Dừng ở successful native status (13F0/5104) vì test sai giao thức: TT_QNV_RunPreparedNormalizeResult trả báo cáo khi status=2 và có nội dung, chỉ trả status token khi thất bại hoặc nội dung rỗng. Production COM bridge nhận báo cáo qua delimiter ChrW(30), không đòi QNV16N_STATUS=2. Build9 đọc trực tiếp public QNV16N_ResultStatus ngay sau phần chẩn đoán và bắt buộc numeric=2, kiểm envelope ChrW(29), delimiter ChrW(30), không chấp nhận status-only. Giữ nguyên mọi gate còn lại từng byte: lề, PAGE vật lý 2, bảng, nội dung, chữ ký, thu gọn tên, Undo/Redo và chạy lại. Chưa thực thi các gate sau lỗi status trong build8; không kết luận toàn bộ đã đạt. Chỉ thay Build.vbs, nhãn Build46.cs, SHA256SUMS và DOC_TRUOC.txt; VBA nghiệp vụ giữ nguyên. 48/52 tệp trùng, 49/49 hash đầu vào đúng, CRC đạt. Không thay đổi R47/V2/OTA.
+
+- [Build9 nguồn và kit](https://drive.google.com/file/d/15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf/view?usp=drivesdk), 36.321.986 byte, SHA-256 `10ca95b11e731163ae80236527f91b6c78595baa30798cff15f9b39fe7bba700` (Drive xác nhận).
+- [Log lỗi build8](https://drive.google.com/file/d/10z1AC2g4laTipxchYc4tlMKUX0VM10Ej/view?usp=drivesdk), SHA-256 `fda2a9ffabe2c221ecede63977d637a5229aeba193610a7173676c95f24f8df4` tại nguồn.
+
+Chạy TAO_R46.cmd từ build9 trên báo cáo gốc, gửi ZIP kết quả. Chưa biên dịch/kiểm thử native build9, chưa có EXE R46. Full kit từng mốc lưu Drive, bundle tích lũy tag build2–9 còn thiếu.
+
 ## R46-build8 · Sửa riêng xác minh trường PAGE · 15/12/2026
 
 Build7 biên dịch VBA đạt, Undo precheck sạch. Cả hai ca thực thi đến PAGE_FORMAT_BEGIN, sau đó LIVE_STORY_ERROR:16DA (Word error 5850), FORM_ERROR:80041197, status 4; không tạo EXE. Quan sát độc lập: lề 56,7/56,7/85,05/48,2 pt, MARGINS_OK, TABLE_FIT 2–5, cấu trúc và chữ ký giữ, text_allowed=True, ca 1 có ISSUER_EDIT, primary_PAGE=1, footer_PAGE=0, first_distinct=-1. Chưa có PAGE_OK/FORM_TEXT_OK. Lỗi chính xác thuộc hàm QNV46_LivePageKind sau định dạng, chưa có tên thuộc tính gây lỗi; không suy diễn đã nghiệm thu số trang.
