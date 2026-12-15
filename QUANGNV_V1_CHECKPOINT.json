@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed. R46-test3 technical TEST failed user field acceptance; R46-test2 fallback. No OTA; keep R47/V2 separate.",
+  "next": "Run build14 TAO_R46.cmd once on original test(3).docx and four real negative controls; all gates required before TEST EXE. Field acceptance via Ribbon still required; no OTA; R47 and V2 unchanged.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build13 (static and independent layout simulation; native pending)",
+  "word_normalization_development_base": "R46-build14 (static verified; native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1876,12 +1876,36 @@
       "body_line_spacing": 1.15,
       "signature_xml_unchanged_from_output": true
     },
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "gate": "All prior gates plus actual header typography/rule measurements, zero incomplete warnings, signature and confirmation same page, signature fits margins; no EXE until all pass.",
     "handover_commit": "055ce5eb56b65d44aea09e632d54e737628dcc80",
     "source_bundle": "Full editable build13 kit archived on Drive; cumulative Git tags pending",
-    "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed."
+    "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed.",
+    "positive_completed_passes": 2,
+    "signature_xml_passes": 3,
+    "failure_stage": "13F0 / 5104 agency rule length case=0 pass=1",
+    "failure_log_drive_id": "1prwPcF6ipL4P1NK3skonAy5CE1kp2H0e",
+    "failure_log_sha256": "5b9896cf7c864f4369e1d1e679b3d5977b9bd6141405cd4c4101b719be87271d",
+    "negative_controls_run": false
+  },
+  "r46_build14": {
+    "date": "2026-12-15",
+    "base": "R46-build13",
+    "kit": "QuangNV_R46_Build14_Tao_EXE_TEST.zip",
+    "drive_id": "19WxL-_Xc5KD-IoH_-rMSm3SBubWh2GER",
+    "sha256": "a02c1095e418bd103cbc07286ddf0b5430d216d7a69f71bbe99894b70971509c",
+    "bytes": 36334476,
+    "drive_sha256_verified": true,
+    "unchanged_files": 47,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "source_scope": "QNV46_B13_RuleFit single-line agency rule only and new QNV46_B14_VisibleWidth; iterative bounded scaling based on displayed Word geometry; same gate retained; extra width diagnostics",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "Full editable build14 kit on Drive; cumulative Git tags pending",
+    "handover_commit": "472074aa3dc7c52aff99cf7252087469f4bc3322"
   }
 }
