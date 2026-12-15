@@ -4,6 +4,17 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build7 · Loại nhiễu Undo trong bộ dựng · 15/12/2026
+
+Build6 trả LOI_R46(6).zip, SHA-256 `5f976bbe4045eb6cbc13887c61cba546a1cdab69302c6ded768cd99cd9f8accb`, CRC ZIP đạt, 49/49 Inputs.txt khớp kit build6. Compile native đạt (QNV125_VBA_BUILD_PASS). Probe CONTROL before/after OWNED err=0; TABLE_XML before/after RENAMED err=0; 7 probe còn lại RENAMED err=13F7. Cả hai ca báo cáo trả status 8, trace `text_scope:BODY;preexisting:FOREIGN;`, không có FORM_BEGIN. Không có bằng chứng chạy thuật toán báo cáo mới, cũng không chứng minh XML là nguyên nhân gốc. Đối chiếu Build.vbs: chạy probe trước regression, dọn Undo chỉ khi tên OWNED, không kiểm kết quả đóng; probe có thể để nhóm tồn tại và gây nhiễu.
+
+Build7 giữ nguyên toàn bộ VBA đã compile của build6. Chỉ loại các probe phụ khỏi đường dựng chính (giữ bản build6 lưu riêng); kiểm tra CustomRecordLevel=0 và IsRecordingCustomRecord=False trước regression, trước mở từng bản sao, trước prepare và normalize. Nếu không sạch thì chặn, không đóng record của bên khác. Giữ nguyên 2 ca báo cáo x 2 lượt, toàn bộ gate lề/PAGE/nội dung/bảng/chữ ký/tên cơ quan/Undo/Redo/ổn định, không đổi in/AI/Ribbon/V2/R47/OTA. Diff xác nhận CheckReport46 chỉ thêm precheck; 48/52 tệp không đổi; 49/49 SHA đầu vào và CRC đạt. Không có Word Windows để chạy build7; chưa có EXE, chưa nghiệm thu.
+
+- [Build7 đầy đủ đầu vào dựng](https://drive.google.com/file/d/19o167JCHVIlQmGaq6Hd6coFzygXlKwWH/view?usp=drivesdk), SHA-256 `07b06ed3378917e22c9f9f7f1d57b6f5b56f6f3257866c700bb8662d4878117c`, 36.320.667 byte. Metadata Drive khớp bản local. Bốn tệp đổi: Build.vbs, Build46.cs, SHA256SUMS, DOC_TRUOC.txt. Bundle lịch sử nền R46-build1 giữ riêng, nguồn chỉnh sửa đầy đủ trong kit, chưa bổ sung thẻ bundle tích lũy riêng cho build7.
+- [Log build6 lưu riêng](https://drive.google.com/file/d/1KCYnuqlWkDWo4UdZW-DoFzFO39ovbBj6/view?usp=drivesdk), SHA-256 Drive khớp.
+
+Tiếp theo: đóng Word, giải nén build7 riêng, chạy TAO_R46.cmd một lần, chọn báo cáo gốc; đối chiếu R46_UNDO_PRECHECK và kết quả native. Chỉ giao EXE nếu tất cả gate đạt.
+
 ## R46-build6 · Tách preflight khỏi Undo · 15/12/2026
 
 So log build4 và build5, điểm chung đáng nghi là WordOpenXML trong custom record: build4 dùng ở fallback Header/Footer sau COM 16DA, build5 thêm vào kiểm tra bảng. Đây là giả thuyết có căn cứ từ đường gọi, chưa chứng minh nguyên nhân duy nhất. Microsoft mô tả Word có thể tự kết thúc custom record (Working with the UndoRecord Object); tài liệu không xác nhận WordOpenXML đóng Undo. Build6 lấy build4 làm nền, mang riêng phần lập kế hoạch/co ô từ build5. Di chuyển nhận diện báo cáo, lập kế hoạch bảng và phân loại Header/Footer (kể cả XML fallback) trước StartCustomRecord; nhánh báo cáo live không gọi WordOpenXML hoặc QNV45_PageKind. Giữ chốt ownership, bảo toàn nội dung, cấu trúc và chữ ký; recheck field/text bằng native object model, từ chối story không xác minh được; chỉ gán lề nếu khác cấu hình, kiểm checkpoint sau từng thuộc tính; co bảng trước thu hẹp lề; chọn dòng tên cơ quan cuối không phải đường kẻ. Vẫn giới hạn merge dọc/đối tượng phức tạp. Không triển khai thay toàn bộ tài liệu bằng bản sao XML vì chưa chứng minh Undo/Redo và bảo toàn dữ liệu.
