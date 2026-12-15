@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Complete pending R46-build11 from verified R46-test2/build10 source. Strictly isolate signature preservation to structurally matching achievement report; retain existing behavior for other documents. Require positive and negative native regression gates before TEST EXE. Keep R47 and V2 separate; archive all sources to Drive and checkpoint GitHub.",
+  "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip. Keep R47/V2 separate; no OTA. R46-test2 remains latest verified installer.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-test2",
+  "word_normalization_development_base": "R46-build11 (static checks; native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1723,7 +1723,7 @@
     "base": "R46-test2",
     "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
     "source_kit_sha256": "fcf46277158145635a1c9d45a39550b467be0bc05fedfc5b81f0a5e86bc6bb4e",
-    "status": "requirements locked; source kit retrieved; patch not completed; no new kit or EXE",
+    "status": "patch and full kit archived, static checks pass; awaiting native Word regression; no new EXE",
     "scope": "Preserve original signature and confirmation region only in structurally matched achievement-report form; exclude from resizing and formatting plan. Keep all other documents' existing normalization including signature. No forced pagination changes to protected region.",
     "fixtures": [
       "test(3).docx (original)",
@@ -1740,5 +1740,29 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "42d639257a037a4087b303a4e6fbff209dfb0700"
+  },
+  "r46_build11": {
+    "date": "2026-12-15",
+    "base": "R46-test2 / R46-build10",
+    "kit": "QuangNV_R46_Build11_Tao_EXE_TEST.zip",
+    "drive_id": "1q4GlueAPbZB5xFTRwTqm6vP4rxuDHZEr",
+    "bytes": 36326616,
+    "sha256": "d5de14c9ba47c90766e428c36d228a99e3a6a6c6ff5a1222ffaad4e49e7085c8",
+    "drive_sha256_verified": true,
+    "static_scope_verified": true,
+    "unchanged_old_procedures": 982,
+    "total_old_procedures": 985,
+    "new_helpers": 3,
+    "unchanged_files": 45,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "negative_simulation_cases": 11,
+    "positive_fixture_structure_verified": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "cf65a42879edadd26e82e753b198a20cfa14f9bb",
+    "source_bundle": "Full editable kit on Drive; cumulative Git tags pending",
+    "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip."
   }
 }
