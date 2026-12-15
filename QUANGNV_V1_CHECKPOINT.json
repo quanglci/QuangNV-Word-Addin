@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd once using original test(3).docx and four distinct real controls; return result ZIP. Require all native gates and actual Ribbon acceptance. No OTA; preserve V2/R47.",
+  "next": "Run TAO_R46.cmd once on original test(3).docx and four ordinary document controls; return result ZIP. Require native regression and installed Ribbon acceptance. Prioritize total turnaround and thoroughness over token savings; no OTA; preserve R47/V2.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build18 (native pending)",
+  "word_normalization_development_base": "R46-build19 (build18 VBA unchanged; revised verification, native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2094,11 +2094,40 @@
     "original_check46_lines_retained": 109,
     "scope": "Protected achievement form only; use actual paragraph ranges for already split cells, resolve and reserve all three anchors before drawing; R9 target helper for summary, reverse-position staging, exact text and scope validation, clean registered new shapes on failure only with owned Undo. Preserve signature/tail, actual native line geometry gates, Undo/Redo and controls.",
     "hypothesis": "Build17 stops before third XML call; exact failing precondition is unconfirmed. Avoid repeated full-form rediscovery after inserting drawings and reuse summary-specific target routine; granular native trace added.",
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "17f3334edf2813502f6d3fc80663f70115029423",
     "source_bundle": "Complete editable kit saved on Drive; cumulative tags pending",
-    "next": "Run TAO_R46.cmd once using original test(3).docx and four distinct real controls; return result ZIP. Require all native gates and actual Ribbon acceptance."
+    "next": "Superseded by build19 verification-only patch; repeat, Undo/Redo and controls not yet reached.",
+    "native_first_pass_status2": 2,
+    "xml_rules_rebuilt_cases": 2,
+    "signature_xml_passes": 2,
+    "signature_layout_passes": 2,
+    "failure_stage": "verify visible real line geometry: summary text_px=0 line_px=0 line_pt=130.65; both first passes; 5104/13F0",
+    "failure_log_drive_id": "1AdxBCq1fb2gQaqMhxX_3fNR17NdPtP50",
+    "failure_log_sha256": "9d1efb711b0ea0e185c079c8c3cac46f57ea88996a24e3de767f4c477ee1232e"
+  },
+  "r46_build19": {
+    "date": "2026-12-15",
+    "base": "R46-build18",
+    "kit": "QuangNV_R46_Build19_Tao_EXE_TEST.zip",
+    "drive_id": "1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE",
+    "bytes": 36348101,
+    "sha256": "6883b852238dba8a83da92d05ffb097466e04c33477d11be3690fb3ba754f6bb",
+    "drive_sha256_verified": true,
+    "business_vba_unchanged": true,
+    "all_13_source_files_identical": true,
+    "unchanged_files": 46,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "scope": "Builder-only: verify real shape.Width in points against independent installed Windows font measurement (GDI+ GenericTypographic, 600 DPI), with actual Word font attributes. Keep ratio thresholds and remaining native gates, require 15 width measurements and six rule passes. Fix mismatched EXE name in CMD. No private text in return archive.",
+    "measurement_limitation": "Independent font metric, not direct rendered visual geometry. Native Windows C# compile and Word tests not yet performed.",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "f59f96e30f9db97f5244fffbfac7ac5a908db805",
+    "source_bundle": "Full editable kit saved on Drive; cumulative tags pending",
+    "next": "Run TAO_R46.cmd once on original test(3).docx and four ordinary document controls; return result ZIP. Require native regression and installed Ribbon acceptance."
   }
 }
