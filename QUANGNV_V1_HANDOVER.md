@@ -15,6 +15,14 @@ Build14 chỉ sửa QNV46_B13_RuleFit ở nhánh đường kẻ tên cơ quan m�
 
 Chạy TAO_R46.cmd một lần trên bản gốc và 4 đối chứng đúng loại; cần đủ gate native và kiểm thực tế Ribbon. R46-test3 là EXE TEST đã qua kỹ thuật nhưng chưa đạt bố cục thực tế; R46-test2 dự phòng. R47/V2 không đổi; chưa OTA. Kit nguồn đầy đủ từng mốc đã lưu Drive; bundle Git tích lũy thiếu tag mới.
 
+## R46-build21 · Sửa danh sách macro kiểm thử · 15/12/2026
+
+[Log build20](https://drive.google.com/file/d/1KDyCMcx01oxDdRPo5TLwAIOIr6dBLU8o/view), SHA-256 `8a6f25850b97cee63a374ec7eb4ac5bfc108aafb50539dcf10d6de81f7c55376`. CRC đạt; Inputs.txt trùng chính xác 49 hash manifest build20. Word biên dịch PASS; hai ca đầu đều status=2, SIGNATURE_XML_PASS, SIGNATURE_LAYOUT_OK, PAGE_OK, B20_BODY_FORMATTED, B16_RULES_PASS. Khối cơ quan ca gốc cách lề 2,51pt (0,89mm); ca tên dài qua kiểm full-width. Lỗi dừng 5105/13F1 Unexpected macro name trong cả hai ca: CheckBodyLayout20 gọi Macro46("TT_Opt") nhưng danh sách Select Case chưa có TT_Opt. Đối chiếu trực tiếp nguồn xác nhận TT_Opt là Public Function đọc cấu hình. Chưa chạy xong gate thụt dòng/khoảng cách, Undo/Redo, lượt lặp hoặc năm đối chứng; chưa EXE.
+
+Build21 chỉ bổ sung TT_Opt vào danh sách gọi macro của Build.vbs, đồng bộ tên build21 trong CMD/C# và ghi chú. Kiểm tĩnh toàn bộ 5 đích Macro46 literal đều được phép và tồn tại dưới dạng Public Function/Sub trong Module1.bas; các gate cũ giữ nguyên từng byte khi hoàn nguyên dòng allowlist và nhãn phiên bản; 13/13 tệp VBA/form giữ nguyên; 46/52 tệp không đổi, CRC và 49/49 hash đạt. Không thay thuật toán nghiệp vụ, vùng ký, đường kẻ hoặc các chức năng khác.
+
+[Kit nguồn build21](https://drive.google.com/file/d/1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi/view), 36.351.077 byte, SHA-256 `84eecfc544a9eb1aec9e233f7ae09bc1dd66bd91db097d1b29b68ce3b4dd8aa0`. Metadata Drive cả kit và log đã đối chiếu. Chưa chạy Word native build21; chạy TAO_R46.cmd trên test(3).docx gốc và 4 đối chứng, trả ZIP. Không bỏ gate, không OTA; V2/R47 giữ nguyên. R46-test4 là EXE TEST kỹ thuật gần nhất. Kit từng bản lưu riêng Drive; tag tích lũy còn thiếu.
+
 ## R46-build20 · Hoàn thiện thân bài, khoảng cách tiêu đề và khối cơ quan · 15/12/2026
 
 Phản hồi thực tế sau cài R46-test4: ba đường kẻ và tiêu đề đã xử lý được; file test_s_chuẩn hóa.docx còn thụt đầu dòng chưa đồng nhất, khoảng cách với hộp quốc hiệu/tiêu ngữ chưa phù hợp và khối tên cơ quan chưa sát lề trái. Chỉ sửa nhánh biểu mẫu báo cáo thành tích đã nhận diện và bảo vệ chữ ký. Giữ nguyên ba đường XML, các hàm dựng/đo đường kẻ build19, vùng ký và các loại văn bản khác.
