@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Field-test R46-test2 via Ribbon on original report and ordinary administrative/Party documents; physical printing pending; keep R47 setup track separate.",
+  "next": "Complete pending R46-build11 from verified R46-test2/build10 source. Strictly isolate signature preservation to structurally matching achievement report; retain existing behavior for other documents. Require positive and negative native regression gates before TEST EXE. Keep R47 and V2 separate; archive all sources to Drive and checkpoint GitHub.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1717,5 +1717,28 @@
     "ota": false,
     "signed": false,
     "handover_commit": "a94f3cbf5c712c341fad7a74aa22b24c288db595"
+  },
+  "pending_r46_build11": {
+    "date": "2026-12-15",
+    "base": "R46-test2",
+    "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
+    "source_kit_sha256": "fcf46277158145635a1c9d45a39550b467be0bc05fedfc5b81f0a5e86bc6bb4e",
+    "status": "requirements locked; source kit retrieved; patch not completed; no new kit or EXE",
+    "scope": "Preserve original signature and confirmation region only in structurally matched achievement-report form; exclude from resizing and formatting plan. Keep all other documents' existing normalization including signature. No forced pagination changes to protected region.",
+    "fixtures": [
+      "test(3).docx (original)",
+      "test_chuẩn hóa.docx (R46-test2 output)"
+    ],
+    "required_tests": [
+      "positive exact form and long issuer, repeat",
+      "signature text, structure and formatting unchanged",
+      "national heading single line, margins, PAGE, other tables",
+      "Undo/Redo",
+      "negative controls ordinary report, official letter, decision, Party document; legacy path unchanged"
+    ],
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "42d639257a037a4087b303a4e6fbff209dfb0700"
   }
 }
