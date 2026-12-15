@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd with original test(3).docx and four distinct ordinary document controls. Return ZIP. All native gates and installed Ribbon acceptance required. R46-test4 remains latest verified TEST installer. No OTA; preserve R47/V2.",
+  "next": "Install R46-test5 and normalize original test(3).docx via Ribbon; inspect body indent, title spacing, agency block, three rules and signature. Native gates passed; field acceptance pending. No OTA; V2/R47 unchanged.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -324,11 +324,11 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R46-test4",
-    "name": "QuangNV_Setup_1.0.8_R46_test4_Universal_TEST.exe",
-    "bytes": 62740480,
-    "sha256": "714d75e2c9ba75cc8a5eec4df03fa56d62f3442cde209bc9e7dad61e61aa5cf9",
-    "drive_id": "1fXi0EZrb5vJZI5SYkCgbcLXQ28SOmLeh"
+    "version": "R46-test5",
+    "name": "QuangNV_Setup_1.0.8_R46_test5_Universal_TEST.exe",
+    "bytes": 62743040,
+    "sha256": "1aa65e048b72d86d446eaf6572b2a94295da39ae71074ccf69bda4a34d46adcd",
+    "drive_id": "1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw"
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build21 (build20 VBA identical; verifier fix; native pending)",
+  "word_normalization_development_base": "R46-test5 / R46-build21",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2241,11 +2241,54 @@
     "unchanged_files": 46,
     "total_files": 52,
     "verified_inputs": 49,
-    "native_word_compiled": false,
-    "native_runtime_verified": false,
-    "installer_built": false,
+    "native_word_compiled": true,
+    "native_runtime_verified": true,
+    "installer_built": true,
     "handover_commit": "2ddfc9b706e15ec0cc162879ec88204ab0ba67db",
     "source_bundle": "Complete source kit archived on Drive; cumulative tags pending",
-    "next": "Run TAO_R46.cmd with original test(3).docx and four distinct ordinary document controls. Return ZIP. All native gates and installed Ribbon acceptance required."
+    "next": "Install R46-test5 and verify original report layout via Ribbon.",
+    "native_positive_passes": 4,
+    "signature_xml_passes": 4,
+    "rule_passes": 6,
+    "layout_passes": 6,
+    "negative_passes": 5,
+    "undo_redo_both_cases": true,
+    "windows_result_drive_id": "1aWxGvIzHhFMO4pJye71pfKQ5Yrh8XTsO"
+  },
+  "r46_test5": {
+    "date": "2026-12-15",
+    "base": "R46-build21",
+    "native_word_compiled": true,
+    "native_runtime_verified": true,
+    "positive_passes": 4,
+    "signature_xml_passes": 4,
+    "negative_passes": 5,
+    "rule_passes_including_redo": 6,
+    "layout_passes_including_redo": 6,
+    "body_paragraphs": 25,
+    "typed_bullets": 22,
+    "headings": 9,
+    "title_before_pt": 12,
+    "original_left_gap_pt": 2.51000305175781,
+    "verified_inputs": 49,
+    "verified_outputs": 19,
+    "verified_resources": 38,
+    "unchanged_resources": 37,
+    "installer_built": true,
+    "installer_reconstructed_byte_identical": true,
+    "installer": "QuangNV_Setup_1.0.8_R46_test5_Universal_TEST.exe",
+    "installer_drive_id": "1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw",
+    "installer_sha256": "1aa65e048b72d86d446eaf6572b2a94295da39ae71074ccf69bda4a34d46adcd",
+    "bytes": 62743040,
+    "windows_result_drive_id": "1aWxGvIzHhFMO4pJye71pfKQ5Yrh8XTsO",
+    "windows_result_sha256": "8247526e7f33a0c837a304add0db96f3c0f8d5f050e30dedf6699c5a170d629c",
+    "source_kit_drive_id": "1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi",
+    "source_kit_sha256": "84eecfc544a9eb1aec9e233f7ae09bc1dd66bd91db097d1b29b68ce3b4dd8aa0",
+    "drive_sha256_verified": true,
+    "source_bundle": "Complete editable source kit and native readback on Drive; cumulative tags pending",
+    "field_test": false,
+    "ota": false,
+    "signed": false,
+    "handover_commit": "040eef2e0d0e35749b6c0401bc2638b5f4b99832"
   }
 }
