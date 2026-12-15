@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Install R46-test4, test original test(3).docx through Ribbon, verify header, three recreated rules, protected signature and other documents. Native gates passed, field acceptance pending. No OTA; preserve R47/V2.",
+  "next": "Run TAO_R46.cmd on original test(3).docx and four real controls; return ZIP. Verify actual Ribbon layout before field acceptance. Prioritize turnaround and completeness; no OTA; V2/R47 unchanged.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-test4 / R46-build19",
+  "word_normalization_development_base": "R46-build20 (native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2170,9 +2170,55 @@
     "source_kit_sha256": "6883b852238dba8a83da92d05ffb097466e04c33477d11be3690fb3ba754f6bb",
     "drive_sha256_verified": true,
     "source_bundle": "Full editable kit and native readback archived on Drive; cumulative tags pending",
-    "field_test": false,
+    "field_test": true,
     "ota": false,
     "signed": false,
-    "handover_commit": "bf1c2d1e67a5d87bb6e09fcea260148d88a89dd0"
+    "handover_commit": "bf1c2d1e67a5d87bb6e09fcea260148d88a89dd0",
+    "field_acceptance": false,
+    "field_feedback": {
+      "date": "2026-12-15",
+      "output": "test_s_chuẩn hóa.docx",
+      "rules_and_title_improved": true,
+      "pending": [
+        "administrative body first-line indent",
+        "title spacing from heading block",
+        "agency block near left margin"
+      ]
+    }
+  },
+  "r46_build20": {
+    "date": "2026-12-15",
+    "base": "R46-test4 / R46-build19",
+    "kit": "QuangNV_R46_Build20_Tao_EXE_TEST.zip",
+    "drive_id": "1hUN_qRqaiWeJ3cDNzd1iSXkkEU1-OGnc",
+    "bytes": 36350786,
+    "sha256": "6dc59ad6a221b2dee083a57d9a9a9a56606824ada93c194474797f4ea13096d9",
+    "drive_sha256_verified": true,
+    "changed_vba_procedures": [
+      "QNV45_Header",
+      "QNV46_B16_Rebuild",
+      "QNV45_FormatForm"
+    ],
+    "new_helpers": [
+      "QNV46_B20_LeftBlock"
+    ],
+    "unchanged_old_vba_procedures": 1000,
+    "total_old_vba_procedures": 1003,
+    "unchanged_files": 45,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "scope": "Protected achievement report only: administrative first-line indent and paragraph spacing for ordinary and typed dash/plus paragraphs; minimum 12pt title-before project layout target; move agency block near left margin with centered lines, retain full width for wrapped names. Keep existing XML rule creation and all prior checks; add layout, undo/redo and repeat gates.",
+    "layout_simulation": {
+      "method": "Independent OOXML layout simulation rendered for visual review, not Word VBA",
+      "pages": 5,
+      "signature_page": 5,
+      "signature_tail_canonical_xml_unchanged": true
+    },
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "c2d9f45309a6ba255025246d8f0feec62c6a6a0d",
+    "source_bundle": "Complete editable source kit saved on Drive; cumulative Git tags pending",
+    "next": "Run TAO_R46.cmd on original test(3).docx and four real controls; return ZIP. Verify actual Ribbon layout before field acceptance."
   }
 }
