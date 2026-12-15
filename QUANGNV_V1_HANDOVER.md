@@ -1,8 +1,17 @@
 # QuangNV Word Add-in V1 · R46-test6 / R47-setup1
 
-Cập nhật 15/12/2026. R46-test6 đạt gate native build22, chờ nghiệm thu Ribbon thực tế sau cài. R47-setup1 độc lập; không OTA.
+Cập nhật 15/12/2026. R46-test6 đạt gate native build22 và được chủ dự án xác nhận chuẩn hóa thực tế OK. R47-setup1 độc lập; không OTA.
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [41 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## NGHIỆM THU R46-test6 · 15/12/2026, 22:17 (UTC+7)
+
+Chủ dự án xác nhận: "ok, đã chuẩn hóa ok, bạn lưu hồ sơ đi, xem chú ý lưu đủ mã nguồn lên drive". Chốt R46-test6 / build22 là nền chuẩn hóa đã đạt cả kỹ thuật và thực tế theo xác nhận người dùng. Không suy rộng sang nghiệm thu in giấy hay toàn bộ tính năng; không OTA, chưa ký số; V2/R47 độc lập, giữ nguyên.
+
+- [Kit nguồn build22 đầy đủ](https://drive.google.com/file/d/1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8/view): tải lại từ Drive, ZIP CRC đạt, 52 tệp, 49/49 SHA256SUMS đạt, SHA-256 ZIP `3838a51a8dda14a24eb01f838711c8114849d30c51dcb93d184a05cc07d0c686`.
+- [EXE đã nghiệm thu chuẩn hóa](https://drive.google.com/file/d/1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw/view), [kết quả native build22](https://drive.google.com/file/d/1WJA_yadQx4745j2iy6hLutAMGthEBswE/view), [kho nguồn nền R46](https://drive.google.com/file/d/1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab/view): metadata SHA-256 đọc lại đúng; giữ nguồn nền cùng kit.
+- [Danh mục nghiệm thu và khôi phục trên Drive](https://drive.google.com/file/d/1LYvZRrAJss7syFoxkjGnIYNOLAz3_MS9/view), SHA-256 `1cef1561946c1a7d47b07a952d44ceca74b024615663b54e7e37c33b6ca39a78`. Kiểm danh mục Drive đủ 23 kit build1–22 và build14a, 6 EXE TEST. Không khẳng định đã tải kiểm nội dung mọi kit cũ trong lượt này. Các tag lịch sử trong Git bundle tích lũy còn thiếu.
+- Tiếp tục từ build22, giữ phần chuẩn hóa đã đạt; không làm lại từ đầu; lưu đầy đủ nguồn từng phiên bản trên Drive, cập nhật GitHub; xử lý bình thường, không tự hạn chế token.
 
 ## R46-build14 · Hiệu chỉnh độ dài đường kẻ tên cơ quan · 15/12/2026
 
