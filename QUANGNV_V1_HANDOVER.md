@@ -4,6 +4,12 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-test2 · Yêu cầu mới: bảo toàn nguyên trạng vùng ký báo cáo · 15/12/2026
+
+Theo phản hồi chủ dự án sau thử R46-test2: giữ nguyên phần ký và xác nhận cuối báo cáo thành tích, chỉ chuẩn hóa các vùng khác. Bản xem trước hai DOCX cho thấy tên cơ quan đã thu gọn, quốc hiệu một dòng, phần ký cùng trang 5. Chưa xác minh XML chi tiết trong lượt này do lỗi truy cập môi trường xử lý tệp.
+
+Yêu cầu bản vá tiếp theo: xác định vùng ký và xác nhận cuối báo cáo trước khi lập kế hoạch định dạng; bảo vệ nội dung, tên/chức danh, kiểu chữ, căn chỉnh, khoảng trống ký, cấu trúc và độ rộng bảng, thuộc tính ngắt hàng/trang hiện có. Không áp dụng co bảng, đổi định dạng hoặc ép chuyển trang riêng cho vùng ký. Căn lề, số trang và các vùng trước chữ ký tiếp tục chuẩn hóa; vị trí trang có thể thay đổi tự nhiên do bố cục phần trước. Nếu lề mới xung đột với vùng ký hoặc vùng ký bị tách trang, phải báo rõ, không tự sửa vùng ký. Thay gate ép hàng ký một trang của build10 bằng gate bảo toàn nguyên trạng vùng ký và kiểm tra bố cục thực tế; vẫn giữ các gate quốc hiệu, nội dung, bảng số liệu, lề, PAGE, chạy lại, Undo/Redo. Chỉ phạm vi nhánh báo cáo thành tích, không đổi thuật toán dùng chung, hành chính/Đảng, in, AI, Offline, Ribbon, R47 hoặc V2. Không đưa DOCX cá nhân lên GitHub. Đây là yêu cầu đã chốt, chưa sửa mã hoặc đóng gói bản mới; R46-test2 vẫn là bản TEST gần nhất.
+
 ## R46-test2 · Build10 nghiệm thu Word và EXE · 15/12/2026
 
 GUI_LAI_R46(2).zip: CRC đạt; 49/49 đầu vào đối chiếu kit build10, 19/19 đầu ra đúng hash, 8/8 thành phần VBA đọc lại khớp quy tắc Code() của build. Nhật ký 09:56–09:57 xác nhận R46_WORD_REPORT_PASS, R46_CLASSIC_OK, 4/4 lượt status=2, nation_lines=1, signature_one_page=True, NATION_LAYOUT_OK, SIGNATURE_LAYOUT_OK, MARGINS_OK, PAGE_OK, FORM_TEXT_OK, text_allowed=True, table_structure=True, signatures=True. Ca 1 (case=1) có kiểm tra Redo bố cục đạt. Kiểm thử in x86/x64 đạt, bao gồm R42_LANDSCAPE_PAIR_PASS, R42_XPS_BACK_ROTATION_PASS, QNV108_SELF_TEST_PASS. Chưa nghiệm thu trực tiếp các loại văn bản khác hoặc in giấy.
