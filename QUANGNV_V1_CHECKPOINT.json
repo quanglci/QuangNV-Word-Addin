@@ -1470,11 +1470,35 @@
     "verified_inputs": 49,
     "drive_sha256_verified": true,
     "source_vba_unchanged": true,
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "R46-build1 unchanged business source; complete build4 kit saved; separate cumulative tag pending",
     "handover_commit": "3ff29ba7ce3c0d2d9e3a9ee891103f16dc565773",
-    "next": "Run TAO_R46.cmd on original report, return GUI_LAI_R46.zip or LOI_R46.zip; diagnose from returned status and trace."
+    "next": "Run TAO_R46.cmd on original report, return GUI_LAI_R46.zip or LOI_R46.zip; diagnose from returned status and trace.",
+    "runtime_returned": true,
+    "status": 11,
+    "failure_stage": "verify result: FORM_TEXT_OK absent; Undo CLOSED after PAGE, TABLE_REVIEW 2/3/4",
+    "failure_log_drive_id": "1WmTOhpFtLQYXpz8BDzvqb1xpXdOpzAF8",
+    "failure_log_sha256": "81e401659f82a58ebf81dc6e096afaf8bbd47c0883b90a50a4a7dfd901f29a16"
+  },
+  "r46_build5": {
+    "date": "2026-12-15",
+    "base": "R46-build4",
+    "kit": "QuangNV_R46_Build5_Tao_EXE_TEST.zip",
+    "drive_id": "1u1uHon1Eg_vn68hUrtdU3xeEoJwpBJi6",
+    "sha256": "286f71deb4fa4c5909b2d66b901e5fbb8b469fe740c37d12c9005e7976469927",
+    "bytes": 36319586,
+    "unchanged_files": 47,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_scope": "R46 form branch in Module1.bas only; table cell fit, PAGE edits and Undo checks, issuer spacing fallback",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "R46-build1 cumulative source plus full editable build5 kit; separate cumulative tag pending",
+    "handover_commit": "f84a80c9b3710d0baee5a9c5e11f1e716f37afa4",
+    "next": "Run TAO_R46.cmd on original report and return GUI_LAI_R46.zip or LOI_R46.zip; all original gates retained."
   }
 }
