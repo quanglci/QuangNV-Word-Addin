@@ -1306,7 +1306,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build1",
+  "word_normalization_development_base": "R46-build3",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1423,5 +1423,35 @@
       "source_reassembled_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
       "verified_original_reassembly": true
     }
+  },
+  "r46_build2": {
+    "base": "R46-build1",
+    "kit": "QuangNV_R46_Build2_Tao_EXE_TEST.zip",
+    "drive_id": "1Wd8AvP5oBAmcyU7QBcqdvRPx50CQHWsL",
+    "sha256": "5c081ac0d7b74a102e7ed61c1d1826bea5eff4e9371975688f01369d1dcbb068",
+    "native_word_compiled": true,
+    "native_runtime_verified": false,
+    "failure_stage": "prepare",
+    "error": "VBScript runtime 438 / 1B6",
+    "installer_built": false
+  },
+  "r46_build3": {
+    "base": "R46-build2",
+    "date": "2026-12-15",
+    "kit": "QuangNV_R46_Build3_Tao_EXE_TEST.zip",
+    "drive_id": "1HlO-xGUYHsYsFljGCwoi0idAXbkH3_57",
+    "sha256": "6430b6c80d294464d953d19f9d337a1b3a659dc9ddf1d1e7f1c0077dfddce24c",
+    "bytes": 36318152,
+    "unchanged_files": 48,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "source_vba_unchanged": true,
+    "drive_sha256_verified": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "R46-build1 (unchanged business VBA); full build3 inputs archived in kit; new cumulative tag not yet created",
+    "handover_commit": "e4e227f4493889105bee0b768105db814a1ddf2a",
+    "next": "Run TAO_R46.cmd and return GUI_LAI_R46.zip or LOI_R46.zip."
   }
 }
