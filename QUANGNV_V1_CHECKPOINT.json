@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Field-test installed R46-test3 via Ribbon with original report and ordinary documents, observe signature layout warnings and actual printing. R46-test2 fallback, no OTA, keep V2/R47 separate.",
+  "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed. R46-test3 technical TEST failed user field acceptance; R46-test2 fallback. No OTA; keep R47/V2 separate.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-test3 / R46-build12",
+  "word_normalization_development_base": "R46-build13 (static and independent layout simulation; native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1832,9 +1832,56 @@
     "source_kit_sha256": "fb4f3bf8106875d28fd99158376cfe431fa2011a3fe3f8c90f70ff489e81c677",
     "drive_sha256_verified": true,
     "source_bundle": "Full editable build12 kit and native readback ZIP on Drive; cumulative tags pending",
-    "field_test": false,
+    "field_test": true,
     "ota": false,
     "signed": false,
-    "handover_commit": "53f7d3dee4e263eb88f34c79888537daf5ce0c7e"
+    "handover_commit": "53f7d3dee4e263eb88f34c79888537daf5ce0c7e",
+    "field_acceptance": false,
+    "field_feedback": {
+      "date": "2026-12-15",
+      "original": "test(3).docx",
+      "output": "test_1.docx",
+      "status": "normalization incomplete; national heading and issuing organization still incorrect to user",
+      "signature_grid_twips": [
+        4819,
+        4535
+      ],
+      "signature_split": true,
+      "actual_right_margin_twips": 964,
+      "original_right_margin_twips": 850,
+      "signature_width_twips": 9354,
+      "normalized_text_width_twips": 9241
+    }
+  },
+  "r46_build13": {
+    "date": "2026-12-15",
+    "base": "R46-test3 / R46-build12",
+    "kit": "QuangNV_R46_Build13_Tao_EXE_TEST.zip",
+    "drive_id": "1Jox60tQXH_Ld3C460dOJlWUM9xUBcYsO",
+    "bytes": 36333372,
+    "sha256": "dad9417900d939e3d3b277db58603bba6596259d5fb3af2d04cfd61a2dd3ff2f",
+    "drive_sha256_verified": true,
+    "unchanged_old_vba_procedures": 984,
+    "total_old_vba_procedures": 988,
+    "new_helpers": 7,
+    "unchanged_files": 47,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "scope": "Only structurally matched protected achievement report: final header balance, typography and typed-rule lengths; closest feasible right margin 15-20mm; bounded body line spacing to keep signature and confirmation on one page; no modification of protected region or other document types.",
+    "layout_simulation": {
+      "method": "Independent OOXML/LibreOffice preview, not VBA or Word native",
+      "pages": 5,
+      "signature_and_confirmation_page": 5,
+      "right_margin_mm": 15,
+      "body_line_spacing": 1.15,
+      "signature_xml_unchanged_from_output": true
+    },
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "gate": "All prior gates plus actual header typography/rule measurements, zero incomplete warnings, signature and confirmation same page, signature fits margins; no EXE until all pass.",
+    "handover_commit": "055ce5eb56b65d44aea09e632d54e737628dcc80",
+    "source_bundle": "Full editable build13 kit archived on Drive; cumulative Git tags pending",
+    "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed."
   }
 }
