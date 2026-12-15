@@ -1306,7 +1306,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build8",
+  "word_normalization_development_base": "R46-build9",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1586,11 +1586,49 @@
     "drive_sha256_verified": true,
     "source_scope": "Report page story verification functions only; no Code.Start/Result.End offsets; actual PAGE text verification, preflight guard preserved; logs and one additional native gate",
     "source_restores_build7_byte_identical": true,
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "Complete editable source and build inputs in Drive kit; historical R46-build1 cumulative bundle remains; build2–8 tags pending",
     "handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64",
-    "next": "Run TAO_R46.cmd once; report regression both cases, repeats and Undo/Redo must pass before EXE."
+    "next": "Run TAO_R46.cmd once; report regression both cases, repeats and Undo/Redo must pass before EXE.",
+    "failure_stage": "successful native status gate; expected wrong QNV16N_STATUS=2 token",
+    "failure_code": "13F0 / 5104",
+    "failure_log_drive_id": "10z1AC2g4laTipxchYc4tlMKUX0VM10Ej",
+    "failure_log_sha256": "fda2a9ffabe2c221ecede63977d637a5229aeba193610a7173676c95f24f8df4",
+    "observations": {
+      "cases_first_pass": 2,
+      "form_text_ok": true,
+      "margins_ok": true,
+      "page_verify_ok": true,
+      "page_ok": true,
+      "issuer_checked": true,
+      "issuer_edit_case1": true,
+      "allowed_text": true,
+      "table_structure": true,
+      "signatures": true,
+      "undo_closed": true,
+      "undo_redo_tested": false,
+      "repeat_tested": false
+    }
+  },
+  "r46_build9": {
+    "date": "2026-12-15",
+    "base": "R46-build8",
+    "kit": "QuangNV_R46_Build9_Tao_EXE_TEST.zip",
+    "drive_id": "15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf",
+    "sha256": "10ca95b11e731163ae80236527f91b6c78595baa30798cff15f9b39fe7bba700",
+    "bytes": 36321986,
+    "unchanged_files": 48,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_scope": "Build.vbs success protocol verification, numeric QNV16N_ResultStatus=2, proper envelope/report delimiters; subsequent regression gates byte-identical; VBA unchanged",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "Full editable source in each Drive kit; cumulative Git tags build2–9 pending",
+    "handover_commit": "77fb8a25c07d45607e08eeacac800d5d7a00acdd",
+    "next": "Run TAO_R46.cmd once and send result ZIP. Require both passes, actual margins/page checks and Undo/Redo before packaging."
   }
 }
