@@ -4,6 +4,17 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build14 · Hiệu chỉnh độ dài đường kẻ tên cơ quan · 15/12/2026
+
+Build13 native Word 19:11–19:12: VBA biên dịch đạt; 3 lượt đã thực thi status=2 và SIGNATURE_XML_PASS; case=0 pass=1 dừng tại `agency rule length case=0 pass=1` (13F0/5104), case=1 hai lượt đạt cả B13_HEADER_PASS, nation_lines=1, signature_one_page=True, Redo đạt. Không chạy case0 pass2 hoặc đối chứng âm tính sau lỗi, không tạo EXE. Không kết luận mọi ca đã đạt. Log không ghi độ rộng đo thực tế nên chưa xác định mức chênh lệch; mã build13 dùng ước lượng độ rộng chữ/ký tự và đặt scaling một lần, gate đo trực tiếp hiển thị.
+
+Build14 chỉ sửa QNV46_B13_RuleFit ở nhánh đường kẻ tên cơ quan một dòng, bổ sung QNV46_B14_VisibleWidth (GetPoint theo Word Print View, fallback vị trí ngang đầu/cuối). Sau định dạng ban đầu và Repaginate, đo tỷ lệ thật, hiệu chỉnh scaling hướng tới 40% tối đa 4 vòng đo/3 lần hiệu chỉnh, giới hạn 20–250%; nếu có số đo nhưng sai ngoài 32–51% không xác nhận đạt. Nếu không có hình học Word, giữ ước lượng và gate độc lập vẫn bắt buộc đo. Không sửa ký tự đường kẻ, nhánh tên nhiều dòng, đường kẻ tiêu ngữ, vùng ký, lề, số trang, bảng, giãn thân bài, các thuật toán khác. Có thể cuộn cửa sổ khi đo; không thay selection hoặc nội dung. Build.vbs bổ sung log text_pt/rule_pt trước gate cũ, không giảm điều kiện kiểm thử. Tĩnh: 47/52 tệp giữ nguyên, 49/49 mã băm đầu vào và CRC đạt; phục hồi đúng một hàm và bỏ helper tái tạo Module1.bas build13 từng byte. Chưa chạy Word native build14, chưa biết phép hiệu chỉnh có khắc phục trên máy người dùng.
+
+- [Nguồn và kit build14](https://drive.google.com/file/d/19WxL-_Xc5KD-IoH_-rMSm3SBubWh2GER/view), 36.334.476 byte, SHA-256 `a02c1095e418bd103cbc07286ddf0b5430d216d7a69f71bbe99894b70971509c`.
+- [Log lỗi build13](https://drive.google.com/file/d/1prwPcF6ipL4P1NK3skonAy5CE1kp2H0e/view), SHA-256 `5b9896cf7c864f4369e1d1e679b3d5977b9bd6141405cd4c4101b719be87271d`. Drive readback xác nhận cả hai.
+
+Chạy TAO_R46.cmd một lần trên bản gốc và 4 đối chứng đúng loại; cần đủ gate native và kiểm thực tế Ribbon. R46-test3 là EXE TEST đã qua kỹ thuật nhưng chưa đạt bố cục thực tế; R46-test2 dự phòng. R47/V2 không đổi; chưa OTA. Kit nguồn đầy đủ từng mốc đã lưu Drive; bundle Git tích lũy thiếu tag mới.
+
 ## R46-build13 · Sửa quốc hiệu, cơ quan và bố cục vùng ký · 15/12/2026
 
 Phản hồi sau cài R46-test3: chưa hoàn tất chuẩn hóa test(3).docx, kết quả test_1.docx; quốc hiệu/tên cơ quan vẫn chưa đúng theo người dùng. Đối chiếu trực tiếp hai DOCX: vẫn 5 trang, bảng ký giữ 4819/4535 twip và thuộc tính ngắt hàng cũ. File kết quả có cache ngắt trang trong vùng ký, xác nhận sang trang tiếp; một run chữ ký bị tách tại cache, không thấy đổi nội dung/định dạng tương ứng. Lề phải 850→964 twip, rộng vùng ký 9354 twip so với vùng chữ 9241 twip. Tên cơ quan đã dùng viết tắt cho phép, quốc hiệu một dòng trong bản xem trước LibreOffice; tuy nhiên đường kẻ cũ chưa được cân theo chữ và hai khối chưa đạt yêu cầu người dùng. Không suy diễn chính xác mọi lỗi hiển thị Word từ LibreOffice. Không coi PASS build12 là nghiệm thu thực tế.
