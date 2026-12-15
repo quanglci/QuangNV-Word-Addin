@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd on original test(3).docx and four real controls; return ZIP. Verify actual Ribbon layout before field acceptance. Prioritize turnaround and completeness; no OTA; V2/R47 unchanged.",
+  "next": "Run TAO_R46.cmd with original test(3).docx and four distinct ordinary document controls. Return ZIP. All native gates and installed Ribbon acceptance required. R46-test4 remains latest verified TEST installer. No OTA; preserve R47/V2.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build20 (native pending)",
+  "word_normalization_development_base": "R46-build21 (build20 VBA identical; verifier fix; native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2214,11 +2214,38 @@
       "signature_page": 5,
       "signature_tail_canonical_xml_unchanged": true
     },
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "c2d9f45309a6ba255025246d8f0feec62c6a6a0d",
     "source_bundle": "Complete editable source kit saved on Drive; cumulative Git tags pending",
-    "next": "Run TAO_R46.cmd on original test(3).docx and four real controls; return ZIP. Verify actual Ribbon layout before field acceptance."
+    "next": "Superseded by build21; finish layout, repeat, Undo/Redo and negative native gates.",
+    "native_first_pass_status2": 2,
+    "signature_xml_passes": 2,
+    "rule_passes": 2,
+    "original_left_gap_pt": 2.51000305175781,
+    "failure_stage": "CheckBodyLayout20 / Macro46 TT_Opt missing from allowlist: 5105/13F1 Unexpected macro name",
+    "failure_log_drive_id": "1KDyCMcx01oxDdRPo5TLwAIOIr6dBLU8o",
+    "failure_log_sha256": "8a6f25850b97cee63a374ec7eb4ac5bfc108aafb50539dcf10d6de81f7c55376"
+  },
+  "r46_build21": {
+    "date": "2026-12-15",
+    "base": "R46-build20",
+    "kit": "QuangNV_R46_Build21_Tao_EXE_TEST.zip",
+    "drive_id": "1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi",
+    "bytes": 36351077,
+    "sha256": "84eecfc544a9eb1aec9e233f7ae09bc1dd66bd91db097d1b29b68ce3b4dd8aa0",
+    "drive_sha256_verified": true,
+    "scope": "Add existing public read-only TT_Opt getter to verifier Macro46 allowlist, synchronize build21 output names. All 13 VBA/form files and previous acceptance checks unchanged.",
+    "literal_macro_targets_verified": 5,
+    "unchanged_files": 46,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "2ddfc9b706e15ec0cc162879ec88204ab0ba67db",
+    "source_bundle": "Complete source kit archived on Drive; cumulative tags pending",
+    "next": "Run TAO_R46.cmd with original test(3).docx and four distinct ordinary document controls. Return ZIP. All native gates and installed Ribbon acceptance required."
   }
 }
