@@ -1,8 +1,8 @@
-# QuangNV Word Add-in V1 · R47-setup1 / R46-build1
+# QuangNV Word Add-in V1 · R46-test4 / R47-setup1
 
-Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. Phần Word cài mới là R45-test1. Chuẩn hóa R46 và nghiệm thu Windows thực tế vẫn đang mở.
+Cập nhật 15/12/2026. R46-test4 đã qua gate Word native và xác minh EXE; đang chờ nghiệm thu Ribbon sau cài. R47-setup1 độc lập. Không OTA.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [39 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
 ## R46-build14 · Hiệu chỉnh độ dài đường kẻ tên cơ quan · 15/12/2026
 
@@ -14,6 +14,12 @@ Build14 chỉ sửa QNV46_B13_RuleFit ở nhánh đường kẻ tên cơ quan m�
 - [Log lỗi build13](https://drive.google.com/file/d/1prwPcF6ipL4P1NK3skonAy5CE1kp2H0e/view), SHA-256 `5b9896cf7c864f4369e1d1e679b3d5977b9bd6141405cd4c4101b719be87271d`. Drive readback xác nhận cả hai.
 
 Chạy TAO_R46.cmd một lần trên bản gốc và 4 đối chứng đúng loại; cần đủ gate native và kiểm thực tế Ribbon. R46-test3 là EXE TEST đã qua kỹ thuật nhưng chưa đạt bố cục thực tế; R46-test2 dự phòng. R47/V2 không đổi; chưa OTA. Kit nguồn đầy đủ từng mốc đã lưu Drive; bundle Git tích lũy thiếu tag mới.
+
+## R46-test4 · Build19 đạt toàn bộ gate native và đóng gói · 15/12/2026
+
+[GUI_LAI_R46_build19_native.zip](https://drive.google.com/file/d/1M11dpmo1ttJESW1yWiwZ1zAZSfek61SK/view), 4.762.938 byte, SHA-256 `70000df78b26e6962b19966dc3efe7cd8fe740cce36a99808e178468aa963ed1`: CRC đạt, 49/49 hash đầu vào trùng kit build19, 19/19 hash đầu ra đúng, 8/8 thành phần VBA readback khớp theo quy tắc Code() của builder. 4/4 lượt chuẩn hóa biểu mẫu (mẫu gốc và tên dài, mỗi ca hai lần) R46_WORD_OK, 4/4 SIGNATURE_XML_PASS, 6/6 R46_B16_RULES_PASS gồm hai lượt Redo, 15 phép đo font-point độc lập. Mẫu gốc tỷ lệ đường kẻ cơ quan 39,69%, tiêu ngữ 99,63%, trích yếu 39,99%. Tất cả 5 đối chứng status=2 và không kích hoạt ngoại lệ bảo vệ ký (near-match role vẫn form=True; bốn loại thông thường form=False). R46_WORD_REPORT_PASS, R46_NEAR_MATCH_PASS, R46_NEGATIVE_ALL_PASS, QNV125_COMPILE_READBACK_COMPLETE, R46_CLASSIC_OK. HomeAudit và mô phỏng in x86/x64 đạt; không suy rộng thành kiểm tra in giấy.
+
+[EXE R46-test4](https://drive.google.com/file/d/1fXi0EZrb5vJZI5SYkCgbcLXQ28SOmLeh/view), 62.740.480 byte, SHA-256 `714d75e2c9ba75cc8a5eec4df03fa56d62f3442cde209bc9e7dad61e61aa5cf9`. Tái tạo độc lập từ nền R45 và Installed46.dotm khớp từng byte với SHA-256 Windows; 38/38 tài nguyên đối chiếu, 37 giữ nguyên, chỉ QuangNV.dotm thay đổi; trong DOTM chỉ word/vbaProject.bin và docProps/custom.xml khác. Ribbon nguyên trạng. [Nguồn đầy đủ build19](https://drive.google.com/file/d/1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE/view), SHA-256 `6883b852238dba8a83da92d05ffb097466e04c33477d11be3690fb3ba754f6bb`. Đã đọc lại metadata Drive EXE và ZIP đúng mã băm. Đặt tên riêng test4, giữ bản cũ. Chưa nghiệm thu trực tiếp Ribbon sau cài hoặc bố cục thực tế theo người dùng; đo font độc lập không thay thế kiểm tra trực quan. Không OTA, không đổi R47/V2, chưa ký số. Tiếp theo cài test4, chuẩn hóa lại bản gốc test(3).docx và kiểm tra quốc hiệu, cơ quan, ba đường kẻ, vùng ký, các loại văn bản khác. Nguồn từng kit giữ riêng trên Drive; bundle tích lũy còn thiếu tag.
 
 ## R46-build19 · Xác minh kích thước đường kẻ bằng point, không phụ thuộc màn hình · 15/12/2026
 
