@@ -1507,5 +1507,27 @@
     "failure_log_drive_id": "1DW2hhF5aIS4q5OqLadnF5Zs0ZXYEVB1y",
     "failure_log_sha256": "4519421a086d91da9b2f221880274675c2ddb3f684b0d9f652fc9c287e12d68a",
     "failure_handover_commit": "93018b217036256b2efc484655bfc39b9dc5f502"
+  },
+  "r46_build6": {
+    "date": "2026-12-15",
+    "base": "R46-build4 with selected build5 table planning",
+    "kit": "QuangNV_R46_Build6_Tao_EXE_TEST.zip",
+    "drive_id": "1abwT7T_QBCrhPE5bOUWxnhnrGZIK44Ce",
+    "sha256": "cb44e67db3faf4394b7e12737fb4174481fc7f39aebbbe3fbb9414c6f3a5b09f",
+    "bytes": 36321159,
+    "unchanged_files": 47,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_scope": "Report-only table and story preflight before custom Undo; no live WordOpenXML in report functions; ownership preserved; only changed margins written",
+    "hypothesis": "WordOpenXML may close custom record; not native verified",
+    "native_probes": 9,
+    "report_cases": 2,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "R46-build1 cumulative historical source plus complete editable build6 kit; separate cumulative tag pending",
+    "handover_commit": "06a5985f3ea0be76b7543f85abf5b5d1960f6666",
+    "next": "Run TAO_R46.cmd once on the original report; return ZIP. Confirm probes and both report regressions, all gates required before packaging."
   }
 }
