@@ -1,6 +1,6 @@
 {
   "schema": "quangnv-v1-handover/2",
-  "updated_date": "2026-12-14",
+  "updated_date": "2026-12-15",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "handover": "QUANGNV_V1_HANDOVER.md",
@@ -1447,11 +1447,34 @@
     "verified_inputs": 49,
     "source_vba_unchanged": true,
     "drive_sha256_verified": true,
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "R46-build1 (unchanged business VBA); full build3 inputs archived in kit; new cumulative tag not yet created",
     "handover_commit": "e4e227f4493889105bee0b768105db814a1ddf2a",
-    "next": "Run TAO_R46.cmd and return GUI_LAI_R46.zip or LOI_R46.zip."
+    "next": "Run TAO_R46.cmd and return GUI_LAI_R46.zip or LOI_R46.zip.",
+    "failure_stage": "verify result: FORM_TEXT_OK absent, case 0 pass 1",
+    "runtime_returned": true,
+    "return_length": 908,
+    "failure_log_drive_id": "1TGablp3KK817uQVRsDdvg8QdvSBiPhiH"
+  },
+  "r46_build4": {
+    "date": "2026-12-15",
+    "base": "R46-build3",
+    "kit": "QuangNV_R46_Build4_Tao_EXE_TEST.zip",
+    "drive_id": "1elQizfW_qi8d7GdzGXHq5e6Jtff3f6SW",
+    "sha256": "bfb1aa5b79003a14557149ab6133f97fac8861c6f62e7858c3f07b12f1df6fb4",
+    "bytes": 36319207,
+    "unchanged_files": 48,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_vba_unchanged": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "R46-build1 unchanged business source; complete build4 kit saved; separate cumulative tag pending",
+    "handover_commit": "3ff29ba7ce3c0d2d9e3a9ee891103f16dc565773",
+    "next": "Run TAO_R46.cmd on original report, return GUI_LAI_R46.zip or LOI_R46.zip; diagnose from returned status and trace."
   }
 }
