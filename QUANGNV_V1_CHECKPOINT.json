@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run build14 TAO_R46.cmd once on original test(3).docx and four real negative controls; all gates required before TEST EXE. Field acceptance via Ribbon still required; no OTA; R47 and V2 unchanged.",
+  "next": "Run TAO_R46.cmd on original test(3).docx and four distinct ordinary document controls; send return ZIP. All positive and negative native gates required, then installed Ribbon field acceptance. No OTA; preserve V2/R47.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build14 (static verified; native pending)",
+  "word_normalization_development_base": "R46-build14a (native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1882,13 +1882,17 @@
     "gate": "All prior gates plus actual header typography/rule measurements, zero incomplete warnings, signature and confirmation same page, signature fits margins; no EXE until all pass.",
     "handover_commit": "055ce5eb56b65d44aea09e632d54e737628dcc80",
     "source_bundle": "Full editable build13 kit archived on Drive; cumulative Git tags pending",
-    "next": "Run TAO_R46.cmd once using original test(3).docx and four real controls; return ZIP. Require field acceptance via Ribbon before declaring fixed.",
+    "next": "Superseded by build14a; repeat original and long issuer cases and all five controls.",
     "positive_completed_passes": 2,
     "signature_xml_passes": 3,
-    "failure_stage": "13F0 / 5104 agency rule length case=0 pass=1",
-    "failure_log_drive_id": "1prwPcF6ipL4P1NK3skonAy5CE1kp2H0e",
+    "failure_stage": "case=0 pass=1: FAIL agency rule length; 5104 / 13F0",
+    "failure_log_drive_id": "1nhNJiQupx7T_oHhO4BoqeD7NIIgARgts",
     "failure_log_sha256": "5b9896cf7c864f4369e1d1e679b3d5977b9bd6141405cd4c4101b719be87271d",
-    "negative_controls_run": false
+    "negative_controls_run": false,
+    "native_positive_attempts": 3,
+    "long_issuer_passes": 2,
+    "undo_redo_long_issuer": true,
+    "observed_original_signature_layout_ok": true
   },
   "r46_build14": {
     "date": "2026-12-15",
@@ -1907,5 +1911,36 @@
     "installer_built": false,
     "source_bundle": "Full editable build14 kit on Drive; cumulative Git tags pending",
     "handover_commit": "472074aa3dc7c52aff99cf7252087469f4bc3322"
+  },
+  "r46_build14_existing_archive": {
+    "drive_id": "19WxL-_Xc5KD-IoH_-rMSm3SBubWh2GER",
+    "sha256": "a02c1095e418bd103cbc07286ddf0b5430d216d7a69f71bbe99894b70971509c",
+    "status": "Existing Drive archive preserved, not selected for current native test."
+  },
+  "r46_build14a": {
+    "date": "2026-12-15",
+    "base": "R46-build13",
+    "kit": "QuangNV_R46_Build14a_Tao_EXE_TEST.zip",
+    "drive_id": "1gGVe_INWrvA0szQPab9lw4EYaxiDdkA6",
+    "bytes": 36335088,
+    "sha256": "b82c526ff83905fd15b06b4e6dadbce98ae101101580ae0e766aec006c28d672",
+    "drive_sha256_verified": true,
+    "changed_old_vba_procedures": [
+      "QNV46_B13_RuleFit"
+    ],
+    "new_helpers": [
+      "QNV46_B14_VisibleWidth"
+    ],
+    "unchanged_files": 45,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "feedback_simulation_cases": 66,
+    "scope": "Calibrate existing typed agency rule only in matched protected achievement form and single-line issuer; retain motto and wrapped issuer paths; measured scaling bounded 20–250%, five attempts; preserve characters and signature region. Independent gate thresholds unchanged, log measured widths.",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "22d13682e822f767809bff429e1ecda62d5a2da9",
+    "source_bundle": "Full editable kit archived on Drive, existing build14 preserved, cumulative tags pending",
+    "next": "Run TAO_R46.cmd on original test(3).docx and four distinct ordinary document controls; send return ZIP. All positive and negative native gates required, then installed Ribbon field acceptance."
   }
 }
