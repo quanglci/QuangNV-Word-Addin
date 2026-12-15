@@ -1523,11 +1523,35 @@
     "hypothesis": "WordOpenXML may close custom record; not native verified",
     "native_probes": 9,
     "report_cases": 2,
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "R46-build1 cumulative historical source plus complete editable build6 kit; separate cumulative tag pending",
     "handover_commit": "06a5985f3ea0be76b7543f85abf5b5d1960f6666",
-    "next": "Run TAO_R46.cmd once on the original report; return ZIP. Confirm probes and both report regressions, all gates required before packaging."
+    "next": "Run TAO_R46.cmd once on the original report; return ZIP. Confirm probes and both report regressions, all gates required before packaging.",
+    "failure_status": 8,
+    "failure_trace": "text_scope:BODY;preexisting:FOREIGN;",
+    "failure_log_drive_id": "1KCYnuqlWkDWo4UdZW-DoFzFO39ovbBj6",
+    "failure_log_sha256": "5f976bbe4045eb6cbc13887c61cba546a1cdab69302c6ded768cd99cd9f8accb",
+    "failure_reason": "Probe sequence left custom Undo record active; report branch did not execute; XML hypothesis not verified."
+  },
+  "r46_build7": {
+    "date": "2026-12-15",
+    "base": "R46-build6",
+    "kit": "QuangNV_R46_Build7_Tao_EXE_TEST.zip",
+    "drive_id": "19o167JCHVIlQmGaq6Hd6coFzygXlKwWH",
+    "sha256": "07b06ed3378917e22c9f9f7f1d57b6f5b56f6f3257866c700bb8662d4878117c",
+    "bytes": 36320667,
+    "unchanged_files": 48,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_scope": "Builder only; exact VBA from build6; remove interfering probes, require clean custom Undo before report fixture, prepare and normalize; preserve all report gates",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "R46-build1 historical cumulative bundle plus complete editable build7 kit; separate cumulative tag pending",
+    "handover_commit": "c15f411cd53d076b12a9219dd52a6e1274bf46a7",
+    "next": "Run TAO_R46.cmd once and return ZIP. Review R46_UNDO_PRECHECK and both report cases. No installer until all original gates pass."
   }
 }
