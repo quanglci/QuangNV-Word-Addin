@@ -4,6 +4,17 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build5 · Sửa nhánh biểu mẫu · 15/12/2026
+
+LOI_R46(4).zip SHA-256 `81e401659f82a58ebf81dc6e096afaf8bbd47c0883b90a50a4a7dfd901f29a16`, CRC đạt. Build4 compile và gọi macro thành công, trả status 11 (Undo CLOSED tại stage6 sau PAGE). Bảng 2/3/4 bị TABLE_REVIEW, MARGINS_VERTICAL_ONLY; quan sát text_original/text_allowed/table_structure/signatures=True, PAGE primary=1 footer=0, lề 56.7/56.7/85.05/42.5 pt. STORY_COM 16DA lặp nhưng XML fallback xác nhận PAGE_OK. FORM_TEXT_OK thiếu do không hoàn tất; không kết luận mất chữ. Nguyên nhân chính xác từng bảng và thao tác làm Word đóng Undo chưa xác nhận.
+
+Build5 chỉ sửa vùng hàm R46 biểu mẫu trong Module1.bas: lập kế hoạch co theo ô, hỗ trợ hàng không đồng đều/merge ngang trong giới hạn tỷ lệ >=0.85 và ô >=24pt; kiểm tra lại chữ, vị trí ô, chiều rộng; từ chối co bảng có merge dọc/đối tượng/nổi/lồng không an toàn. Story XML-first, bỏ Field.Update cưỡng bức, chỉ ghi thuộc tính khác, checkpoint Undo tại các bước PAGE; sửa fallback khoảng cách tên cơ quan chọn dòng cuối không phải đường kẻ. Không nới gate, không đổi các nhánh VBA khác, in, AI, Offline, Ribbon, R47, V2. 47/52 tệp giống build4, 49/49 SHA đầu vào và CRC đạt. Chưa biên dịch/chạy Word Windows. Chưa có EXE. Không khẳng định đã xử lý merge dọc hoặc nguyên nhân Undo duy nhất.
+
+- [Build5 đầy đủ đầu vào chỉnh sửa/dựng](https://drive.google.com/file/d/1u1uHon1Eg_vn68hUrtdU3xeEoJwpBJi6/view?usp=drivesdk), SHA-256 `286f71deb4fa4c5909b2d66b901e5fbb8b469fe740c37d12c9005e7976469927`, 36.319.586 byte; Drive metadata khớp. Năm tệp đổi: Module1.bas, Build.vbs, Build46.cs, SHA256SUMS, DOC_TRUOC.txt. Nguồn lịch sử tích lũy nền R46-build1 lưu riêng; kit build5 có nguồn thay đổi và đầu vào dựng đầy đủ, chưa tạo bundle/tag tích lũy mới.
+- [Log build4 lưu riêng](https://drive.google.com/file/d/1WmTOhpFtLQYXpz8BDzvqb1xpXdOpzAF8/view?usp=drivesdk), SHA-256 khớp.
+
+Tiếp theo: đóng Word, giải nén build5 riêng, chạy TAO_R46.cmd, chọn báo cáo gốc, gửi ZIP kết quả một lần. Không OTA.
+
 ## R46-build4 · Thu chẩn đoán chuẩn hóa · 15/12/2026
 
 Build3: LOI_R46(3).zip SHA-256 `84c693de5682df6a7c0b32049d3197cbeba8b7055307b4b33a8b2bf8fa2fb84e`, CRC và 49 đầu vào khớp. VBA compile, prepare và normalize đã trả kết quả dài 908 ký tự; gate dừng tại FORM_TEXT_OK, case=0 pass=1. Không có trace trả về trong log cũ; chưa biết đây là lỗi nội dung, nhận diện nhánh hay thiếu marker. Build4 bổ sung thu trace Undo/mã trạng thái, marker, phép đối chiếu nội dung/bảng/chữ ký/lề/PAGE và mã bước mới của normalize-r46.log vào KetQua.txt; không ghi văn bản tài liệu. Giữ toàn bộ gate, VBA nghiệp vụ, Ribbon, AI, Offline, in, R47 và V2 nguyên byte. 48/52 tệp không đổi, 49/49 SHA-256 đầu vào và CRC ZIP đạt. Chưa chạy build4 trên Word Windows, chưa có EXE.
