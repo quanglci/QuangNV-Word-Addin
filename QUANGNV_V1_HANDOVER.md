@@ -4,6 +4,15 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build3 · Sửa bộ kiểm thử gọi macro · 15/12/2026
+
+R46-build1 và build2 đều biên dịch VBA thành công nhưng kiểm thử dừng trước chuẩn hóa. LOI_R46(1).zip SHA-256 `66e453cf10bb530e14f0f373fe3a834e7d4804dde6f469aaadcbeb9954e50075`: case 0 pass 1, stage prepare, macro theo tên tệp candidate, VBScript error 438 (Hex 1B6). Không có kết quả chuẩn hóa. Đối chiếu COM Ribbon ổn định: gọi tên thủ tục công khai không kèm project/template. Build3 dùng cùng tên cho ba lệnh prepare, normalize, TT_N; kiểm lại tài liệu và mẫu candidate trước khi gọi, giữ các điều kiện R46-specific và không hạ bảo mật. Đây là sửa đường dispatch dựa trên mã và log, chưa xác nhận nguyên nhân duy nhất trên Windows. Không đổi VBA nghiệp vụ, AI, Offline, in, Ribbon, R47 hoặc V2. 48/52 tệp giống build2 từng byte, 49/49 mã băm đầu vào và CRC ZIP đạt. Không bỏ gate kiểm thử.
+
+- [Build2 (lưu nguyên)](https://drive.google.com/file/d/1Wd8AvP5oBAmcyU7QBcqdvRPx50CQHWsL/view?usp=drivesdk), SHA-256 `5c081ac0d7b74a102e7ed61c1d1826bea5eff4e9371975688f01369d1dcbb068`.
+- [Build3, đầy đủ nguồn và đầu vào bộ dựng](https://drive.google.com/file/d/1HlO-xGUYHsYsFljGCwoi0idAXbkH3_57/view?usp=drivesdk), SHA-256 `6430b6c80d294464d953d19f9d337a1b3a659dc9ddf1d1e7f1c0077dfddce24c`, 36.318.152 byte; Drive metadata xác nhận khớp. Bốn tệp đổi: Build.vbs, Build46.cs (nhãn), SHA256SUMS, DOC_TRUOC.txt. Nguồn tích lũy nghiệp vụ vẫn là bundle R46-build1; chưa tạo bundle Git mới cho hai sửa bộ dựng.
+
+Đóng Word, giải nén build3 riêng, chạy TAO_R46.cmd và chọn báo cáo gốc. Gửi GUI_LAI_R46.zip hoặc LOI_R46.zip. Chưa có EXE R46, chưa nghiệm thu chuẩn hóa. Mốc cài/gỡ R47-setup1 giữ nguyên.
+
 ## Lưu trữ dự án trên Google Drive · 14/12/2026
 
 Theo yêu cầu của chủ dự án, Google Drive là nơi lưu chính cho 100% tệp dự án. Với mỗi mốc V1, lưu mã nguồn, cấu hình và đầu vào dựng, kết quả kiểm thử, hồ sơ bàn giao và bộ cài nếu có tại [QuangNV_V1](https://drive.google.com/drive/folders/1qV0dGTTwmmBcoSAJsvrAMTqvzdLb7TLS). GitHub giữ sổ bàn giao, checkpoint, lịch sử, mã SHA-256 và đường dẫn Drive. Kiểm tra lại tệp đã tải lên trước khi đánh dấu mốc đã lưu. Áp dụng quy ước này từ 14/12/2026.
