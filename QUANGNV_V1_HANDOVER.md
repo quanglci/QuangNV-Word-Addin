@@ -4,6 +4,10 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build5 · Không đạt, dừng vòng giao TEST · 15/12/2026
+
+[LOI_R46(5).zip lưu riêng](https://drive.google.com/file/d/1DW2hhF5aIS4q5OqLadnF5Zs0ZXYEVB1y/view?usp=drivesdk), SHA-256 `4519421a086d91da9b2f221880274675c2ddb3f684b0d9f652fc9c287e12d68a`, CRC đạt và Drive metadata khớp. Compile VBA, prepare và gọi normalize đạt, kết quả dài 319 ký tự; FORM_ERROR:800411FD, status 11, stage1:CLOSED sau R45_HEADER_BEGIN, không tới MARGINS_OK/PAGE_OK. Nội dung, cấu trúc bảng, chữ ký vẫn khớp theo bộ kiểm thử. Đối chiếu diff Module1.bas build4/build5: 0x800411FD = vbObjectError + 4605, do checkpoint mới đầu vòng QNV45_ApplyTablePlan phát hiện Undo đã CLOSED, sau các phép gán PageSetup và trước chỉnh chiều rộng ô đầu tiên. Không phải mã lỗi gốc của Word, không chứng minh thao tác nào đóng Undo; build4 không kiểm đúng điểm này nên không thể kết luận thời điểm đóng Undo thực sự thay đổi. Không nới gate, không giao build6 theo phỏng đoán. Giữ nguyên mã nguồn và các gói đã lưu. Tiếp theo cần cô lập từng thao tác Word (PageSetup, đọc kế hoạch bảng, đo bố cục) và đối chiếu cơ chế Undo đã nghiệm thu, kiểm tra trực tiếp trong Word trước khi ghép nhánh biểu mẫu. Không có EXE R46; R47/V2/OTA giữ nguyên.
+
 ## R46-build5 · Sửa nhánh biểu mẫu · 15/12/2026
 
 LOI_R46(4).zip SHA-256 `81e401659f82a58ebf81dc6e096afaf8bbd47c0883b90a50a4a7dfd901f29a16`, CRC đạt. Build4 compile và gọi macro thành công, trả status 11 (Undo CLOSED tại stage6 sau PAGE). Bảng 2/3/4 bị TABLE_REVIEW, MARGINS_VERTICAL_ONLY; quan sát text_original/text_allowed/table_structure/signatures=True, PAGE primary=1 footer=0, lề 56.7/56.7/85.05/42.5 pt. STORY_COM 16DA lặp nhưng XML fallback xác nhận PAGE_OK. FORM_TEXT_OK thiếu do không hoàn tất; không kết luận mất chữ. Nguyên nhân chính xác từng bảng và thao tác làm Word đóng Undo chưa xác nhận.
