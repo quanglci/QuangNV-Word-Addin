@@ -4,6 +4,10 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-test2 · Giới hạn ngoại lệ vùng ký · 15/12/2026
+
+Chủ dự án xác nhận ngoại lệ bảo vệ nguyên trạng vùng ký chỉ áp dụng báo cáo thành tích có cấu trúc biểu mẫu và khối ký/xác nhận đặc trưng như mẫu thử. Không áp dụng cho mọi báo cáo, mọi bảng ký hoặc mọi văn bản. Điều kiện nhận diện phải kết hợp tiêu đề, cấu trúc biểu mẫu và khối ký/xác nhận; không chỉ từ khóa. Các văn bản hành chính thông thường (kể cả báo cáo), công văn, quyết định, kế hoạch, tờ trình, thông báo và văn bản Đảng vẫn chuẩn hóa đầy đủ phần ký theo thuật toán hiện hành. Khi không đủ căn cứ nhận diện ngoại lệ, giữ luồng hiện hành. Bản vá cần kiểm thử dương tính đúng mẫu và đối chứng âm tính các loại khác, không thay đổi kết quả chuẩn hóa ngoài phạm vi. Yêu cầu đã chốt; chưa sửa mã hoặc tạo bản mới.
+
 ## R46-test2 · Yêu cầu mới: bảo toàn nguyên trạng vùng ký báo cáo · 15/12/2026
 
 Theo phản hồi chủ dự án sau thử R46-test2: giữ nguyên phần ký và xác nhận cuối báo cáo thành tích, chỉ chuẩn hóa các vùng khác. Bản xem trước hai DOCX cho thấy tên cơ quan đã thu gọn, quốc hiệu một dòng, phần ký cùng trang 5. Chưa xác minh XML chi tiết trong lượt này do lỗi truy cập môi trường xử lý tệp.
