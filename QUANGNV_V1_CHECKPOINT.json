@@ -1306,7 +1306,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build3",
+  "word_normalization_development_base": "R46-build8",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1547,11 +1547,50 @@
     "verified_inputs": 49,
     "drive_sha256_verified": true,
     "source_scope": "Builder only; exact VBA from build6; remove interfering probes, require clean custom Undo before report fixture, prepare and normalize; preserve all report gates",
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "R46-build1 historical cumulative bundle plus complete editable build7 kit; separate cumulative tag pending",
     "handover_commit": "c15f411cd53d076b12a9219dd52a6e1274bf46a7",
-    "next": "Run TAO_R46.cmd once and return ZIP. Review R46_UNDO_PRECHECK and both report cases. No installer until all original gates pass."
+    "next": "Run TAO_R46.cmd once and return ZIP. Review R46_UNDO_PRECHECK and both report cases. No installer until all original gates pass.",
+    "runtime_returned": true,
+    "failure_status": 4,
+    "failure_stage": "QNV46_LivePageKind after PAGE_FORMAT_BEGIN",
+    "failure_code": "16DA / Word 5850; FORM_ERROR:80041197",
+    "failure_log_drive_id": "1XKeyQcIXJ6Bgja21NgJDu4ORUyXyQx-r",
+    "failure_log_sha256": "742542d38d90861fc1202100bfa769283c35386e3d3a1c6014650aeca0a1b719",
+    "observations": {
+      "cases": 2,
+      "allowed_body_text": true,
+      "table_structure": true,
+      "signatures": true,
+      "margins_ok": true,
+      "issuer_edit_case1": true,
+      "primary_page_field": 1,
+      "footer_page_field": 0,
+      "distinct_first": true,
+      "page_ok": false
+    },
+    "failure_handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64"
+  },
+  "r46_build8": {
+    "date": "2026-12-15",
+    "base": "R46-build7",
+    "kit": "QuangNV_R46_Build8_Tao_EXE_TEST.zip",
+    "drive_id": "1J100IGk_a62HCaKi9T2CZoKnEEp4xjL6",
+    "sha256": "93bc2443d4fb250f2a837bbd03c0292282d79e6878ae5a43c371dfb635f155bd",
+    "bytes": 36321528,
+    "unchanged_files": 47,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "drive_sha256_verified": true,
+    "source_scope": "Report page story verification functions only; no Code.Start/Result.End offsets; actual PAGE text verification, preflight guard preserved; logs and one additional native gate",
+    "source_restores_build7_byte_identical": true,
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "Complete editable source and build inputs in Drive kit; historical R46-build1 cumulative bundle remains; build2–8 tags pending",
+    "handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64",
+    "next": "Run TAO_R46.cmd once; report regression both cases, repeats and Undo/Redo must pass before EXE."
   }
 }
