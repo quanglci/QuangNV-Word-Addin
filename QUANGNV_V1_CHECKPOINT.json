@@ -1494,11 +1494,18 @@
     "verified_inputs": 49,
     "drive_sha256_verified": true,
     "source_scope": "R46 form branch in Module1.bas only; table cell fit, PAGE edits and Undo checks, issuer spacing fallback",
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "source_bundle": "R46-build1 cumulative source plus full editable build5 kit; separate cumulative tag pending",
     "handover_commit": "f84a80c9b3710d0baee5a9c5e11f1e716f37afa4",
-    "next": "Run TAO_R46.cmd on original report and return GUI_LAI_R46.zip or LOI_R46.zip; all original gates retained."
+    "next": "Isolate Undo closure across native Word PageSetup and preceding operations before another kit; do not weaken gates or deliver speculative build6.",
+    "runtime_returned": true,
+    "status": 11,
+    "failure_stage": "QNV45_ApplyTablePlan entry checkpoint stage1 CLOSED before first cell resize",
+    "failure_code": "800411FD = vbObjectError + 4605",
+    "failure_log_drive_id": "1DW2hhF5aIS4q5OqLadnF5Zs0ZXYEVB1y",
+    "failure_log_sha256": "4519421a086d91da9b2f221880274675c2ddb3f684b0d9f652fc9c287e12d68a",
+    "failure_handover_commit": "93018b217036256b2efc484655bfc39b9dc5f502"
   }
 }
