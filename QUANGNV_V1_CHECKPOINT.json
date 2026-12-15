@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Install R46-test6 and normalize original report via Ribbon; verify all heading levels, body indentation, title and signature pagination. Native gates passed; field acceptance pending. No OTA; V2/R47 unchanged. No artificial token-saving constraint.",
+  "next": "R46-test6 accepted for normalization. Resume from R46-build22 complete Drive kit; preserve accepted behavior and signature region. Save editable source and records for every subsequent version on Drive and update GitHub. Work normally without artificial token-saving constraints. No OTA; preserve V2/R47. Physical printing and full-product field acceptance not separately confirmed.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-test6 / R46-build22",
+  "word_normalization_development_base": "R46-test6 / R46-build22 (native passed and owner confirmed field normalization)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2339,7 +2339,7 @@
     "installer_built": true,
     "handover_commit": "9e2160fd0f55dd422f76f3a3b32e44ee391e5bb1",
     "source_bundle": "Full editable kit saved on Drive; cumulative Git tags pending",
-    "next": "Install R46-test6 and check actual report layout via Ribbon.",
+    "next": "Accepted normalization baseline; resume only from build22 or later for new requests.",
     "native_positive_passes": 4,
     "signature_xml_passes": 4,
     "signature_layout_passes": 4,
@@ -2348,7 +2348,8 @@
     "layout_passes": 6,
     "negative_passes": 5,
     "undo_redo_both_cases": true,
-    "windows_result_drive_id": "1WJA_yadQx4745j2iy6hLutAMGthEBswE"
+    "windows_result_drive_id": "1WJA_yadQx4745j2iy6hLutAMGthEBswE",
+    "field_acceptance": true
   },
   "r46_test6": {
     "date": "2026-12-15",
@@ -2387,9 +2388,40 @@
     "source_kit_sha256": "3838a51a8dda14a24eb01f838711c8114849d30c51dcb93d184a05cc07d0c686",
     "drive_sha256_verified": true,
     "source_bundle": "Complete editable kit and native readback saved on Drive; cumulative Git tags pending",
-    "field_test": false,
+    "field_test": true,
     "ota": false,
     "signed": false,
-    "handover_commit": "9766f0aa93fb1ba86c7956de29a565b49305780c"
+    "handover_commit": "9766f0aa93fb1ba86c7956de29a565b49305780c",
+    "field_acceptance": true,
+    "field_acceptance_scope": "Document normalization confirmed OK by project owner; no separate confirmation of physical printing or all product features.",
+    "field_feedback": {
+      "date": "2026-12-15",
+      "local_time": "22:17 +07:00",
+      "status": "Owner confirmed normalization OK after installation",
+      "acceptance_quote": "ok, đã chuẩn hóa ok, bạn lưu hồ sơ đi, xem chú ý lưu đủ mã nguồn lên drive"
+    },
+    "field_acceptance_handover_commit": "d1e8a697a3f3896eaf04ee1a5d290b1a9f0172f2"
+  },
+  "r46_source_archive_audit": {
+    "date": "2026-12-15",
+    "scope": "R46 Drive inventory, latest source kit downloaded and verified; previous kits presence verified",
+    "folder_drive_id": "1jJdy0XefLWAE9xFLMzZuCR4FL2c0pJZN",
+    "main_builds_present": 22,
+    "extra_builds_present": [
+      "14a"
+    ],
+    "total_kits_present": 23,
+    "test_installers_present": 6,
+    "latest_kit_entries": 52,
+    "latest_kit_input_hashes_verified": 49,
+    "latest_kit_crc_pass": true,
+    "latest_kit_sha256_verified": true,
+    "base_source_archive_drive_id": "1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab",
+    "base_source_archive_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
+    "base_source_archive_metadata_verified": true,
+    "base_source_archive_contents_reaudited": false,
+    "archive_index_drive_id": "1LYvZRrAJss7syFoxkjGnIYNOLAz3_MS9",
+    "archive_index_sha256": "1cef1561946c1a7d47b07a952d44ceca74b024615663b54e7e37c33b6ca39a78",
+    "cumulative_git_tags_pending": true
   }
 }
