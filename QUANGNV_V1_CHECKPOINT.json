@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd once with original test(3).docx and four controls; return result ZIP. All gates and actual installed Ribbon acceptance required. Prioritize deeper analysis and fewer retries; no OTA; keep V2/R47 unchanged.",
+  "next": "Run TAO_R46.cmd once using original test(3).docx and four distinct real controls; return result ZIP. Require all native gates and actual Ribbon acceptance. No OTA; preserve V2/R47.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build17 (native pending)",
+  "word_normalization_development_base": "R46-build18 (native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2055,11 +2055,50 @@
       "reverse_patch_byte_identical": true,
       "word_com_executed": false
     },
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "588546b75e3c31321df4c35bd08852184a4da127",
     "source_bundle": "Full editable kit on Drive; cumulative tags pending",
-    "next": "Run TAO_R46.cmd once with original test(3).docx and four controls; return result ZIP. All gates and actual installed Ribbon acceptance required."
+    "next": "Superseded by build18; preplan all three anchors before inserting any shapes.",
+    "native_attempts": 2,
+    "native_status": 4,
+    "old_typed_rules_removed": 3,
+    "soft_breaks_converted": 5,
+    "new_xml_lines_created": 2,
+    "failure_stage": "B16_RULES_ERROR:create_3:0, before third XML helper call, both first-pass cases",
+    "failure_log_drive_id": "1FEOhxbTdjOmmTsL0hAwq59hT89WTh27W",
+    "failure_log_sha256": "9ac900f234c91288d8dafbce4d2ca934ba4a6bbb5738e4784b0e4aad335a4911"
+  },
+  "r46_build18": {
+    "date": "2026-12-15",
+    "base": "R46-build17",
+    "kit": "QuangNV_R46_Build18_Tao_EXE_TEST.zip",
+    "drive_id": "1kVoqYtJnEYg7NmozlqUHryM6tczTlzSy",
+    "bytes": 36282370,
+    "sha256": "69a0324d73e9e97e74138a61386149642a517eb81c05705069aa21a77348f894",
+    "drive_sha256_verified": true,
+    "changed_vba_procedures": [
+      "QNV45_Header",
+      "QNV46_B16_Roles",
+      "QNV46_B16_Rebuild"
+    ],
+    "new_helpers": [
+      "QNV46_B18_Lines"
+    ],
+    "unchanged_old_vba_procedures": 999,
+    "total_old_vba_procedures": 1002,
+    "unchanged_files": 46,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "original_check46_lines_retained": 109,
+    "scope": "Protected achievement form only; use actual paragraph ranges for already split cells, resolve and reserve all three anchors before drawing; R9 target helper for summary, reverse-position staging, exact text and scope validation, clean registered new shapes on failure only with owned Undo. Preserve signature/tail, actual native line geometry gates, Undo/Redo and controls.",
+    "hypothesis": "Build17 stops before third XML call; exact failing precondition is unconfirmed. Avoid repeated full-form rediscovery after inserting drawings and reuse summary-specific target routine; granular native trace added.",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "17f3334edf2813502f6d3fc80663f70115029423",
+    "source_bundle": "Complete editable kit saved on Drive; cumulative tags pending",
+    "next": "Run TAO_R46.cmd once using original test(3).docx and four distinct real controls; return result ZIP. Require all native gates and actual Ribbon acceptance."
   }
 }
