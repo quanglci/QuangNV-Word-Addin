@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-15",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 39,
+  "count": 40,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -245,6 +245,14 @@
       "source_kit_drive_id": "1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE",
       "drive_id": "1fXi0EZrb5vJZI5SYkCgbcLXQ28SOmLeh",
       "evidence": "Build19 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R46_test5_Universal_TEST.exe",
+      "sha256": "1aa65e048b72d86d446eaf6572b2a94295da39ae71074ccf69bda4a34d46adcd",
+      "version": "R46-test5",
+      "source_kit_drive_id": "1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi",
+      "drive_id": "1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw",
+      "evidence": "Build21 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified; full source kit and native readback archived; cumulative source tag pending."
     }
   ],
   "repack_verification": {
