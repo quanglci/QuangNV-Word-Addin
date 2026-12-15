@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd once on original report and four distinct controls, send result ZIP. Require all native checks and field Ribbon acceptance. No artificial token-saving constraint; prioritize quality and total turnaround. No OTA; keep V2/R47 separate.",
+  "next": "Install R46-test6 and normalize original report via Ribbon; verify all heading levels, body indentation, title and signature pagination. Native gates passed; field acceptance pending. No OTA; V2/R47 unchanged. No artificial token-saving constraint.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -324,11 +324,11 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R46-test5",
-    "name": "QuangNV_Setup_1.0.8_R46_test5_Universal_TEST.exe",
-    "bytes": 62743040,
-    "sha256": "1aa65e048b72d86d446eaf6572b2a94295da39ae71074ccf69bda4a34d46adcd",
-    "drive_id": "1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw"
+    "version": "R46-test6",
+    "name": "QuangNV_Setup_1.0.8_R46_test6_Universal_TEST.exe",
+    "bytes": 62746624,
+    "sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
+    "drive_id": "1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw"
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build22 (native pending)",
+  "word_normalization_development_base": "R46-test6 / R46-build22",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -2334,11 +2334,62 @@
       "signature_page": 5,
       "signature_tail_xml_unchanged": true
     },
-    "native_word_compiled": false,
-    "native_runtime_verified": false,
-    "installer_built": false,
+    "native_word_compiled": true,
+    "native_runtime_verified": true,
+    "installer_built": true,
     "handover_commit": "9e2160fd0f55dd422f76f3a3b32e44ee391e5bb1",
     "source_bundle": "Full editable kit saved on Drive; cumulative Git tags pending",
-    "next": "Run TAO_R46.cmd once on original report and four distinct controls, send result ZIP. Require all native checks and field Ribbon acceptance."
+    "next": "Install R46-test6 and check actual report layout via Ribbon.",
+    "native_positive_passes": 4,
+    "signature_xml_passes": 4,
+    "signature_layout_passes": 4,
+    "body_passes": 6,
+    "rule_passes": 6,
+    "layout_passes": 6,
+    "negative_passes": 5,
+    "undo_redo_both_cases": true,
+    "windows_result_drive_id": "1WJA_yadQx4745j2iy6hLutAMGthEBswE"
+  },
+  "r46_test6": {
+    "date": "2026-12-15",
+    "base": "R46-build22",
+    "native_word_compiled": true,
+    "native_runtime_verified": true,
+    "positive_passes": 4,
+    "signature_xml_passes": 4,
+    "signature_layout_passes": 4,
+    "negative_passes": 5,
+    "body_passes_including_redo": 6,
+    "rule_passes_including_redo": 6,
+    "layout_passes_including_redo": 6,
+    "body_paragraphs": 25,
+    "typed_bullets": 22,
+    "headings": {
+      "roman": 3,
+      "numeric": 4,
+      "letter": 2
+    },
+    "indent_pt": 36,
+    "title_before_pt": 12,
+    "verified_inputs": 49,
+    "verified_outputs": 19,
+    "verified_resources": 38,
+    "unchanged_resources": 37,
+    "installer_built": true,
+    "installer_reconstructed_byte_identical": true,
+    "installer": "QuangNV_Setup_1.0.8_R46_test6_Universal_TEST.exe",
+    "installer_drive_id": "1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw",
+    "installer_sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
+    "bytes": 62746624,
+    "windows_result_drive_id": "1WJA_yadQx4745j2iy6hLutAMGthEBswE",
+    "windows_result_sha256": "fe5afe234c771a55baeb2477afd01ff4f68f29a09fc25f793cb69851dbfe03c5",
+    "source_kit_drive_id": "1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8",
+    "source_kit_sha256": "3838a51a8dda14a24eb01f838711c8114849d30c51dcb93d184a05cc07d0c686",
+    "drive_sha256_verified": true,
+    "source_bundle": "Complete editable kit and native readback saved on Drive; cumulative Git tags pending",
+    "field_test": false,
+    "ota": false,
+    "signed": false,
+    "handover_commit": "9766f0aa93fb1ba86c7956de29a565b49305780c"
   }
 }
