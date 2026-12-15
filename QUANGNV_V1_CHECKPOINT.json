@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd on original test(3).docx and four real controls. Return ZIP. All positive and negative native gates and installed Ribbon acceptance required. No OTA; keep R47/V2 separate.",
+  "next": "Run TAO_R46.cmd once on original test(3).docx and four controls; send return ZIP. Require native and installed Ribbon acceptance. No OTA; V2/R47 unchanged.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build15 (native pending)",
+  "word_normalization_development_base": "R46-build16 (native pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1980,11 +1980,48 @@
     "numerical_model_cases": 60,
     "scope": "Only single-line issuing-agency typed rule of matched protected achievement form; require corroborated interior glyph geometry, restore UI state and recheck Undo ownership. Independent gate retains physical-width ratio 32–51%, adds interior measurement corroboration and logs original full rectangle; other gates unchanged.",
     "hypothesis": "Full-range rectangle may include trailing cell area or differ under screen-update state. Native root cause and fix not yet confirmed.",
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "255a6ab705c9a6d87b63285378bffb4102269903",
     "source_bundle": "Full editable build15 kit and previous failure log archived on Drive; cumulative tags pending",
-    "next": "Run TAO_R46.cmd on original test(3).docx and four real controls. Return ZIP. All positive and negative native gates and installed Ribbon acceptance required."
+    "next": "Superseded by build16; recreate actual lines instead of scaling typed dashes.",
+    "failure_stage": "case=0 pass=1 agency rule geometry",
+    "failure_log_drive_id": "1mNYzwLbzlJ8ZHrCQQ9r81EXEmpy9bmib",
+    "failure_log_sha256": "5e2f698ccc2536631d11f0f6f21473fad7f36073d178edf9d3b8b3d00ed6c31b"
+  },
+  "r46_build16": {
+    "date": "2026-12-15",
+    "base": "R46-build15",
+    "kit": "QuangNV_R46_Build16_Tao_EXE_TEST.zip",
+    "drive_id": "1_W3HIk7MgEtZmBvp7bC-Mg0N3-3r3Kl4",
+    "bytes": 36341889,
+    "sha256": "38fa80f378145a596f1ff8bf9462e300ae3d3cb9ad5d6fccb5003401c9223d15",
+    "drive_sha256_verified": true,
+    "changed_old_vba_procedures": [
+      "QNV45_Header",
+      "QNV46_B13_HeaderFinish",
+      "QNV45_FormatForm"
+    ],
+    "new_helpers": 5,
+    "unchanged_old_vba_procedures": 994,
+    "total_old_vba_procedures": 997,
+    "unchanged_files": 45,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "scope": "Protected structurally matched achievement report only: remove old header separator characters, free line shapes and paragraph borders; split existing header soft breaks into paragraphs; rebuild three real Word lines through existing native-tested Flat OPC XML helper, 40/100/40 percent, keep signatures untouched. Independent native gates check physical geometry, anchor, style, absence of old/duplicate rules, repeat stability and Undo/Redo both cases. Other gates retained.",
+    "layout_simulation": {
+      "method": "Independent OOXML reconstruction and LibreOffice render, not actual VBA",
+      "pages": 5,
+      "signature_page": 5,
+      "signature_xml_unchanged": true,
+      "three_real_lines": true
+    },
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "handover_commit": "9f4dfd09d8162a77f92a66dfab39d1d034fbf817",
+    "source_bundle": "Full editable kit archived on Drive; cumulative tags still pending",
+    "next": "Run TAO_R46.cmd once on original test(3).docx and four controls; send return ZIP. Require native and installed Ribbon acceptance."
   }
 }
