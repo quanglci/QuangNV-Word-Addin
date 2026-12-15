@@ -4,6 +4,17 @@ Cập nhật 14/12/2026. R47-setup1 là EXE TEST cài/gỡ từ Control Panel. P
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [35 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-build8 · Sửa riêng xác minh trường PAGE · 15/12/2026
+
+Build7 biên dịch VBA đạt, Undo precheck sạch. Cả hai ca thực thi đến PAGE_FORMAT_BEGIN, sau đó LIVE_STORY_ERROR:16DA (Word error 5850), FORM_ERROR:80041197, status 4; không tạo EXE. Quan sát độc lập: lề 56,7/56,7/85,05/48,2 pt, MARGINS_OK, TABLE_FIT 2–5, cấu trúc và chữ ký giữ, text_allowed=True, ca 1 có ISSUER_EDIT, primary_PAGE=1, footer_PAGE=0, first_distinct=-1. Chưa có PAGE_OK/FORM_TEXT_OK. Lỗi chính xác thuộc hàm QNV46_LivePageKind sau định dạng, chưa có tên thuộc tính gây lỗi; không suy diễn đã nghiệm thu số trang.
+
+Build8 sửa chỉ nhóm hàm kiểm story/PAGE trong Module1.bas: dùng Range.Text với TextRetrievalMode (không lấy mã field, bao gồm chữ ẩn), so với Result.Text của đúng một PAGE không khóa; bỏ cắt Range bằng Code.Start/Result.End ở cả preflight và live. Giữ kiểm tra cấu trúc XML/native trước Undo, không đọc WordOpenXML hoặc thăm lại collection dễ lỗi trong story đã xác minh; story mới cần kiểm tra riêng trước chỉnh sửa, không xóa PAGE bất ngờ. Ghi chính xác bước lỗi và PAGE_FORMAT_DONE/PAGE_VERIFY_BEGIN/PAGE_VERIFY_OK. Bộ dựng bổ sung gate PAGE_VERIFY_OK, giữ toàn bộ kiểm lề, số trang vật lý 2, nội dung, bảng/chữ ký, thu gọn tên, chạy lại và Undo/Redo. Không thay đổi QNV45_Pages, thuật toán thân biểu mẫu, in, AI, Offline, Ribbon, R47 hoặc V2. Kiểm tra tĩnh: khôi phục bốn hàm cũ và bỏ hai helper tái tạo Module1.bas build7 đúng từng byte; 47/52 tệp kit trùng, 49/49 đầu vào đúng SHA-256, CRC ZIP đạt. Chưa chạy Word native build8, không khẳng định lỗi đã hết.
+
+- [Build8 đầy đủ mã nguồn và đầu vào dựng](https://drive.google.com/file/d/1J100IGk_a62HCaKi9T2CZoKnEEp4xjL6/view?usp=drivesdk), 36.321.528 byte, SHA-256 `93bc2443d4fb250f2a837bbd03c0292282d79e6878ae5a43c371dfb635f155bd`.
+- [Kết quả lỗi build7](https://drive.google.com/file/d/1XKeyQcIXJ6Bgja21NgJDu4ORUyXyQx-r/view?usp=drivesdk), SHA-256 `742542d38d90861fc1202100bfa769283c35386e3d3a1c6014650aeca0a1b719`.
+
+Drive đã đọc lại metadata SHA-256 khớp cả hai tệp. Nguồn đầy đủ từng bản nằm trong kit tương ứng, bundle tích lũy lịch sử chưa bổ sung tag build2–8. Chạy TAO_R46.cmd đúng một lần trong thư mục mới trên báo cáo gốc. Không cài nếu gate chưa đạt; không OTA. R47-setup1 vẫn độc lập; R45-test1 là EXE Word đã xác minh gần nhất.
+
 ## R46-build7 · Loại nhiễu Undo trong bộ dựng · 15/12/2026
 
 Build6 trả LOI_R46(6).zip, SHA-256 `5f976bbe4045eb6cbc13887c61cba546a1cdab69302c6ded768cd99cd9f8accb`, CRC ZIP đạt, 49/49 Inputs.txt khớp kit build6. Compile native đạt (QNV125_VBA_BUILD_PASS). Probe CONTROL before/after OWNED err=0; TABLE_XML before/after RENAMED err=0; 7 probe còn lại RENAMED err=13F7. Cả hai ca báo cáo trả status 8, trace `text_scope:BODY;preexisting:FOREIGN;`, không có FORM_BEGIN. Không có bằng chứng chạy thuật toán báo cáo mới, cũng không chứng minh XML là nguyên nhân gốc. Đối chiếu Build.vbs: chạy probe trước regression, dọn Undo chỉ khi tên OWNED, không kiểm kết quả đóng; probe có thể để nhóm tồn tại và gây nhiễu.
