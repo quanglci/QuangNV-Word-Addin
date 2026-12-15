@@ -12,7 +12,7 @@
   "word_runtime_tested": false,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip. Keep R47/V2 separate; no OTA. R46-test2 remains latest verified installer.",
+  "next": "Run TAO_R46.cmd once; choose original test(3).docx then 4 distinct verified ordinary DOCX; return GUI_LAI_R46.zip or LOI_R46.zip. R46-test2 remains latest verified installer; no OTA; preserve V2/R47.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1307,7 +1307,7 @@
     "installer_built": false,
     "field_test": false
   },
-  "word_normalization_development_base": "R46-build11 (static checks; native pending)",
+  "word_normalization_development_base": "R46-build12 (same VBA as build11; native controls pending)",
   "r47_setup1": {
     "source_commit": "9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c",
     "source_parent": "R46-build1",
@@ -1723,7 +1723,7 @@
     "base": "R46-test2",
     "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
     "source_kit_sha256": "fcf46277158145635a1c9d45a39550b467be0bc05fedfc5b81f0a5e86bc6bb4e",
-    "status": "patch and full kit archived, static checks pass; awaiting native Word regression; no new EXE",
+    "status": "Build11 positive Word regression passed; negative exclusion failed; superseded by build12 test-harness revision",
     "scope": "Preserve original signature and confirmation region only in structurally matched achievement-report form; exclude from resizing and formatting plan. Keep all other documents' existing normalization including signature. No forced pagination changes to protected region.",
     "fixtures": [
       "test(3).docx (original)",
@@ -1758,11 +1758,43 @@
     "verified_inputs": 49,
     "negative_simulation_cases": 11,
     "positive_fixture_structure_verified": true,
-    "native_word_compiled": false,
+    "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "cf65a42879edadd26e82e753b198a20cfa14f9bb",
     "source_bundle": "Full editable kit on Drive; cumulative Git tags pending",
-    "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip."
+    "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip.",
+    "native_report_positive_passes": 4,
+    "signature_xml_passes": 4,
+    "undo_redo_verified": true,
+    "signature_same_page_passes": 2,
+    "layout_warnings": true,
+    "failure_stage": "5104 / negative exclusion bao cao hanh chinh thuong",
+    "failure_reason": "Negative status=2 but marker exclusion failed; source type and trace absent; root cause unverified",
+    "failure_log_drive_id": "1KQzFNM2lJpbzhshtyEl5NwW2VgIPWqDQ",
+    "failure_log_sha256": "38d43cb823a2c147981043da569c851f6c26753038c3d068a27e40c903361406"
+  },
+  "r46_build12": {
+    "date": "2026-12-15",
+    "base": "R46-build11",
+    "kit": "QuangNV_R46_Build12_Tao_EXE_TEST.zip",
+    "drive_id": "1LW43dyscQHjeE8XpAy6mVpdMvoViT_kW",
+    "bytes": 36329268,
+    "sha256": "fb4f3bf8106875d28fd99158376cfe431fa2011a3fe3f8c90f70ff489e81c677",
+    "drive_sha256_verified": true,
+    "business_vba_unchanged": true,
+    "unchanged_files": 46,
+    "total_files": 52,
+    "verified_inputs": 49,
+    "positive_regression_unchanged": true,
+    "fixture_screening_python_cases": 10,
+    "original_fixture_rejected_as_negative": true,
+    "negative_controls": "four validated real DOCX plus automatic near-match role mutation; exact trace envelope diagnostics",
+    "native_word_compiled": false,
+    "native_runtime_verified": false,
+    "installer_built": false,
+    "source_bundle": "Full editable kit archived on Drive; cumulative tags pending",
+    "handover_commit": "dc6b07eec48c46e7697c747573b70f544ecf813e",
+    "next": "Run TAO_R46.cmd once; choose original test(3).docx then 4 distinct verified ordinary DOCX; return GUI_LAI_R46.zip or LOI_R46.zip."
   }
 }
