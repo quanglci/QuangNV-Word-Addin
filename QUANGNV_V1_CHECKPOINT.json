@@ -58,5 +58,16 @@
     "installer_selftest": "pending on Windows",
     "runtime_paths_unchanged": true,
     "installer_only_change_since_autobuild18": true
+  },
+  "standalone_remover": {
+    "version": "1.0.0.1 TEST",
+    "source_archive_name": "QuangNV_GoSach_V1_1.0.0.1_TEST.zip",
+    "source_archive_sha256": "0755049089ed7ca6c5d59651ed99f4960c352d748b87c7a35e11db268aa4c422",
+    "entrypoint": "GO_QUANGNV.cmd",
+    "windows_compile": false,
+    "windows_live_test": false,
+    "static_scope_check": "pass",
+    "candidate_unchanged": true,
+    "personal_default": "retain"
   }
 }
