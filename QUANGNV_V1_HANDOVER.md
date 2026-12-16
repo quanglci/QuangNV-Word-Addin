@@ -2,7 +2,15 @@
 
 **Mốc tiếp tục ngày 16/12/2026 là R46-test6, nguồn build22.** Chủ dự án đã nghiệm thu chuẩn hóa trên Word. Giữ nguyên phần chuẩn hóa, vùng ký và các chức năng đang ổn định. R47-setup1 là nhánh cài đặt riêng. V2 và OTA giữ nguyên.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [43 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [44 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R46-PrintR16Quick TEST · Biên dịch Windows đạt · 16/12/2026
+
+Nhận [GUI_LAI_R46_PrintR16Quick.zip](https://drive.google.com/file/d/1A5xIvMNmzOGlbiV8ls5q2SIp5SZkYiqP/view?usp=drivesdk); SHA-256 `5fb555c32e1d4970b01d206b80ce3ede152cd23cdbdc0ca2487af4c9ea1a19cb`. 38/38 đầu vào, 6/6 đầu ra, x86/x64 đều đạt QNV_R16_QUICK_PASS và fixture R16 (6.000 plan/parity, 8.190 common-feed, XPS, writer), 25 callback COM không đổi. Năm cảnh báo FormattedText CS0618 không chặn build. Không suy rộng thành nghiệm thu bản in giấy.
+
+- [QuangNV_Setup_1.0.8_R46_PrintR16Quick_TEST.exe](https://drive.google.com/file/d/1JyF3g09_ede7aTAVgMrWqw9Yz-cVhOgY/view?usp=drivesdk), 63177728 byte, SHA-256 `ec21d3c0ca73202ef27fea835d539e0640893775110c8567a2ab9ee2c06a8841`; tái tạo độc lập trùng chính xác bộ cài Windows. 38/38 tài nguyên đối chiếu manifest, 37 giữ nguyên gồm mẫu Word chuẩn hóa và từ điển; chỉ Home.dll thay đổi.
+- [QuangNV_R46_PrintR16Quick_TEST_Source.zip](https://drive.google.com/file/d/1n_TB4SgXjK5lZKK67fT4TtK8EZcGSWgs/view?usp=drivesdk), SHA-256 `64cd6c1634bc0a65dbea5386f27698cc69db8618b84eb8f7ce4afc533776ba8d`; đầy đủ kit nguồn, ZIP native, script tái tạo và delta Git, commit `b579bc4dccced638567b195aa9df17a83ace4709`, thẻ R46-printr16quick-test1, bundle SHA-256 `209a37b8afae679aa8441cb7035d2573343e7bcf29705cc5f07d62a11f3b3f3a`. Git fetch và kiểm tra kết nối đạt. Cả 3 tệp Drive riêng đã đối chiếu SHA-256.
+- Nghiệm thu thực tế Canon LBP2900 (Copy 1), A4 dọc: in chẵn/lẻ, ngang/dọc đan xen; lật nguyên tập một lần, lượt 2 chỉ nhấn tiếp tục, không xác nhận sau lượt 2; kiểm thứ tự, chiều và chất lượng in. Kiểm lại chuẩn hóa trên bản sao. R46-test6/build22 là nền đã nghiệm thu chuẩn hóa, V2/R47/OTA giữ nguyên.
 
 ## R46-PrintR16Quick · Một lần lật giấy, không nhập ở lượt 2 · 16/12/2026
 

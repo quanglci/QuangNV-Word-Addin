@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R46-test6",
   "parent": "R46-build22",
-  "last_completed": "R46-PrintR16Quick source kit prepared from restored R16 and accepted R46-test6; all static checks pass. Windows build and field print pending.",
+  "last_completed": "R46-PrintR16Quick TEST: native x86/x64/COM fixture pass; exact Windows installer SHA-256 rebuilt; 37 resources unchanged, source and native results archived. Physical print pending.",
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Run R46-PrintR16Quick TAO_PRINTFIX.cmd in Windows; return GUI_LAI_R46_PrintR16Quick.zip; verify Canon LBP2900 (Copy 1) single flip, no dropdown/after-pass2 acknowledgment, odd/even and mixed landscape/portrait. Retain accepted R46-test6 and V2/R47/OTA.",
+  "next": "Install R46-PrintR16Quick TEST; verify physical Canon LBP2900 (Copy 1) A4 portrait one flip, only Continue pass 2, no post-pass2 confirmation, odd/even mixed orientations, and Word normalization regression. Preserve R46-test6/V2/R47/OTA.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -347,11 +347,11 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R46-PrintR16",
-    "name": "QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe",
-    "sha256": "a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4",
-    "bytes": 63176704,
-    "drive_id": "1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK",
+    "version": "R46-PrintR16Quick",
+    "name": "QuangNV_Setup_1.0.8_R46_PrintR16Quick_TEST.exe",
+    "sha256": "ec21d3c0ca73202ef27fea835d539e0640893775110c8567a2ab9ee2c06a8841",
+    "bytes": 63177728,
+    "drive_id": "1JyF3g09_ede7aTAVgMrWqw9Yz-cVhOgY",
     "field_test_pending": true
   },
   "r39_build1_return": {
@@ -2942,5 +2942,53 @@
     "physical_print": false,
     "ota": false,
     "signed": false
+  },
+  "r46_printr16quick_test1": {
+    "date": "2026-12-16",
+    "status": "native_pass_waiting_field_print",
+    "source_parent": "R46-printr16quick",
+    "source_tag": "R46-printr16quick-test1",
+    "source_commit": "b579bc4dccced638567b195aa9df17a83ace4709",
+    "bundle_sha256": "209a37b8afae679aa8441cb7035d2573343e7bcf29705cc5f07d62a11f3b3f3a",
+    "installer": {
+      "name": "QuangNV_Setup_1.0.8_R46_PrintR16Quick_TEST.exe",
+      "id": "1JyF3g09_ede7aTAVgMrWqw9Yz-cVhOgY",
+      "url": "https://drive.google.com/file/d/1JyF3g09_ede7aTAVgMrWqw9Yz-cVhOgY/view?usp=drivesdk",
+      "bytes": 63177728,
+      "sha256": "ec21d3c0ca73202ef27fea835d539e0640893775110c8567a2ab9ee2c06a8841"
+    },
+    "source_archive": {
+      "name": "QuangNV_R46_PrintR16Quick_TEST_Source.zip",
+      "id": "1n_TB4SgXjK5lZKK67fT4TtK8EZcGSWgs",
+      "url": "https://drive.google.com/file/d/1n_TB4SgXjK5lZKK67fT4TtK8EZcGSWgs/view?usp=drivesdk",
+      "bytes": 41845722,
+      "sha256": "64cd6c1634bc0a65dbea5386f27698cc69db8618b84eb8f7ce4afc533776ba8d"
+    },
+    "native_result": {
+      "name": "GUI_LAI_R46_PrintR16Quick.zip",
+      "id": "1A5xIvMNmzOGlbiV8ls5q2SIp5SZkYiqP",
+      "url": "https://drive.google.com/file/d/1A5xIvMNmzOGlbiV8ls5q2SIp5SZkYiqP/view?usp=drivesdk",
+      "bytes": 200969,
+      "sha256": "5fb555c32e1d4970b01d206b80ce3ede152cd23cdbdc0ca2487af4c9ea1a19cb"
+    },
+    "inputs_verified": 38,
+    "outputs_verified": 6,
+    "x86": true,
+    "x64": true,
+    "quick_native_fixture": true,
+    "com_callbacks": 25,
+    "resources": 38,
+    "unchanged": 37,
+    "changed_resource": "QuangNV.Home.dll",
+    "home_dll_sha256": "b2b41aa75238f774a861f87e9b3d1589b7713e69d096c9fca27ddf5251fdb342",
+    "accepted_template_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "dictionary_sha256": "81085b7adfb1502c175658d6eeea99dfdc9198c7401cc30dfd9475fc21bffac2",
+    "reconstructed_byte_identical": true,
+    "drive_sha256_verified": true,
+    "warning_CS0618": 5,
+    "physical_print_tested": false,
+    "word_normalization_retested": false,
+    "signed": false,
+    "ota": false
   }
 }

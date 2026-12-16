@@ -2,7 +2,7 @@
   "project": "QuangNV Word V1 1.0.8",
   "as_of": "2026-12-16",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
-  "count": 43,
+  "count": 44,
   "installers": [
     {
       "name": "QuangNV_Setup_1.0.8_R14_Integrated_Universal_TEST.exe",
@@ -285,6 +285,15 @@
       "source_archive_drive_id": "14spMOamDheJvTlb43qy-3FkAbCSJViwS",
       "drive_id": "1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK",
       "evidence": "R16 exact source gate and Windows x86/x64/COM passed; independent EXE hash match, 37 unchanged payloads, in-person print not tested."
+    },
+    {
+      "name": "QuangNV_Setup_1.0.8_R46_PrintR16Quick_TEST.exe",
+      "sha256": "ec21d3c0ca73202ef27fea835d539e0640893775110c8567a2ab9ee2c06a8841",
+      "version": "R46-PrintR16Quick",
+      "source_tag": "R46-printr16quick-test1",
+      "source_archive_drive_id": "1n_TB4SgXjK5lZKK67fT4TtK8EZcGSWgs",
+      "drive_id": "1JyF3g09_ede7aTAVgMrWqw9Yz-cVhOgY",
+      "evidence": "Native Windows x86/x64 and R16Quick fixtures/COM audit passed; independently reconstructed SHA-256; 37/38 resources retained. Field print pending."
     }
   ],
   "repack_verification": {
