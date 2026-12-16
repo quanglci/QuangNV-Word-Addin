@@ -345,6 +345,14 @@ Chủ dự án yêu cầu rõ chức năng in về đúng R16, chức năng khá
 - [Kit nguồn đầy đủ R46-PrintR16](https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view), 39689662 byte, SHA-256 `21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7`; đọc lại Drive trùng. Delta bundle có cả PrintFix1/2/test1 và PrintR16, SHA-256 `b582e202214fe9144d8d0e3cd9614c53aa7f184900509f5d857e28be19a371cd`, fetch và Git fsck đạt, commit `5f7f273a38129f8d0b5d9031fc6c9178273cb358`.
 - Kiểm 38 đầu vào, 10 tệp khớp R16 và 24 tệp khớp R46. Mô hình đóng gói 38 tài nguyên chỉ Home.dll đổi. Bộ dựng Windows kiểm mã băm, COM/Ribbon và fixture R16; giữ DOTM và từ điển. Chưa compile Windows, chưa in giấy. Chạy TAO_PRINTFIX.cmd, nhận QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe và gửi GUI_LAI_R46_PrintR16.zip. PrintFix2 TEST và test6 giữ riêng, R47/V2/OTA giữ nguyên.
 
+## R46-PrintR16 TEST · Biên dịch Windows đạt · 16/12/2026
+
+Nhận [GUI_LAI_R46_PrintR16.zip](https://drive.google.com/file/d/1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W/view), SHA-256 `6c8180d505d946ee066599772482969a0abe468b7ebb3a0dd646b10df8b54321`. Đối chiếu 38/38 đầu vào, 6/6 đầu ra; R16_EXACT_SOURCE_PASS runtime=8 tests=2 retained=24, HomeAudit 25 callback giữ nguyên, x86/x64 đều đạt fixture gốc R16 (6.000 kế hoạch, 6.000 parity, 8.190 common-feed, XPS và writer). 5 cảnh báo FormattedText CS0618, không chặn build. Không suy rộng sang nghiệm thu in giấy.
+
+- [Bộ cài EXE TEST](https://drive.google.com/file/d/1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK/view), 63176704 byte, SHA-256 `a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4`. Tái tạo độc lập trùng SHA-256 Windows. Manifest và bảng 38 tài nguyên khớp từng mục, 37 giữ nguyên, chỉ Home.dll đổi. Giữ mẫu Word chuẩn hóa và từ điển từng byte.
+- [Kho nguồn TEST đầy đủ](https://drive.google.com/file/d/14spMOamDheJvTlb43qy-3FkAbCSJViwS/view), SHA-256 `34191fa8d587bc0f2ff9de6c525df1164ae4a14add158b3eb5b63543a2994f2e`; gồm kit gốc, kết quả Windows, script tái tạo, delta Git và kiểm chứng. Commit `2cbe66f13fb9081e62baa6a768ecd99ac14b0099`, thẻ R46-printr16-test1, bundle SHA-256 `d7ee1520ffc28e139b165e8277e315f2fb26c5606c3135e577ade5d2ec94309e`, Git fsck đạt. Đã đọc lại cả 3 file Drive trùng byte.
+- Cài và nghiệm thu in thực tế theo R16 trên cùng máy in; đánh giá chuẩn hóa trên bản sao. Giữ nguyên các mốc R46-test6, PrintFix2 và V2/R47. Chưa ký số, OTA không đổi.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.

@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R46-test6",
   "parent": "R46-build22",
-  "last_completed": "R46-PrintFix2 TEST compiled on Windows, x86/x64 checks passed, 38 payloads checked, only Home.dll differs from accepted R46-test6. Independent EXE reconstruction matches native SHA-256. Stable normalization remains R46-test6; physical printing acceptance pending.",
+  "last_completed": "R46-PrintR16 TEST rebuilt to exact native Windows SHA-256. R16 exact source gate passed, x86/x64 and COM verified, 37/38 payloads unchanged. Waiting field printing and normalization regression acceptance.",
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Owner requests R16 print behavior. Build R46-PrintR16 with TAO_PRINTFIX.cmd, return GUI_LAI_R46_PrintR16.zip or failure. Compare R16 print behavior and current nonprint functions on Word. Keep test6 and PrintFix2 TEST. No V2/R47/OTA changes.",
+  "next": "Install R46-PrintR16 TEST, verify actual R16 print behavior on same printer/driver and exercise normalization/other functions on a copy. Retain R46-test6 and PrintFix2 independently; no OTA/V2/R47 changes.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -347,11 +347,11 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R46-PrintFix2",
-    "name": "QuangNV_Setup_1.0.8_R46_PrintFix2_TEST.exe",
-    "bytes": 63182848,
-    "sha256": "6511a1c74124ef62c56c474c1451a2b8956bde973c10f41e87443f08057deef8",
-    "drive_id": "1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK",
+    "version": "R46-PrintR16",
+    "name": "QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe",
+    "sha256": "a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4",
+    "bytes": 63176704,
+    "drive_id": "1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK",
     "field_test_pending": true
   },
   "r39_build1_return": {
@@ -1481,6 +1481,29 @@
         "url": "https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view",
         "bytes": 39689662,
         "sha256": "21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7"
+      },
+      "printr16_test1": {
+        "installer": {
+          "name": "QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe",
+          "id": "1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK",
+          "url": "https://drive.google.com/file/d/1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK/view",
+          "bytes": 63176704,
+          "sha256": "a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4"
+        },
+        "source": {
+          "name": "QuangNV_R46_PrintR16_TEST_Source.zip",
+          "id": "14spMOamDheJvTlb43qy-3FkAbCSJViwS",
+          "url": "https://drive.google.com/file/d/14spMOamDheJvTlb43qy-3FkAbCSJViwS/view",
+          "bytes": 41430777,
+          "sha256": "34191fa8d587bc0f2ff9de6c525df1164ae4a14add158b3eb5b63543a2994f2e"
+        },
+        "native_result": {
+          "name": "GUI_LAI_R46_PrintR16.zip",
+          "id": "1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W",
+          "url": "https://drive.google.com/file/d/1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W/view",
+          "bytes": 200729,
+          "sha256": "6c8180d505d946ee066599772482969a0abe468b7ebb3a0dd646b10df8b54321"
+        }
       }
     },
     "r47": {
@@ -2795,7 +2818,7 @@
   },
   "r46_printr16": {
     "date": "2026-12-16",
-    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "status": "native_build_pass_test_installer_created",
     "request": "Owner explicitly requested exact R16 printing; retain current nonprinting features.",
     "stable_exe_base": "R46-test6",
     "prior_latest_verified": "R46-PrintFix2 TEST",
@@ -2829,5 +2852,54 @@
     "physical_print": false,
     "signed": false,
     "ota": false
+  },
+  "r46_printr16_test1": {
+    "date": "2026-12-16",
+    "status": "native_build_pass_waiting_field_print",
+    "source_parent": "R46-printr16",
+    "source_tag": "R46-printr16-test1",
+    "source_commit": "2cbe66f13fb9081e62baa6a768ecd99ac14b0099",
+    "bundle_sha256": "d7ee1520ffc28e139b165e8277e315f2fb26c5606c3135e577ade5d2ec94309e",
+    "source_archive": {
+      "name": "QuangNV_R46_PrintR16_TEST_Source.zip",
+      "id": "14spMOamDheJvTlb43qy-3FkAbCSJViwS",
+      "url": "https://drive.google.com/file/d/14spMOamDheJvTlb43qy-3FkAbCSJViwS/view",
+      "bytes": 41430777,
+      "sha256": "34191fa8d587bc0f2ff9de6c525df1164ae4a14add158b3eb5b63543a2994f2e"
+    },
+    "native_result": {
+      "name": "GUI_LAI_R46_PrintR16.zip",
+      "id": "1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W",
+      "url": "https://drive.google.com/file/d/1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W/view",
+      "bytes": 200729,
+      "sha256": "6c8180d505d946ee066599772482969a0abe468b7ebb3a0dd646b10df8b54321"
+    },
+    "installer": {
+      "name": "QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe",
+      "id": "1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK",
+      "url": "https://drive.google.com/file/d/1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK/view",
+      "bytes": 63176704,
+      "sha256": "a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4"
+    },
+    "verified_inputs": 38,
+    "verified_outputs": 6,
+    "r16_exact_runtime": 8,
+    "r16_exact_tests": 2,
+    "r46_retained_source": 24,
+    "com_callbacks": 25,
+    "x86": true,
+    "x64": true,
+    "resources": 38,
+    "unchanged": 37,
+    "changed_resource": "QuangNV.Home.dll",
+    "home_dll_sha256": "41f49ea52daf622fdc8ad8eb6b20184c1d7e169a54ced026566044a74ad2dde5",
+    "accepted_template_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "dictionary_sha256": "81085b7adfb1502c175658d6eeea99dfdc9198c7401cc30dfd9475fc21bffac2",
+    "reconstructed_byte_identical": true,
+    "warning_CS0618": 5,
+    "physical_print_tested": false,
+    "normalization_retested": false,
+    "ota": false,
+    "signed": false
   }
 }

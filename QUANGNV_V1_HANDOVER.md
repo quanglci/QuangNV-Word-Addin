@@ -2,7 +2,15 @@
 
 **Mốc tiếp tục ngày 16/12/2026 là R46-test6, nguồn build22.** Chủ dự án đã nghiệm thu chuẩn hóa trên Word. Giữ nguyên phần chuẩn hóa, vùng ký và các chức năng đang ổn định. R47-setup1 là nhánh cài đặt riêng. V2 và OTA giữ nguyên.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [42 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [43 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R46-PrintR16 TEST · Biên dịch Windows đạt · 16/12/2026
+
+Nhận [GUI_LAI_R46_PrintR16.zip](https://drive.google.com/file/d/1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W/view), SHA-256 `6c8180d505d946ee066599772482969a0abe468b7ebb3a0dd646b10df8b54321`. Đối chiếu 38/38 đầu vào, 6/6 đầu ra; R16_EXACT_SOURCE_PASS runtime=8 tests=2 retained=24, HomeAudit 25 callback giữ nguyên, x86/x64 đều đạt fixture gốc R16 (6.000 kế hoạch, 6.000 parity, 8.190 common-feed, XPS và writer). 5 cảnh báo FormattedText CS0618, không chặn build. Không suy rộng sang nghiệm thu in giấy.
+
+- [Bộ cài EXE TEST](https://drive.google.com/file/d/1T8XxyUqXU-exrGBTQtnXaNWSaNyP6KOK/view), 63176704 byte, SHA-256 `a3c55b00c9009ae320406ddc5b66f73ae8f6a9b31934de3266650716d37974d4`. Tái tạo độc lập trùng SHA-256 Windows. Manifest và bảng 38 tài nguyên khớp từng mục, 37 giữ nguyên, chỉ Home.dll đổi. Giữ mẫu Word chuẩn hóa và từ điển từng byte.
+- [Kho nguồn TEST đầy đủ](https://drive.google.com/file/d/14spMOamDheJvTlb43qy-3FkAbCSJViwS/view), SHA-256 `34191fa8d587bc0f2ff9de6c525df1164ae4a14add158b3eb5b63543a2994f2e`; gồm kit gốc, kết quả Windows, script tái tạo, delta Git và kiểm chứng. Commit `2cbe66f13fb9081e62baa6a768ecd99ac14b0099`, thẻ R46-printr16-test1, bundle SHA-256 `d7ee1520ffc28e139b165e8277e315f2fb26c5606c3135e577ade5d2ec94309e`, Git fsck đạt. Đã đọc lại cả 3 file Drive trùng byte.
+- Cài và nghiệm thu in thực tế theo R16 trên cùng máy in; đánh giá chuẩn hóa trên bản sao. Giữ nguyên các mốc R46-test6, PrintFix2 và V2/R47. Chưa ký số, OTA không đổi.
 
 ## R46-PrintR16 · Khôi phục chức năng in R16 · 16/12/2026
 
