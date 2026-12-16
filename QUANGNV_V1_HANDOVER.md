@@ -41,3 +41,6 @@ AutoBuild4 native VBA compile đạt; đường kẻ XML đã tạo và kiểm t
 
 ## R46-FormInsert AutoBuild6 — 16/12/2026
 AutoBuild5 native VBA compile đạt; kiểm tra hình học qua, lỗi kiểu dữ liệu sau đó. Rà soát xác định hai lời gọi InStr dùng chế độ so sánh mà thiếu tham số vị trí bắt đầu. AutoBuild6 sửa và kiểm tra từng dòng vừa chèn ngay trong ô đích. Mã cũ, bộ in và toàn bộ cổng kiểm thử giữ nguyên. Gói `QuangNV_R46_FormInsert_AutoBuild6_TEST.zip` và log lỗi đã lưu riêng. Kiểm tra tĩnh đạt, chưa nghiệm thu hoặc có EXE.
+
+## R46-FormInsert AutoBuild7 — 16/12/2026
+AutoBuild6: chủ dự án báo đã chèn được nhưng hộp Nơi nhận và nội dung nhập bị mất dấu. AutoBuild7 thay InputBox bằng MSForms Unicode, thêm ô thẩm quyền ký, chức vụ chọn/tự nhập theo Hành chính/Đảng, họ tên; chèn tại ô phải khối cuối văn bản với định dạng theo quy tắc hiện có. Nếu đã có chữ ký, không ghi đè; để trống thông tin ký để chèn riêng Nơi nhận. Giữ nguyên toàn bộ mã trước phần FormInsert, Ribbon, nguồn in và từ điển; kiểm tra tĩnh đạt. Gói `QuangNV_R46_FormInsert_AutoBuild7_TEST.zip` chứa nguồn và bộ dựng đầy đủ, lưu riêng trên Drive. SHA-256 `28db5e34ef72ebede7c0aa4f0fc98a2d1e8ac055c7818b5a7419fece6456b387`. Chạy `TAO_EXE.cmd` với cổng Unicode, chữ ký, Undo/Redo và toàn bộ hồi quy cũ; chưa có EXE Build7, chưa nghiệm thu. Mốc in đã chốt giữ nguyên.
