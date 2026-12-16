@@ -4,6 +4,14 @@
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [43 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-PrintR16Quick · Một lần lật giấy, không nhập ở lượt 2 · 16/12/2026
+
+Chủ dự án phản hồi bản PrintR16 TEST vẫn yêu cầu hai lựa chọn khi nạp lại giấy trên Canon LBP2900 (Copy 1). Sửa luồng thao tác, không thay thuật toán ghép trang/vector R16. Nhận diện Canon LBP2900 và hậu tố Windows (Copy n), A4 dọc: mặc định BLANK_UP|HEAD|R0 (thứ tự lùi R16), ưu tiên cấu hình nạp đầy đủ đã lưu. In lượt 1, lật cả tập một lần, chỉ nhấn Tiếp tục in lượt 2; không có dropdown hoặc thông báo xác nhận sau lượt 2. Giữ xử lý lỗi và chống gửi lặp; nhận lệnh không đồng nghĩa in giấy xong. Máy/hướng/khổ chưa có cấu hình chọn trước lượt 1, không đoán cách nạp. Một tập cùng hướng tối đa 1000 tờ (giới hạn XPS), không chia cứng 50 tờ; trên 50 báo kiểm sức chứa khay trước khi in. Khổ không tương thích in riêng. Giữ mặt trắng R16; driver phải không bỏ trang trắng.
+
+- [Kit nguồn và tạo EXE TEST](https://drive.google.com/file/d/10Cw9Oehzy-EvPJBduIpUnY2yxR0Ka0RR/view), 39899789 byte, SHA-256 `ef8e873f6db53ca3532a029ee4fe47f269799d6724d7b6c2ea72054bb650e713`; metadata Drive khớp SHA-256, kho riêng của chủ dự án. Commit nguồn `c72b20f10d9e85517676f6d5515a116acfc313dc`, thẻ R46-printr16quick, delta bundle SHA-256 `a3b51d1ddff9770d6a316bf2a20194af304511b525d4b2fe01835fcbe429699a`, fetch và kiểm tra kết nối Git đạt.
+- 38/38 đầu vào; chỉ 3 tệp nguồn thay đổi (SmartPrint.cs, DuplexUi.cs, SelfTest.cs), 7 tệp R16 còn lại và 24 tệp ngoài phạm vi in khớp SHA-256; mô hình đóng gói 38 tài nguyên chỉ Home.dll đổi. Kiểm thử native cũ R16 giữ nguyên, bổ sung nhận diện alias, cấu hình đã lưu, một lần nạp, không ô nhập lượt 2. Chưa biên dịch Windows/chưa nghiệm thu in giấy, không tăng số bộ cài đã xác minh. R46-test6/build22 vẫn là nền chuẩn hóa đã nghiệm thu; giữ nguyên V2, R47 và OTA.
+- Tiếp theo: chạy TAO_PRINTFIX.cmd trên Windows, gửi GUI_LAI_R46_PrintR16Quick.zip; kiểm in thực tế Canon Copy 1 cả chẵn/lẻ và ngang/dọc xen kẽ, giữ độ nét, kích thước, thứ tự; kiểm chuẩn hóa hồi quy.
+
 ## R46-PrintR16 TEST · Biên dịch Windows đạt · 16/12/2026
 
 Nhận [GUI_LAI_R46_PrintR16.zip](https://drive.google.com/file/d/1O_2ljDqjrU3fYACIJkcFNwLZzTZSdL1W/view), SHA-256 `6c8180d505d946ee066599772482969a0abe468b7ebb3a0dd646b10df8b54321`. Đối chiếu 38/38 đầu vào, 6/6 đầu ra; R16_EXACT_SOURCE_PASS runtime=8 tests=2 retained=24, HomeAudit 25 callback giữ nguyên, x86/x64 đều đạt fixture gốc R16 (6.000 kế hoạch, 6.000 parity, 8.190 common-feed, XPS và writer). 5 cảnh báo FormattedText CS0618, không chặn build. Không suy rộng sang nghiệm thu in giấy.

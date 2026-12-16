@@ -353,6 +353,14 @@ Nhận [GUI_LAI_R46_PrintR16.zip](https://drive.google.com/file/d/1O_2ljDqjrU3fY
 - [Kho nguồn TEST đầy đủ](https://drive.google.com/file/d/14spMOamDheJvTlb43qy-3FkAbCSJViwS/view), SHA-256 `34191fa8d587bc0f2ff9de6c525df1164ae4a14add158b3eb5b63543a2994f2e`; gồm kit gốc, kết quả Windows, script tái tạo, delta Git và kiểm chứng. Commit `2cbe66f13fb9081e62baa6a768ecd99ac14b0099`, thẻ R46-printr16-test1, bundle SHA-256 `d7ee1520ffc28e139b165e8277e315f2fb26c5606c3135e577ade5d2ec94309e`, Git fsck đạt. Đã đọc lại cả 3 file Drive trùng byte.
 - Cài và nghiệm thu in thực tế theo R16 trên cùng máy in; đánh giá chuẩn hóa trên bản sao. Giữ nguyên các mốc R46-test6, PrintFix2 và V2/R47. Chưa ký số, OTA không đổi.
 
+## R46-PrintR16Quick · Một lần lật giấy, không nhập ở lượt 2 · 16/12/2026
+
+Chủ dự án phản hồi bản PrintR16 TEST vẫn yêu cầu hai lựa chọn khi nạp lại giấy trên Canon LBP2900 (Copy 1). Sửa luồng thao tác, không thay thuật toán ghép trang/vector R16. Nhận diện Canon LBP2900 và hậu tố Windows (Copy n), A4 dọc: mặc định BLANK_UP|HEAD|R0 (thứ tự lùi R16), ưu tiên cấu hình nạp đầy đủ đã lưu. In lượt 1, lật cả tập một lần, chỉ nhấn Tiếp tục in lượt 2; không có dropdown hoặc thông báo xác nhận sau lượt 2. Giữ xử lý lỗi và chống gửi lặp; nhận lệnh không đồng nghĩa in giấy xong. Máy/hướng/khổ chưa có cấu hình chọn trước lượt 1, không đoán cách nạp. Một tập cùng hướng tối đa 1000 tờ (giới hạn XPS), không chia cứng 50 tờ; trên 50 báo kiểm sức chứa khay trước khi in. Khổ không tương thích in riêng. Giữ mặt trắng R16; driver phải không bỏ trang trắng.
+
+- [Kit nguồn và tạo EXE TEST](https://drive.google.com/file/d/10Cw9Oehzy-EvPJBduIpUnY2yxR0Ka0RR/view), 39899789 byte, SHA-256 `ef8e873f6db53ca3532a029ee4fe47f269799d6724d7b6c2ea72054bb650e713`; metadata Drive khớp SHA-256, kho riêng của chủ dự án. Commit nguồn `c72b20f10d9e85517676f6d5515a116acfc313dc`, thẻ R46-printr16quick, delta bundle SHA-256 `a3b51d1ddff9770d6a316bf2a20194af304511b525d4b2fe01835fcbe429699a`, fetch và kiểm tra kết nối Git đạt.
+- 38/38 đầu vào; chỉ 3 tệp nguồn thay đổi (SmartPrint.cs, DuplexUi.cs, SelfTest.cs), 7 tệp R16 còn lại và 24 tệp ngoài phạm vi in khớp SHA-256; mô hình đóng gói 38 tài nguyên chỉ Home.dll đổi. Kiểm thử native cũ R16 giữ nguyên, bổ sung nhận diện alias, cấu hình đã lưu, một lần nạp, không ô nhập lượt 2. Chưa biên dịch Windows/chưa nghiệm thu in giấy, không tăng số bộ cài đã xác minh. R46-test6/build22 vẫn là nền chuẩn hóa đã nghiệm thu; giữ nguyên V2, R47 và OTA.
+- Tiếp theo: chạy TAO_PRINTFIX.cmd trên Windows, gửi GUI_LAI_R46_PrintR16Quick.zip; kiểm in thực tế Canon Copy 1 cả chẵn/lẻ và ngang/dọc xen kẽ, giữ độ nét, kích thước, thứ tự; kiểm chuẩn hóa hồi quy.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
