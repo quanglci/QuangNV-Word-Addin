@@ -18,3 +18,8 @@ Hồ sơ trước đây được bảo toàn nguyên vẹn tại revision lịch
 - [Bảng bộ cài lịch sử](https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_BUILDS.json)
 
 Chi tiết nguồn và mã băm bản chốt được lưu trong kho riêng thay vì công khai liên kết lưu trữ.
+
+## Công việc tiếp theo — R46-FormInsert (16/12/2026)
+- Đã thêm mã nguồn TEST cho hai lệnh Quốc hiệu, Tiêu ngữ và Nơi nhận (Hành chính/Đảng), trong nhóm Tiện ích văn bản. Dùng quy tắc định dạng hiện có; không gọi chuẩn hóa toàn văn bản.
+- Gói nguồn và bộ dựng đầy đủ: `QuangNV_R46_FormInsert_Tao_EXE_TEST.zip`, lưu tại kho Drive riêng của chủ dự án; đối chiếu bộ nguồn, giao diện cũ, nguồn in và từ điển đã đạt kiểm tra tĩnh.
+- Chưa biên dịch VBA trên Word, chưa sinh EXE, chưa nghiệm thu; giữ nguyên mốc R46-PrintSpineFix. Bước tiếp: chạy `TAO_R46_FormInsert.cmd`, gửi ZIP kết quả, kiểm thử trực tiếp và hồi quy. Bố cục phức tạp hoặc thiếu căn cứ nhận diện cần kiểm tra thay vì chèn sai.
