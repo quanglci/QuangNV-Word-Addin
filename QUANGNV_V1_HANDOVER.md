@@ -4,6 +4,13 @@
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [41 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-PrintFix2 · Giữ đúng bản sửa in R42 gần nhất · 16/12/2026
+
+Theo yêu cầu chủ dự án giữ nguyên chức năng của bản sửa in trước, đối chiếu R42-test1 (mốc cuối sửa chiều ngang và gáy) từ R42_Verification.json. SHA-256 Home.dll đã xác minh trên R42 là `cc9d1fa6f22e81f9ba7818691be69566a976675227314dfd4993511e2c80c80d`, trùng DLL lấy trực tiếp từ EXE R46-test6. Toàn bộ mã Home R42 và R46-test6 giống nhau. PrintFix2 thay thế PrintFix1 (giữ riêng nguồn mốc cũ): bỏ mở rộng preset Canon cho trang chẵn, giữ đúng điều kiện FreshLast của R42. Giữ nguyên thứ tự, hướng, kích thước, XPS, Ribbon, hồ sơ máy in và mọi chức năng khác. Chỉ chuyển chọn cách nạp chưa hiệu chỉnh trước lượt 1 và bỏ hộp xác nhận sau lượt 2. Chủ dự án lật giấy một lần và bấm Tiếp tục in, sau khi Windows nhận lệnh lượt 2 tự đóng.
+
+- [Nguồn và bộ dựng PrintFix2](https://drive.google.com/file/d/1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC/view), SHA-256 `ae9290565b09de2ae2fade03b8ada0576629c9e6ef72027da911097746ce80f4`, 39473768 byte. Drive đọc lại khớp; trong kit đã có delta Git cả PrintFix1 và PrintFix2, SHA-256 `7a9a9d8fd33b4b154d6675c8861584966d76d592897c4fb3ab74dba40db1aa3b`; fetch thử trên bản sao mới của kho R46, Git fsck đạt; commit `467e8c7d2959e64a97615059ba7d76ea1bb14ba0`. Bản test6 gốc giữ nguyên.
+- Kiểm tra tĩnh đối chiếu toàn bộ nguồn R42: chỉ SmartPrint.cs, DuplexUi.cs và SelfTest.cs khác; lập kế hoạch, XPS, driver, xem trước, COM Ribbon giữ nguyên từng byte. Kiểm 37 đầu vào, mô hình 38 tài nguyên chỉ đổi Home.dll, mô phỏng 16.380 tổ hợp hướng và 5.070 trường hợp thứ tự đạt. Chưa biên dịch Windows hoặc in giấy. Dùng PrintFix2, chạy TAO_PRINTFIX.cmd, trả GUI_LAI_R46_PrintFix2.zip hoặc lỗi. V2/R47 không đổi, không OTA.
+
 ## R46-PrintFix1 · Khôi phục luồng in hai mặt · 16/12/2026
 
 Chủ dự án báo chức năng in bản cuối hôm qua khác trước, yêu cầu in hai mặt thủ công lật nguyên tập một lần, không xác nhận sau lượt 2. Đối chiếu R42–R45 và R46-build22: toàn bộ Home source trùng từng byte; DLL Home trong EXE R45 và R46-test6 cùng SHA-256 `cc9d1fa6f22e81f9ba7818691be69566a976675227314dfd4993511e2c80c80d`. Hai điểm trong luồng hiện hành là hộp CompletionDialog theo dõi lượt 2 (có thể chờ lâu, yêu cầu đóng khi báo lỗi) và hộp lựa chọn khi hồ sơ máy in không khớp. Chưa quan sát trực tiếp cấu hình máy in của chủ dự án.

@@ -12,7 +12,7 @@
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R46-test6 remains stable for normalization. R46-printfix1 is the isolated print-fix source candidate. Download kit, build with TAO_PRINTFIX.cmd on Windows, return GUI_LAI_R46_PrintFix1.zip or error evidence. Verify real paper 5, 11 and 12 pages and mixed orientation, one stack reload, no acknowledgment after second submission. Do not publish OTA; no V2/R47 changes.",
+  "next": "Use R46-test6 as accepted stable normalization base. Build R46-printfix2, which preserves R42 print defaults; do not use superseded PrintFix1 if testing. Run TAO_PRINTFIX.cmd on Windows, return GUI_LAI_R46_PrintFix2.zip or error. Compare real 5, 11 and 12-page mixed-layout printouts with last print fix. No extra post-pass2 confirmation. No V2/R47/OTA changes.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1443,6 +1443,13 @@
         "url": "https://drive.google.com/file/d/1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4/view",
         "bytes": 39471176,
         "sha256": "ecc45f29d12700ad2bd1e7e17a52a178821bcdf0aa7ad78daae86d711383f94a"
+      },
+      "printfix2": {
+        "name": "QuangNV_R46_PrintFix2_Tao_EXE_TEST.zip",
+        "id": "1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC",
+        "url": "https://drive.google.com/file/d/1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC/view",
+        "bytes": 39473768,
+        "sha256": "ae9290565b09de2ae2fade03b8ada0576629c9e6ef72027da911097746ce80f4"
       }
     },
     "r47": {
@@ -2629,7 +2636,7 @@
   "r46_printfix1": {
     "date": "2026-12-16",
     "base": "R46-test6",
-    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "status": "superseded_source_preserved",
     "source_tag": "R46-printfix1",
     "source_commit": "02e3697298bcc454cacd6717734c62a5dca76cf5",
     "parent_source_commit": "132191d967477fa79e1407e611c44f5f124da5f2",
@@ -2664,5 +2671,45 @@
     "ota": false,
     "signed": false,
     "drive_sha256_verified": true
+  },
+  "r46_printfix2": {
+    "date": "2026-12-16",
+    "base": "R46-test6 (normalization), R42-test1 (print behavior)",
+    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "source_tag": "R46-printfix2",
+    "source_commit": "467e8c7d2959e64a97615059ba7d76ea1bb14ba0",
+    "parent_source_commit": "02e3697298bcc454cacd6717734c62a5dca76cf5",
+    "kit": {
+      "name": "QuangNV_R46_PrintFix2_Tao_EXE_TEST.zip",
+      "id": "1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC",
+      "url": "https://drive.google.com/file/d/1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC/view",
+      "bytes": 39473768,
+      "sha256": "ae9290565b09de2ae2fade03b8ada0576629c9e6ef72027da911097746ce80f4"
+    },
+    "delta_bundle_sha256": "7a9a9d8fd33b4b154d6675c8861584966d76d592897c4fb3ab74dba40db1aa3b",
+    "delta_verified_against_base": true,
+    "current_release": "R46-test6",
+    "source_scope": "SmartPrint.cs, DuplexUi.cs only runtime changes; SelfTest.cs added cases; print-only builder replaces exactly one of 38 resources, preserves accepted DOTM byte-for-byte",
+    "finding": "Verified R42 release resource manifest Home.dll SHA256 matches R46-test6 embedded Home.dll; R42 print sources identical except SmartPrint/DuplexUi and SelfTest in PrintFix2.",
+    "flow": "Preserve R42 defaults and persisted profiles. Unknown feed choice moved before pass1; only one reload continuation button. Successful pass2 closes without extra confirmation; error handling remains. No timed second pass.",
+    "extension": "None. Restored exact R42 Canon preset restriction to Planner.FreshLast. No even-job default expansion. Configured order/rotation and all physical print planning unchanged.",
+    "verification": {
+      "static": true,
+      "input_hashes": 37,
+      "resources_model_verified": 38,
+      "changed_resources_model": 1,
+      "orientation_cases": 16380,
+      "order_cases": 5070,
+      "windows_compile": false,
+      "native_runtime": false,
+      "physical_print": false,
+      "installer_built": false
+    },
+    "base_exe_sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
+    "accepted_template_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "ota": false,
+    "signed": false,
+    "drive_sha256_verified": true,
+    "supersedes": "R46-printfix1"
   }
 }
