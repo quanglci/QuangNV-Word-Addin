@@ -22,3 +22,6 @@ Chủ dự án đã nghiệm thu in và chốt R46-PrintSpineFix. Đây là mố
 | Kiểm thử hồi quy, đóng gói bộ cài | Thinking hoặc Codex |
 
 Chủ dự án yêu cầu V1 thực hiện hoàn toàn theo phương án này. Mặc định Instant; nếu công việc cần chế độ khác, thông báo để chủ dự án chuyển mô hình. Đọc phần nguồn liên quan, làm gọn, tránh lặp lại; không đánh đổi kiểm thử, chất lượng hoặc an toàn để tiết kiệm quota. Nền R46-PrintSpineFix đã chốt và quy tắc giữ nguyên chức năng ngoài phạm vi vẫn bắt buộc. Không đổi V2 ở mốc này.
+
+## Quy tắc dựng bộ cài
+Một lệnh CMD, không yêu cầu chọn tệp kiểm thử thủ công. Sử dụng bộ mẫu có sẵn trên bản sao tạm, giữ cổng biên dịch Word thật, kiểm thử hồi quy và kiểm tra tài nguyên ngoài phạm vi. Chỉ tạo EXE khi đạt; nếu lỗi, lưu log và ZIP chẩn đoán. Không tự cài đặt hoặc thay đổi tài liệu người dùng.
