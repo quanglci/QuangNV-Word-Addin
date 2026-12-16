@@ -4,6 +4,15 @@
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [41 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-PrintFix1 · Khôi phục luồng in hai mặt · 16/12/2026
+
+Chủ dự án báo chức năng in bản cuối hôm qua khác trước, yêu cầu in hai mặt thủ công lật nguyên tập một lần, không xác nhận sau lượt 2. Đối chiếu R42–R45 và R46-build22: toàn bộ Home source trùng từng byte; DLL Home trong EXE R45 và R46-test6 cùng SHA-256 `cc9d1fa6f22e81f9ba7818691be69566a976675227314dfd4993511e2c80c80d`. Hai điểm trong luồng hiện hành là hộp CompletionDialog theo dõi lượt 2 (có thể chờ lâu, yêu cầu đóng khi báo lỗi) và hộp lựa chọn khi hồ sơ máy in không khớp. Chưa quan sát trực tiếp cấu hình máy in của chủ dự án.
+
+- Nền đã nghiệm thu R46-test6/build22 giữ nguyên. Chỉ sửa SmartPrint.cs và DuplexUi.cs, bổ sung kiểm thử SelfTest.cs. Khi Windows nhận lệnh lượt 2, đóng giao diện ngay, không hỏi xác nhận hoàn thành; vẫn xử lý lỗi gửi lệnh và không tự in lại. Giữ nguyên luồng lập kế hoạch, XPS, xoay mặt sau, ngắt theo hướng, một mặt và hai mặt tự động. Máy đã hiệu chỉnh dùng cấu hình lưu; Canon LBP2900 A4 dọc một bản 1-up đủ điều kiện dùng preset cũ cho cả trang chẵn và lẻ. Máy chưa có cấu hình phải chọn trước lượt 1, sau lật giấy chỉ bấm Tiếp tục in. Không thể suy ra giấy đã nạp bằng bộ đếm thời gian.
+- [Gói đầy đủ nguồn + bộ dựng R46-PrintFix1](https://drive.google.com/file/d/1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4/view) (39471176 byte, SHA-256 `ecc45f29d12700ad2bd1e7e17a52a178821bcdf0aa7ad78daae86d711383f94a`). Đã lưu Drive riêng, đọc lại đối chiếu. [Kho nền](https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view) giữ nguyên. Delta Git `R46_PrintFix1_delta.bundle` trong kit, SHA-256 `69446d65896b4eeb630383bcf0cf9a41953e0ada9660cd9c51365755b8b3ace4`, commit `02e3697298bcc454cacd6717734c62a5dca76cf5` từ test6, đã thử fetch lên kho phục hồi và git fsck đạt.
+- Kiểm 37 đầu vào, mô hình đóng gói xác minh 38 tài nguyên chỉ Home.dll được phép đổi. Template DOTM nghiệm thu giữ SHA-256 `7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999`, không dựng lại VBA. Mô phỏng hướng giấy 16.380 tổ hợp và thứ tự 5.070 trường hợp đạt. Chưa biên dịch C# trên Windows, chưa tạo EXE hoặc in giấy. Không OTA; V2/R47 không đổi.
+- Giải nén gói, đóng Word, chạy TAO_PRINTFIX.cmd. Khi thành công nhận EXE mới và GUI_LAI_R46_PrintFix1.zip. Gửi ZIP kết quả để xác minh. Nếu lỗi gửi LOI_R46_PrintFix1.zip hoặc Start.txt. Kiểm giấy 5/11/12 trang, ngang dọc, một lần lật và không xác nhận cuối. Bản cài ổn định vẫn là R46-test6.
+
 ## Khôi phục V1 · 16/12/2026
 
 - [Nguồn build22](https://drive.google.com/file/d/1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8/view) · [EXE test6](https://drive.google.com/file/d/1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw/view) · [Kết quả Word](https://drive.google.com/file/d/1WJA_yadQx4745j2iy6hLutAMGthEBswE/view) · [Kho Git riêng đủ các mốc R46](https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view).

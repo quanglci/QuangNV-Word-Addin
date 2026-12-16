@@ -12,7 +12,7 @@
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "R46-test6 accepted for normalization. Resume from R46-build22 complete Drive kit; preserve accepted behavior and signature region. Save editable source and records for every subsequent version on Drive and update GitHub. Work normally without artificial token-saving constraints. No OTA; preserve V2/R47. Physical printing and full-product field acceptance not separately confirmed.",
+  "next": "R46-test6 remains stable for normalization. R46-printfix1 is the isolated print-fix source candidate. Download kit, build with TAO_PRINTFIX.cmd on Windows, return GUI_LAI_R46_PrintFix1.zip or error evidence. Verify real paper 5, 11 and 12 pages and mixed orientation, one stack reload, no acknowledgment after second submission. Do not publish OTA; no V2/R47 changes.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1436,6 +1436,13 @@
         "restored_tags": 28,
         "fsck": true,
         "drive_sha256_verified": true
+      },
+      "printfix1": {
+        "name": "QuangNV_R46_PrintFix1_Tao_EXE_TEST.zip",
+        "id": "1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4",
+        "url": "https://drive.google.com/file/d/1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4/view",
+        "bytes": 39471176,
+        "sha256": "ecc45f29d12700ad2bd1e7e17a52a178821bcdf0aa7ad78daae86d711383f94a"
       }
     },
     "r47": {
@@ -2618,5 +2625,44 @@
     "archive_index_drive_id": "1LYvZRrAJss7syFoxkjGnIYNOLAz3_MS9",
     "archive_index_sha256": "1cef1561946c1a7d47b07a952d44ceca74b024615663b54e7e37c33b6ca39a78",
     "cumulative_git_tags_pending": true
+  },
+  "r46_printfix1": {
+    "date": "2026-12-16",
+    "base": "R46-test6",
+    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "source_tag": "R46-printfix1",
+    "source_commit": "02e3697298bcc454cacd6717734c62a5dca76cf5",
+    "parent_source_commit": "132191d967477fa79e1407e611c44f5f124da5f2",
+    "kit": {
+      "name": "QuangNV_R46_PrintFix1_Tao_EXE_TEST.zip",
+      "id": "1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4",
+      "url": "https://drive.google.com/file/d/1ZLZKbY7yJM65WGJxtQu1yFE_df4KSRx4/view",
+      "bytes": 39471176,
+      "sha256": "ecc45f29d12700ad2bd1e7e17a52a178821bcdf0aa7ad78daae86d711383f94a"
+    },
+    "delta_bundle_sha256": "69446d65896b4eeb630383bcf0cf9a41953e0ada9660cd9c51365755b8b3ace4",
+    "delta_verified_against_base": true,
+    "current_release": "R46-test6",
+    "source_scope": "SmartPrint.cs, DuplexUi.cs only runtime changes; SelfTest.cs added cases; print-only builder replaces exactly one of 38 resources, preserves accepted DOTM byte-for-byte",
+    "finding": "R42-R45 and R46 build22 Home sources identical; R45/R46 embedded Home.dll identical. Existing completion modal could wait indefinitely on queue error; unmatched printer settings prompted for order and rotation after pass1. Actual prior configuration on user's PC not observed.",
+    "flow": "Printer with calibrated profile or eligible Canon LBP2900 A4 preset: print, flip/reload one stack, press Tiếp tục in once; close after accepted second job submission. Unknown profile: explicit choices before pass1, no repeat after reload. No timed automatic second pass.",
+    "extension": "Canon LBP2900 A4 portrait preset reused for even single-copy one-up unblank backs; existing odd behavior retained. Requires real paper verification.",
+    "verification": {
+      "static": true,
+      "input_hashes": 37,
+      "resources_model_verified": 38,
+      "changed_resources_model": 1,
+      "orientation_cases": 16380,
+      "order_cases": 5070,
+      "windows_compile": false,
+      "native_runtime": false,
+      "physical_print": false,
+      "installer_built": false
+    },
+    "base_exe_sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
+    "accepted_template_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "ota": false,
+    "signed": false,
+    "drive_sha256_verified": true
   }
 }
