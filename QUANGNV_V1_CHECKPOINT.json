@@ -11,7 +11,7 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Run AutoBuild10 (12 independent cases, both profile suites, all old regression gates).",
+  "next": "Finish currently running AutoBuild10 if started; otherwise run AutoBuild10Label. Retain renamed Ribbon label in subsequent builds.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
@@ -32,6 +32,10 @@
     "prior_native_compile": "AutoBuild9_pass",
     "prior_regression": "AutoBuild2_pass_all_old_normalization_tests",
     "prior_form_insert_test": "AutoBuild9_pass_unicode_authority_fail_full_insert_detail_agency_4650",
-    "source_archive_sha256": "fb20ddf7b71b9c954ce31f1be446b4b800d44719c1c96a34500798899cbe5823"
+    "source_archive_sha256": "fb20ddf7b71b9c954ce31f1be446b4b800d44719c1c96a34500798899cbe5823",
+    "requested_label": "Thêm Quốc hiệu, tiêu ngữ",
+    "label_variant_source_archive": "QuangNV_R46_FormInsert_AutoBuild10Label_TEST.zip",
+    "label_variant_sha256": "639ebf3574b2ca77e39cf38fd07247d4e04481c7764cb0b0520dbd439bb8d8b1",
+    "label_only_native_pending": true
   }
 }
