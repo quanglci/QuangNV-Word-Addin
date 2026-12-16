@@ -11,10 +11,19 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Continue only from frozen baseline on owner request; preserve all other features, no out-of-scope edits, test regressions, archive each version, update handover.",
+  "next": "Native Word candidate build and regression, then owner test. Do not replace accepted baseline before acceptance.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
   "v2_unchanged": true,
-  "r47_unchanged": true
+  "r47_unchanged": true,
+  "pending_candidate": {
+    "version": "R46-FormInsert",
+    "status": "source_test_native_pending",
+    "source_archive_name": "QuangNV_R46_FormInsert_Tao_EXE_TEST.zip",
+    "native_compile": false,
+    "installer_created": false,
+    "static_scope_check": "pass",
+    "accepted_base_unchanged": true
+  }
 }
