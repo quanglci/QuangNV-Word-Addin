@@ -377,6 +377,14 @@ Chủ dự án báo in hai mặt bản PrintR16Quick sai thứ tự; tài liệu
 - Chỉ SmartPrint.cs, DuplexUi.cs, Planner.cs, SelfTest.cs đổi so với R16 (Planner thêm trong lượt này); 6 nguồn R16 khác, 24 nguồn R46 ngoài in giữ nguyên hash. Kiểm 38 đầu vào, mô hình 38 tài nguyên chỉ đổi Home.dll. Mô phỏng lẻ 1–1000 trang và hai thứ tự nạp; bài native QNV_ORDERFIX_PASS được thêm vào gate Windows. Chưa biên dịch và chưa nghiệm thu in giấy. R46-test6/build22 vẫn là nền chuẩn hóa, V2/R47/OTA không đổi.
 - Tiếp theo chạy TAO_PRINTFIX.cmd, gửi GUI_LAI_R46_PrintOrderFix.zip, thử tài liệu 11 trang trên Canon, kiểm đủ 6 tờ và đúng cặp/chiều. Nếu còn sai cần quan sát cặp trang từng tờ thay vì đoán tiếp.
 
+## R46-PrintSpineFix · Mép trên trang ngang luôn về gáy · 16/12/2026
+
+Chủ dự án chốt quy tắc cho tài liệu bất kỳ có trang ngang/dọc xen kẽ: mép trên trang ngang ở gáy, kể cả mặt sau. Tiếp tục PrintOrderFix, giữ cải tiến in tài liệu lẻ không gửi mặt trắng ở đầu lượt hai. In thủ công 2 mặt, một trang/mặt, cùng khổ A4/A5 dùng hướng nạp dọc vật lý chung, kể cả tất cả trang ngang; giữ kích thước gốc. Trang ngang mặt trước -90°, mặt sau +90° nhìn theo mặt sau: cùng mép gáy vật lý. Phân biệt vai trò mặt trước/sau từ kế hoạch tờ, không dựa số trang hoặc lượt in; hiệu chỉnh máy in 180° tính riêng. Xem trước dùng cùng phép xoay. In một mặt, tự động hai mặt, N-up, đổi khổ khác giữ đường cũ. Một lần nạp, không đảo tờ và không xác nhận lượt 2; trường hợp mặt trắng giữa các bản vẫn cần driver giữ trắng. Máy chưa có cấu hình chọn trước lượt 1.
+
+- [QuangNV_R46_PrintSpineFix_Tao_EXE_TEST.zip](https://drive.google.com/file/d/1U_EYWYpxbIqJij6NTmNeFXkLHz0Q4YUh/view?usp=drivesdk), 40119281 byte, SHA-256 `f10bfeffc6c8a67dda6eb326d9404468319219707be7d16bf20b806a1615f5b9`. Drive riêng, mã băm metadata khớp. Commit nguồn `fcb71d542750a83d09fe9cfd99264bd956ab24f3`, thẻ R46-printspinefix, delta bundle `ae175e88f29cbf935aabd8188d9719b7cdc9c1b0d8661862fec166c37ba27aa4` fetch và kiểm tra kết nối Git đạt. Nguồn PrintOrderFix trước đó giữ riêng.
+- Tái dùng phép xoay XPS, preview và fixture R42. 24 nguồn R46 ngoài in không đổi SHA-256; mô hình 38 tài nguyên chỉ đổi Home.dll. Kiểm mô hình 2046 tổ hợp hướng trang 1–10, cả hai mặt và hiệu chỉnh, giữ mô phỏng in lẻ 1–1000. Gate Windows bổ sung QNV_SPINE_PASS, R42_XPS_BACK_ROTATION_PASS. Chưa biên dịch Windows/chưa in giấy, không tăng số bộ cài đã xác minh. R46-test6/build22, V2, R47 và OTA giữ nguyên.
+- Tiếp theo dùng kit PrintSpineFix thay cho PrintOrderFix, chạy TAO_PRINTFIX.cmd, gửi GUI_LAI_R46_PrintSpineFix.zip; test 11 trang, văn bản chẵn, trang ngang ở cả hai mặt, toàn ngang; mép trên trang ngang về gáy và đúng cặp trang.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
