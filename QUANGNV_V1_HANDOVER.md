@@ -4,6 +4,14 @@
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [42 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-PrintR16 · Khôi phục chức năng in R16 · 16/12/2026
+
+Chủ dự án yêu cầu rõ chức năng in về đúng R16, chức năng khác giữ bản hiện tại. Đối chiếu thẻ R16 Caret `d9ef5e6fbddf9fbccc52da85bff1c1f265744c70` phục dựng từ gói BUILD_REVIEW; R15 và R16 trùng mã Home. Chưa tải lại EXE R16 lịch sử. Phục hồi nguyên byte 8 tệp in (AllSheetsPreview, DuplexUi, Planner, PrintSubmission, PrinterStatus, SmartPrintBridge, SmartPrint, VectorPrint) và 2 fixture SelfTest/VectorPrintFixture. Giữ 24 tệp đầu vào hiện tại ngoài phạm vi in, gồm VBA, Ribbon, Progress, UnifiedBridge, từ điển. Dùng nền EXE R46-test6 vì mẫu Word đã nghiệm thu và 37 tài nguyên ngoài Home.dll giống PrintFix2. Không ghép thuật toán in sau R16.
+
+- R16 nguyên bản có tối đa 50 tờ/tập, lựa chọn nạp khi chưa hiệu chỉnh, hộp theo dõi lượt 2 tự đóng khi có trạng thái phù hợp và xác nhận giữa các tập. Giữ đúng hành vi này theo yêu cầu mới nhất, kể cả các giới hạn in cũ.
+- [Kit nguồn đầy đủ R46-PrintR16](https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view), 39689662 byte, SHA-256 `21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7`; đọc lại Drive trùng. Delta bundle có cả PrintFix1/2/test1 và PrintR16, SHA-256 `b582e202214fe9144d8d0e3cd9614c53aa7f184900509f5d857e28be19a371cd`, fetch và Git fsck đạt, commit `5f7f273a38129f8d0b5d9031fc6c9178273cb358`.
+- Kiểm 38 đầu vào, 10 tệp khớp R16 và 24 tệp khớp R46. Mô hình đóng gói 38 tài nguyên chỉ Home.dll đổi. Bộ dựng Windows kiểm mã băm, COM/Ribbon và fixture R16; giữ DOTM và từ điển. Chưa compile Windows, chưa in giấy. Chạy TAO_PRINTFIX.cmd, nhận QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe và gửi GUI_LAI_R46_PrintR16.zip. PrintFix2 TEST và test6 giữ riêng, R47/V2/OTA giữ nguyên.
+
 ## R46-PrintFix2 TEST · Windows build thành công · 16/12/2026
 
 Nhận [GUI_LAI_R46_PrintFix2.zip](https://drive.google.com/file/d/1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc/view), SHA-256 `4cc514f254f2bd9aaa88e2b8bfaf80010db13513d6337fc73caf796e0ce1bf8d`. CRC đạt, 37/37 đầu vào đúng kit, 6/6 đầu ra khớp. HomeAudit đạt 25 callback COM giữ nguyên; x86 và x64 đạt R46_PRINTFIX2_UI_PASS, R42_LANDSCAPE_PAIR_PASS, R42_XPS_BACK_ROTATION_PASS, R41_FRESH_LAST_PASS lengths=1000, 6.000 kế hoạch/trị parity, 8.190 common-feed patterns và các kiểm thử cũ. 5 cảnh báo CS0618 FormattedText, không chặn build. Các kiểm thử fixture không chứng minh giấy in thực tế.

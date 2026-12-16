@@ -12,7 +12,7 @@
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Install verified R46-PrintFix2 TEST EXE and test 5/11/12-page mixed portrait/landscape manual duplex, one stack reload, one Continue button, no post-pass2 acknowledgment. Check physical order, direction, size, quality; simplex and normalization regression on a copy. Keep R46-test6 as fallback. No V2/R47/OTA changes.",
+  "next": "Owner requests R16 print behavior. Build R46-PrintR16 with TAO_PRINTFIX.cmd, return GUI_LAI_R46_PrintR16.zip or failure. Compare R16 print behavior and current nonprint functions on Word. Keep test6 and PrintFix2 TEST. No V2/R47/OTA changes.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -1474,6 +1474,13 @@
           "bytes": 202852,
           "sha256": "4cc514f254f2bd9aaa88e2b8bfaf80010db13513d6337fc73caf796e0ce1bf8d"
         }
+      },
+      "printr16": {
+        "name": "QuangNV_R46_PrintR16_Tao_EXE_TEST.zip",
+        "id": "1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq",
+        "url": "https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view",
+        "bytes": 39689662,
+        "sha256": "21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7"
       }
     },
     "r47": {
@@ -2783,6 +2790,43 @@
     "physical_print_tested": false,
     "word_normalization_retested": false,
     "field_test": false,
+    "signed": false,
+    "ota": false
+  },
+  "r46_printr16": {
+    "date": "2026-12-16",
+    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "request": "Owner explicitly requested exact R16 printing; retain current nonprinting features.",
+    "stable_exe_base": "R46-test6",
+    "prior_latest_verified": "R46-PrintFix2 TEST",
+    "r16_source_tag": "R16",
+    "r16_source_commit": "d9ef5e6fbddf9fbccc52da85bff1c1f265744c70",
+    "r16_original_installer_sha256": "f701c6b666d12507c9f3c7e18df5c2d5a8a0ca2713290abf039f4c4e85645fb1",
+    "r16_original_exe_reaudited": false,
+    "source_tag": "R46-printr16",
+    "source_commit": "5f7f273a38129f8d0b5d9031fc6c9178273cb358",
+    "source_parent": "R46-printfix2-test1",
+    "kit": {
+      "name": "QuangNV_R46_PrintR16_Tao_EXE_TEST.zip",
+      "id": "1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq",
+      "url": "https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view",
+      "bytes": 39689662,
+      "sha256": "21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7"
+    },
+    "bundle_sha256": "b582e202214fe9144d8d0e3cd9614c53aa7f184900509f5d857e28be19a371cd",
+    "bundle_verified": true,
+    "r16_exact_runtime_files": 8,
+    "r16_exact_fixture_files": 2,
+    "retained_r46_sources": 24,
+    "input_hashes": 38,
+    "resource_model_verified": 38,
+    "model_changed_resource": "Home.dll",
+    "dotm_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "unchanged_current_parts": "Accepted VBA, both Ribbon XMLs, dictionary, current UnifiedBridge nonprint, Progress, icon, all other 37 binary resources.",
+    "restored_old_print_behavior": "R16 batch limit 50, original order and rotation, completion logic including normal autoclose after 10s and intermediate-batch acknowledgment. Later print fixes omitted.",
+    "windows_compile": false,
+    "installer_built": false,
+    "physical_print": false,
     "signed": false,
     "ota": false
   }

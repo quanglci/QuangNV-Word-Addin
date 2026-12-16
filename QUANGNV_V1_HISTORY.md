@@ -337,6 +337,14 @@ Nhận [GUI_LAI_R46_PrintFix2.zip](https://drive.google.com/file/d/1dovtI2VfzTr6
 - [Kho nguồn TEST hoàn chỉnh](https://drive.google.com/file/d/10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz/view), SHA-256 `47a4d38fce9e3f0acade91e3ae0b001616f674a191e1bb8c753ea8a52f1ea44c`. Gồm kit nguồn gốc, ZIP kết quả, script phục hồi, kết quả kiểm và delta Git test1. Thẻ `R46-printfix2-test1` commit `9cec4cf00132236dc0c18d1054c2adaae53b2565`, fetch vào kho phục hồi và Git fsck đạt. Đã tải lại các tệp Drive để đối chiếu.
 - Cài EXE TEST mới, kiểm in 5/11/12 trang dọc ngang xen kẽ, giữ đúng thứ tự và chiều, lật/nạp lại nguyên tập một lần, bấm Tiếp tục in, không xác nhận sau khi Windows nhận lượt hai. Kiểm thêm in một mặt và chuẩn hóa trên bản sao mẫu. Chưa nghiệm thu giấy. R46-test6 giữ vai trò nền ổn định, chưa OTA, chưa ký số, V2/R47 không thay đổi.
 
+## R46-PrintR16 · Khôi phục chức năng in R16 · 16/12/2026
+
+Chủ dự án yêu cầu rõ chức năng in về đúng R16, chức năng khác giữ bản hiện tại. Đối chiếu thẻ R16 Caret `d9ef5e6fbddf9fbccc52da85bff1c1f265744c70` phục dựng từ gói BUILD_REVIEW; R15 và R16 trùng mã Home. Chưa tải lại EXE R16 lịch sử. Phục hồi nguyên byte 8 tệp in (AllSheetsPreview, DuplexUi, Planner, PrintSubmission, PrinterStatus, SmartPrintBridge, SmartPrint, VectorPrint) và 2 fixture SelfTest/VectorPrintFixture. Giữ 24 tệp đầu vào hiện tại ngoài phạm vi in, gồm VBA, Ribbon, Progress, UnifiedBridge, từ điển. Dùng nền EXE R46-test6 vì mẫu Word đã nghiệm thu và 37 tài nguyên ngoài Home.dll giống PrintFix2. Không ghép thuật toán in sau R16.
+
+- R16 nguyên bản có tối đa 50 tờ/tập, lựa chọn nạp khi chưa hiệu chỉnh, hộp theo dõi lượt 2 tự đóng khi có trạng thái phù hợp và xác nhận giữa các tập. Giữ đúng hành vi này theo yêu cầu mới nhất, kể cả các giới hạn in cũ.
+- [Kit nguồn đầy đủ R46-PrintR16](https://drive.google.com/file/d/1-tc4yuImWccPLHqCK7V4EOoxUj1Yu_dq/view), 39689662 byte, SHA-256 `21b7de0e49ef6d47aa749758353eea837b4de04978a790bffab611d0ac9a19d7`; đọc lại Drive trùng. Delta bundle có cả PrintFix1/2/test1 và PrintR16, SHA-256 `b582e202214fe9144d8d0e3cd9614c53aa7f184900509f5d857e28be19a371cd`, fetch và Git fsck đạt, commit `5f7f273a38129f8d0b5d9031fc6c9178273cb358`.
+- Kiểm 38 đầu vào, 10 tệp khớp R16 và 24 tệp khớp R46. Mô hình đóng gói 38 tài nguyên chỉ Home.dll đổi. Bộ dựng Windows kiểm mã băm, COM/Ribbon và fixture R16; giữ DOTM và từ điển. Chưa compile Windows, chưa in giấy. Chạy TAO_PRINTFIX.cmd, nhận QuangNV_Setup_1.0.8_R46_PrintR16_TEST.exe và gửi GUI_LAI_R46_PrintR16.zip. PrintFix2 TEST và test6 giữ riêng, R47/V2/OTA giữ nguyên.
+
 ## Việc còn mở
 
 - Bảng R38 đã dùng 1.998.974/2.000.000 byte. Cần xếp hạng, loại trùng và kiểm soát xung đột trước khi mở rộng. Word tra ngữ cảnh ngắn. Tên riêng và thuật ngữ còn có thể bị tô nhầm.
