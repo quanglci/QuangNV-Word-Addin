@@ -11,7 +11,7 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Run automatic build on Windows Word, return result ZIP, verify native tests and owner acceptance.",
+  "next": "Run AutoBuild2 on Windows Word with corrected fixture; return result ZIP; retain frozen accepted base.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
@@ -20,14 +20,16 @@
   "pending_candidate": {
     "version": "R46-FormInsert",
     "status": "source_test_native_pending",
-    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild_TEST.zip",
+    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild2_TEST.zip",
     "native_compile": false,
     "installer_created": false,
     "static_scope_check": "pass",
     "accepted_base_unchanged": true,
-    "build_variant": "AutoBuild",
-    "previous_source_archive_name": "QuangNV_R46_FormInsert_Tao_EXE_TEST.zip",
+    "build_variant": "AutoBuild2",
+    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild_TEST.zip",
     "build_entrypoint": "TAO_EXE.cmd",
-    "manual_fixture_selection": false
+    "manual_fixture_selection": false,
+    "prior_native_compile": "pass",
+    "prior_regression": "failed_old_achievement_fixture"
   }
 }
