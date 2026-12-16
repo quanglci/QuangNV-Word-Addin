@@ -11,7 +11,7 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Chạy TAO_EXE.cmd AutoBuild16; giữ 18 ca FormInsert và toàn bộ hồi quy Word native (đặc biệt repeat rule geometry) trước khi tạo EXE; gửi ZIP kết quả.",
+  "next": "Chạy TAO_EXE.cmd AutoBuild17; kiểm thử đủ 18 ca FormInsert, kiểm tra màu ô và Q. Giám đốc, toàn bộ hồi quy Word native; gửi ZIP kết quả.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
@@ -20,19 +20,19 @@
   "pending_candidate": {
     "version": "R46-FormInsertFull",
     "status": "source_test_native_pending",
-    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild16_TEST.zip",
+    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild17_TEST.zip",
     "native_compile": false,
     "installer_created": false,
     "static_scope_check": "pass",
     "accepted_base_unchanged": true,
-    "build_variant": "AutoBuild16",
-    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild15_TEST.zip",
+    "build_variant": "AutoBuild17",
+    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild16_TEST.zip",
     "build_entrypoint": "TAO_EXE.cmd",
     "manual_fixture_selection": false,
     "prior_native_compile": "AutoBuild15 PASS",
     "prior_regression": "AutoBuild15 report case 0 pass 2 repeat rule geometry 170.75 vs 171.25 pt",
     "prior_form_insert_test": "AutoBuild15 core PASS, independent 18/18 PASS",
-    "source_archive_sha256": "f7ca8b54bfda7e93de2e04c76f1160c492a652b573618df046c4959dd4b11368",
+    "source_archive_sha256": "bc1941d19e2425b153e8c0e1dda52e4274b15ce436ad5a7b266fa1a5e373119f",
     "requested_label": "Thêm Quốc hiệu, tiêu ngữ",
     "label_variant_source_archive": "QuangNV_R46_FormInsert_AutoBuild10Label_TEST.zip",
     "label_variant_sha256": "639ebf3574b2ca77e39cf38fd07247d4e04481c7764cb0b0520dbd439bb8d8b1",
@@ -45,6 +45,9 @@
     "home_insert_menus": true,
     "normalization_scope": "national motto rule geometry only",
     "calendar_day_validation": true,
-    "placeholder_only": true
+    "placeholder_only": true,
+    "previous_native_result": "AutoBuild16 not received",
+    "form_field_colors": true,
+    "acting_director_choice": true
   }
 }
