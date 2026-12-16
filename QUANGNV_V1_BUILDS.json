@@ -1,6 +1,6 @@
 {
   "project": "QuangNV Word V1 1.0.8",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "scope": "TEST installers only. Hashes identify binaries, not source completeness or Windows acceptance.",
   "count": 41,
   "installers": [
@@ -220,7 +220,8 @@
       "version": "R46-test1",
       "source_kit_drive_id": "15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf",
       "drive_id": "1DJnOtxqJhFpPutgOnl25uW5i5YnGit-P",
-      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "e2fb4261e9a3ae3696b03c4a5753f73278d50992"
     },
     {
       "name": "QuangNV_Setup_1.0.8_R46_test2_Universal_TEST.exe",
@@ -228,7 +229,8 @@
       "version": "R46-test2",
       "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
       "drive_id": "1y3Fmv9-y3S2lFJZNVoZKGQVWvG9hNisH",
-      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "ee06fafed7fc2852be43ec6db9a735c6137b77bb"
     },
     {
       "name": "QuangNV_Setup_1.0.8_R46_test3_Universal_TEST.exe",
@@ -236,7 +238,8 @@
       "version": "R46-test3",
       "source_kit_drive_id": "1LW43dyscQHjeE8XpAy6mVpdMvoViT_kW",
       "drive_id": "1rInz0UiL7tqvhy24VpzJxt2w3y9NLUAL",
-      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "aa6876e393437b753016abeacf1e4df3f9b0b0ee"
     },
     {
       "name": "QuangNV_Setup_1.0.8_R46_test4_Universal_TEST.exe",
@@ -244,7 +247,8 @@
       "version": "R46-test4",
       "source_kit_drive_id": "1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE",
       "drive_id": "1fXi0EZrb5vJZI5SYkCgbcLXQ28SOmLeh",
-      "evidence": "Build19 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Build19 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified, full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "b4a5be26cdf36b7103ba2c37459d15c6a2b8039c"
     },
     {
       "name": "QuangNV_Setup_1.0.8_R46_test5_Universal_TEST.exe",
@@ -252,7 +256,8 @@
       "version": "R46-test5",
       "source_kit_drive_id": "1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi",
       "drive_id": "1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw",
-      "evidence": "Build21 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified; full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Build21 native Windows output and reconstructed EXE matched SHA-256; Drive metadata verified; full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "32eae00e9fb65cdd285a217617d8dab222d5c919"
     },
     {
       "name": "QuangNV_Setup_1.0.8_R46_test6_Universal_TEST.exe",
@@ -260,7 +265,8 @@
       "version": "R46-test6",
       "source_kit_drive_id": "1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8",
       "drive_id": "1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw",
-      "evidence": "Build22 native Windows output and independently reconstructed EXE matched SHA-256; Drive metadata verified; full source kit and native readback archived; cumulative source tag pending."
+      "evidence": "Build22 native Windows output and independently reconstructed EXE matched SHA-256; Drive metadata verified; full source kit and native readback archived. Repacked from the verified private Git snapshot on 2026-12-16.",
+      "private_source_commit": "132191d967477fa79e1407e611c44f5f124da5f2"
     }
   ],
   "repack_verification": {
@@ -270,5 +276,14 @@
     "method": "Repack using stored compiled outputs and base installers. See repack.json in the private archive for source commit mapping.",
     "clean_build_verified": false,
     "scope": "R14–R45; R45 restored using Windows compiled outputs; earlier mappings retained."
+  },
+  "r46_repack_verification": {
+    "date": "2026-12-16",
+    "matched": 6,
+    "native_results": 6,
+    "source_archive": "QuangNV_V1_R46_build22_test6_Source_20261216.zip",
+    "source_sha256": "79ff8195fb7101aaff3c93cfb117a9495dfe7139bdae4ccaced60e0409913bdb",
+    "clean_build_verified": false,
+    "field_acceptance": "R46-test6 normalization only"
   }
 }

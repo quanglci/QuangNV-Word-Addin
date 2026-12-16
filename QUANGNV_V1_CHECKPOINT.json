@@ -1,15 +1,15 @@
 {
   "schema": "quangnv-v1-handover/2",
-  "updated_date": "2026-12-15",
+  "updated_date": "2026-12-16",
   "project": "QuangNV Word Add-in V1",
   "track": "V1_ONLY",
   "handover": "QUANGNV_V1_HANDOVER.md",
   "short_command": "MỞ V1 — https://github.com/quanglci/QuangNV-Word-Addin/blob/main/QUANGNV_V1_HANDOVER.md",
   "version": "1.0.8",
-  "active_v1_development_base": "R47-setup1",
-  "parent": "R46-build1",
-  "last_completed": "R47-setup1: standalone per-user Control Panel installer packaged; five build milestones restored byte-identically; unchanged R45 Word runtime. Windows acceptance pending.",
-  "word_runtime_tested": false,
+  "active_v1_development_base": "R46-test6",
+  "parent": "R46-build22",
+  "last_completed": "R46-test6 / build22 owner-accepted normalization. On 2026-12-16 restored 23/23 kits and 6/6 EXE hashes from the cumulative private archive. No runtime changes.",
+  "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
   "next": "R46-test6 accepted for normalization. Resume from R46-build22 complete Drive kit; preserve accepted behavior and signature region. Save editable source and records for every subsequent version on Drive and update GitHub. Work normally without artificial token-saving constraints. No OTA; preserve V2/R47. Physical printing and full-product field acceptance not separately confirmed.",
@@ -25,7 +25,7 @@
       "required_percent": 100,
       "scope": "Every version, test, variant, hotfix, build and work-in-progress milestone",
       "before_delivery": "Save immutable private source snapshot or exact verified source reference, inputs, build steps and hashes. Read back and check. Block delivery if missing.",
-      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain. R45-build1: 75 source tags and 33 earlier installer mappings, all three private files read back; restored bundle regenerates kits; native compile pending, historical gaps remain. R45-build2: preserve failed R45-build1, 76 source tags, 33 installer mappings, both kits and source read back. Native compile pending. R45-test1: 77 source tags including failed R45-build1, 34 installer mappings pending index write; source and reconstructed EXE read back matched. Historical gaps remain."
+      "audit": "2026-12-13: 29 tags with editable files R11–R33-test1 including reconstructed history. R34-test1 and R35-test1 restoration recorded. 17/17 R14–R28 installer hashes matched prior repack manifest. Complete historical source coverage remains unconfirmed. R36 archive has 34 tags, both new milestones saved and verified. Private archive in ChatGPT, no R36 upload to Drive. R37: 45 tags verified, 26 installer repacks R14-R37. Legacy coverage remains incomplete. R38: all three new tags in verified 48-tag private bundle. Historical gaps remain. R39: 6/6 recorded checkpoints restored. R39-build1 is a source kit, not a verified installer. Legacy gaps remain. R39-build2 source and generator restored and verified, 55 source tags including 7 R39 milestones. R39-classic1 and R39-classic2 saved. 57 total tags verified with 9 R39 milestones. Historical gaps remain. R40-test1: 6/6 R40 tags verified in a 64-tag bundle, with 29 installers mapped. Historical gaps remain. R41-build1: both R41 tags verified in a 66-tag bundle, with 29 installers mapped. Historical gaps remain. R41-test1 verified. R42: both recorded source milestones in a verified 69-tag bundle with 30 prior installer mappings. R42-test1: 3/3 current milestones restored in a 70-tag bundle. 31 installer mappings verified. Historical gaps remain. R43-build1: new source tag in cumulative 71-tag bundle; source and both kits uploaded privately, read back and matched; still 31 verified installer mappings; no R43 EXE yet. Legacy gaps remain. R43-test1: both R43 source milestones retained in 72-tag bundle; 32 installer mappings; source and reconstructed EXE saved and read back. Historical gaps remain. R44-build1: 73 source tags and 32 earlier installer mappings; cumulative bundle, R43 build inputs and kits read back; earlier archive retained separately. No native R44 EXE yet. R44-test1: both R44 milestones retained in 74-tag bundle, 33 installer mappings. Source and EXE saved and read back, restored bundle reproduces installer exactly; historical gaps remain. R45-build1: 75 source tags and 33 earlier installer mappings, all three private files read back; restored bundle regenerates kits; native compile pending, historical gaps remain. R45-build2: preserve failed R45-build1, 76 source tags, 33 installer mappings, both kits and source read back. Native compile pending. R45-test1: 77 source tags including failed R45-build1, 34 installer mappings pending index write; source and reconstructed EXE read back matched. Historical gaps remain. R46 (2026-12-16): all 23 kits and 6 TEST tags verified from private cumulative bundle. Previous 77 tags retained. R47 has a separate archive. Complete pre-R46 coverage remains unverified."
     },
     "quality_comparison": {
       "scope": "V1",
@@ -40,8 +40,8 @@
     "handover": "QUANGNV_V1_HANDOVER.md",
     "checkpoint": "QUANGNV_V1_CHECKPOINT.json"
   },
-  "installer_sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
-  "private_bundle_sha256": "11a6e552c3310f325eb9e08c1864d9574e888c5b1489591395c929f5e9011097",
+  "installer_sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
+  "private_bundle_sha256": "296455d46889d3202579ee1f291be99e4504a56423420618e1bf0ca92d1609f1",
   "history": "QUANGNV_V1_HISTORY.md",
   "build_manifest": "QUANGNV_V1_BUILDS.json",
   "recovery_20261213": {
@@ -54,14 +54,37 @@
     ],
     "historical_coverage_verified": false
   },
-  "archive": "QuangNV_V1_ControlPanel_Source.zip",
-  "archive_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
+  "archive": "QuangNV_V1_R46_build22_test6_Source_20261216.zip",
+  "archive_sha256": "79ff8195fb7101aaff3c93cfb117a9495dfe7139bdae4ccaced60e0409913bdb",
   "new_source_tags": [
-    "R47-setup-dev1",
-    "R47-setup-dev2",
-    "R47-setup-dev3",
-    "R47-setup-dev4",
-    "R47-setup1"
+    "R46-build2",
+    "R46-build3",
+    "R46-build4",
+    "R46-build5",
+    "R46-build6",
+    "R46-build7",
+    "R46-build8",
+    "R46-build9",
+    "R46-test1",
+    "R46-build10",
+    "R46-test2",
+    "R46-build11",
+    "R46-build12",
+    "R46-test3",
+    "R46-build13",
+    "R46-build14",
+    "R46-build14a",
+    "R46-build15",
+    "R46-build16",
+    "R46-build17",
+    "R46-build18",
+    "R46-build19",
+    "R46-test4",
+    "R46-build20",
+    "R46-build21",
+    "R46-test5",
+    "R46-build22",
+    "R46-test6"
   ],
   "historical_coverage_verified": false,
   "legacy_inventory": {
@@ -85,7 +108,7 @@
       "R17": "Labels recovered from R16. R17 remains Symbols Icons. UI/UI2/Symbols experiments retained."
     }
   },
-  "field_test_version": "R33",
+  "field_test_version": "R46-test6",
   "r36_acceptance": "awaiting Windows Word feedback",
   "recheck_r36": {
     "date": "2026-12-13",
@@ -1279,7 +1302,10 @@
     "native_word_compiled": false,
     "native_runtime_verified": false,
     "installer_built": false,
-    "field_test": false
+    "field_test": false,
+    "kit_tree": "d37ce19d78f223bd318bda709aa8f168ae845401",
+    "source_bundle": "Verified in storage.r46.cumulative",
+    "full_kit_snapshot": "1c680d00d21f37fa3378f48ac398f8d19732b757"
   },
   "control_panel_review": {
     "date": "2026-12-14",
@@ -1394,6 +1420,22 @@
         "name": "QuangNV_R46_Tao_EXE_TEST.zip",
         "bytes": 36254231,
         "sha256": "338caf9f512149d0f2368cea50d7b4f4c093ba5290999077f001e04a414f584d"
+      },
+      "cumulative": {
+        "name": "QuangNV_V1_R46_build22_test6_Source_20261216.zip",
+        "id": "1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP",
+        "url": "https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view",
+        "sha256": "79ff8195fb7101aaff3c93cfb117a9495dfe7139bdae4ccaced60e0409913bdb",
+        "bytes": 97266221,
+        "bundle_sha256": "296455d46889d3202579ee1f291be99e4504a56423420618e1bf0ca92d1609f1",
+        "branch": "v1-r46-accepted",
+        "source_head": "132191d967477fa79e1407e611c44f5f124da5f2",
+        "tags": 106,
+        "prior_tags": 77,
+        "r46_tags": 29,
+        "restored_tags": 28,
+        "fsck": true,
+        "drive_sha256_verified": true
       }
     },
     "r47": {
@@ -1434,7 +1476,11 @@
     "native_runtime_verified": false,
     "failure_stage": "prepare",
     "error": "VBScript runtime 438 / 1B6",
-    "installer_built": false
+    "installer_built": false,
+    "source_tag": "R46-build2",
+    "source_commit": "db39ea5bd140b9b889295809a56ca591a31ca58c",
+    "kit_tree": "fd07433d3015ca105534562cf29e9efaddff33b9",
+    "source_bundle": "Verified in storage.r46.cumulative"
   },
   "r46_build3": {
     "base": "R46-build2",
@@ -1451,13 +1497,16 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "R46-build1 (unchanged business VBA); full build3 inputs archived in kit; new cumulative tag not yet created",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "e4e227f4493889105bee0b768105db814a1ddf2a",
     "next": "Run TAO_R46.cmd and return GUI_LAI_R46.zip or LOI_R46.zip.",
     "failure_stage": "verify result: FORM_TEXT_OK absent, case 0 pass 1",
     "runtime_returned": true,
     "return_length": 908,
-    "failure_log_drive_id": "1TGablp3KK817uQVRsDdvg8QdvSBiPhiH"
+    "failure_log_drive_id": "1TGablp3KK817uQVRsDdvg8QdvSBiPhiH",
+    "source_tag": "R46-build3",
+    "source_commit": "22d88b17da37678c328d9c203febd65958b80fd0",
+    "kit_tree": "ae4f594c84abdfe53ea405d0a098a34eec61b55c"
   },
   "r46_build4": {
     "date": "2026-12-15",
@@ -1474,14 +1523,17 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "R46-build1 unchanged business source; complete build4 kit saved; separate cumulative tag pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "3ff29ba7ce3c0d2d9e3a9ee891103f16dc565773",
     "next": "Run TAO_R46.cmd on original report, return GUI_LAI_R46.zip or LOI_R46.zip; diagnose from returned status and trace.",
     "runtime_returned": true,
     "status": 11,
     "failure_stage": "verify result: FORM_TEXT_OK absent; Undo CLOSED after PAGE, TABLE_REVIEW 2/3/4",
     "failure_log_drive_id": "1WmTOhpFtLQYXpz8BDzvqb1xpXdOpzAF8",
-    "failure_log_sha256": "81e401659f82a58ebf81dc6e096afaf8bbd47c0883b90a50a4a7dfd901f29a16"
+    "failure_log_sha256": "81e401659f82a58ebf81dc6e096afaf8bbd47c0883b90a50a4a7dfd901f29a16",
+    "source_tag": "R46-build4",
+    "source_commit": "8544379385ccb72e53013b1bcda3aa2dce55e922",
+    "kit_tree": "c349b57a056446feeb8651e0026411d559238832"
   },
   "r46_build5": {
     "date": "2026-12-15",
@@ -1498,7 +1550,7 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "R46-build1 cumulative source plus full editable build5 kit; separate cumulative tag pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "f84a80c9b3710d0baee5a9c5e11f1e716f37afa4",
     "next": "Isolate Undo closure across native Word PageSetup and preceding operations before another kit; do not weaken gates or deliver speculative build6.",
     "runtime_returned": true,
@@ -1507,7 +1559,10 @@
     "failure_code": "800411FD = vbObjectError + 4605",
     "failure_log_drive_id": "1DW2hhF5aIS4q5OqLadnF5Zs0ZXYEVB1y",
     "failure_log_sha256": "4519421a086d91da9b2f221880274675c2ddb3f684b0d9f652fc9c287e12d68a",
-    "failure_handover_commit": "93018b217036256b2efc484655bfc39b9dc5f502"
+    "failure_handover_commit": "93018b217036256b2efc484655bfc39b9dc5f502",
+    "source_tag": "R46-build5",
+    "source_commit": "b4eff987e8d6e2fd9e60203db9a417f412678bce",
+    "kit_tree": "b74ada18fcf9fc5f8f323ec9129cb7bb80efcb98"
   },
   "r46_build6": {
     "date": "2026-12-15",
@@ -1527,14 +1582,17 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "R46-build1 cumulative historical source plus complete editable build6 kit; separate cumulative tag pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "06a5985f3ea0be76b7543f85abf5b5d1960f6666",
     "next": "Run TAO_R46.cmd once on the original report; return ZIP. Confirm probes and both report regressions, all gates required before packaging.",
     "failure_status": 8,
     "failure_trace": "text_scope:BODY;preexisting:FOREIGN;",
     "failure_log_drive_id": "1KCYnuqlWkDWo4UdZW-DoFzFO39ovbBj6",
     "failure_log_sha256": "5f976bbe4045eb6cbc13887c61cba546a1cdab69302c6ded768cd99cd9f8accb",
-    "failure_reason": "Probe sequence left custom Undo record active; report branch did not execute; XML hypothesis not verified."
+    "failure_reason": "Probe sequence left custom Undo record active; report branch did not execute; XML hypothesis not verified.",
+    "source_tag": "R46-build6",
+    "source_commit": "a62c6746c7bfdfa85c61bbf110912ce7adbaec66",
+    "kit_tree": "cc1896bbaaa946198e71f2aa95e4ab5cab6ed4ff"
   },
   "r46_build7": {
     "date": "2026-12-15",
@@ -1551,7 +1609,7 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "R46-build1 historical cumulative bundle plus complete editable build7 kit; separate cumulative tag pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "c15f411cd53d076b12a9219dd52a6e1274bf46a7",
     "next": "Run TAO_R46.cmd once and return ZIP. Review R46_UNDO_PRECHECK and both report cases. No installer until all original gates pass.",
     "runtime_returned": true,
@@ -1572,7 +1630,10 @@
       "distinct_first": true,
       "page_ok": false
     },
-    "failure_handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64"
+    "failure_handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64",
+    "source_tag": "R46-build7",
+    "source_commit": "85caf352044ebdc8f4ba21c937514b811068511c",
+    "kit_tree": "5d7db05e940c7dc20787340b2ef3f00723e6579f"
   },
   "r46_build8": {
     "date": "2026-12-15",
@@ -1590,7 +1651,7 @@
     "native_word_compiled": true,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "Complete editable source and build inputs in Drive kit; historical R46-build1 cumulative bundle remains; build2–8 tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "78300b1bb06511585d2fe88d7851d17cc37b6b64",
     "next": "Run TAO_R46.cmd once; report regression both cases, repeats and Undo/Redo must pass before EXE.",
     "failure_stage": "successful native status gate; expected wrong QNV16N_STATUS=2 token",
@@ -1611,7 +1672,10 @@
       "undo_closed": true,
       "undo_redo_tested": false,
       "repeat_tested": false
-    }
+    },
+    "source_tag": "R46-build8",
+    "source_commit": "36c275f7b7fabaf7b9f409f959f6923201b5220c",
+    "kit_tree": "d28683acd8da96cada9109ff5aedf5404a2ccba5"
   },
   "r46_build9": {
     "date": "2026-12-15",
@@ -1628,9 +1692,12 @@
     "native_word_compiled": true,
     "native_runtime_verified": true,
     "installer_built": true,
-    "source_bundle": "Full editable source in each Drive kit; cumulative Git tags build2–9 pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "77fb8a25c07d45607e08eeacac800d5d7a00acdd",
-    "next": "Run TAO_R46.cmd once and send result ZIP. Require both passes, actual margins/page checks and Undo/Redo before packaging."
+    "next": "Run TAO_R46.cmd once and send result ZIP. Require both passes, actual margins/page checks and Undo/Redo before packaging.",
+    "source_tag": "R46-build9",
+    "source_commit": "cf2a07efc4598e3f11762bf3117fdb25c79a9119",
+    "kit_tree": "de2cab787b73297f98e6d1663316310a639685e1"
   },
   "r46_test1": {
     "date": "2026-12-15",
@@ -1657,11 +1724,14 @@
     "drive_sha256_verified": true,
     "source_kit_drive_id": "15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf",
     "source_kit_sha256": "10ca95b11e731163ae80236527f91b6c78595baa30798cff15f9b39fe7bba700",
-    "source_bundle": "Full source in Drive build9 kit and native readback ZIP; cumulative tag update pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": false,
     "ota": false,
     "signed": false,
-    "handover_commit": "7db5fc00e71427b9a2e3dbfecbcb225a0018bc72"
+    "handover_commit": "7db5fc00e71427b9a2e3dbfecbcb225a0018bc72",
+    "source_tag": "R46-test1",
+    "source_commit": "e2fb4261e9a3ae3696b03c4a5753f73278d50992",
+    "kit_tree": "de2cab787b73297f98e6d1663316310a639685e1"
   },
   "r46_build10": {
     "date": "2026-12-15",
@@ -1681,9 +1751,12 @@
     "native_word_compiled": true,
     "native_runtime_verified": true,
     "installer_built": true,
-    "source_bundle": "Complete editable source and build inputs in Drive kit; cumulative tag update pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "ec33bde5d3cd1c174ffb43995d0169e207195cbb",
-    "next": "Run TAO_R46.cmd once on original test(2).docx, return result ZIP; all original and new layout gates required before installer. Field-test other document types after build."
+    "next": "Run TAO_R46.cmd once on original test(2).docx, return result ZIP; all original and new layout gates required before installer. Field-test other document types after build.",
+    "source_tag": "R46-build10",
+    "source_commit": "9b471c9afb046514aac0482b1c5544cb0fb65291",
+    "kit_tree": "708e77f6c986e3849919bd4574b7303d173c0512"
   },
   "r46_test2": {
     "date": "2026-12-15",
@@ -1712,11 +1785,14 @@
     "drive_sha256_verified": true,
     "source_kit_drive_id": "1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0",
     "source_kit_sha256": "fcf46277158145635a1c9d45a39550b467be0bc05fedfc5b81f0a5e86bc6bb4e",
-    "source_bundle": "Full source in Drive build10 kit and native readback ZIP; cumulative tag update pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": false,
     "ota": false,
     "signed": false,
-    "handover_commit": "a94f3cbf5c712c341fad7a74aa22b24c288db595"
+    "handover_commit": "a94f3cbf5c712c341fad7a74aa22b24c288db595",
+    "source_tag": "R46-test2",
+    "source_commit": "ee06fafed7fc2852be43ec6db9a735c6137b77bb",
+    "kit_tree": "708e77f6c986e3849919bd4574b7303d173c0512"
   },
   "pending_r46_build11": {
     "date": "2026-12-15",
@@ -1762,7 +1838,7 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "cf65a42879edadd26e82e753b198a20cfa14f9bb",
-    "source_bundle": "Full editable kit on Drive; cumulative Git tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Run TAO_R46.cmd once, select original test(3).docx then four real negative DOCX; return GUI_LAI_R46.zip or LOI_R46.zip.",
     "native_report_positive_passes": 4,
     "signature_xml_passes": 4,
@@ -1772,7 +1848,10 @@
     "failure_stage": "5104 / negative exclusion bao cao hanh chinh thuong",
     "failure_reason": "Negative status=2 but marker exclusion failed; source type and trace absent; root cause unverified",
     "failure_log_drive_id": "1KQzFNM2lJpbzhshtyEl5NwW2VgIPWqDQ",
-    "failure_log_sha256": "38d43cb823a2c147981043da569c851f6c26753038c3d068a27e40c903361406"
+    "failure_log_sha256": "38d43cb823a2c147981043da569c851f6c26753038c3d068a27e40c903361406",
+    "source_tag": "R46-build11",
+    "source_commit": "67ec11eb573f0f96de8be222cdf96635c291edc2",
+    "kit_tree": "9e58656a5220f820939a7ae70920e68b3c01643d"
   },
   "r46_build12": {
     "date": "2026-12-15",
@@ -1793,7 +1872,7 @@
     "native_word_compiled": true,
     "native_runtime_verified": true,
     "installer_built": true,
-    "source_bundle": "Full editable kit archived on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "handover_commit": "dc6b07eec48c46e7697c747573b70f544ecf813e",
     "next": "Field-test R46-test3 via installed Ribbon; compare actual layout and other document types.",
     "positive_passes": 4,
@@ -1801,7 +1880,10 @@
     "negative_passes": 5,
     "layout_warnings": 2,
     "width_warnings": 4,
-    "windows_result_drive_id": "1J9sufzAyTcnRuXbUGQeRbQNctSMJqqyj"
+    "windows_result_drive_id": "1J9sufzAyTcnRuXbUGQeRbQNctSMJqqyj",
+    "source_tag": "R46-build12",
+    "source_commit": "472d703deff1dfe5819ff8a01c39537d71aec891",
+    "kit_tree": "79a6b42597ef4af98e06812aa985401331418368"
   },
   "r46_test3": {
     "date": "2026-12-15",
@@ -1831,7 +1913,7 @@
     "source_kit_drive_id": "1LW43dyscQHjeE8XpAy6mVpdMvoViT_kW",
     "source_kit_sha256": "fb4f3bf8106875d28fd99158376cfe431fa2011a3fe3f8c90f70ff489e81c677",
     "drive_sha256_verified": true,
-    "source_bundle": "Full editable build12 kit and native readback ZIP on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": true,
     "ota": false,
     "signed": false,
@@ -1851,7 +1933,10 @@
       "original_right_margin_twips": 850,
       "signature_width_twips": 9354,
       "normalized_text_width_twips": 9241
-    }
+    },
+    "source_tag": "R46-test3",
+    "source_commit": "aa6876e393437b753016abeacf1e4df3f9b0b0ee",
+    "kit_tree": "79a6b42597ef4af98e06812aa985401331418368"
   },
   "r46_build13": {
     "date": "2026-12-15",
@@ -1881,7 +1966,7 @@
     "installer_built": false,
     "gate": "All prior gates plus actual header typography/rule measurements, zero incomplete warnings, signature and confirmation same page, signature fits margins; no EXE until all pass.",
     "handover_commit": "055ce5eb56b65d44aea09e632d54e737628dcc80",
-    "source_bundle": "Full editable build13 kit archived on Drive; cumulative Git tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build14a; repeat original and long issuer cases and all five controls.",
     "positive_completed_passes": 2,
     "signature_xml_passes": 3,
@@ -1892,7 +1977,10 @@
     "native_positive_attempts": 3,
     "long_issuer_passes": 2,
     "undo_redo_long_issuer": true,
-    "observed_original_signature_layout_ok": true
+    "observed_original_signature_layout_ok": true,
+    "source_tag": "R46-build13",
+    "source_commit": "1f87721299335f0a98aae27995ba782814157bc2",
+    "kit_tree": "e73b4f666d450d7e2cef52e6ce1980475d271edf"
   },
   "r46_build14": {
     "date": "2026-12-15",
@@ -1909,8 +1997,11 @@
     "native_word_compiled": false,
     "native_runtime_verified": false,
     "installer_built": false,
-    "source_bundle": "Full editable build14 kit on Drive; cumulative Git tags pending",
-    "handover_commit": "472074aa3dc7c52aff99cf7252087469f4bc3322"
+    "source_bundle": "Verified in storage.r46.cumulative",
+    "handover_commit": "472074aa3dc7c52aff99cf7252087469f4bc3322",
+    "source_tag": "R46-build14",
+    "source_commit": "07889fe9c2102fba900376ee7a3da462247446f8",
+    "kit_tree": "83c556cc903e87d2cdfe9ec5b0e87325a6a22c79"
   },
   "r46_build14_existing_archive": {
     "drive_id": "19WxL-_Xc5KD-IoH_-rMSm3SBubWh2GER",
@@ -1940,7 +2031,7 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "22d13682e822f767809bff429e1ecda62d5a2da9",
-    "source_bundle": "Full editable kit archived on Drive, existing build14 preserved, cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build15; confirm interior glyph measurements and all prior gates.",
     "native_positive_attempts": 3,
     "signature_xml_passes": 3,
@@ -1958,7 +2049,10 @@
       "motto_rule_pt": 213
     },
     "failure_log_drive_id": "1JdKnGPyQWgL3O0gSsTfXTKx5LDIFyJyP",
-    "failure_log_sha256": "d3a7d87e1d8c43fe4f350ea41a86e8e59bedb95a2d256fc86b8e686086aa5d0f"
+    "failure_log_sha256": "d3a7d87e1d8c43fe4f350ea41a86e8e59bedb95a2d256fc86b8e686086aa5d0f",
+    "source_tag": "R46-build14a",
+    "source_commit": "45bab27313e13589307e5b47420f39524a37b51f",
+    "kit_tree": "d4227040787158891dbeb69da22ab49467657a6e"
   },
   "r46_build15": {
     "date": "2026-12-15",
@@ -1984,11 +2078,14 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "255a6ab705c9a6d87b63285378bffb4102269903",
-    "source_bundle": "Full editable build15 kit and previous failure log archived on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build16; recreate actual lines instead of scaling typed dashes.",
     "failure_stage": "case=0 pass=1 agency rule geometry",
     "failure_log_drive_id": "1mNYzwLbzlJ8ZHrCQQ9r81EXEmpy9bmib",
-    "failure_log_sha256": "5e2f698ccc2536631d11f0f6f21473fad7f36073d178edf9d3b8b3d00ed6c31b"
+    "failure_log_sha256": "5e2f698ccc2536631d11f0f6f21473fad7f36073d178edf9d3b8b3d00ed6c31b",
+    "source_tag": "R46-build15",
+    "source_commit": "66be4909667154451b3ee96c0f2d599df6904377",
+    "kit_tree": "1b5189fe6a77516cbce6de438e0e20c999242c9a"
   },
   "r46_build16": {
     "date": "2026-12-15",
@@ -2021,13 +2118,16 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "9f4dfd09d8162a77f92a66dfab39d1d034fbf817",
-    "source_bundle": "Full editable kit archived on Drive; cumulative tags still pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build17; fix table-cell range marker handling; XML insertion not yet reached.",
     "native_attempts": 2,
     "native_status": 4,
     "failure_stage": "B16_RULES_ERROR:delete_header_rule_text:0",
     "failure_log_drive_id": "15UYLUlUA7x8s6dg2MlFLFPfbUl9lsoSS",
-    "failure_log_sha256": "e18a3298e921f8fd0db6ce8fd55873c502c261fd35101691201e34738703a1e9"
+    "failure_log_sha256": "e18a3298e921f8fd0db6ce8fd55873c502c261fd35101691201e34738703a1e9",
+    "source_tag": "R46-build16",
+    "source_commit": "e642f620a1daf6926c477d28d4d2dbd36ea88404",
+    "kit_tree": "b9a038f591bf95ee3f1ffee65d4422ddb5700e05"
   },
   "r46_build17": {
     "date": "2026-12-15",
@@ -2059,7 +2159,7 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "588546b75e3c31321df4c35bd08852184a4da127",
-    "source_bundle": "Full editable kit on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build18; preplan all three anchors before inserting any shapes.",
     "native_attempts": 2,
     "native_status": 4,
@@ -2068,7 +2168,10 @@
     "new_xml_lines_created": 2,
     "failure_stage": "B16_RULES_ERROR:create_3:0, before third XML helper call, both first-pass cases",
     "failure_log_drive_id": "1FEOhxbTdjOmmTsL0hAwq59hT89WTh27W",
-    "failure_log_sha256": "9ac900f234c91288d8dafbce4d2ca934ba4a6bbb5738e4784b0e4aad335a4911"
+    "failure_log_sha256": "9ac900f234c91288d8dafbce4d2ca934ba4a6bbb5738e4784b0e4aad335a4911",
+    "source_tag": "R46-build17",
+    "source_commit": "0c27603567da860751111c94b7bb8f1609807ae4",
+    "kit_tree": "718cd4418e02bc01e954eb481439be7a99d061f7"
   },
   "r46_build18": {
     "date": "2026-12-15",
@@ -2098,7 +2201,7 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "17f3334edf2813502f6d3fc80663f70115029423",
-    "source_bundle": "Complete editable kit saved on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build19 verification-only patch; repeat, Undo/Redo and controls not yet reached.",
     "native_first_pass_status2": 2,
     "xml_rules_rebuilt_cases": 2,
@@ -2106,7 +2209,10 @@
     "signature_layout_passes": 2,
     "failure_stage": "verify visible real line geometry: summary text_px=0 line_px=0 line_pt=130.65; both first passes; 5104/13F0",
     "failure_log_drive_id": "1AdxBCq1fb2gQaqMhxX_3fNR17NdPtP50",
-    "failure_log_sha256": "9d1efb711b0ea0e185c079c8c3cac46f57ea88996a24e3de767f4c477ee1232e"
+    "failure_log_sha256": "9d1efb711b0ea0e185c079c8c3cac46f57ea88996a24e3de767f4c477ee1232e",
+    "source_tag": "R46-build18",
+    "source_commit": "0d6d87a9f588d9272977692ab15779fc7072bb9e",
+    "kit_tree": "48d6b99e4a4abfdf40f0338682f75d0590786e23"
   },
   "r46_build19": {
     "date": "2026-12-15",
@@ -2127,7 +2233,7 @@
     "native_runtime_verified": true,
     "installer_built": true,
     "handover_commit": "f59f96e30f9db97f5244fffbfac7ac5a908db805",
-    "source_bundle": "Full editable kit saved on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Install R46-test4 and check original report and other documents through Ribbon.",
     "native_positive_passes": 4,
     "signature_xml_passes": 4,
@@ -2136,7 +2242,10 @@
     "negative_passes": 5,
     "undo_redo_both_cases": true,
     "installer_sha256": "714d75e2c9ba75cc8a5eec4df03fa56d62f3442cde209bc9e7dad61e61aa5cf9",
-    "windows_result_drive_id": "1M11dpmo1ttJESW1yWiwZ1zAZSfek61SK"
+    "windows_result_drive_id": "1M11dpmo1ttJESW1yWiwZ1zAZSfek61SK",
+    "source_tag": "R46-build19",
+    "source_commit": "22bdfd84c1ca6d1015e7f1b00fc8298e3a5e0d18",
+    "kit_tree": "74fc1e7a5d4c54029da57c2a7ca9beaedd7a2603"
   },
   "r46_test4": {
     "date": "2026-12-15",
@@ -2169,7 +2278,7 @@
     "source_kit_drive_id": "1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE",
     "source_kit_sha256": "6883b852238dba8a83da92d05ffb097466e04c33477d11be3690fb3ba754f6bb",
     "drive_sha256_verified": true,
-    "source_bundle": "Full editable kit and native readback archived on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": true,
     "ota": false,
     "signed": false,
@@ -2184,7 +2293,10 @@
         "title spacing from heading block",
         "agency block near left margin"
       ]
-    }
+    },
+    "source_tag": "R46-test4",
+    "source_commit": "b4a5be26cdf36b7103ba2c37459d15c6a2b8039c",
+    "kit_tree": "74fc1e7a5d4c54029da57c2a7ca9beaedd7a2603"
   },
   "r46_build20": {
     "date": "2026-12-15",
@@ -2218,7 +2330,7 @@
     "native_runtime_verified": false,
     "installer_built": false,
     "handover_commit": "c2d9f45309a6ba255025246d8f0feec62c6a6a0d",
-    "source_bundle": "Complete editable source kit saved on Drive; cumulative Git tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Superseded by build21; finish layout, repeat, Undo/Redo and negative native gates.",
     "native_first_pass_status2": 2,
     "signature_xml_passes": 2,
@@ -2226,7 +2338,10 @@
     "original_left_gap_pt": 2.51000305175781,
     "failure_stage": "CheckBodyLayout20 / Macro46 TT_Opt missing from allowlist: 5105/13F1 Unexpected macro name",
     "failure_log_drive_id": "1KDyCMcx01oxDdRPo5TLwAIOIr6dBLU8o",
-    "failure_log_sha256": "8a6f25850b97cee63a374ec7eb4ac5bfc108aafb50539dcf10d6de81f7c55376"
+    "failure_log_sha256": "8a6f25850b97cee63a374ec7eb4ac5bfc108aafb50539dcf10d6de81f7c55376",
+    "source_tag": "R46-build20",
+    "source_commit": "2415d75d0a8b7e8013cafa9a388e7cb8f4cea659",
+    "kit_tree": "eca149b4e7e61af3826eaac44d71262df5f6e6f0"
   },
   "r46_build21": {
     "date": "2026-12-15",
@@ -2245,7 +2360,7 @@
     "native_runtime_verified": true,
     "installer_built": true,
     "handover_commit": "2ddfc9b706e15ec0cc162879ec88204ab0ba67db",
-    "source_bundle": "Complete source kit archived on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Install R46-test5 and verify original report layout via Ribbon.",
     "native_positive_passes": 4,
     "signature_xml_passes": 4,
@@ -2253,7 +2368,10 @@
     "layout_passes": 6,
     "negative_passes": 5,
     "undo_redo_both_cases": true,
-    "windows_result_drive_id": "1aWxGvIzHhFMO4pJye71pfKQ5Yrh8XTsO"
+    "windows_result_drive_id": "1aWxGvIzHhFMO4pJye71pfKQ5Yrh8XTsO",
+    "source_tag": "R46-build21",
+    "source_commit": "e55dd00dce1926d1a87911b81d3cad4e8ecce534",
+    "kit_tree": "18cfa4ab2d783a910e2ddc22356ca4fa395579d4"
   },
   "r46_test5": {
     "date": "2026-12-15",
@@ -2285,7 +2403,7 @@
     "source_kit_drive_id": "1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi",
     "source_kit_sha256": "84eecfc544a9eb1aec9e233f7ae09bc1dd66bd91db097d1b29b68ce3b4dd8aa0",
     "drive_sha256_verified": true,
-    "source_bundle": "Complete editable source kit and native readback on Drive; cumulative tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": true,
     "ota": false,
     "signed": false,
@@ -2299,7 +2417,10 @@
         "body section heading indentation",
         "signature pagination observed in output"
       ]
-    }
+    },
+    "source_tag": "R46-test5",
+    "source_commit": "32eae00e9fb65cdd285a217617d8dab222d5c919",
+    "kit_tree": "18cfa4ab2d783a910e2ddc22356ca4fa395579d4"
   },
   "r46_build22": {
     "date": "2026-12-15",
@@ -2338,7 +2459,7 @@
     "native_runtime_verified": true,
     "installer_built": true,
     "handover_commit": "9e2160fd0f55dd422f76f3a3b32e44ee391e5bb1",
-    "source_bundle": "Full editable kit saved on Drive; cumulative Git tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "next": "Accepted normalization baseline; resume only from build22 or later for new requests.",
     "native_positive_passes": 4,
     "signature_xml_passes": 4,
@@ -2349,7 +2470,10 @@
     "negative_passes": 5,
     "undo_redo_both_cases": true,
     "windows_result_drive_id": "1WJA_yadQx4745j2iy6hLutAMGthEBswE",
-    "field_acceptance": true
+    "field_acceptance": true,
+    "source_tag": "R46-build22",
+    "source_commit": "738dd1f8fb36c2b51a0b0f800eef1baf511a141f",
+    "kit_tree": "be81401094eb4bce714609e297304d6a15b2e5b1"
   },
   "r46_test6": {
     "date": "2026-12-15",
@@ -2387,7 +2511,7 @@
     "source_kit_drive_id": "1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8",
     "source_kit_sha256": "3838a51a8dda14a24eb01f838711c8114849d30c51dcb93d184a05cc07d0c686",
     "drive_sha256_verified": true,
-    "source_bundle": "Complete editable kit and native readback saved on Drive; cumulative Git tags pending",
+    "source_bundle": "Verified in storage.r46.cumulative",
     "field_test": true,
     "ota": false,
     "signed": false,
@@ -2400,9 +2524,80 @@
       "status": "Owner confirmed normalization OK after installation",
       "acceptance_quote": "ok, đã chuẩn hóa ok, bạn lưu hồ sơ đi, xem chú ý lưu đủ mã nguồn lên drive"
     },
-    "field_acceptance_handover_commit": "d1e8a697a3f3896eaf04ee1a5d290b1a9f0172f2"
+    "field_acceptance_handover_commit": "d1e8a697a3f3896eaf04ee1a5d290b1a9f0172f2",
+    "source_tag": "R46-test6",
+    "source_commit": "132191d967477fa79e1407e611c44f5f124da5f2",
+    "kit_tree": "be81401094eb4bce714609e297304d6a15b2e5b1"
   },
   "r46_source_archive_audit": {
+    "date": "2026-12-16",
+    "scope": "All R46 kits, native results for six TEST releases and private Git snapshots. Separate R47 archive unchanged.",
+    "folder_drive_id": "1jJdy0XefLWAE9xFLMzZuCR4FL2c0pJZN",
+    "main_builds_present": 22,
+    "extra_builds_present": [
+      "14a"
+    ],
+    "total_kits_present": 23,
+    "test_installers_present": 6,
+    "latest_kit_entries": 52,
+    "latest_kit_input_hashes_verified": 49,
+    "latest_kit_crc_pass": true,
+    "latest_kit_sha256_verified": true,
+    "base_source_archive_drive_id": "1xkd5zysv3A1tN7TX55TsPgBqOLnKcUab",
+    "base_source_archive_sha256": "9484c639fb0f2c71b989fcfac4fdecf070417a73370dfac646dce24902b37b2c",
+    "base_source_archive_metadata_verified": true,
+    "base_source_archive_contents_reaudited": true,
+    "archive_index_drive_id": "1LYvZRrAJss7syFoxkjGnIYNOLAz3_MS9",
+    "archive_index_sha256": "1cef1561946c1a7d47b07a952d44ceca74b024615663b54e7e37c33b6ca39a78",
+    "cumulative_git_tags_pending": false,
+    "cumulative": {
+      "name": "QuangNV_V1_R46_build22_test6_Source_20261216.zip",
+      "id": "1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP",
+      "url": "https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view",
+      "sha256": "79ff8195fb7101aaff3c93cfb117a9495dfe7139bdae4ccaced60e0409913bdb",
+      "bytes": 97266221,
+      "bundle_sha256": "296455d46889d3202579ee1f291be99e4504a56423420618e1bf0ca92d1609f1",
+      "branch": "v1-r46-accepted",
+      "source_head": "132191d967477fa79e1407e611c44f5f124da5f2",
+      "tags": 106,
+      "prior_tags": 77,
+      "r46_tags": 29,
+      "restored_tags": 28,
+      "fsck": true,
+      "drive_sha256_verified": true
+    },
+    "kits_verified_crc_sha256": 23,
+    "verified_inputs_per_kit": 49,
+    "kit_entries_each": 52,
+    "restored_identical_zip": 23,
+    "windows_outputs_per_test": 19,
+    "windows_inputs_per_test": 49,
+    "repacked_installers_sha256_matched": 6,
+    "drive_exe_checksums_verified": 6,
+    "byte_compared_downloaded_exe": "R46-test6",
+    "clean_build_verified": false,
+    "previous_index_as_of": "2026-12-15"
+  },
+  "r47_setup1_checkpoint_20261214": {
+    "active_v1_development_base": "R47-setup1",
+    "parent": "R46-build1",
+    "last_completed": "R47-setup1: standalone per-user Control Panel installer packaged; five build milestones restored byte-identically; unchanged R45 Word runtime. Windows acceptance pending.",
+    "word_runtime_tested": false,
+    "installer_sha256": "c292632e3152577f5cf1d7355fbca9f4df032b654f2cde6d8bcdb2ef280f8f6c",
+    "archive": "QuangNV_V1_ControlPanel_Source.zip",
+    "archive_sha256": "f308692576325db7db707809039d9bb6fbf67e436a83a1f9cd98777855b9b2f6",
+    "private_bundle_sha256": "11a6e552c3310f325eb9e08c1864d9574e888c5b1489591395c929f5e9011097",
+    "new_source_tags": [
+      "R47-setup-dev1",
+      "R47-setup-dev2",
+      "R47-setup-dev3",
+      "R47-setup-dev4",
+      "R47-setup1"
+    ]
+  },
+  "word_runtime_test_scope": "Previous Windows Word logs and 2026-12-15 owner confirmation for document normalization. The archive audit used stored Windows results. No new Word session or paper print test.",
+  "previous_field_test_version": "R33",
+  "r46_source_archive_audit_20261215": {
     "date": "2026-12-15",
     "scope": "R46 Drive inventory, latest source kit downloaded and verified; previous kits presence verified",
     "folder_drive_id": "1jJdy0XefLWAE9xFLMzZuCR4FL2c0pJZN",

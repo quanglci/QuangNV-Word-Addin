@@ -1,8 +1,17 @@
-# QuangNV Word Add-in V1 · R46-test6 / R47-setup1
+# QuangNV Word Add-in V1 · 1.0.8 R46-test6 / build22
 
-Cập nhật 15/12/2026. R46-test6 đạt gate native build22 và được chủ dự án xác nhận chuẩn hóa thực tế OK. R47-setup1 độc lập; không OTA.
+**Mốc tiếp tục ngày 16/12/2026 là R46-test6, nguồn build22.** Chủ dự án đã nghiệm thu chuẩn hóa trên Word. Giữ nguyên phần chuẩn hóa, vùng ký và các chức năng đang ổn định. R47-setup1 là nhánh cài đặt riêng. V2 và OTA giữ nguyên.
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [41 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## Khôi phục V1 · 16/12/2026
+
+- [Nguồn build22](https://drive.google.com/file/d/1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8/view) · [EXE test6](https://drive.google.com/file/d/1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw/view) · [Kết quả Word](https://drive.google.com/file/d/1WJA_yadQx4745j2iy6hLutAMGthEBswE/view) · [Kho Git riêng đủ các mốc R46](https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view).
+- Mở README.md trong gói tổng hợp, dùng nhánh `v1-r46-accepted`, thẻ `R46-test6`. Mã nguồn nằm ở `R46/QuangNV_R46_TEST`. Hai thẻ build22 và test6 có cùng cây nguồn. Commit test6 trong kho riêng là `132191d967477fa79e1407e611c44f5f124da5f2`.
+- Kho `QuangNV_V1_R46_build22_test6_Source_20261216.zip` có 97.266.221 byte. SHA-256 `79ff8195fb7101aaff3c93cfb117a9495dfe7139bdae4ccaced60e0409913bdb`. Đã tải lại từ Drive, so từng byte và kiểm CRC. Các gói gốc còn nguyên.
+- Giữ 77 thẻ trước R46 và thẻ build1 gốc. Phục dựng 28 thẻ tiếp theo từ các gói lưu riêng, tổng cộng 106 thẻ. Kiểm tra Git và khôi phục từ bản sao mới thành công. Đủ 23 ZIP gồm build1–22 và 14a, mỗi gói có 52 tệp và 49 mã băm đầu vào. Cả 23 ZIP khớp SHA-256 gốc.
+- Đối chiếu 6 bộ kết quả Word, mỗi bộ có 49 đầu vào và 19 đầu ra. Đóng gói lại 6 EXE từ kết quả biên dịch đã lưu, khớp cả 6 mã băm trên Drive. EXE test6 khớp từng byte. Chưa biên dịch lại trên Windows, kiểm in giấy hay nghiệm thu toàn bộ sản phẩm trong lần lưu này. Chưa xác minh mọi biến thể trước R46.
+- Các ghi chú cũ về thiếu thẻ R46 và chờ thử chuẩn hóa test6 bên dưới phản ánh thời điểm ghi nhận. Từ mốc này lưu nguồn từng bản trên Drive, đối chiếu mã băm và cập nhật GitHub.
 
 ## NGHIỆM THU R46-test6 · 15/12/2026, 22:17 (UTC+7)
 

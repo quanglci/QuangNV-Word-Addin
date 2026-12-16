@@ -1,6 +1,6 @@
 # QuangNV Word V1 1.0.8 · Sổ đối chiếu phiên bản
 
-Cập nhật 14/12/2026. [Mở hồ sơ hiện hành](QUANGNV_V1_HANDOVER.md) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json) · [Bảng SHA-256 bộ cài](QUANGNV_V1_BUILDS.json)
+Cập nhật 16/12/2026. Mốc đang dùng là R46-test6 / build22. [Mở hồ sơ hiện hành](QUANGNV_V1_HANDOVER.md) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json) · [Bảng SHA-256 bộ cài](QUANGNV_V1_BUILDS.json)
 
 ## Cách đọc
 
@@ -294,9 +294,24 @@ Build2 biên dịch Windows thành công theo log. 49 đầu vào, 19 đầu ra 
 
 Đã đóng gói một EXE cài theo người dùng và gỡ qua Control Panel. Cài mới dùng nguyên R45-test1, máy có V1 hợp lệ chỉ được thêm mục gỡ. Lưu 4 mốc dev và 1 mốc TEST, dựng lại 5/5 EXE trùng byte, 83 thẻ nguồn tích lũy. Giữ mốc R46-build1 để nghiệm thu trên Word. Chưa chạy cài/gỡ thật trên Windows. Mã nguồn riêng của mốc giao `9797ae0837b6520b6de71bef0ae6d7b6d42e3c3c`.
 
-## Mốc dừng V1 · 14/12/2026
+## Mốc cũ ngày 14/12/2026 · Đã thay bằng R46-test6
 
 Tiếp tục từ R47-setup1 để nghiệm thu cài và gỡ qua Control Panel trên Windows. Trình gỡ xử lý thành phần V1 đang nạp trong Word, giữ bản sao lưu, cấu hình cá nhân và tệp đã sửa. Phần chuẩn hóa tiếp tục từ R46-build1 sau khi có kết quả Word trên báo cáo thành tích.
+
+## R46-test6 / build22 · 15–16/12/2026
+
+Ngày 15/12, chủ dự án xác nhận chuẩn hóa đạt ở test6. Ngày 16/12, khôi phục kho Git từ build1 và các gói gốc trên Drive, kiểm tra lại 23 ZIP và 6 EXE trùng SHA-256. Thẻ TEST và bản dựng tương ứng có cùng mã nguồn. [Kho Git riêng và hướng dẫn khôi phục](https://drive.google.com/file/d/1yaWj5bgKx5V7AxdhdSm0H6Q3cGiWIsqP/view) có 106 thẻ, gồm 29 mốc R46. Giữ cả build5, build14 và build14a để tra cứu. Chi tiết mã băm và commit từng bản ở checkpoint.
+
+| Bộ cài | Nguồn | Bằng chứng | Commit riêng |
+|---|---|---|---|
+| [R46-test1](https://drive.google.com/file/d/1DJnOtxqJhFpPutgOnl25uW5i5YnGit-P/view) | [R46-build9](https://drive.google.com/file/d/15WFLkP1lpviBhzIcB_FLUawKl0sYKlzf/view) | [Kết quả Word](https://drive.google.com/file/d/1duTsgQmXKo1Vp_N0NxhNV_fIzwNEWZ59/view) | `e2fb4261e9a3` |
+| [R46-test2](https://drive.google.com/file/d/1y3Fmv9-y3S2lFJZNVoZKGQVWvG9hNisH/view) | [R46-build10](https://drive.google.com/file/d/1Ky4SM2pXbmCUfRcLh2C4lofwT2A1wQe0/view) | [Kết quả Word](https://drive.google.com/file/d/1gm5XsJ6FcdSl0nMngrVSTTMepjUXBQg5/view) | `ee06fafed7fc` |
+| [R46-test3](https://drive.google.com/file/d/1rInz0UiL7tqvhy24VpzJxt2w3y9NLUAL/view) | [R46-build12](https://drive.google.com/file/d/1LW43dyscQHjeE8XpAy6mVpdMvoViT_kW/view) | [Kết quả Word](https://drive.google.com/file/d/1J9sufzAyTcnRuXbUGQeRbQNctSMJqqyj/view) | `aa6876e39343` |
+| [R46-test4](https://drive.google.com/file/d/1fXi0EZrb5vJZI5SYkCgbcLXQ28SOmLeh/view) | [R46-build19](https://drive.google.com/file/d/1gBkcvyFymeKJ8H3Vl73ZKcsAW8qQbvDE/view) | [Kết quả Word](https://drive.google.com/file/d/1M11dpmo1ttJESW1yWiwZ1zAZSfek61SK/view) | `b4a5be26cdf3` |
+| [R46-test5](https://drive.google.com/file/d/1tEuT97Sr2Q0hMj4dXypQe4iVjJOsw3zw/view) | [R46-build21](https://drive.google.com/file/d/1LTLC-1tYjFPclQfQEtbZkuUgvK1KivXi/view) | [Kết quả Word](https://drive.google.com/file/d/1aWxGvIzHhFMO4pJye71pfKQ5Yrh8XTsO/view) | `32eae00e9fb6` |
+| [R46-test6](https://drive.google.com/file/d/1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw/view) | [R46-build22](https://drive.google.com/file/d/1Hq3EIdQiB8VBscsa0_g3xVuCbt_YusE8/view) | [Kết quả Word](https://drive.google.com/file/d/1WJA_yadQx4745j2iy6hLutAMGthEBswE/view) | `132191d96747` |
+
+Các commit sau build1 trong kho R46 là bản phục dựng ngày 16/12. Giữ nguyên nhánh R47. Chưa kiểm in giấy và chưa xác minh đủ các biến thể trước R46.
 
 ## Việc còn mở
 
