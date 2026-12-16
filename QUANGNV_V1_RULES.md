@@ -8,3 +8,17 @@ Chủ dự án đã nghiệm thu in và chốt R46-PrintSpineFix. Đây là mố
 4. Lưu đầy đủ mã nguồn từng phiên bản, bộ cài, kết quả kiểm thử và quy tắc vào kho Google Drive riêng của chủ dự án; cập nhật hồ sơ GitHub. Không ghi đè mốc chốt.
 5. Bảo toàn in hai mặt: lật/nạp nguyên tập một lần, không đảo tờ; lượt 2 chỉ nhấn tiếp tục in, không xác nhận sau lượt 2; đầu trang ngang về gáy kể cả xen kẽ và mặt sau.
 6. Không tự ý thay V2, nhánh R47 hay OTA.
+
+## Phương án sử dụng mô hình bắt buộc — QuangNV 1.0/V1
+
+| Công việc | Chế độ |
+|---|---|
+| Trao đổi, đề xuất tính năng | Instant |
+| Đọc hồ sơ bàn giao | Instant |
+| Phân tích lỗi đơn giản | Instant |
+| Sửa mã nguồn nhỏ | Instant |
+| Sửa thuật toán chuẩn hóa phức tạp | Thinking |
+| Sửa chức năng in phức tạp | Thinking |
+| Kiểm thử hồi quy, đóng gói bộ cài | Thinking hoặc Codex |
+
+Chủ dự án yêu cầu V1 thực hiện hoàn toàn theo phương án này. Mặc định Instant; nếu công việc cần chế độ khác, thông báo để chủ dự án chuyển mô hình. Đọc phần nguồn liên quan, làm gọn, tránh lặp lại; không đánh đổi kiểm thử, chất lượng hoặc an toàn để tiết kiệm quota. Nền R46-PrintSpineFix đã chốt và quy tắc giữ nguyên chức năng ngoài phạm vi vẫn bắt buộc. Không đổi V2 ở mốc này.
