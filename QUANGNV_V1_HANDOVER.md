@@ -4,6 +4,14 @@
 
 [Lịch sử](QUANGNV_V1_HISTORY.md) · [44 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
 
+## R46-PrintOrderFix · Sửa lệch thứ tự tài liệu lẻ trang · 16/12/2026
+
+Chủ dự án báo in hai mặt bản PrintR16Quick sai thứ tự; tài liệu test lưu metadata 11 trang, hai section A4 dọc/ngang. R16Quick gửi pass2 bắt đầu bằng mặt trắng; nếu driver bỏ trang trắng thì có thể lệch mọi cặp sau (giả thuyết từ mã, chưa xác minh giấy). Sửa duy nhất luồng in. Với chỉ mặt trắng cuối tập, in mặt sau thật trước; Canon LBP2900 (Copy 1) A4 dọc mặc định last-first: lượt 1 10,8,6,4,2; lật/nạp nguyên 5 tờ một lần lên giấy mới còn trong khay (tờ trang 2 vào trước), nhấn tiếp tục; lượt 2 1,3,5,7,9,11, cuối tự lấy tờ mới, không gửi mặt XPS trắng. Tài liệu chẵn giữ R16; chỉ mặt trước không cần nạp lại; mặt trắng giữa các bản cần driver không bỏ trắng, cảnh báo trước khi in. Giữ XPS, phép xoay, khổ giấy R16; không hỏi sau lượt 2. Máy chưa biết cấu hình chọn trước lượt 1.
+
+- [QuangNV_R46_PrintOrderFix_Tao_EXE_TEST.zip](https://drive.google.com/file/d/1t3ul5tA7-YCEfxdrBIGFZcQJV1X9DauI/view?usp=drivesdk), 40109730 byte, SHA-256 `30e5cf3cc3d698759d058598021f805d5ba5c2595eb5d07e6d0acf270f5245f0`; Drive riêng, metadata SHA-256 khớp. Commit nguồn `e95d24a7ae73d6990eeb7994cdbbe994e4b8752d`, thẻ R46-printorderfix, delta bundle `306d7ead2f8c332ba2d44ecd326313e57710a3da59d1d16b5ce8310eb8d82559`, fetch và kiểm tra kết nối Git đạt. Không lưu tài liệu người dùng trong kho nguồn.
+- Chỉ SmartPrint.cs, DuplexUi.cs, Planner.cs, SelfTest.cs đổi so với R16 (Planner thêm trong lượt này); 6 nguồn R16 khác, 24 nguồn R46 ngoài in giữ nguyên hash. Kiểm 38 đầu vào, mô hình 38 tài nguyên chỉ đổi Home.dll. Mô phỏng lẻ 1–1000 trang và hai thứ tự nạp; bài native QNV_ORDERFIX_PASS được thêm vào gate Windows. Chưa biên dịch và chưa nghiệm thu in giấy. R46-test6/build22 vẫn là nền chuẩn hóa, V2/R47/OTA không đổi.
+- Tiếp theo chạy TAO_PRINTFIX.cmd, gửi GUI_LAI_R46_PrintOrderFix.zip, thử tài liệu 11 trang trên Canon, kiểm đủ 6 tờ và đúng cặp/chiều. Nếu còn sai cần quan sát cặp trang từng tờ thay vì đoán tiếp.
+
 ## R46-PrintR16Quick TEST · Biên dịch Windows đạt · 16/12/2026
 
 Nhận [GUI_LAI_R46_PrintR16Quick.zip](https://drive.google.com/file/d/1A5xIvMNmzOGlbiV8ls5q2SIp5SZkYiqP/view?usp=drivesdk); SHA-256 `5fb555c32e1d4970b01d206b80ce3ede152cd23cdbdc0ca2487af4c9ea1a19cb`. 38/38 đầu vào, 6/6 đầu ra, x86/x64 đều đạt QNV_R16_QUICK_PASS và fixture R16 (6.000 plan/parity, 8.190 common-feed, XPS, writer), 25 callback COM không đổi. Năm cảnh báo FormattedText CS0618 không chặn build. Không suy rộng thành nghiệm thu bản in giấy.

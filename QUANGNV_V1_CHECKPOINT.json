@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R46-test6",
   "parent": "R46-build22",
-  "last_completed": "R46-PrintR16Quick TEST: native x86/x64/COM fixture pass; exact Windows installer SHA-256 rebuilt; 37 resources unchanged, source and native results archived. Physical print pending.",
+  "last_completed": "R46-PrintOrderFix source kit built and static checks passed. Reported mispairing in 11-page mixed orientation; suspected skipped blank side; fresh-tail route avoids blank XPS submission. Windows/physical print pending.",
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Install R46-PrintR16Quick TEST; verify physical Canon LBP2900 (Copy 1) A4 portrait one flip, only Continue pass 2, no post-pass2 confirmation, odd/even mixed orientations, and Word normalization regression. Preserve R46-test6/V2/R47/OTA.",
+  "next": "Run TAO_PRINTFIX.cmd from PrintOrderFix, return GUI_LAI_R46_PrintOrderFix.zip and verify actual 11-page Canon print, 6 sheets paired 1/2 through 9/10, 11/blank, one reload, orientations and normalization regression. Keep R46-test6 stable.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -2989,6 +2989,59 @@
     "physical_print_tested": false,
     "word_normalization_retested": false,
     "signed": false,
+    "ota": false
+  },
+  "r46_printorderfix": {
+    "date": "2026-12-16",
+    "status": "source_ready_static_pass_windows_pending",
+    "source_parent": "R46-printr16quick-test1",
+    "source_tag": "R46-printorderfix",
+    "source_commit": "e95d24a7ae73d6990eeb7994cdbbe994e4b8752d",
+    "stable_base": "R46-test6",
+    "kit": {
+      "name": "QuangNV_R46_PrintOrderFix_Tao_EXE_TEST.zip",
+      "id": "1t3ul5tA7-YCEfxdrBIGFZcQJV1X9DauI",
+      "url": "https://drive.google.com/file/d/1t3ul5tA7-YCEfxdrBIGFZcQJV1X9DauI/view?usp=drivesdk",
+      "bytes": 40109730,
+      "sha256": "30e5cf3cc3d698759d058598021f805d5ba5c2595eb5d07e6d0acf270f5245f0"
+    },
+    "bundle_sha256": "306d7ead2f8c332ba2d44ecd326313e57710a3da59d1d16b5ce8310eb8d82559",
+    "bundle_verified": true,
+    "drive_hash_verified": true,
+    "reported_pages": 11,
+    "sections": 2,
+    "document_archived": false,
+    "hypothesis": "driver skip blank as first second-pass side; not physically confirmed",
+    "first_pass": [
+      10,
+      8,
+      6,
+      4,
+      2
+    ],
+    "second_pass": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "fresh_stock_under_reload": true,
+    "patched_files": [
+      "Planner.cs",
+      "SmartPrint.cs",
+      "DuplexUi.cs",
+      "SelfTest.cs"
+    ],
+    "retained_R46_sources": 24,
+    "retained_R16": 6,
+    "inputs": 38,
+    "resource_model": 38,
+    "model_only_home": true,
+    "windows_compile": false,
+    "installer_built": false,
+    "physical_print_tested": false,
     "ota": false
   }
 }
