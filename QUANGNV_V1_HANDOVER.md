@@ -29,3 +29,6 @@ Chủ dự án yêu cầu biên dịch chuẩn, hiệu quả, đơn giản. Gói
 
 ## R46-FormInsert AutoBuild2 — 16/12/2026
 AutoBuild1 đã biên dịch VBA thật thành công nhưng dừng tại bài hồi quy báo cáo thành tích vì mẫu đầu vào cũ có bố cục không khớp mốc R46. Đã lưu log lỗi riêng. Gói `QuangNV_R46_FormInsert_AutoBuild2_TEST.zip` thay mẫu hồi quy bằng bản kiểm thử R46 có bố cục chữ ký cố định; chỉ đổi đầu vào kiểm thử và tên ZIP kết quả, giữ nguyên mã ứng dụng, bộ in và mọi cổng kiểm tra. Chạy `TAO_EXE.cmd`, không chọn tệp thủ công. Chờ kết quả kiểm thử Word, chưa phát hành EXE.
+
+## R46-FormInsert AutoBuild3 — 16/12/2026
+AutoBuild2: VBA biên dịch đạt; kiểm thử chuẩn hóa báo cáo thành tích, near-match và bốn loại văn bản đối chứng đều đạt. Kiểm thử hai tính năng mới dừng với COM 40040, chưa xác định thao tác chính xác. AutoBuild3 chỉ sửa phần chèn thể thức mới bằng cơ chế đường kẻ XML đã dùng trong chuẩn hóa, bổ sung kiểm tra theo giao dịch độc lập và log chi tiết. Kiểm thử tính năng mới trước khi chạy đủ hồi quy cũ để giảm thời gian nếu lỗi. Gói `QuangNV_R46_FormInsert_AutoBuild3_TEST.zip` và log lỗi đã lưu riêng. Kiểm tra tĩnh đạt; chưa có EXE, chưa nghiệm thu. Bản chốt và chức năng cũ giữ nguyên.
