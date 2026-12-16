@@ -35,3 +35,6 @@ AutoBuild2: VBA biên dịch đạt; kiểm thử chuẩn hóa báo cáo thành 
 
 ## R46-FormInsert AutoBuild4 — 16/12/2026
 AutoBuild3 native VBA compile đạt; kiểm thử mới dừng ở CHINH_QUYEN/new_header, draw:D (lỗi kiểu dữ liệu VBA). AutoBuild4 bỏ lời gọi trung gian của đoạn tạo đường kẻ trong tính năng mới, thực hiện từng bước ngay trong giao dịch chèn với chẩn đoán cụ thể; cơ chế XML hiện có và toàn bộ mã cũ giữ nguyên. Gói `QuangNV_R46_FormInsert_AutoBuild4_TEST.zip` và log lỗi đã lưu riêng. Chưa nghiệm thu, chưa có EXE; chạy TAO_EXE.cmd, kiểm thử tính năng mới trước và toàn bộ hồi quy sau khi đạt.
+
+## R46-FormInsert AutoBuild5 — 16/12/2026
+AutoBuild4 native VBA compile đạt; đường kẻ XML đã tạo và kiểm tra bảo toàn văn bản, định dạng đoạn qua được. Lỗi kiểu dữ liệu tại xác minh hình học. AutoBuild5 tách kiểm tra thuộc tính hình, chuyển kiểu COM rõ ràng, giữ kiểm tra hình học và số lượng đường kẻ. Chỉ sửa phần tính năng mới. Gói `QuangNV_R46_FormInsert_AutoBuild5_TEST.zip` và log lỗi đã lưu riêng. Chưa nghiệm thu, chưa có EXE; chạy TAO_EXE.cmd, kiểm thử tính năng mới trước, đầy đủ hồi quy khi đạt.
