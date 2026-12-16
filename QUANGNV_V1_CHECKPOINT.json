@@ -11,7 +11,7 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Run AutoBuild5, new feature tests first; full regression required before packaging.",
+  "next": "Run AutoBuild6, new feature tests first; full regression required before packaging.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
@@ -20,17 +20,17 @@
   "pending_candidate": {
     "version": "R46-FormInsert",
     "status": "source_test_native_pending",
-    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild5_TEST.zip",
+    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild6_TEST.zip",
     "native_compile": false,
     "installer_created": false,
     "static_scope_check": "pass",
     "accepted_base_unchanged": true,
-    "build_variant": "AutoBuild5",
-    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild4_TEST.zip",
+    "build_variant": "AutoBuild6",
+    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild5_TEST.zip",
     "build_entrypoint": "TAO_EXE.cmd",
     "manual_fixture_selection": false,
     "prior_native_compile": "pass",
     "prior_regression": "AutoBuild2_pass_all_old_normalization_tests",
-    "prior_form_insert_test": "failed_geometry_verify_type_mismatch_after_xml"
+    "prior_form_insert_test": "failed_text_verification_InStr_missing_start_after_geometry"
   }
 }
