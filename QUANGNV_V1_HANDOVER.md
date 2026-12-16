@@ -23,3 +23,6 @@ Chi tiết nguồn và mã băm bản chốt được lưu trong kho riêng thay
 - Đã thêm mã nguồn TEST cho hai lệnh Quốc hiệu, Tiêu ngữ và Nơi nhận (Hành chính/Đảng), trong nhóm Tiện ích văn bản. Dùng quy tắc định dạng hiện có; không gọi chuẩn hóa toàn văn bản.
 - Gói nguồn và bộ dựng đầy đủ: `QuangNV_R46_FormInsert_Tao_EXE_TEST.zip`, lưu tại kho Drive riêng của chủ dự án; đối chiếu bộ nguồn, giao diện cũ, nguồn in và từ điển đã đạt kiểm tra tĩnh.
 - Chưa biên dịch VBA trên Word, chưa sinh EXE, chưa nghiệm thu; giữ nguyên mốc R46-PrintSpineFix. Bước tiếp: chạy `TAO_R46_FormInsert.cmd`, gửi ZIP kết quả, kiểm thử trực tiếp và hồi quy. Bố cục phức tạp hoặc thiếu căn cứ nhận diện cần kiểm tra thay vì chèn sai.
+
+## R46-FormInsert AutoBuild — 16/12/2026
+Chủ dự án yêu cầu biên dịch chuẩn, hiệu quả, đơn giản. Gói mới `QuangNV_R46_FormInsert_AutoBuild_TEST.zip` thay quy trình dựng tương tác bằng một lệnh `TAO_EXE.cmd`; tài liệu kiểm thử có sẵn trong kho riêng, chỉ chạy trên bản sao tạm. Giữ các cổng biên dịch, hồi quy và đối chiếu tài nguyên. Mã ứng dụng và tài nguyên in không đổi so với FormInsert TEST. Kiểm tra tĩnh đạt; chưa có kết quả biên dịch Word hoặc bộ cài mới. Mốc chốt PrintSpineFix không đổi.
