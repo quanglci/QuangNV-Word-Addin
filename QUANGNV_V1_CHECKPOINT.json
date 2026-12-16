@@ -11,27 +11,27 @@
   "installer_name": "QuangNV_Setup_1.0.8_R46_PrintSpineFix_TEST.exe",
   "source_location": "Owner private Google Drive; see approved source archive",
   "rules": "QUANGNV_V1_RULES.md",
-  "next": "Run AutoBuild7, Word-native Unicode/signer tests and all existing regression gates before packaging.",
+  "next": "Run AutoBuild8, native full-form/Unicode/signer tests and all existing regression gates before packaging.",
   "history_checkpoint": "https://github.com/quanglci/QuangNV-Word-Addin/blob/a9eefd190826f42db61a71c92877f552d1def31f/QUANGNV_V1_CHECKPOINT.json",
   "historical_only": true,
   "ota": false,
   "v2_unchanged": true,
   "r47_unchanged": true,
   "pending_candidate": {
-    "version": "R46-FormInsertSigner",
+    "version": "R46-FormInsertFull",
     "status": "source_test_native_pending",
-    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild7_TEST.zip",
+    "source_archive_name": "QuangNV_R46_FormInsert_AutoBuild8_TEST.zip",
     "native_compile": false,
     "installer_created": false,
     "static_scope_check": "pass",
     "accepted_base_unchanged": true,
-    "build_variant": "AutoBuild7",
-    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild6_TEST.zip",
+    "build_variant": "AutoBuild8",
+    "previous_source_archive_name": "QuangNV_R46_FormInsert_AutoBuild7_TEST.zip",
     "build_entrypoint": "TAO_EXE.cmd",
     "manual_fixture_selection": false,
     "prior_native_compile": "pass",
     "prior_regression": "AutoBuild2_pass_all_old_normalization_tests",
     "prior_form_insert_test": "owner_reported_insertion_works_input_unicode_error_native_log_pending",
-    "source_archive_sha256": "28db5e34ef72ebede7c0aa4f0fc98a2d1e8ac055c7818b5a7419fece6456b387"
+    "source_archive_sha256": "d77dc657dd97d07d5ca5f3b145ad44597802b2a683c8b670a830c92e1e851d8e"
   }
 }
