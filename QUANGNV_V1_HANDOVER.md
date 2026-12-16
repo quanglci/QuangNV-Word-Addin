@@ -26,3 +26,6 @@ Chi tiết nguồn và mã băm bản chốt được lưu trong kho riêng thay
 
 ## R46-FormInsert AutoBuild — 16/12/2026
 Chủ dự án yêu cầu biên dịch chuẩn, hiệu quả, đơn giản. Gói mới `QuangNV_R46_FormInsert_AutoBuild_TEST.zip` thay quy trình dựng tương tác bằng một lệnh `TAO_EXE.cmd`; tài liệu kiểm thử có sẵn trong kho riêng, chỉ chạy trên bản sao tạm. Giữ các cổng biên dịch, hồi quy và đối chiếu tài nguyên. Mã ứng dụng và tài nguyên in không đổi so với FormInsert TEST. Kiểm tra tĩnh đạt; chưa có kết quả biên dịch Word hoặc bộ cài mới. Mốc chốt PrintSpineFix không đổi.
+
+## R46-FormInsert AutoBuild2 — 16/12/2026
+AutoBuild1 đã biên dịch VBA thật thành công nhưng dừng tại bài hồi quy báo cáo thành tích vì mẫu đầu vào cũ có bố cục không khớp mốc R46. Đã lưu log lỗi riêng. Gói `QuangNV_R46_FormInsert_AutoBuild2_TEST.zip` thay mẫu hồi quy bằng bản kiểm thử R46 có bố cục chữ ký cố định; chỉ đổi đầu vào kiểm thử và tên ZIP kết quả, giữ nguyên mã ứng dụng, bộ in và mọi cổng kiểm tra. Chạy `TAO_EXE.cmd`, không chọn tệp thủ công. Chờ kết quả kiểm thử Word, chưa phát hành EXE.
