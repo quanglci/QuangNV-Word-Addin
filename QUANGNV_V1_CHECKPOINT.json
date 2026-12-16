@@ -8,11 +8,11 @@
   "version": "1.0.8",
   "active_v1_development_base": "R46-test6",
   "parent": "R46-build22",
-  "last_completed": "R46-test6 / build22 owner-accepted normalization. On 2026-12-16 restored 23/23 kits and 6/6 EXE hashes from the cumulative private archive. No runtime changes.",
+  "last_completed": "R46-PrintFix2 TEST compiled on Windows, x86/x64 checks passed, 38 payloads checked, only Home.dll differs from accepted R46-test6. Independent EXE reconstruction matches native SHA-256. Stable normalization remains R46-test6; physical printing acceptance pending.",
   "word_runtime_tested": true,
   "signed": false,
   "ota_published_for_this_build": false,
-  "next": "Use R46-test6 as accepted stable normalization base. Build R46-printfix2, which preserves R42 print defaults; do not use superseded PrintFix1 if testing. Run TAO_PRINTFIX.cmd on Windows, return GUI_LAI_R46_PrintFix2.zip or error. Compare real 5, 11 and 12-page mixed-layout printouts with last print fix. No extra post-pass2 confirmation. No V2/R47/OTA changes.",
+  "next": "Install verified R46-PrintFix2 TEST EXE and test 5/11/12-page mixed portrait/landscape manual duplex, one stack reload, one Continue button, no post-pass2 acknowledgment. Check physical order, direction, size, quality; simplex and normalization regression on a copy. Keep R46-test6 as fallback. No V2/R47/OTA changes.",
   "handover_autosave": {
     "enabled": true,
     "scope": "V1_ONLY",
@@ -347,11 +347,12 @@
     ]
   },
   "latest_verified_installer": {
-    "version": "R46-test6",
-    "name": "QuangNV_Setup_1.0.8_R46_test6_Universal_TEST.exe",
-    "bytes": 62746624,
-    "sha256": "017b97cc8c78be5e09007a40cd373ded7f5dd9b0bff3e86f6b4e4226d350948b",
-    "drive_id": "1DmNxMxo5zg3KNIJFqh5RwmnD7WuzA8Yw"
+    "version": "R46-PrintFix2",
+    "name": "QuangNV_Setup_1.0.8_R46_PrintFix2_TEST.exe",
+    "bytes": 63182848,
+    "sha256": "6511a1c74124ef62c56c474c1451a2b8956bde973c10f41e87443f08057deef8",
+    "drive_id": "1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK",
+    "field_test_pending": true
   },
   "r39_build1_return": {
     "date": "2026-12-14",
@@ -1450,6 +1451,29 @@
         "url": "https://drive.google.com/file/d/1ZDfUSXbb3nc2EjtENhvK45xMSK3anQPC/view",
         "bytes": 39473768,
         "sha256": "ae9290565b09de2ae2fade03b8ada0576629c9e6ef72027da911097746ce80f4"
+      },
+      "printfix2_test1": {
+        "installer": {
+          "name": "QuangNV_Setup_1.0.8_R46_PrintFix2_TEST.exe",
+          "id": "1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK",
+          "url": "https://drive.google.com/file/d/1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK/view",
+          "bytes": 63182848,
+          "sha256": "6511a1c74124ef62c56c474c1451a2b8956bde973c10f41e87443f08057deef8"
+        },
+        "source": {
+          "name": "QuangNV_R46_PrintFix2_TEST_Source.zip",
+          "id": "10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz",
+          "url": "https://drive.google.com/file/d/10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz/view",
+          "bytes": 41004779,
+          "sha256": "47a4d38fce9e3f0acade91e3ae0b001616f674a191e1bb8c753ea8a52f1ea44c"
+        },
+        "native_result": {
+          "name": "GUI_LAI_R46_PrintFix2.zip",
+          "id": "1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc",
+          "url": "https://drive.google.com/file/d/1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc/view",
+          "bytes": 202852,
+          "sha256": "4cc514f254f2bd9aaa88e2b8bfaf80010db13513d6337fc73caf796e0ce1bf8d"
+        }
       }
     },
     "r47": {
@@ -2675,7 +2699,7 @@
   "r46_printfix2": {
     "date": "2026-12-16",
     "base": "R46-test6 (normalization), R42-test1 (print behavior)",
-    "status": "source_ready_waiting_windows_compile_and_paper_test",
+    "status": "native_build_pass_test_installer_created",
     "source_tag": "R46-printfix2",
     "source_commit": "467e8c7d2959e64a97615059ba7d76ea1bb14ba0",
     "parent_source_commit": "02e3697298bcc454cacd6717734c62a5dca76cf5",
@@ -2711,5 +2735,55 @@
     "signed": false,
     "drive_sha256_verified": true,
     "supersedes": "R46-printfix1"
+  },
+  "r46_printfix2_test1": {
+    "date": "2026-12-16",
+    "version": "R46-printfix2-test1",
+    "status": "native_build_pass_waiting_physical_print",
+    "source_parent": "R46-printfix2",
+    "source_commit": "9cec4cf00132236dc0c18d1054c2adaae53b2565",
+    "source_tag": "R46-printfix2-test1",
+    "source_snapshot": {
+      "name": "QuangNV_R46_PrintFix2_TEST_Source.zip",
+      "id": "10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz",
+      "url": "https://drive.google.com/file/d/10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz/view",
+      "bytes": 41004779,
+      "sha256": "47a4d38fce9e3f0acade91e3ae0b001616f674a191e1bb8c753ea8a52f1ea44c"
+    },
+    "native_result": {
+      "name": "GUI_LAI_R46_PrintFix2.zip",
+      "id": "1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc",
+      "url": "https://drive.google.com/file/d/1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc/view",
+      "bytes": 202852,
+      "sha256": "4cc514f254f2bd9aaa88e2b8bfaf80010db13513d6337fc73caf796e0ce1bf8d"
+    },
+    "installer": {
+      "name": "QuangNV_Setup_1.0.8_R46_PrintFix2_TEST.exe",
+      "id": "1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK",
+      "url": "https://drive.google.com/file/d/1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK/view",
+      "bytes": 63182848,
+      "sha256": "6511a1c74124ef62c56c474c1451a2b8956bde973c10f41e87443f08057deef8"
+    },
+    "delta_bundle_sha256": "135cba334ab3324ccd36ba69956bd320c3c2271bb383b29ea5850300d600c401",
+    "verified_inputs": 37,
+    "verified_outputs": 6,
+    "resources_verified": 38,
+    "unchanged_resources": 37,
+    "changed_resource": "local/AI_UI_V535/COM/QuangNV.Home.dll",
+    "home_dll_sha256": "5a2af676b7fc4eb51b3b907e7160cb7d01f171418a2b3447c585236e10584879",
+    "protected_dotm_sha256": "7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999",
+    "dictionary_sha256": "81085b7adfb1502c175658d6eeea99dfdc9198c7401cc30dfd9475fc21bffac2",
+    "windows_compile": true,
+    "x86": true,
+    "x64": true,
+    "com_callbacks": 25,
+    "reconstructed_byte_identical": true,
+    "previous_stable": "R46-test6",
+    "warnings_CS0618": 5,
+    "physical_print_tested": false,
+    "word_normalization_retested": false,
+    "field_test": false,
+    "signed": false,
+    "ota": false
   }
 }

@@ -2,7 +2,15 @@
 
 **Mốc tiếp tục ngày 16/12/2026 là R46-test6, nguồn build22.** Chủ dự án đã nghiệm thu chuẩn hóa trên Word. Giữ nguyên phần chuẩn hóa, vùng ký và các chức năng đang ổn định. R47-setup1 là nhánh cài đặt riêng. V2 và OTA giữ nguyên.
 
-[Lịch sử](QUANGNV_V1_HISTORY.md) · [41 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+[Lịch sử](QUANGNV_V1_HISTORY.md) · [42 mã băm EXE](QUANGNV_V1_BUILDS.json) · [Checkpoint](QUANGNV_V1_CHECKPOINT.json)
+
+## R46-PrintFix2 TEST · Windows build thành công · 16/12/2026
+
+Nhận [GUI_LAI_R46_PrintFix2.zip](https://drive.google.com/file/d/1dovtI2VfzTr6D0tJc6W_RtWZeSQ-xvfc/view), SHA-256 `4cc514f254f2bd9aaa88e2b8bfaf80010db13513d6337fc73caf796e0ce1bf8d`. CRC đạt, 37/37 đầu vào đúng kit, 6/6 đầu ra khớp. HomeAudit đạt 25 callback COM giữ nguyên; x86 và x64 đạt R46_PRINTFIX2_UI_PASS, R42_LANDSCAPE_PAIR_PASS, R42_XPS_BACK_ROTATION_PASS, R41_FRESH_LAST_PASS lengths=1000, 6.000 kế hoạch/trị parity, 8.190 common-feed patterns và các kiểm thử cũ. 5 cảnh báo CS0618 FormattedText, không chặn build. Các kiểm thử fixture không chứng minh giấy in thực tế.
+
+- [EXE TEST đã xác minh](https://drive.google.com/file/d/1snrIbwsFTn8qQfGOaJzHYTegzGsL2fvK/view), 63182848 byte, SHA-256 `6511a1c74124ef62c56c474c1451a2b8956bde973c10f41e87443f08057deef8`. Tái tạo độc lập từ EXE test6 và Home.dll Windows, trùng mã băm Windows, manifest và bảng 38 tài nguyên. Chỉ Home.dll thay đổi, 37/38 tài nguyên giữ nguyên từng byte, gồm mẫu Word đã nghiệm thu `7c8bee379e18114b1e75fe4ea1b6e1e64d6160d0ceac84a98c489e3764198999` và từ điển. Nguồn được bảo toàn đúng PrintFix2.
+- [Kho nguồn TEST hoàn chỉnh](https://drive.google.com/file/d/10gY3Q23ilteQeVFoLLiT4roM3N3IQhwz/view), SHA-256 `47a4d38fce9e3f0acade91e3ae0b001616f674a191e1bb8c753ea8a52f1ea44c`. Gồm kit nguồn gốc, ZIP kết quả, script phục hồi, kết quả kiểm và delta Git test1. Thẻ `R46-printfix2-test1` commit `9cec4cf00132236dc0c18d1054c2adaae53b2565`, fetch vào kho phục hồi và Git fsck đạt. Đã tải lại các tệp Drive để đối chiếu.
+- Cài EXE TEST mới, kiểm in 5/11/12 trang dọc ngang xen kẽ, giữ đúng thứ tự và chiều, lật/nạp lại nguyên tập một lần, bấm Tiếp tục in, không xác nhận sau khi Windows nhận lượt hai. Kiểm thêm in một mặt và chuẩn hóa trên bản sao mẫu. Chưa nghiệm thu giấy. R46-test6 giữ vai trò nền ổn định, chưa OTA, chưa ký số, V2/R47 không thay đổi.
 
 ## R46-PrintFix2 · Giữ đúng bản sửa in R42 gần nhất · 16/12/2026
 
