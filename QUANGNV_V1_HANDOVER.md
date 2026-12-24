@@ -1,3 +1,18 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46H
+
+**Mốc duy nhất phát triển tiếp: AutoBuild46H (24/12/2026).** Chủ dự án xác nhận đã cài đặt và nghiệm thu in hai mặt thủ công 2 bản, 4 bản trên Canon 2900, lật nguyên tập giấy một lần, không thay đổi mặc định máy in. Phạm vi nghiệm thu là các ca thực tế đã thử, không suy rộng tới mọi driver hay tài liệu.
+
+- Phát triển tiếp từ Auto46H trong kho Google Drive riêng; không quay lại PrintSpineFix hoặc bản ứng viên cũ.
+- Bảo toàn giao diện và thuật toán in Auto46H, chuẩn hóa và toàn bộ chức năng ổn định. Ưu tiên hoàn thiện trộn văn bản thông minh theo yêu cầu mới; giữ 8 bộ mẫu Word/Excel tích hợp.
+- Build qua TAO_EXE.cmd, đủ 93 đầu vào; giữ toàn bộ cổng kiểm thử và đối chiếu SHA. Lưu đầy đủ mã nguồn từng phiên bản vào Drive riêng; không công khai liên kết kho riêng.
+- Không thay V2, R47 hoặc OTA. Không tạo bản mới chỉ để ghi nhận nghiệm thu.
+
+[Quy tắc phát triển V1](QUANGNV_V1_RULES.md) · [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json)
+
+## Hồ sơ lịch sử (không còn là nền phát triển hiện hành)
+
+Phần dưới bảo toàn hồ sơ ngày 16/12/2026 và các mốc trước; mọi chỉ dẫn chọn bản nền hoặc ứng viên cũ chỉ là lịch sử.
+
 # QuangNV Word Add-in V1 — R46-PrintSpineFix ĐÃ CHỐT
 
 **Mốc duy nhất phát triển tiếp: R46-PrintSpineFix, ngày 16/12/2026.** Chủ dự án đã nghiệm thu in và chốt bản này. Kiểm thử biên dịch Windows 32/64 bit đạt; bộ cài đã được xác minh. Chuẩn hóa kế thừa R46-test6/build22, không thay các chức năng khác.
