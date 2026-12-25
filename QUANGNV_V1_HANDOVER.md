@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L2 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L1 đã chạy giao diện theo ảnh chủ dự án nhưng có lỗi bôi đen, Automation 80010007 đóng/mở lại, tiếng Việt và giao diện. Chưa nghiệm thu L1.
+
+**Ứng viên hiện hành: Auto46L2 TEST.** Sửa cơ chế tạo mẫu đa năng, tên trường tiếng Việt, thêm vùng bôi đen, vòng đời form, tiêu đề/thông báo đúng mục đích. Chỉ đổi hai thành phần trộn và version/build hash; giữ nguyên 8 bộ mẫu, in/chuẩn hóa, lõi xuất Word/PDF, V2/R47/OTA. Mã nguồn đầy đủ đã lưu Drive riêng, SHA-256 khớp, 93/93 tệp. Chưa native Windows L2; chạy TAO_EXE.cmd, gửi ZIP kết quả hoặc lỗi. Kiểm tra đóng/mở lại và chọn vùng thực tế.
+
+- [Checkpoint Auto46L2 TEST](QUANGNV_V1_AUTOBUILD46L2_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các ứng viên cũ không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L1 TEST
 
 **Mốc đã chạy tốt theo xác nhận chủ dự án: AutoBuild46K (25/12/2026).** Giữ nguyên mốc này cho đến khi nghiệm thu ứng viên mới.
