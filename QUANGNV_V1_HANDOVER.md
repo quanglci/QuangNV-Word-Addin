@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L6 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L4 ảnh chủ dự án trộn GTTL 4/4, thanh tiêu đề tiếng Việt; L5 chưa có ZIP native.
+
+**Ứng viên hiện hành: Auto46L6 TEST.** Nền L5 chính xác. Chỉ sửa ba chức năng Xóa màu soát lỗi, Tạo mã QR, Số tiền bằng chữ: tiêu đề native tiếng Việt đúng mục đích, không chữ QuangNV, không lặp tiêu đề trong thân. Giữ nguyên thuật toán, các hộp thoại cũ ngoài phạm vi, 8 bộ mẫu, in, chuẩn hóa, xuất Word/PDF, tiến trình và kết quả 15s. Quy tắc tiêu đề áp dụng mọi tính năng mới V1. 93/93 đầu vào, SHA-256 nguồn đầy đủ lưu Drive riêng `2f8d0a8190c595ac08952cad378d7e741c0af049aa0c825eb157555b0a77f14f` khớp. Chưa native Windows; chạy TAO_EXE.cmd và kiểm thử. V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L6 TEST](QUANGNV_V1_AUTOBUILD46L6_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — ứng viên trước không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L5 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L4 ảnh chủ dự án cho thấy trộn Giấy thôi trả lương 4/4, tiêu đề tiếng Việt trên thanh cửa sổ. Chưa nhận ZIP native. Chủ dự án yêu cầu bố cục kết quả cân đối và tự đóng/mở thư mục 15s nếu không chạm.
