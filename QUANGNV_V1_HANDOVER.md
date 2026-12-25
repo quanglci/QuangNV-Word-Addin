@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L5 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L4 ảnh chủ dự án cho thấy trộn Giấy thôi trả lương 4/4, tiêu đề tiếng Việt trên thanh cửa sổ. Chưa nhận ZIP native. Chủ dự án yêu cầu bố cục kết quả cân đối và tự đóng/mở thư mục 15s nếu không chạm.
+
+**Ứng viên hiện hành: Auto46L5 TEST.** Chỉ sửa giao diện kết quả: căn giữa chữ xanh/cảnh báo cam, bỏ dòng trạng thái thừa, số tạo và lỗi hai bên; tự đóng và mở thư mục một lần sau 15s nếu không chạm, tương tác hủy cả hai, kết quả lỗi giữ nguyên. 93/93 đầu vào, 8 bộ mẫu, tiến trình L4, nghiệp vụ, in/chuẩn hóa và xuất Word/PDF giữ nguyên. Nguồn đầy đủ lưu Drive riêng SHA-256 `66b84b430a99e97797e9e99446401371ca312d837cc7c25e64971683729571d2` khớp. Chưa native Windows; chạy TAO_EXE.cmd và kiểm thử 15s/hủy. V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L5 TEST](QUANGNV_V1_AUTOBUILD46L5_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — ứng viên trước không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L4 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L3 đã trộn thành công theo ảnh chủ dự án nhưng thanh tiêu đề trống và bố cục kết quả chưa cân đối. Yêu cầu hiển thị tiến trình thật, tên hồ sơ/cơ quan, vị trí hiện tại.
