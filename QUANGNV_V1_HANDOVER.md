@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L3 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L2 đã chạy theo ảnh chủ dự án; chưa nhận ZIP native. Chủ dự án yêu cầu liên kết họ tên trùng, tự thêm nơi nhận, đổi Ông/Bà, đặt tên đầu ra theo cá nhân/cơ quan, bỏ xác nhận xem trước, thông báo tiếng Việt và cân đối trình cài đặt.
+
+**Ứng viên hiện hành: Auto46L3 TEST.** Đã lưu đầy đủ mã nguồn trên Drive riêng, SHA-256 `aca0429d04edadc963123c62177ddb6700aeaba83220c905e3f5a82bf77ef96d` khớp, 93/93 đầu vào. 8 bộ mẫu tích hợp, mã in/chuẩn hóa, lõi xuất Word/PDF và triển khai cài/gỡ giữ nguyên. Chưa biên dịch Word/EXE Windows; chạy TAO_EXE.cmd và gửi ZIP kết quả/lỗi. Không thay V2/R47/OTA.
+
+- [Checkpoint Auto46L3 TEST](QUANGNV_V1_AUTOBUILD46L3_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — ứng viên trước không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L2 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L1 đã chạy giao diện theo ảnh chủ dự án nhưng có lỗi bôi đen, Automation 80010007 đóng/mở lại, tiếng Việt và giao diện. Chưa nghiệm thu L1.
