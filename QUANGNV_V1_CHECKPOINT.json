@@ -14,7 +14,7 @@
   "build_entrypoint": "TAO_EXE.cmd",
   "build_input_files": 93,
   "integrated_template_pairs": 8,
-  "next": "Run TAO_EXE.cmd for Auto46L TEST; verify arbitrary DOCX designer, generated XLSX and native regression before acceptance.",
+  "next": "Run TAO_EXE.cmd for Auto46L1 TEST on Windows. Verify native compile and regression, then arbitrary DOCX designer and outputs. Keep accepted Auto46K installed until test succeeds.",
   "historical_only": false,
   "ota": false,
   "v2_unchanged": true,
@@ -277,8 +277,29 @@
   "owner_auto46k_confirmed_running": true,
   "owner_auto46k_detailed_native_logs": "not received",
   "pending_candidate": {
-    "version": "R46-AutoBuild46L",
+    "version": "R46-AutoBuild46L1",
     "status": "source_saved_static_pass_native_pending",
+    "source_archive_name": "QuangNV_R46_AutoBuild46L1_TAO_EXE_FIX_COMPILE_TEST.zip",
+    "source_archive_sha256": "3672b17bfafc720d00e049abdef7cffec2388b1a56d8ca34e7cc6e66cccc8c4e",
+    "source_archive_size": 39932753,
+    "source_location": "Owner private Google Drive; hash verified",
+    "parent_source_archive_name": "QuangNV_R46_AutoBuild46L_TAO_EXE_TRON_DA_NANG_TEST.zip",
+    "parent_source_sha256": "c90d488ff46002bbba14f2d375eabd083b4226b32fbc86e8a3c053130a58d4a8",
+    "build_entrypoint": "TAO_EXE.cmd",
+    "installer_name": "QuangNV_Add-in_Setup_1.0.8_R46_AutoBuild46L1_TEST.exe",
+    "result_archive_name": "GUI_LAI_R46_Auto46L1.zip",
+    "failure_archive_name": "LOI_R46_Auto46L1.zip",
+    "native_compile": false,
+    "installer_created": false,
+    "integrated_template_pairs": 8,
+    "build_input_files": 93,
+    "change_scope": "Rename reserved VBA parameter; add build-only diagnostic markers and selection diagnostics; no production behavior changes.",
+    "static_scope_check": "PASS",
+    "handover": "QUANGNV_V1_AUTOBUILD46L1_HANDOVER.md"
+  },
+  "previous_failed_candidate": {
+    "version": "R46-AutoBuild46L",
+    "status": "native_compile_failed",
     "source_archive_name": "QuangNV_R46_AutoBuild46L_TAO_EXE_TRON_DA_NANG_TEST.zip",
     "source_archive_sha256": "c90d488ff46002bbba14f2d375eabd083b4226b32fbc86e8a3c053130a58d4a8",
     "source_archive_size": 39919513,
@@ -289,6 +310,12 @@
     "integrated_template_pairs": 8,
     "build_input_files": 93,
     "change_scope": "Custom template designer and generic-only export/data path; print, normalization, integrated samples byte equal.",
-    "handover": "QUANGNV_V1_AUTOBUILD46L_HANDOVER.md"
+    "handover": "QUANGNV_V1_AUTOBUILD46L_HANDOVER.md",
+    "failure_archive_name": "LOI_R46_Auto46L.zip",
+    "failure_archive_sha256": "5cd9d0a6fa69ccf13ae754ee2f1621e08cfed55340471a4fde035baf7633912a",
+    "native_inputs": "93/93 match",
+    "native_print_checks": "PASS",
+    "native_vba_import": "12 components PASS",
+    "native_compile_diagnostic": "QNV35_MailMerge selected; exact error text and line not captured"
   }
 }
