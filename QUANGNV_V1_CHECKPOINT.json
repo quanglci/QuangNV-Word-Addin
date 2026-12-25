@@ -1,20 +1,20 @@
 {
   "project": "QuangNV Word V1",
-  "updated_date": "2026-12-24",
-  "active_v1_development_base": "R46-AutoBuild46H",
+  "updated_date": "2026-12-25",
+  "active_v1_development_base": "R46-AutoBuild46K",
   "version": "1.0.8",
-  "status": "owner_accepted_print_baseline",
+  "status": "owner_reported_running_ok",
   "owner_print_accepted": true,
   "owner_install_confirmed": true,
   "owner_print_scope": "Manual duplex, 2 and 4 copies, Canon 2900; one stack flip, printer defaults unchanged",
   "windows_x86_x64": "not independently verified in this session",
   "normalization_retest_on_current": false,
-  "source_location": "Owner private Google Drive; complete AutoBuild46H archive",
+  "source_location": "Owner private Google Drive; complete AutoBuild46K archive",
   "rules": "QUANGNV_V1_RULES.md",
   "build_entrypoint": "TAO_EXE.cmd",
   "build_input_files": 93,
   "integrated_template_pairs": 8,
-  "next": "Tiếp tục hoàn thiện trộn văn bản thông minh theo ca lỗi/yêu cầu mới; giữ nguyên in, chuẩn hóa và các chức năng ổn định.",
+  "next": "Run TAO_EXE.cmd for Auto46L TEST; verify arbitrary DOCX designer, generated XLSX and native regression before acceptance.",
   "historical_only": false,
   "ota": false,
   "v2_unchanged": true,
@@ -270,5 +270,25 @@
         "change_scope": "Explicit QR inline-image anchor, exact two-side text verification, diagnostics, QR Undo/Redo/table fixture; money converter, QR encoder, Ribbon, and old behavior unchanged"
       }
     ]
+  },
+  "previous_v1_development_base": "R46-AutoBuild46H",
+  "source_archive_name": "QuangNV_R46_AutoBuild46K_TAO_EXE_FIX_PDF.zip",
+  "source_archive_sha256": "4b0e0e01174b63469912e9e7c9cb05be25c68d104dde19a9caae719e658393db",
+  "owner_auto46k_confirmed_running": true,
+  "owner_auto46k_detailed_native_logs": "not received",
+  "pending_candidate": {
+    "version": "R46-AutoBuild46L",
+    "status": "source_saved_static_pass_native_pending",
+    "source_archive_name": "QuangNV_R46_AutoBuild46L_TAO_EXE_TRON_DA_NANG_TEST.zip",
+    "source_archive_sha256": "c90d488ff46002bbba14f2d375eabd083b4226b32fbc86e8a3c053130a58d4a8",
+    "source_archive_size": 39919513,
+    "build_entrypoint": "TAO_EXE.cmd",
+    "installer_name": "QuangNV_Add-in_Setup_1.0.8_R46_AutoBuild46L_TEST.exe",
+    "native_compile": false,
+    "installer_created": false,
+    "integrated_template_pairs": 8,
+    "build_input_files": 93,
+    "change_scope": "Custom template designer and generic-only export/data path; print, normalization, integrated samples byte equal.",
+    "handover": "QUANGNV_V1_AUTOBUILD46L_HANDOVER.md"
   }
 }
