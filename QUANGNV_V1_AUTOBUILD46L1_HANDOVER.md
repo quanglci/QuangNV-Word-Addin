@@ -8,3 +8,7 @@ Source archive: QuangNV_R46_AutoBuild46L1_TAO_EXE_FIX_COMPILE_TEST.zip
 SHA-256: 3672b17bfafc720d00e049abdef7cffec2388b1a56d8ca34e7cc6e66cccc8c4e
 Bytes: 39932753
 Storage: owner private Google Drive, uploaded and verified by Drive SHA-256 and size. Original error logs included privately in archive. Static scope and ZIP checks PASS; 785 typed declarations scanned, 93/93 inputs, 375 invalid input cases rejected, watchdog model 16 cases PASS. Native Windows compile, native merge test, EXE and actual installation remain pending. Close Word, Excel and VBE, extract to a fresh directory, run TAO_EXE.cmd. Expected installer QuangNV_Add-in_Setup_1.0.8_R46_AutoBuild46L1_TEST.exe; return GUI_LAI_R46_Auto46L1.zip or LOI_R46_Auto46L1.zip. If failure dialog is visible, capture compiler message screenshot. Do not replace accepted Auto46K until actual test succeeds.
+
+## Owner UI feedback — superseded by Auto46L2
+
+Owner tested installed UI and reported selection, lifecycle Automation 80010007, Vietnamese title and branding issues. Detailed native build result absent. See [Auto46L2](QUANGNV_V1_AUTOBUILD46L2_HANDOVER.md). Auto46K remains stable fallback.
