@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L4 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L3 đã trộn thành công theo ảnh chủ dự án nhưng thanh tiêu đề trống và bố cục kết quả chưa cân đối. Yêu cầu hiển thị tiến trình thật, tên hồ sơ/cơ quan, vị trí hiện tại.
+
+**Ứng viên hiện hành: Auto46L4 TEST.** Chỉ sửa giao diện trộn (Unicode trên thanh tiêu đề thật, bỏ dải tiêu đề bên trong, bố cục tiến trình/kết quả), giữ nguyên nghiệp vụ, 8 bộ mẫu, in, chuẩn hóa, xuất Word/PDF và trình cài ngoài version. 93/93 đầu vào. Nguồn đầy đủ lưu Drive riêng, SHA-256 `6a347e42ee609bd24d3941a7399c138c0593fd58492d02c6e49592502b62f4e2` khớp. Chưa biên dịch Windows, cần thử giao diện thực tế và gửi ZIP kết quả/lỗi. V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L4 TEST](QUANGNV_V1_AUTOBUILD46L4_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — ứng viên trước không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L3 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L2 đã chạy theo ảnh chủ dự án; chưa nhận ZIP native. Chủ dự án yêu cầu liên kết họ tên trùng, tự thêm nơi nhận, đổi Ông/Bà, đặt tên đầu ra theo cá nhân/cơ quan, bỏ xác nhận xem trước, thông báo tiếng Việt và cân đối trình cài đặt.
