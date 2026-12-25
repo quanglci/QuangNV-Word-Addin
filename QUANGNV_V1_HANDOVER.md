@@ -1,3 +1,15 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L TEST
+
+**Mốc đã chạy tốt theo xác nhận chủ dự án: AutoBuild46K (25/12/2026).** Mốc Auto46H đã nghiệm thu in hai mặt 2/4 bản Canon 2900; mã in và chuẩn hóa được bảo toàn. Không suy rộng xác nhận Auto46K sang các ca chưa kiểm thử chi tiết.
+
+**Ứng viên tiếp theo: AutoBuild46L TEST — Trộn văn bản đa năng.** Mã nguồn đầy đủ đã lưu kho Google Drive riêng, SHA-256 khớp; 93 đầu vào, 8 cặp mẫu, các kiểm tra tĩnh đạt. Chưa build Windows hoặc nghiệm thu. Chạy TAO_EXE.cmd và gửi log; không thay V2/R47/OTA. Giữ nguyên bản Auto46K cho đến khi 46L đạt thực tế.
+
+- [Checkpoint Auto46L TEST](QUANGNV_V1_AUTOBUILD46L_HANDOVER.md)
+- [Checkpoint Auto46K](QUANGNV_V1_AUTOBUILD46K_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Hồ sơ lịch sử — các mốc dưới đây không còn là nền phát triển hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46H
 
 **Mốc duy nhất phát triển tiếp: AutoBuild46H (24/12/2026).** Chủ dự án xác nhận đã cài đặt và nghiệm thu in hai mặt thủ công 2 bản, 4 bản trên Canon 2900, lật nguyên tập giấy một lần, không thay đổi mặc định máy in. Phạm vi nghiệm thu là các ca thực tế đã thử, không suy rộng tới mọi driver hay tài liệu.
