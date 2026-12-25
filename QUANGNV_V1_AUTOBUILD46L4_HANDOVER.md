@@ -1,0 +1,16 @@
+# QuangNV Word Add-in V1 1.0.8 R46 AutoBuild46L4 TEST – 25/12/2026
+
+Base: exact Auto46L3 ZIP SHA-256 aca0429d04edadc963123c62177ddb6700aeaba83220c905e3f5a82bf77ef96d. Owner screenshot shows L3 successful result dialog; user reports blank native title and redundant inner banner, requests more compact results and visible real progress (current record, template and position). No full native result archive yet. Auto46K remains stable fallback; retain Auto46H physical Canon 2900 2/4 copy manual duplex. V2/R47/OTA untouched.
+
+Only QNV36 MergeForm UI/fixtures and one Vietnamese phase literal in QNV35 changed, plus build/version/hash tokens. Remove duplicate inner uiTitle from every merge window and reclaim 25 pt from main/designer/notice body. Apply native title in UserForm_Activate: resolve unique per-instance token, validate same thread and Thunder frame class; try SetWindowTextW, and if ANSI conversion fails call DefWindowProcW for native WM_SETTEXT. Readback via Unicode default WM_GETTEXT. No hooks/subclassing/global settings or shared UI changes. If native readback fails, meaningful ASCII title fallback rather than broken characters or duplicate inner header; native build log reports AUTO46L4_TITLE_NATIVE_PASS or FALLBACK per window. Genuine native desktop display must be verified on Windows.
+
+Live progress: template title, separate phase (Đang trộn hồ sơ n/N), bold current person/agency (or Excel row fallback from existing logic), true count-derived %, progress bar and counts. Modeless progress only kept topmost during the merge by validated form handle with no focus stealing; demote before final modal result, never change Word focus or other windows; no artificial delay. Existing per-record before/after updates, 99% pending combine, Q35WriteOne etc unchanged. Completion separate compact layout: title in native caption, green success/check, dark orange bold warning, percent and bar, completed status/counts, aligned buttons; failure shows distinct status and details, no success check.
+
+Validation: 93/93 inputs, 375 invalid input rejections; 86 unchanged build files out of 94 (including manifest); all 16 integrated files byte-identical. QNV35 byte-equal except one status string (99/100 old declared routines unchanged), 53 unchanged form methods; 1025 typed identifiers scanned; progress/geometry model pass. 16 watchdog cases, nine legacy native-independent reference scripts pass. Preserve L3 native fixtures and add live phase/name/layout and completion actual-native-title checks/logs. Windows compile, Unicode title visuals, modeless z-order and physical printing not tested in Linux. No compiled EXE yet.
+
+Close Word/Excel, extract fresh folder, run TAO_EXE.cmd. Expected QuangNV_Add-in_Setup_1.0.8_R46_AutoBuild46L4_TEST.exe. Return GUI_LAI_R46_Auto46L4.zip or LOI_R46_Auto46L4.zip. Check live form with multiple names and grouped merge, result title and warning, close/reopen. Full source and checkpoint stored on owner Drive/GitHub; no GPT Library.
+
+Source archive: QuangNV_R46_AutoBuild46L4_TAO_EXE_TIEN_TRINH_TEST.zip
+SHA-256: 6a347e42ee609bd24d3941a7399c138c0593fd58492d02c6e49592502b62f4e2
+Bytes: 39809455
+Storage: owner private Google Drive, SHA-256/size/parent verified, not shared. ZIP integrity PASS (170 entries).
