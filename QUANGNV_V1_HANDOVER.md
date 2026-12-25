@@ -1,3 +1,14 @@
+# QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L7 TEST
+
+**Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** L4 ảnh chủ dự án trộn GTTL 4/4, L5/L6 chưa nhận ZIP nghiệm thu.
+
+**Ứng viên hiện hành: Auto46L7 TEST.** Nền L6 chính xác; chỉ mở rộng Tạo mã QR với 11 mẫu, chọn loại và nhập dữ liệu, nội dung bôi đen điền sẵn, hỗ trợ chèn tại con trỏ, giữ dữ liệu gốc và hoàn tác. Wi-Fi che mật khẩu; danh bạ vCard; email/SMS URI; Zalo/Facebook/YouTube/Bản đồ dùng link người dùng cung cấp. Giao diện tiếng Việt, không nhãn QuangNV. 93/93 đầu vào, 8 bộ mẫu, thuật toán QR cũ, in/chuẩn hóa/trộn và Word/PDF nguyên trạng. SHA-256 nguồn đầy đủ Drive riêng `10854ea602988c5b52a8d69dd14c5cba5825a38e29aeaf7d47ccd5023488b4f0` khớp; chưa native Windows, cần chạy TAO_EXE.cmd và thử quét điện thoại.
+
+- [Checkpoint Auto46L7 TEST](QUANGNV_V1_AUTOBUILD46L7_HANDOVER.md)
+- [Checkpoint V1](QUANGNV_V1_CHECKPOINT.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — ứng viên trước không còn là ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L6 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** Auto46L4 ảnh chủ dự án trộn GTTL 4/4, thanh tiêu đề tiếng Việt; L5 chưa có ZIP native.
