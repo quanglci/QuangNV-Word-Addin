@@ -25,3 +25,10 @@ Chủ dự án yêu cầu V1 thực hiện hoàn toàn theo phương án này. M
 
 ## Quy tắc dựng bộ cài
 Một lệnh TAO_EXE.cmd, đủ 93 tệp đầu vào (gồm 8 cặp mẫu Word/Excel tích hợp), không yêu cầu chọn tệp kiểm thử thủ công. Sử dụng bộ mẫu có sẵn trên bản sao tạm, giữ cổng biên dịch Word thật, kiểm thử hồi quy và kiểm tra tài nguyên ngoài phạm vi. Chỉ tạo EXE khi đạt; nếu lỗi, lưu log và ZIP chẩn đoán. Không tự cài đặt hoặc thay đổi tài liệu người dùng.
+
+## Quy tắc thanh tiêu đề cửa sổ bắt buộc từ 25/12/2026
+- Với mọi tính năng mới và cửa sổ được chỉnh sửa giao diện trong V1, thanh tiêu đề thật của cửa sổ chỉ ghi tên hoặc mục đích chính xác của bảng, bằng tiếng Việt đầy đủ dấu. Tuyệt đối không có chữ "QuangNV" trên thanh tiêu đề của hộp thoại tính năng.
+- Không lặp lại tên tiêu đề ở thân bảng; chỉ hiển thị nội dung thông báo, dữ liệu, hướng dẫn và hành động cần thiết, không quảng cáo thương hiệu lặp lại.
+- Từ Auto46L6, thông báo tính năng mới ưu tiên `TT_ThongBaoTheoTieuDe` với tiêu đề Unicode chính xác; kiểm tra tiêu đề native thực tế và không có nhãn tiêu đề trùng. Không phát hành nếu tiêu đề sai. 
+- Các ví dụ bắt buộc: Xóa màu soát lỗi; Tạo mã QR; Số tiền bằng chữ; Trộn văn bản thông minh; Kết quả trộn văn bản.
+- Không tự động sửa các hộp thoại cũ ngoài phạm vi được yêu cầu, không đổi tên sản phẩm/Ribbon/trình cài đặt hoặc thông tin bản quyền. Không thay đổi V2, R47 hay OTA.
