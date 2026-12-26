@@ -3,7 +3,7 @@
   "updated_date": "2026-12-26",
   "current_candidate": "R46-AutoBuild46L22",
   "version": "1.0.9",
-  "status": "source_saved_static_pass_native_pending",
+  "status": "source_saved_static_pass_native_compile_unverified",
   "stable_fallback": "R46-AutoBuild46K",
   "handover": "QUANGNV_V1_AUTOBUILD46L22_HANDOVER.md",
   "v2_unchanged": true,
