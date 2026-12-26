@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L29 TEST
+
+**Ứng viên hiện hành: AutoBuild46L29 TEST (26/12/2026).** Native L28 biên dịch VBA và in PASS, thất bại neo Bìa 1. L29 sửa vị trí neo vào trang bìa, giữ khung kéo được và mọi cổng kiểm thử. 94/94 đầu vào static PASS, Word native/EXE L29 chưa nghiệm thu. Mốc Auto46K, V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L29 TEST](QUANGNV_V1_AUTOBUILD46L29_HANDOVER.md)
+- [Checkpoint Auto46L28 TEST (native anchor FAIL)](QUANGNV_V1_AUTOBUILD46L28_HANDOVER.md)
+- [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L28 TEST
 
 **Ứng viên hiện hành: AutoBuild46L28 TEST (26/12/2026).** 10 khung bìa có thể resize độc lập chữ (8 nhóm/2 đối tượng đơn), tái dùng hình trang trí mẫu đã cung cấp; bố cục nút nhỏ L27 và cơ chế bảo vệ bản gốc L26 giữ nguyên. 94/94 đầu vào kiểm tra tĩnh đạt, native Windows/EXE chưa nghiệm thu. Giữ các cổng build/mốc ổn định Auto46K. V2/R47/OTA không đổi.
