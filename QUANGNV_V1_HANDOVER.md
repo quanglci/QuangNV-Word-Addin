@@ -1,6 +1,6 @@
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L22 TEST
 
-**Ứng viên hiện hành: AutoBuild46L22 TEST (26/12/2026).** Nghiệm thu Windows đang chờ. Mốc ổn định trước đó và toàn bộ lịch sử giữ nguyên. V2, R47 và OTA không đổi.
+**Ứng viên hiện hành: AutoBuild46L22 TEST (26/12/2026).** Windows: 93/93 đầu vào, in/C# PASS; dừng tại biên dịch VBA chưa xác minh, đang xác định dòng lỗi. Chưa có EXE. Mốc ổn định trước đó và toàn bộ lịch sử giữ nguyên. V2, R47 và OTA không đổi.
 
 - [Checkpoint Auto46L22 TEST](QUANGNV_V1_AUTOBUILD46L22_HANDOVER.md)
 - [Checkpoint Auto46L21 TEST](QUANGNV_V1_AUTOBUILD46L21_HANDOVER.md)
