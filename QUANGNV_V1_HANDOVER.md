@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L21 TEST
+
+**Ứng viên hiện hành: AutoBuild46L21 TEST (26/12/2026).** Nghiệm thu Windows đang chờ. Mốc ổn định trước đó và toàn bộ lịch sử giữ nguyên. V2, R47 và OTA không đổi.
+
+- [Checkpoint Auto46L21 TEST](QUANGNV_V1_AUTOBUILD46L21_HANDOVER.md)
+- [Checkpoint Auto46L20 TEST](QUANGNV_V1_AUTOBUILD46L20_HANDOVER.md)
+- [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.8 R46 AutoBuild46K / AutoBuild46L7 TEST
 
 **Mốc ổn định: AutoBuild46K, chủ dự án xác nhận chạy OK.** L4 ảnh chủ dự án trộn GTTL 4/4, L5/L6 chưa nhận ZIP nghiệm thu.
