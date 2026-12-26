@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L23 TEST
+
+**Ứng viên hiện hành: AutoBuild46L23 TEST (26/12/2026).** Sửa đúng một câu lệnh kiểm thử độ trong suốt PNG theo ảnh lỗi cú pháp VBA của L22. 93/93 đầu vào và kiểm tra tĩnh đạt; Windows L23 chưa nghiệm thu. Giữ nguyên mốc ổn định và toàn bộ lịch sử, V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L23 TEST](QUANGNV_V1_AUTOBUILD46L23_HANDOVER.md)
+- [Checkpoint Auto46L22 TEST](QUANGNV_V1_AUTOBUILD46L22_HANDOVER.md)
+- [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L22 TEST
 
 **Ứng viên hiện hành: AutoBuild46L22 TEST (26/12/2026).** Windows: 93/93 đầu vào, in/C# PASS; dừng tại biên dịch VBA chưa xác minh, đang xác định dòng lỗi. Chưa có EXE. Mốc ổn định trước đó và toàn bộ lịch sử giữ nguyên. V2, R47 và OTA không đổi.
