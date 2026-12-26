@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L25 TEST
+
+**Ứng viên hiện hành: AutoBuild46L25 TEST (26/12/2026).** L24 native 94/94 đầu vào, biên dịch VBA, in/Canon, QR/text tools và mail merge PASS; cover 4605 FAIL. L25 sửa thứ tự tạo section/header-footer, giữ đủ 10 mẫu; 94/94 kiểm tra tĩnh đạt, Windows/EXE chưa nghiệm thu. V2/R47/OTA giữ nguyên.
+
+- [Checkpoint Auto46L25 TEST](QUANGNV_V1_AUTOBUILD46L25_HANDOVER.md)
+- [Checkpoint Auto46L24 TEST (native cover FAIL)](QUANGNV_V1_AUTOBUILD46L24_HANDOVER.md)
+- [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L24 TEST
 
 **Ứng viên hiện hành: AutoBuild46L24 TEST (26/12/2026).** Thêm 10 mẫu bìa chỉnh sửa chữ trực tiếp trong Word (2 mẫu yêu thích, hiện đại xanh dương/xanh lá, ngành y, hình khối và viền cổ điển). Giữ đủ 93 đầu vào trước, thêm 1 module, 94/94 đối chiếu đạt. Native Windows/EXE chưa nghiệm thu, mốc ổn định không đổi. V2/R47/OTA không đổi.
