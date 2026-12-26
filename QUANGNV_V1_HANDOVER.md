@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L28 TEST
+
+**Ứng viên hiện hành: AutoBuild46L28 TEST (26/12/2026).** 10 khung bìa có thể resize độc lập chữ (8 nhóm/2 đối tượng đơn), tái dùng hình trang trí mẫu đã cung cấp; bố cục nút nhỏ L27 và cơ chế bảo vệ bản gốc L26 giữ nguyên. 94/94 đầu vào kiểm tra tĩnh đạt, native Windows/EXE chưa nghiệm thu. Giữ các cổng build/mốc ổn định Auto46K. V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L28 TEST](QUANGNV_V1_AUTOBUILD46L28_HANDOVER.md)
+- [Checkpoint Auto46L27 TEST](QUANGNV_V1_AUTOBUILD46L27_HANDOVER.md)
+- [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L27 TEST
 
 **Ứng viên hiện hành: AutoBuild46L27 TEST (26/12/2026).** Chỉ thu nhỏ nút Thêm mẫu bìa, đặt dưới Xóa Hyperlink trong cùng cột dọc. Cả hai Ribbon XML đồng bộ, đủ 10 mẫu, toàn bộ VBA nguyên byte. 94/94 đầu vào kiểm tra tĩnh đạt; Windows/EXE chưa nghiệm thu. Giữ nguyên mốc Auto46K và tất cả cổng build. V2/R47/OTA không đổi.
