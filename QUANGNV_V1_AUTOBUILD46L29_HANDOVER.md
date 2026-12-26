@@ -1,0 +1,3 @@
+# V1 1.0.9 R46 AutoBuild46L29 TEST — 26/12/2026
+
+Exact L28 parent. Owner native L28: 94 hashes, print/Canon and VBA compile PASS; cover style 1 failed piece not on cover during group step. L29 explicitly selects first cover paragraph and locks shape anchor on creation; validates main story, section 1 and physical page 1 rather than assuming offset zero. Diagnostic logs now include anchor details. Existing group/resize, text, graphics, UI and every build gate unchanged. 94 inputs verified, 88 byte-identical. Word Windows L29 runtime/EXE pending. Mốc Auto46K unchanged. Full source/log/handover privately saved on Drive. V2/R47/OTA untouched.
