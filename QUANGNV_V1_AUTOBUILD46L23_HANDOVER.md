@@ -1,0 +1,3 @@
+# QuangNV V1 – 1.0.9 R46 AutoBuild46L23 TEST
+
+26/12/2026 — Owner VBE screenshot confirms exact VBA syntax error in Q22CheckBankAlpha. One-line assertion invocation uses explicit Call, same alpha predicate and message; production renderer/form and all native gates unchanged. Exact L22 source restored and preserved. 93/93 input hashes, 87/94 build files byte-identical, 8 template pairs unchanged, offline models PASS. Full L23 source and handover saved in private Drive; ZIP metadata checked. Native Windows compile and live QR/PNG acceptance pending; no EXE claimed. Stable fallback AutoBuild46K. V2, R47 and OTA unchanged.
