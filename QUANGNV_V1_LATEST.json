@@ -1,11 +1,11 @@
 {
   "project": "QuangNV Word V1",
   "updated_date": "2026-12-26",
-  "current_candidate": "R46-AutoBuild46L25",
+  "current_candidate": "R46-AutoBuild46L26",
   "version": "1.0.9",
   "status": "source_saved_static_pass_native_pending",
   "stable_fallback": "R46-AutoBuild46K",
-  "handover": "QUANGNV_V1_AUTOBUILD46L25_HANDOVER.md",
+  "handover": "QUANGNV_V1_AUTOBUILD46L26_HANDOVER.md",
   "v2_unchanged": true,
   "r47_unchanged": true,
   "ota_unchanged": true
