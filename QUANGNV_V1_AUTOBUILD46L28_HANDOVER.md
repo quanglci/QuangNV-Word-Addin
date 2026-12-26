@@ -1,0 +1,3 @@
+# V1 1.0.9 R46 AutoBuild46L28 TEST — 26/12/2026
+
+Exact L27 parent. All ten cover frames individually resizable in Word, eight groups and two single shapes. Bia 1 created from four cropped parts of the existing artwork, not an exact reproduction of the original group hierarchy; Bia 8 cropped picture. Native editable paragraphs remain separate, original-copy safety and small menu position unchanged. Static PASS: 94 inputs, 86 byte-identical, 5 embedded image roundtrips, retained build gates; Word Windows L28 runtime/EXE pending. Native checks for width/height, editable text, saved resize and body-shape name collision added. Source and detailed handover privately saved on Drive. Stable fallback Auto46K, V2/R47/OTA unchanged.
