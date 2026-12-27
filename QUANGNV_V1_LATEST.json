@@ -3,7 +3,7 @@
   "updated_date": "2026-12-27",
   "current_candidate": "R46-AutoBuild46L36",
   "version": "1.0.9",
-  "status": "source_saved_static_pass_native_pending",
+  "status": "native_preflight_blocked_existing_word_retry_same_L36",
   "stable_fallback": "R46-AutoBuild46L35",
   "handover": "QUANGNV_V1_AUTOBUILD46L36_HANDOVER.md",
   "v2_unchanged": true,
@@ -25,11 +25,17 @@
   "candidate_terms_revision": "1.3",
   "candidate_author_phone_removed": true,
   "candidate_exe_private": true,
-  "native_build_log_received": false,
+  "native_build_log_received": true,
   "release_pdf_url": "https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view",
   "release_pdf_sha256": "e17355c79fd10392cb349a1c9f9ef929b326c98d340823b92d991b67c17ffb1a",
   "release_terms_revision": "1.2",
   "release_acceptance": "owner_confirmed_used_ok_windows_2026-12-27",
   "release_native_log_received": false,
-  "candidate_pdf_sha256": "7e20330008ed5b6d296edaa3eff0865a26456439a8afbefa0c88cd7108c20145"
+  "candidate_pdf_sha256": "7e20330008ed5b6d296edaa3eff0865a26456439a8afbefa0c88cd7108c20145",
+  "native_build_last_stage": "CHECK_EXISTING_WORD",
+  "native_inputs_verified": 99,
+  "native_home_print_tests": "PASS",
+  "native_vba_compile": "NOT_RUN",
+  "native_candidate_exe_created": false,
+  "native_error_archive_sha256": "72f07f0cf1f000cdfc71467e5f7898f9a62875bd72e97fbe2f96e1500b97944c"
 }
