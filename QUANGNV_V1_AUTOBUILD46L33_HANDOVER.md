@@ -8,4 +8,8 @@ Nền nguyên gốc L32 SHA-256 486052fe1b229c93b02ac0a5e187012a9a1fc7c89e44f304
 
 ## Lưu trữ đã xác minh
 - SHA-256 nguồn đầy đủ L33: `60c01bcd3d908dcf0351075c85c99ab7ab5ddede7c87c72936981a35faf45de5`; Drive riêng, 46.055.310 byte, ZIP kiểm tra đạt.
-- [PDF cẩm nang L33](https://drive.google.com/file/d/14-i-0JGh_t6GErohPHrYazd6HqtIohYX/view) · [Thư mục chỉ PDF](https://drive.google.com/drive/folders/1GG16QmUKoF_VrWB7waSt7A5iyiT7H5-R) · [Thư mục chỉ EXE](https://drive.google.com/drive/folders/1g7cmMhXerWa927YK7Yf-PdktCAwKLsV1). Quyền công khai chưa xác minh; không đưa mã nguồn lên phân phối.
+- [PDF cẩm nang L33](https://drive.google.com/file/d/14-i-0JGh_t6GErohPHrYazd6HqtIohYX/view) · [Thư mục chỉ PDF](https://drive.google.com/drive/folders/1GG16QmUKoF_VrWB7waSt7A5iyiT7H5-R) · [Thư mục chỉ EXE](https://drive.google.com/drive/folders/1g7cmMhXerWa927YK7Yf-PdktCAwKLsV1). Quyền công khai đã xác minh ngày 27/12/2026 (xem cập nhật bên dưới); không đưa mã nguồn lên phân phối.
+
+## Cập nhật quyền phân phối 27/12/2026
+- Hai thư mục và PDF L33: `anyone/reader`, `allowFileDiscovery=false`. PDF mở bằng tài khoản khác, có nút tải xuống và thông báo Google Drive không yêu cầu đăng nhập. Thư mục EXE trống, chờ bản EXE nghiệm thu Windows.
+- Nguồn, Word gốc và kho lưu trữ riêng đã kiểm tra owner-only; không công khai bản TEST, dữ liệu góp ý; V2/R47/OTA không đổi.
