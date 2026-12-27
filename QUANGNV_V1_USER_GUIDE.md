@@ -1,3 +1,12 @@
+# Cẩm nang QuangNV Word Add-in V1 — L35 TEST, 27/12/2026
+
+- [PDF hướng dẫn L35 TEST](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view): 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài. Mở trực tiếp từ nút Cẩm nang, không qua trang giới thiệu. Cập nhật menu Mẫu văn bản, icon, nút Trộn văn bản Home, điều khoản 1.2 và chỉ giữ email tác giả. 14/22 trang giống từng pixel L34; 8 trang cập nhật đã kiểm tra bố cục LibreOffice.
+- PDF SHA-256 `8c6f8f80274a1fa69b90617f04bb42a755eb64e1c83652cbbf4f9b0daa00464d`. Đã xác minh quyền anyone-reader; Word gốc và kho nguồn riêng tư.
+- [QuangNV_Add-in_1.0.9_R46_L33.exe](https://drive.google.com/file/d/1whQfsm1tetYhfGi61l_NAVaw-mLcjsg9/view) vẫn là bản chính thức đã nghiệm thu, chỉ đổi tên metadata, không đổi nội dung/checksum/ID. L35 TEST chưa nghiệm thu Word Windows.
+- Các PDF/bộ cài lịch sử không bị ghi đè. Không thay đổi OTA, V2, R47.
+
+## Lịch sử cẩm nang
+
 # Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L34 TEST, 27/12/2026
 
 - [PDF hướng dẫn L34 TEST](https://drive.google.com/file/d/1wtBhCTPXeMCuYydhSftt2qy-YkX2I3UI/view): 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài. Cập nhật nhóm Thiết lập văn bản và Hỗ trợ người dùng (gồm Cập nhật phần mềm). 15/22 trang render giống L33, 7 trang kiểm tra bố cục LibreOffice.
