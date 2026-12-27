@@ -1,4 +1,6 @@
-# V1 1.0.9 R46 AutoBuild46L33 TEST — 27/12/2026
+# V1 1.0.9 R46 AutoBuild46L33 — nghiệm thu chủ dự án, phát hành 27/12/2026
+
+Các ghi nhận ở phần dưới trước mục Phát hành là tình trạng lúc đóng gói TEST.
 Nền nguyên gốc L32 SHA-256 486052fe1b229c93b02ac0a5e187012a9a1fc7c89e44f3047f74617c35cac7bd.
 - Theo yêu cầu phân phối: trang Cẩm nang chỉ có liên kết PDF L33 và thư mục PDF mới nhất; không có link Word. Bản Word gốc lưu riêng. Trang Tải phần mềm chỉ có liên kết thư mục bộ cài EXE, không link PDF thông báo/cẩm nang/ZIP. Nội dung trạng thái/hướng dẫn hiển thị nội bộ, không có tải ngoài EXE.
 - Thư mục cẩm nang chỉ có PDF L32 (để giữ link cũ) và L33; tệp L33 đã đối chiếu SHA-256. Các bản Word/phân phối cũ và thông báo PDF ở thư mục tải đã chuyển đến kho riêng, không xóa. Thư mục bộ cài EXE hiện trống vì chưa nhận EXE đã nghiệm thu.
@@ -13,3 +15,8 @@ Nền nguyên gốc L32 SHA-256 486052fe1b229c93b02ac0a5e187012a9a1fc7c89e44f304
 ## Cập nhật quyền phân phối 27/12/2026
 - Hai thư mục và PDF L33: `anyone/reader`, `allowFileDiscovery=false`. PDF mở bằng tài khoản khác, có nút tải xuống và thông báo Google Drive không yêu cầu đăng nhập. Thư mục EXE trống, chờ bản EXE nghiệm thu Windows.
 - Nguồn, Word gốc và kho lưu trữ riêng đã kiểm tra owner-only; không công khai bản TEST, dữ liệu góp ý; V2/R47/OTA không đổi.
+
+## Phát hành chính thức theo xác nhận của chủ dự án — 27/12/2026
+- Chủ dự án xác nhận đã cài đặt, kiểm thử và nghiệm thu L33 trên Windows, đồng ý phát hành file EXE. Không có log GUI_LAI để kiểm tra độc lập; ghi nhận nghiệm thu do chủ dự án xác nhận.
+- [QuangNV_Add-in_Setup_1.0.9_R46_AutoBuild46L33.exe](https://drive.google.com/file/d/1whQfsm1tetYhfGi61l_NAVaw-mLcjsg9/view?usp=drivesdk), 72.752.640 byte, SHA-256 `3f0b9f836376e96cc449d85049fe001524f09e238f0b7890bf7413219f1b74ea`. Bản gốc TEST lưu riêng, bản công khai chỉ đổi tên bỏ hậu tố TEST, binary và nhãn nội bộ giữ nguyên.
+- Thư mục tải công khai chỉ chứa EXE trên; quyền anyone/reader, không cho chỉnh sửa; xác minh can_download=true. Cẩm nang PDF, Forms, mã nguồn đã lưu giữ nguyên. Không thay V2/R47/OTA hoặc dùng GPT Library.
