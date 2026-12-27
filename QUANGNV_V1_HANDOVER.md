@@ -4,7 +4,7 @@
 
 **Bản chính thức: L35, chủ dự án xác nhận sử dụng ổn định Windows.** [Tải EXE L35](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L35](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view). L33 đã về kho riêng, L35 không đổi nội dung EXE khi công bố.
 
-**Cẩm nang cập nhật chuyên sâu 27/12/2026:** 28 trang, 20 chương; chương 04 chuẩn hóa (trang 6–9), chương 08 soát lỗi AI (trang 13–16). PDF L35 và L36 TEST đã cập nhật đúng liên kết cũ; Word và các bản PDF cũ lưu riêng. Không sửa mã nguồn hoặc EXE, trạng thái nghiệm thu không đổi.
+**Cẩm nang toàn diện 27/12/2026:** 66 trang, 20 chương, 3 trang phụ lục tra cứu; 113 vị trí nút có hành động và 1 dòng phiên bản đã đối chiếu với Ribbon L35/L36, chi tiết từng tùy chọn và tính năng nhỏ. Chương chuẩn hóa trang 16–19, AI trang 29–33. Hai PDF cập nhật đúng ID cũ, SHA-256 và quyền anyone-reader xác minh; Word và PDF trước đó lưu riêng. Không thay đổi mã nguồn/EXE, trạng thái nghiệm thu giữ nguyên.
 
 ## Hồ sơ hiện hành
 - [Checkpoint L36 TEST](QUANGNV_V1_AUTOBUILD46L36_HANDOVER.md)
