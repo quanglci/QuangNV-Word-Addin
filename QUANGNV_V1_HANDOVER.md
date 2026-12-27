@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L31 TEST
+
+**Ứng viên hiện hành: AutoBuild46L31 TEST (27/12/2026).** Nền đúng L30. Google Forms đã xuất bản trên tài khoản tác giả và gửi thử thành công vào bảng Sheets riêng; bốn nút hỗ trợ, cẩm nang Word/PDF 22 trang, điều khoản 1.1 và liên kết tải đã đồng bộ. 96/96 đầu vào đúng SHA, 89/96 byte-identical, bảy kiểm tra tham chiếu đạt; gói nguồn đầy đủ đã lưu và xác minh SHA-256 Drive riêng. Chưa nghiệm thu Windows/EXE; quyền công khai thư mục phân phối còn chờ bật. Auto46K, V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L31 TEST](QUANGNV_V1_AUTOBUILD46L31_HANDOVER.md)
+- [Checkpoint Auto46L30 TEST](QUANGNV_V1_AUTOBUILD46L30_HANDOVER.md)
+- [Cẩm nang sử dụng](QUANGNV_V1_USER_GUIDE.md) · [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L30 TEST
 
 **Ứng viên hiện hành: AutoBuild46L30 TEST (27/12/2026).** Nền đúng L29. Thêm bốn nút Hỗ trợ người dùng và điều khoản bắt buộc trước cài đặt. 96/96 tệp static PASS; bảy kiểm tra tham chiếu đạt; nguồn đầy đủ và cẩm nang Word/PDF 20 trang đã lưu và đối chiếu SHA-256 trên Drive riêng. Chưa nghiệm thu Windows; thư mục phân phối chưa đưa bản TEST hoặc nguồn lên. Giữ mốc Auto46K, V2/R47/OTA không đổi.
