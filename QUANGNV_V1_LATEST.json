@@ -1,18 +1,19 @@
 {
   "project": "QuangNV Word V1",
   "updated_date": "2026-12-27",
-  "current_candidate": "R46-AutoBuild46L30",
+  "current_candidate": "R46-AutoBuild46L31",
   "version": "1.0.9",
   "status": "source_saved_static_pass_native_pending",
   "stable_fallback": "R46-AutoBuild46K",
-  "handover": "QUANGNV_V1_AUTOBUILD46L30_HANDOVER.md",
+  "handover": "QUANGNV_V1_AUTOBUILD46L31_HANDOVER.md",
   "v2_unchanged": true,
   "r47_unchanged": true,
   "ota_unchanged": true,
-  "source_sha256": "c51b96a7b61a36f3d4b746d9b34f55fa142c62ff3fe991441cdd9d28734743e2",
+  "source_sha256": "dc72d7d04efc58289e49c337aaeed1bb482ea0912ffd1b2ec4ab6e209c006c3e",
   "user_guide": "QUANGNV_V1_USER_GUIDE.md",
-  "distribution_status": "manual_copies_saved_public_permission_pending_native_acceptance",
-  "feedback_status": "google_forms_owner_confirmed_responder_url_pending_no_L31_yet",
+  "distribution_status": "manual_L31_copies_verified_private_permissions_pending_native_acceptance",
+  "feedback_status": "google_forms_published_and_synthetic_submit_to_private_sheet_verified",
   "user_guide_pages": 22,
-  "user_guide_chapters": 20
+  "user_guide_chapters": 20,
+  "feedback_responder_url": "https://docs.google.com/forms/d/e/1FAIpQLSdqk6dZ6dWAMGTZ4s_6NNcI3fdeIYIZsBTZ9L8NL_OHQaGkUg/viewform"
 }
