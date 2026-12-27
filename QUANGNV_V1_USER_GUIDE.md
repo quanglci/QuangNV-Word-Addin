@@ -1,3 +1,16 @@
+# Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L31 TEST, 27/12/2026
+
+**Bản hiện hành:** `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L31.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L31.pdf`.
+
+- 22 trang A4, 20 chương, 40 liên kết mục lục; chương 18 có liên kết Google Forms đã hoạt động, chương 19 hướng dẫn Word/PDF và tải, chương 20 đủ điều khoản 1.1. PDF 3 liên kết ngoài, trang 4–18 giữ nội dung, đã kiểm tra render. Không phải nghiệm thu Word trên Windows.
+- DOCX SHA-256 `e9be1c6edcf720db541a9170e0a0cad6c50fc11b8ca0f3323564f18811c03fd0`; PDF SHA-256 `cb50fbbfa19fcb3012413b947290db0ec65659038ac5fca1a91b5a9e234d30cf`. Bản sao phân phối khớp.
+- [Biểu mẫu góp ý cho người dùng](https://docs.google.com/forms/d/e/1FAIpQLSdqk6dZ6dWAMGTZ4s_6NNcI3fdeIYIZsBTZ9L8NL_OHQaGkUg/viewform): xuất bản, không thu email tự động, kiểm thử gửi và lưu Sheets riêng thành công; không chia sẻ bảng phản hồi.
+- [Thư mục cẩm nang](https://drive.google.com/drive/folders/1GG16QmUKoF_VrWB7waSt7A5iyiT7H5-R) và [thư mục tải phần mềm](https://drive.google.com/drive/folders/1g7cmMhXerWa927YK7Yf-PdktCAwKLsV1): đã đặt bản Word/PDF và thông báo L31, vẫn cần bật quyền Người xem – Bất kỳ ai có đường liên kết trên thư mục phân phối. Chưa công bố EXE L31; không công khai mã nguồn hoặc bản TEST.
+- Thông báo PDF SHA-256 `1e3a2a6ab1764fbefe88d3bf3c8deed70d775451225d6dac2a9b2222e74cfec9`.
+- V2/R47/OTA giữ nguyên. Không lưu GPT Library.
+
+## Lịch sử cẩm nang — các bản lưu trước
+
 # Cẩm nang QuangNV Word Add-in V1 — hỗ trợ người dùng, 27/12/2026
 
 **Bản mới nhất (cập nhật tài liệu, không nâng mã nguồn):** `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_Ho_tro_nguoi_dung.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_Ho_tro_nguoi_dung.pdf`.
