@@ -1,3 +1,11 @@
+# Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L34 TEST, 27/12/2026
+
+- [PDF hướng dẫn L34 TEST](https://drive.google.com/file/d/1wtBhCTPXeMCuYydhSftt2qy-YkX2I3UI/view): 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài. Cập nhật nhóm Thiết lập văn bản và Hỗ trợ người dùng (gồm Cập nhật phần mềm). 15/22 trang render giống L33, 7 trang kiểm tra bố cục LibreOffice.
+- Word gốc và PDF lưu kho riêng. Bản sao PDF TEST công khai chỉ đọc/tải, SHA-256 `67db2c63eb30e18524748baa36edba51dda0704df97269461f30aa8fd2f08a6f`; không công bố Word hoặc nguồn.
+- Bản phần mềm công khai vẫn là [EXE L33 đã nghiệm thu](https://drive.google.com/file/d/1whQfsm1tetYhfGi61l_NAVaw-mLcjsg9/view). L34 TEST chờ nghiệm thu Word Windows; không thay đổi OTA/V2/R47.
+
+## Lịch sử cẩm nang
+
 # Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L33 TEST, 27/12/2026
 
 - [PDF cẩm nang L33](https://drive.google.com/file/d/14-i-0JGh_t6GErohPHrYazd6HqtIohYX/view) · [Thư mục chỉ PDF](https://drive.google.com/drive/folders/1GG16QmUKoF_VrWB7waSt7A5iyiT7H5-R). Bản Word chỉ lưu riêng, không cung cấp người dùng.
