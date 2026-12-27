@@ -9,3 +9,8 @@
 - V2/R47/OTA giữ nguyên. Không lưu GPT Library.
 
 [Checkpoint L35 đã nghiệm thu](QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md) · [Cẩm nang](QUANGNV_V1_USER_GUIDE.md) · [Mốc mới nhất](QUANGNV_V1_LATEST.json).
+
+## Nhật ký Windows lần 1 — 27/12/2026
+- Nhận gói `LOI_R46_Auto46L36.zip`, SHA-256 `72f07f0cf1f000cdfc71467e5f7898f9a62875bd72e97fbe2f96e1500b97944c`. Đối chiếu 99/99 hash trong Inputs.txt khớp manifest L36; native Home, kiểm thử in, Canon readback PASS. Cảnh báo CS0618 không phải nguyên nhân chặn.
+- Dừng trước CREATE_WORD ở CHECK_EXISTING_WORD: `Save your work and close all Word windows before running this tool.` Build.vbs phát hiện Word.Application đang chạy. Đây là cổng bảo vệ tài liệu đang mở; không phải bằng chứng lỗi biên dịch điều khoản 1.3. Chưa chạy biên dịch VBA mới và chưa tạo EXE L36.
+- Xử lý: lưu tất cả tài liệu Word/Excel, đóng hoàn toàn Word/Excel (nếu Word chạy nền, khởi động lại Windows sau khi lưu), chạy lại TAO_EXE.cmd từ gói L36 hiện có. Không sửa nguồn, không bỏ cổng bảo vệ, không tăng phiên bản. L35 chính thức giữ nguyên.
