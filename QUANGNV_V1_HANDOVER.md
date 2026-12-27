@@ -1,3 +1,13 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L30 TEST
+
+**Ứng viên hiện hành: AutoBuild46L30 TEST (27/12/2026).** Nền đúng L29. Thêm bốn nút Hỗ trợ người dùng và điều khoản bắt buộc trước cài đặt. 96/96 tệp static PASS; bảy kiểm tra tham chiếu đạt; nguồn đầy đủ và cẩm nang Word/PDF 20 trang đã lưu và đối chiếu SHA-256 trên Drive riêng. Chưa nghiệm thu Windows; thư mục phân phối chưa đưa bản TEST hoặc nguồn lên. Giữ mốc Auto46K, V2/R47/OTA không đổi.
+
+- [Checkpoint Auto46L30 TEST](QUANGNV_V1_AUTOBUILD46L30_HANDOVER.md)
+- [Checkpoint Auto46L29 TEST](QUANGNV_V1_AUTOBUILD46L29_HANDOVER.md)
+- [Cẩm nang sử dụng](QUANGNV_V1_USER_GUIDE.md) · [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Quy tắc V1](QUANGNV_V1_RULES.md)
+
+## Lịch sử — các checkpoint bên dưới không phải ứng viên hiện hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 AutoBuild46L29 TEST
 
 **Ứng viên hiện hành: AutoBuild46L29 TEST (26/12/2026).** Native L28 biên dịch VBA và in PASS, thất bại neo Bìa 1. L29 sửa vị trí neo vào trang bìa, giữ khung kéo được và mọi cổng kiểm thử. 94/94 đầu vào static PASS, Word native/EXE L29 chưa nghiệm thu. Mốc Auto46K, V2/R47/OTA không đổi.
