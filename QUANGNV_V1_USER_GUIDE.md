@@ -1,9 +1,7 @@
-# Cẩm nang QuangNV Word Add-in V1 — L35 TEST, 27/12/2026
+# Cẩm nang QuangNV Word Add-in V1 — L35 đã nghiệm thu, 27/12/2026
 
-- [PDF hướng dẫn L35 TEST](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view): 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài. Mở trực tiếp từ nút Cẩm nang, không qua trang giới thiệu. Cập nhật menu Mẫu văn bản, icon, nút Trộn văn bản Home, điều khoản 1.2 và chỉ giữ email tác giả. 14/22 trang giống từng pixel L34; 8 trang cập nhật đã kiểm tra bố cục LibreOffice.
-- PDF SHA-256 `8c6f8f80274a1fa69b90617f04bb42a755eb64e1c83652cbbf4f9b0daa00464d`. Đã xác minh quyền anyone-reader; Word gốc và kho nguồn riêng tư.
-- [QuangNV_Add-in_1.0.9_R46_L33.exe](https://drive.google.com/file/d/1whQfsm1tetYhfGi61l_NAVaw-mLcjsg9/view) vẫn là bản chính thức đã nghiệm thu, chỉ đổi tên metadata, không đổi nội dung/checksum/ID. L35 TEST chưa nghiệm thu Word Windows.
-- Các PDF/bộ cài lịch sử không bị ghi đè. Không thay đổi OTA, V2, R47.
+- [PDF L35 chính thức](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view): 22 trang, 20 chương, 43 liên kết. Đổi trạng thái và tên EXE sau xác nhận của chủ dự án; giữ nguyên ID PDF, 18/22 trang pixel-identical, 4 trang cập nhật đã kiểm tra LibreOffice. SHA-256 `e17355c79fd10392cb349a1c9f9ef929b326c98d340823b92d991b67c17ffb1a`.
+- [QuangNV_Add-in_1.0.9_R46_L35.exe](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) chính thức, quyền anyone-reader; L33 chuyển kho riêng. Word gốc cùng PDF TEST và bản chính thức lưu riêng. Không công khai ZIP hoặc Word. Không sửa V2/R47/OTA.
 
 ## Lịch sử cẩm nang
 
