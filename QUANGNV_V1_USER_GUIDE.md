@@ -1,3 +1,17 @@
+# Cẩm nang QuangNV Word Add-in V1 — hỗ trợ người dùng, 27/12/2026
+
+**Bản mới nhất (cập nhật tài liệu, không nâng mã nguồn):** `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_Ho_tro_nguoi_dung.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_Ho_tro_nguoi_dung.pdf`.
+
+- 22 trang A4, 20 chương, giữ thiết kế cũ; mở rộng chương 18 Góp ý và báo lỗi, chương 19 Cẩm nang sử dụng và tải phần mềm, chương 20 Điều khoản sử dụng và liên hệ; đủ toàn văn điều khoản L30.
+- Mục lục 40 liên kết đến đúng 20 chương; PDF có hai liên kết thư mục. Kiểm tra bố cục LibreOffice và PDF; trang 4–18 trùng hình ảnh bản trước. Không phải nghiệm thu Word Windows L30.
+- DOCX SHA-256 `5ba0d4be75f0041c5c9c8ffefed7ece006ad6eb6d7b73e052f60baf31329cb56`; PDF SHA-256 `06cf19daa32030db4b942c6c683302a2f049cc87dc55dd4c1d415ace308e7595`. Cả bản lưu trữ riêng và bản sao trong thư mục phân phối khớp SHA-256.
+- Chủ dự án đã chấp thuận công khai cẩm nang cho bất kỳ ai có đường dẫn. Đã sao chép Word/PDF vào thư mục phân phối cẩm nang. Quyền hiện tại vẫn riêng tư, chờ bật Người xem – Bất kỳ ai có đường liên kết trên thư mục cẩm nang; không chia sẻ kho nguồn.
+- Đã đặt `QuangNV_Thong_tin_tai_phan_mem.pdf` vào thư mục tải chính thức (SHA-256 `443583b87e060ee40a93a63165167344d994d55d40780f3b578c8ff0313e7234`). Chưa đưa EXE TEST/mã nguồn/log vào thư mục này, chưa xác nhận L30.
+- Góp ý qua Google Forms: chủ dự án chọn tài khoản tác giả làm chủ biểu mẫu; chưa được cấp quyền đăng nhập, chưa có URL gửi phản hồi thực. Cẩm nang phân biệt quy trình dự kiến và hành vi L30 hiện tại; L31 chỉ bắt đầu tích hợp khi có đường dẫn Google Forms dành cho người trả lời. Khi đó đồng bộ điều khoản, cẩm nang và kiểm thử Windows.
+- Mã nguồn L30, mốc Auto46K, V2, R47, OTA giữ nguyên. Không lưu GPT Library.
+
+## Lịch sử cẩm nang
+
 # Cẩm nang sử dụng QuangNV Word Add-in V1 — bản cập nhật 27/12/2026
 
 - Bản hiện hành tham chiếu AutoBuild46L30 TEST: `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L30.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L30.pdf`.
