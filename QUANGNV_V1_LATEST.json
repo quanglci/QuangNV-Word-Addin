@@ -3,7 +3,7 @@
   "updated_date": "2026-12-27",
   "current_candidate": "R46-AutoBuild46L35",
   "version": "1.0.9",
-  "status": "source_saved_static_pass_native_pending",
+  "status": "test_exe_received_binary_structure_verified_live_windows_acceptance_pending",
   "stable_fallback": "R46-AutoBuild46L33",
   "handover": "QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md",
   "v2_unchanged": true,
@@ -23,5 +23,9 @@
   "candidate_exe_name": "QuangNV_Add-in_1.0.9_R46_L35_TEST.exe",
   "candidate_pdf_url": "https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view",
   "candidate_terms_revision": "1.2",
-  "candidate_author_phone_removed": true
+  "candidate_author_phone_removed": true,
+  "candidate_exe_sha256": "05cca7a44065544ded13298a6f60183d04a3f094c913fff44ff906c0d71f66d0",
+  "candidate_exe_size": 72755712,
+  "candidate_exe_private": true,
+  "native_build_log_received": false
 }
