@@ -1,9 +1,12 @@
 # QuangNV Word Add-in V1 — 1.0.9 R46
 
-**Mốc làm tiếp: L35 TEST (27/12/2026).** Kế thừa chính xác L34 TEST, phạm vi chỉnh giao diện Ribbon, nút Home, cẩm nang trực tiếp và thông tin liên hệ. 99/99 đầu vào kiểm SHA-256, static và 7 kiểm thử tham chiếu PASS; chưa nghiệm thu thực tế Microsoft Word/Windows L35. Bản chính thức đang phát hành vẫn là L33 đã nghiệm thu Windows, chỉ đổi tên file EXE, không đổi nội dung.
+**Mốc làm tiếp: L36 TEST (27/12/2026).** Kế thừa đúng L35, chỉ sửa điều khoản 1.3 về trách nhiệm dữ liệu và tính chất phần mềm hỗ trợ. 99/99 đầu vào, 7 bộ tham chiếu PASS; native L36 chưa nghiệm thu.
+
+**Bản chính thức: L35, chủ dự án xác nhận sử dụng ổn định Windows.** [Tải EXE L35](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L35](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view). L33 đã về kho riêng, L35 không đổi nội dung EXE khi công bố.
 
 ## Hồ sơ hiện hành
-- [Checkpoint L35 TEST](QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md)
+- [Checkpoint L36 TEST](QUANGNV_V1_AUTOBUILD46L36_HANDOVER.md)
+- [Checkpoint L35 đã nghiệm thu](QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md)
 - [Mốc mới nhất và SHA-256](QUANGNV_V1_LATEST.json)
 - [Cẩm nang sử dụng](QUANGNV_V1_USER_GUIDE.md)
 - [Quy tắc phát triển V1](QUANGNV_V1_RULES.md)
