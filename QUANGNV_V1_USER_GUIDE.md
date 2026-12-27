@@ -1,3 +1,12 @@
+# Cẩm nang sử dụng QuangNV Word Add-in V1 — bản cập nhật 27/12/2026
+
+- Bản hiện hành tham chiếu AutoBuild46L30 TEST: `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L30.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L30.pdf`.
+- 20 trang A4, 18 chương, giữ bìa và 17 chương trước, bổ sung mục lục và chương 18 về Hỗ trợ người dùng và điều khoản; cập nhật trình tự cài đặt bắt buộc, tác giả và liên hệ.
+- DOCX SHA-256 `5a7dddab2ef1dfec85855fd91c97dabad4ab55823c4572fb76e6710b82935928`; PDF SHA-256 `cb64db0993fadde619dbec1047096b0f09bc9a198cee282b6a765045c8daba04`. Đã lưu kho Drive riêng và xác minh SHA-256. Render 20 trang, kiểm tra bố cục các trang sửa và bổ sung.
+- Chưa nghiệm thu L30 Windows; chưa đưa cẩm nang ra thư mục phân phối vì cần phê duyệt rõ đối tượng truy cập. Không công khai liên kết kho riêng.
+
+## Lịch sử các bản cẩm nang trước
+
 # Hướng dẫn sử dụng QuangNV Word Add-in V1
 
 - Ngày soạn: 26/12/2026.
