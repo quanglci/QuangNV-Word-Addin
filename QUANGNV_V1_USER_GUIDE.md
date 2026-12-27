@@ -1,3 +1,10 @@
+# Cẩm nang QuangNV Word Add-in V1 — L36 TEST (27/12/2026)
+
+- [PDF hướng dẫn L36 TEST](https://drive.google.com/file/d/1Kp7_j2G9RVkf_ZlcwbH0C5tk2AHrz5fV/view): 22 trang, 43 liên kết; điều khoản 1.3 về dữ liệu và phần mềm chỉ hỗ trợ, cập nhật 3 trang và 19 trang không đổi pixel so với bản L35 chính thức. SHA-256 `7e20330008ed5b6d296edaa3eff0865a26456439a8afbefa0c88cd7108c20145`. Word gốc lưu riêng, PDF TEST anyone-reader.
+- L36 chưa nghiệm thu Windows; người dùng tiếp tục dùng EXE và PDF L35 chính thức. Mã nguồn, Word và bản đóng gói TEST không công khai.
+
+## Cẩm nang bản chính thức
+
 # Cẩm nang QuangNV Word Add-in V1 — L35 đã nghiệm thu, 27/12/2026
 
 - [PDF L35 chính thức](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view): 22 trang, 20 chương, 43 liên kết. Đổi trạng thái và tên EXE sau xác nhận của chủ dự án; giữ nguyên ID PDF, 18/22 trang pixel-identical, 4 trang cập nhật đã kiểm tra LibreOffice. SHA-256 `e17355c79fd10392cb349a1c9f9ef929b326c98d340823b92d991b67c17ffb1a`.
