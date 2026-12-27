@@ -1,3 +1,41 @@
+# Cẩm nang toàn diện QuangNV Word Add-in V1 — 27/12/2026
+
+**Cập nhật tài liệu, không thay đổi phần mềm.** Cả L35 chính thức và L36 TEST: 66 trang, 20 chương, phụ lục 3 trang tra cứu từng nút. Đối chiếu mã nguồn L35 và L36: Home và tab Thể thức Văn bản, 113 vị trí có hành động (108 tổ hợp callback/nút riêng, gồm các vị trí trùng và 9 mục đơn vị có nhãn động), cộng dòng phiên bản. Các mục nhỏ, tùy chọn hộp thoại, 38 mẫu văn bản, 7 chỉ dấu, 5 lệnh ngắt/xóa ngắt, 10 mẫu bìa, 9 loại QR, 8 mẫu trộn và trường Excel được giải thích riêng; 20 thông số thể thức hành chính, 9 thông số Đảng, 7 trường đơn vị; tiếp tục hướng dẫn chuyên sâu chuẩn hóa và soát lỗi AI. Nội dung phần mềm không thay đổi.
+
+- **[PDF L35 chính thức — cẩm nang toàn diện](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view)** SHA-256 `8810bb530d8c59b90e2e475c46442e0485478979c2818b526d7e3ae99c5c3e36`; điều khoản 1.2.
+- **[PDF L36 TEST — cẩm nang toàn diện](https://drive.google.com/file/d/1Kp7_j2G9RVkf_ZlcwbH0C5tk2AHrz5fV/view)** SHA-256 `fc9a886ff9c57f5323fd2467c555d32607a55fd1576f6ee272f44c59aa344b7f`; điều khoản 1.3. Chưa nghiệm thu Windows; chỉ L35 được phát hành EXE.
+- Mục lục 42 liên kết và phụ lục 48 vùng liên kết nội bộ (39 dòng tra cứu, nhiều vùng do xuống dòng), 3 liên kết ngoài. Render bằng LibreOffice, kiểm tra bố cục 66 trang và các trang khác nhau giữa hai bản; kiểm tra số trang, đích liên kết, SHA-256, nội dung khớp nhãn Ribbon. Không thay thế nghiệm thu Word trên Windows.
+- Nội dung PDF thay trực tiếp đúng ID cũ; xác minh quyền anyone-reader và SHA-256 Drive. Tất cả DOCX/PDF hiện tại và bản chuyên sâu cũ lưu riêng, Word không công khai; không GPT Library. EXE chính thức và các ZIP nguồn L35/L36 giữ nguyên SHA-256; không đổi V2/R47/OTA.
+
+## Tra cứu chương
+| Chương | Trang |
+|---|---:|
+| 01. Cài đặt, khởi động, giao diện | 3–5 |
+| 02. Loại văn bản, quản lý đơn vị, tùy chọn thể thức | 6–10 |
+| 03. Mẫu và thành phần thể thức | 11–15 |
+| 04. Chuẩn hóa thể thức | 16–19 |
+| 05. Số trang, chỉ dấu, ngắt trang, hướng trang | 20–23 |
+| 06. In thông minh | 24–26 |
+| 07. In hai mặt nhiều bản | 27–28 |
+| 08. Soát lỗi AI | 29–33 |
+| 09. QR tiêu chuẩn | 34–36 |
+| 10. Tùy chỉnh QR, QR ngân hàng | 37–39 |
+| 11. Số tiền bằng chữ, ký tự và làm sạch | 40–44 |
+| 12. Mẫu bìa, sửa khung | 45–46 |
+| 13. Trộn văn bản mẫu tích hợp | 47–50 |
+| 14. Giấy thôi trả lương | 51–53 |
+| 15. Tự tạo mẫu trộn | 54–55 |
+| 16. Xuất kết quả, xử lý thiếu dữ liệu | 56–57 |
+| 17. Thiết lập, cập nhật, khắc phục lỗi | 58–59 |
+| 18. Góp ý, báo lỗi | 60–61 |
+| 19. Cẩm nang, tải phần mềm | 62 |
+| 20. Điều khoản sử dụng | 63 |
+| Phụ lục tra cứu từng nút | 64–66 |
+
+## Lịch sử cẩm nang trước bản toàn diện
+
+**Lưu ý:** Các tham chiếu trang và SHA-256 bên dưới là lịch sử; các liên kết PDF chính L35/L36 hiện mở bản mới 66 trang. Bản cũ giữ trong kho riêng.
+
 # Cẩm nang chuyên sâu QuangNV Word Add-in V1 — 27/12/2026
 
 **Bản cập nhật tài liệu, không thay đổi phần mềm.** Cả L35 chính thức và L36 TEST: 28 trang, 20 chương, 43 liên kết (40 mục lục, 3 liên kết ngoài). Chương 04 (trang 6–9): phạm vi chuẩn hóa, quy trình, ví dụ trước–sau, tài liệu đặc thù, kiểm tra an toàn. Chương 08 (trang 13–16): Offline, Online, Soát chuyên sâu, Sửa lỗi, cấu hình API, ví dụ từ điển, ba màu, xử lý lỗi và bảo mật. Giữ nguyên 19 trang nội dung còn lại (so sánh pixel bỏ chân trang đánh số), mục lục đã kiểm tra đúng đích. Render bằng LibreOffice; không phải nghiệm thu Word Windows mới.
@@ -8,7 +46,7 @@
 
 ## Lịch sử các bản cẩm nang trước khi cập nhật chuyên sâu
 
-Các số trang và SHA-256 bên dưới thuộc các bản cũ đã lưu riêng; hai liên kết PDF L35/L36 hiện trỏ đến cẩm nang 28 trang bên trên.
+Các số trang và SHA-256 bên dưới thuộc các bản cũ đã lưu riêng; hai liên kết PDF L35/L36 tại thời điểm đó trỏ đến cẩm nang 28 trang; hiện trỏ đến bản toàn diện 66 trang.
 
 # Cẩm nang QuangNV Word Add-in V1 — L36 TEST (27/12/2026)
 
