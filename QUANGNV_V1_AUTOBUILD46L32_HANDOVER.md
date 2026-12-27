@@ -1,0 +1,9 @@
+# V1 1.0.9 R46 AutoBuild46L32 TEST — 27/12/2026
+Nền nguyên gốc L31 TEST SHA-256 dc72d7d04efc58289e49c337aaeed1bb482ea0912ffd1b2ec4ab6e209c006c3e. Ảnh người dùng gửi cho thấy hộp điều khoản 1.1 đang có dòng liên hệ lặp bên dưới, chưa xác nhận toàn bộ Windows L31.
+- Theo yêu cầu: bỏ LinkLabel “Liên hệ: quangsapa@gmail.com | 0983 186 232” phía dưới nội dung điều khoản của bộ cài, xóa handler mailto. Layout 3 hàng thay 4; khung nội dung dùng không gian được giải phóng. Giữ nguyên tên tác giả, số điện thoại và email ở nội dung chính đã thống nhất trước.
+- Đổi dòng bản quyền thành “© 2026 QuangNV. Bảo lưu quyền tác giả.”. Đồng bộ điều khoản TXT, C#, trang điều khoản VBA, cẩm nang Word/PDF. Giữ điều khoản 1.1 và đủ 10 mục; không đổi nội dung các điều khoản khác. Trang điều khoản trong Word cũng bỏ liên kết email lặp cuối trang; các trang hỗ trợ khác giữ thông tin tác giả.
+- Google Forms thật đã xuất bản ở L31, URL và cơ chế mở giữ nguyên. Cẩm nang L32 22 trang/20 chương, 40 liên kết mục lục; thay đổi đúng 4 trang (bìa, lưu ý, chương 19/20); 18 trang còn lại render pixel-identical. Liên kết cẩm nang Word/PDF và thông báo L32 cập nhật; hai thư mục phân phối vẫn riêng tư và chưa có EXE đã nghiệm thu.
+- Nền chính xác, 96/96 đầu vào SHA, 89/96 byte-identical, Ribbon và mọi VBA không phải QNV46_Support giữ nguyên. 7 bài tham chiếu tĩnh/mô hình PASS; mọi cổng native cũ giữ nguyên, thêm assert 3 hàng và bản quyền. Cần build/kiểm tra thực tế Windows L32: từ chối, đóng, đồng ý, khung nội dung, 4 nút, hồi quy. Không coi là nghiệm thu; giữ fallback Auto46K; không đổi V2/R47/OTA, không GPT Library.
+
+
+Mã nguồn đầy đủ `QuangNV_L32_TEST.zip` (45.514.326 byte), SHA-256 `486052fe1b229c93b02ac0a5e187012a9a1fc7c89e44f3047f74617c35cac7bd`, lưu kho Drive riêng và đối chiếu khớp. Không công khai kho nguồn. Cẩm nang và thông báo L32 đã lưu riêng và sao phân phối, xác minh SHA. Chạy `TAO_EXE.cmd`; gửi `GUI_LAI_R46_Auto46L32.zip` hoặc `LOI_R46_Auto46L32.zip`.
