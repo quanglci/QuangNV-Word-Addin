@@ -1,3 +1,15 @@
+# Cẩm nang chuyên sâu QuangNV Word Add-in V1 — 27/12/2026
+
+**Bản cập nhật tài liệu, không thay đổi phần mềm.** Cả L35 chính thức và L36 TEST: 28 trang, 20 chương, 43 liên kết (40 mục lục, 3 liên kết ngoài). Chương 04 (trang 6–9): phạm vi chuẩn hóa, quy trình, ví dụ trước–sau, tài liệu đặc thù, kiểm tra an toàn. Chương 08 (trang 13–16): Offline, Online, Soát chuyên sâu, Sửa lỗi, cấu hình API, ví dụ từ điển, ba màu, xử lý lỗi và bảo mật. Giữ nguyên 19 trang nội dung còn lại (so sánh pixel bỏ chân trang đánh số), mục lục đã kiểm tra đúng đích. Render bằng LibreOffice; không phải nghiệm thu Word Windows mới.
+
+- **[PDF L35 chính thức – cẩm nang chuyên sâu](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view)** SHA-256 `06963594fda7bd90fe6c057608a948f874d1ea580f45b74c477b251147ccc772`, điều khoản 1.2.
+- **[PDF L36 TEST – cẩm nang chuyên sâu](https://drive.google.com/file/d/1Kp7_j2G9RVkf_ZlcwbH0C5tk2AHrz5fV/view)** SHA-256 `75c74fd155338abf91d02650cd08cf2291283702f590be902e6c11b0888104ce`, điều khoản 1.3. L36 chưa nghiệm thu Windows.
+- Hai PDF thay nội dung đúng ID cũ, quyền anyone-reader đã xác minh SHA-256. Bản Word và PDF chuyên sâu, cùng bản cũ, lưu kho riêng Drive. Không lưu GPT Library. EXE L35, ZIP nguồn L36, V2/R47/OTA không đổi.
+
+## Lịch sử các bản cẩm nang trước khi cập nhật chuyên sâu
+
+Các số trang và SHA-256 bên dưới thuộc các bản cũ đã lưu riêng; hai liên kết PDF L35/L36 hiện trỏ đến cẩm nang 28 trang bên trên.
+
 # Cẩm nang QuangNV Word Add-in V1 — L36 TEST (27/12/2026)
 
 - [PDF hướng dẫn L36 TEST](https://drive.google.com/file/d/1Kp7_j2G9RVkf_ZlcwbH0C5tk2AHrz5fV/view): 22 trang, 43 liên kết; điều khoản 1.3 về dữ liệu và phần mềm chỉ hỗ trợ, cập nhật 3 trang và 19 trang không đổi pixel so với bản L35 chính thức. SHA-256 `7e20330008ed5b6d296edaa3eff0865a26456439a8afbefa0c88cd7108c20145`. Word gốc lưu riêng, PDF TEST anyone-reader.
