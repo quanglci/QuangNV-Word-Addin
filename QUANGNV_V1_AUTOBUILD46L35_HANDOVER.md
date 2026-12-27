@@ -1,3 +1,12 @@
+# QuangNV Word Add-in V1 — 1.0.9 R46 L35: BẢN ĐÃ NGHIỆM THU (27/12/2026)
+
+- Chủ dự án xác nhận sử dụng ổn định thực tế trên Windows. Chưa nhận ZIP log native, không khẳng định đã tự chạy hoặc đọc log Windows.
+- [EXE L35 chính thức](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) — `QuangNV_Add-in_1.0.9_R46_L35.exe`, 72.755.712 byte; SHA-256 `05cca7a44065544ded13298a6f60183d04a3f094c913fff44ff906c0d71f66d0`, quyền anyone-reader. Bản nguyên gốc TEST và nguồn lưu riêng. L33 đã chuyển kho riêng, giữ nguyên byte, không còn phân phối từ thư mục tải công khai.
+- [PDF L35 chính thức](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view) — giữ nguyên ID để nút Cẩm nang vẫn mở trực tiếp; SHA-256 `e17355c79fd10392cb349a1c9f9ef929b326c98d340823b92d991b67c17ffb1a`; 22 trang, 43 liên kết, 18 trang pixel-identical, chỉ 4 trang đổi trạng thái/tên EXE. Word/PDF chính thức và bản TEST cũ lưu riêng. Điều khoản 1.2 và mã nguồn L35 không thay đổi.
+- Nguồn SHA-256 `ab28f98ce544aa9168af6238633199b703785ad85d5213a3c25c8b902d1a63c8`. V2/R47/OTA không đổi, không lưu GPT Library.
+
+## Lịch sử trước nghiệm thu (ghi nhận tại thời điểm TEST)
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 L35 TEST (27/12/2026)
 
 - Kế thừa chính xác L34 TEST, SHA-256 `7c2be6741dc2ae0ad2c850376ce393a06e661da2b55b9e41b8f9a18ac3090c31`. Nền phát hành chính thức vẫn là L33 đã được chủ dự án nghiệm thu Windows.
