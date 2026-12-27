@@ -2,7 +2,7 @@
 
 - [PDF cẩm nang L33](https://drive.google.com/file/d/14-i-0JGh_t6GErohPHrYazd6HqtIohYX/view) · [Thư mục chỉ PDF](https://drive.google.com/drive/folders/1GG16QmUKoF_VrWB7waSt7A5iyiT7H5-R). Bản Word chỉ lưu riêng, không cung cấp người dùng.
 - [Thư mục tải phần mềm chỉ EXE](https://drive.google.com/drive/folders/1g7cmMhXerWa927YK7Yf-PdktCAwKLsV1): trống tại checkpoint, chưa nghiệm thu Windows. Không có ZIP, PDF thông báo hay nguồn.
-- 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài; 18/22 trang render giống L32, 4 trang sửa đã kiểm tra bố cục. PDF SHA-256 `1574a35af870bd5d83ba630d21b88b1440dd4b905655b4a57fb05a363a897f2a`; DOCX lưu riêng. Quyền Viewer ai có link còn chờ bật/xác minh. Google Forms giữ nguyên.
+- 22 trang, 20 chương, 40 liên kết nội bộ, 3 ngoài; 18/22 trang render giống L32, 4 trang sửa đã kiểm tra bố cục. PDF SHA-256 `1574a35af870bd5d83ba630d21b88b1440dd4b905655b4a57fb05a363a897f2a`; DOCX lưu riêng. Quyền Người xem cho bất kỳ ai có đường liên kết đã bật và xác minh 27/12/2026 trên hai thư mục và PDF L33; tài khoản khác mở được 22 trang, có nút tải xuống, không yêu cầu đăng nhập. Google Forms giữ nguyên.
 
 ## Lịch sử cẩm nang — các bản lưu trước
 
