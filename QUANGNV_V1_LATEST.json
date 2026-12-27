@@ -11,5 +11,8 @@
   "ota_unchanged": true,
   "source_sha256": "c51b96a7b61a36f3d4b746d9b34f55fa142c62ff3fe991441cdd9d28734743e2",
   "user_guide": "QUANGNV_V1_USER_GUIDE.md",
-  "distribution_status": "pending_approval_and_native_acceptance"
+  "distribution_status": "manual_copies_saved_public_permission_pending_native_acceptance",
+  "feedback_status": "google_forms_owner_confirmed_responder_url_pending_no_L31_yet",
+  "user_guide_pages": 22,
+  "user_guide_chapters": 20
 }
