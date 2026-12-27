@@ -1,3 +1,12 @@
+# Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L32 TEST, 27/12/2026
+
+- Bản hiện hành: `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L32.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L32.pdf`.
+- 22 trang, 20 chương, 40 liên kết nội bộ và 3 liên kết ngoài. Cập nhật tên build và bản quyền © 2026 QuangNV; 18/22 trang render ảnh giống L31, 4 trang sửa kiểm tra bố cục. Không thay đổi nội dung các mục điều khoản khác.
+- DOCX SHA-256 `935765b721865099d0da148c9f6e2b9c7e3c7a15db217f7892618fa090f3d9d8`; PDF SHA-256 `99f1d822da7661fab84e1346f6a7148716bc8fb207383863ad270adb69733217`; thông báo SHA-256 `b5a59101cd9d4a43079a35d9fd3f36e7b64e338a370fecae3308a622870f9f7d`. Bản sao phân phối khớp; thư mục vẫn riêng tư, chờ quyền Người xem cho bất kỳ ai có đường liên kết.
+- Google Forms L31 giữ nguyên, chưa nghiệm thu Windows L32; không phát hành EXE. V2/R47/OTA không đổi; không GPT Library.
+
+## Lịch sử cẩm nang
+
 # Cẩm nang QuangNV Word Add-in V1 — AutoBuild46L31 TEST, 27/12/2026
 
 **Bản hiện hành:** `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L31.docx` và `QuangNV_Cam_nang_su_dung_V1_1.0.9_R46_L31.pdf`.
