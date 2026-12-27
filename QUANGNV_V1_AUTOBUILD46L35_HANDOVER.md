@@ -8,3 +8,7 @@
 - Static: 99/99 đầu vào, 85 byte-identical so với cha; kiểm XML hai thế hệ, toàn bộ callback và 38 mẫu, các module VBA khác gồm OTA giữ nguyên; sáu bộ tham chiếu và watchdog PASS. Cổng kiểm thử native giữ nguyên, chưa chạy Windows/Word L35. Chạy TAO_EXE.cmd, gửi GUI_LAI_R46_Auto46L35.zip + EXE nếu đạt, LOI_R46_Auto46L35.zip nếu lỗi. Bản TEST chưa công bố EXE.
 - V2/R47/OTA không thay đổi. Không lưu GPT Library.
 - [Cẩm nang](QUANGNV_V1_USER_GUIDE.md) · [Mốc mới nhất](QUANGNV_V1_LATEST.json) · [Checkpoint L34](QUANGNV_V1_AUTOBUILD46L34_HANDOVER.md).
+
+## Nhận bộ cài Windows L35 TEST — 27/12/2026
+- Nhận `QuangNV_Add-in_1.0.9_R46_L35_TEST.exe`, 72.755.712 byte; SHA-256 `05cca7a44065544ded13298a6f60183d04a3f094c913fff44ff906c0d71f66d0`. Đã lưu Drive riêng và xác minh metadata SHA-256 khớp; không công khai EXE TEST.
+- Kiểm tra cấu trúc PE và resource: 2 Ribbon XML, 2 quan hệ, 3 icon và 16 tệp mẫu trộn tích hợp byte-identical với nguồn; điều khoản 1.2, email và dấu hiệu phiên bản L35 hiện diện; không tìm thấy số điện thoại tác giả ở dạng văn bản trong EXE ngoài. Chưa chạy Word trên môi trường này, chưa nhận ZIP log native và chưa có xác nhận nghiệm thu từ chủ dự án. Bản phát hành L33 vẫn giữ nguyên.
