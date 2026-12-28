@@ -56,3 +56,7 @@ Khôi phục SDK chính thức có kiểm SHA và 55 tệp nền L37 exact trên
 ## Kiểm tra điều kiện phát hành V1 – 28/12/2026
 
 Mục tiêu chuyển sang OTA chính thức đã được ghi nhận. Kiểm tra thực tế: V1 feed vẫn tắt, chưa có URL, SHA-256 và chữ ký của gói phát hành; ứng viên hiện tại vẫn là TEST chỉ kiểm tra trên bản sao. Không mở kênh khi chưa có ứng viên cài đặt đã xác minh, kiểm thử đường cập nhật thực tế và hồi quy chức năng Word. Giữ L37 và các đường dẫn chính thức, V2/R47/legacy nguyên vẹn; tiếp tục Stage24 trước khi phát hành.
+
+## Stage24 – nền 1.1.0 (28/12/2026) – INTERNAL TEST
+
+Chủ dự án chốt mục tiêu bộ cài đầy đủ 1.1.0 cho máy mới và máy đang dùng L37, nhận các bản vá OTA tiếp theo. Đã bổ sung định danh nền có chữ ký, chọn đường cập nhật theo phiên bản đã xác minh, điều phối nâng nền trên bản sao, bảo vệ hoàn nguyên và chống hạ phiên bản. Biên dịch Center Windows x86; 9 ca nền, 8 ca điều phối, 2 ca sử dụng tệp Center đã biên dịch cùng chuỗi vá giả lập 1.1.1/1.1.2 đều đạt; nhóm định tuyến và hồi quy đích cũng đạt. Không thử trên cài đặt Windows thật ở Stage24, không ký gói sản xuất, không phát hành EXE. Tiếp tục hoàn thiện bộ cài native, phiên bản hiển thị và nghiệm thu cài mới/nâng cấp/OTA thực tế; ứng viên còn release hold. Giữ nguyên L37, feed V1 disabled, link tải chính thức, V2/R47 và OTA cũ. Không thay khóa, không lưu GPT Library.
