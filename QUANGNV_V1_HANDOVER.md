@@ -1,13 +1,11 @@
 # QuangNV Word Add-in V1 — 1.0.9 R46
 
-**Mốc làm tiếp: L37 TEST (28/12/2026).** Kế thừa L36: chỉnh tên menu và sáu thanh tiêu đề tiếng Việt, ẩn mã BIN ngân hàng, rút gọn phiên bản cài đặt. 99/99 input SHA-256, 10 tham chiếu PASS, native Windows chưa chạy. L35 vẫn chính thức.
+**Mốc làm tiếp và bản phát hành hiện tại: L37, ngày 28/12/2026.** Chủ dự án xác nhận cơ bản ổn và yêu cầu công bố EXE. [Tải EXE L37](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L37](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view). Đã xác minh SHA-256 và quyền anyone-reader; link EXE cũ giữ nguyên. Native log chưa nhận, không đánh đồng kiểm tra thực tế của chủ dự án với nghiệm thu độc lập đầy đủ. Bản EXE giữ byte bản TEST đã kiểm thử, tên phát hành bỏ TEST; nhãn TEST nội bộ vẫn còn.
 
-**Bản chính thức: L35, chủ dự án xác nhận sử dụng ổn định Windows.** [Tải EXE L35](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L35](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view). L33 đã về kho riêng, L35 không đổi nội dung EXE khi công bố.
-
-**Cẩm nang toàn diện:** L37 TEST cập nhật riêng 28/12/2026 theo các nhãn/chức năng mới, 66 trang, giữ 56 trang giống pixel với L36. L35 và L36 cũ không thay đổi. **Bản 27/12/2026:** 66 trang, 20 chương, 3 trang phụ lục tra cứu; 113 vị trí nút có hành động và 1 dòng phiên bản đã đối chiếu với Ribbon L35/L36, chi tiết từng tùy chọn và tính năng nhỏ. Chương chuẩn hóa trang 16–19, AI trang 29–33. Hai PDF cập nhật đúng ID cũ, SHA-256 và quyền anyone-reader xác minh; Word và PDF trước đó lưu riêng. Không thay đổi mã nguồn/EXE, trạng thái nghiệm thu giữ nguyên.
+**Cẩm nang:** 66 trang, 20 chương, 3 trang phụ lục, 91 liên kết nội bộ và 3 liên kết ngoài; Word/PDF gốc lưu riêng. L35 fallback lưu riêng nguyên EXE, PDF L35 vẫn truy cập theo link phiên bản cũ.
 
 ## Hồ sơ hiện hành
-- [Checkpoint L37 TEST](QUANGNV_V1_AUTOBUILD46L37_HANDOVER.md)
+- [Checkpoint L37 đã phát hành](QUANGNV_V1_AUTOBUILD46L37_HANDOVER.md)
 - [Checkpoint L36 TEST](QUANGNV_V1_AUTOBUILD46L36_HANDOVER.md)
 - [Checkpoint L35 đã nghiệm thu](QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md)
 - [Mốc mới nhất và SHA-256](QUANGNV_V1_LATEST.json)
