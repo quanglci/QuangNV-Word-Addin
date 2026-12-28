@@ -1,12 +1,13 @@
 # QuangNV Word Add-in V1 — 1.0.9 R46
 
-**Mốc làm tiếp: L36 TEST (27/12/2026).** Kế thừa đúng L35, chỉ sửa điều khoản 1.3 về trách nhiệm dữ liệu và tính chất phần mềm hỗ trợ. 99/99 đầu vào, 7 bộ tham chiếu PASS; native L36 chưa nghiệm thu.
+**Mốc làm tiếp: L37 TEST (28/12/2026).** Kế thừa L36: chỉnh tên menu và sáu thanh tiêu đề tiếng Việt, ẩn mã BIN ngân hàng, rút gọn phiên bản cài đặt. 99/99 input SHA-256, 10 tham chiếu PASS, native Windows chưa chạy. L35 vẫn chính thức.
 
 **Bản chính thức: L35, chủ dự án xác nhận sử dụng ổn định Windows.** [Tải EXE L35](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L35](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view). L33 đã về kho riêng, L35 không đổi nội dung EXE khi công bố.
 
-**Cẩm nang toàn diện 27/12/2026:** 66 trang, 20 chương, 3 trang phụ lục tra cứu; 113 vị trí nút có hành động và 1 dòng phiên bản đã đối chiếu với Ribbon L35/L36, chi tiết từng tùy chọn và tính năng nhỏ. Chương chuẩn hóa trang 16–19, AI trang 29–33. Hai PDF cập nhật đúng ID cũ, SHA-256 và quyền anyone-reader xác minh; Word và PDF trước đó lưu riêng. Không thay đổi mã nguồn/EXE, trạng thái nghiệm thu giữ nguyên.
+**Cẩm nang toàn diện:** L37 TEST cập nhật riêng 28/12/2026 theo các nhãn/chức năng mới, 66 trang, giữ 56 trang giống pixel với L36. L35 và L36 cũ không thay đổi. **Bản 27/12/2026:** 66 trang, 20 chương, 3 trang phụ lục tra cứu; 113 vị trí nút có hành động và 1 dòng phiên bản đã đối chiếu với Ribbon L35/L36, chi tiết từng tùy chọn và tính năng nhỏ. Chương chuẩn hóa trang 16–19, AI trang 29–33. Hai PDF cập nhật đúng ID cũ, SHA-256 và quyền anyone-reader xác minh; Word và PDF trước đó lưu riêng. Không thay đổi mã nguồn/EXE, trạng thái nghiệm thu giữ nguyên.
 
 ## Hồ sơ hiện hành
+- [Checkpoint L37 TEST](QUANGNV_V1_AUTOBUILD46L37_HANDOVER.md)
 - [Checkpoint L36 TEST](QUANGNV_V1_AUTOBUILD46L36_HANDOVER.md)
 - [Checkpoint L35 đã nghiệm thu](QUANGNV_V1_AUTOBUILD46L35_HANDOVER.md)
 - [Mốc mới nhất và SHA-256](QUANGNV_V1_LATEST.json)
