@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "channel": "quangnv-baseline-v1",
+  "enabled": false,
+  "version": "1.0.9",
+  "url": "",
+  "sha256": "",
+  "signature": "",
+  "notes": "Kênh cập nhật V1 đang được kiểm thử. Chưa có bản OTA được kích hoạt."
+}
