@@ -12,3 +12,7 @@
 ## Kết quả Stage15B và chuẩn bị Stage16 (28/12/2026)
 
 Kiểm thử Windows Stage15B đạt: xác minh chữ ký và giao tiếp chỉ kiểm tra thành công; 71/71 mục toàn vẹn L37 trước/sau trùng khớp. Không cần lặp lại Stage15B. Chuẩn bị xác minh khóa ký cục bộ, chưa có gói OTA phát hành. Cài thử và hoàn nguyên toàn bộ bản nâng cấp thực tế, kiểm thử chức năng Word và chủ dự án duyệt EXE vẫn là điều kiện bắt buộc. Giữ kênh V1 chưa kích hoạt, L37 là bản nghiệm thu, không đổi đường dẫn chính thức, V2, R47 hoặc OTA cũ.
+
+## Stage17 TEST tích hợp (28/12/2026)
+
+Đã lưu Stage16 trên Drive riêng của dự án. Tiếp tục nối kiểm tra gói có xác thực và quy trình cập nhật/hoàn nguyên hai tệp OTA trên bản sao L37 cô lập. Kiểm thử offline gồm cập nhật và hoàn nguyên, thu hồi giữa chừng, từ chối gói sai; đã biên dịch Windows TEST, chờ kết quả chạy thực tế. Không coi đây là triển khai OTA chính thức: L37 giữ nguyên, kênh V1 chưa mở, không thay EXE/PDF/link tải chính thức, V2, R47 hoặc OTA cũ. Hồ sơ và toàn bộ nguồn riêng trên Drive.
