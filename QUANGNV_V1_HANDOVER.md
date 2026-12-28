@@ -33,3 +33,6 @@ Chủ dự án đã yêu cầu tiếp tục phát triển OTA V1. [Checkpoint gi
 
 ### Khôi phục nguồn OTA ngày 28/12/2026
 [Hồ sơ khôi phục nguồn](QUANGNV_V1_OTA_SOURCE_RECOVERY.md): tìm được FIX13 R1 Source Milestone chứa Go/OTA_Center có bằng chứng output SHA trùng binary L37; FIX11 R1 ghi nguồn Launcher và hash khớp. Cả ba kho lịch sử độc lập kiểm CRC/inventory 310 mục đạt, lưu Drive riêng. Không cần chủ dự án tải lại; FullSetup chính xác 1.0.8/L37 vẫn cần đối chiếu. Chưa biên dịch/chưa tích hợp, bản L37 và feed tắt giữ nguyên.
+
+### OTA V1 — giai đoạn 04 TEST
+[Checkpoint giai đoạn 04](QUANGNV_V1_OTA_STAGE04.md): ứng viên Center đọc-only tách riêng, nhận diện L37 đúng qua SHA/receipt, khóa mọi tải/cài đặt; thêm bộ audit Windows 60 mục dựa trên 55 thành phần thật của L37. Chạy lại 14+7+23 test offline đạt; log Windows Stage03 15/15; 491 file L37 nguyên byte. Phát hiện wrapper từ chối OTA trực tiếp và thiếu hoàn nguyên bao ngoài sau engine commit. Chưa build/chạy Windows Stage04 hoặc nghiệm thu OTA thực tế. ZIP toàn bộ nguồn và bộ TEST riêng đã lưu Drive owner-only, SHA xác minh. L37, V2/R47, legacy OTA, link EXE/PDF và cẩm nang không đổi; feed V1 tắt, không GPT Library.
