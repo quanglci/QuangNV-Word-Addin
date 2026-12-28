@@ -19,3 +19,6 @@
 
 ## Kỷ luật phát triển
 Tiếp tục từ checkpoint gần nhất; không làm lại từ đầu, giữ chức năng đã ổn định, kiểm tra hồi quy, lưu đủ mã nguồn, đồng bộ Word/PDF; phân biệt bản TEST và bản được nghiệm thu. Chưa sửa V2, R47 hoặc OTA. Không lưu GPT Library.
+
+## OTA V1 — mốc riêng 28/12/2026
+Chủ dự án đã yêu cầu tiếp tục phát triển OTA V1. [Checkpoint giai đoạn 01](QUANGNV_V1_OTA_STAGE01.md): khôi phục nguồn L37, xác minh lại EXE và nguồn tham chiếu OTA; tạo endpoint schema 2 riêng `ota-baseline-v1/latest.json` ở trạng thái **enabled=false**, raw URL đã đọc lại, không có asset/chữ ký phát hành. 14 kiểm thử gate offline đạt. Mã nguồn đầy đủ lưu Drive riêng và SHA-256 xác minh. L37 vẫn là bản phát hành, chưa OTA thực tế; chờ Windows và khắc phục tương thích installer/receipt rồi ký và nghiệm thu. V2/R47/legacy OTA giữ nguyên, không GPT Library.
