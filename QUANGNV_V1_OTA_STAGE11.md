@@ -1,0 +1,20 @@
+# OTA V1 — Stage11 TEST — 28/12/2026
+
+## Mục tiêu và kết quả
+- Tiếp tục Stage10 Windows 10/10 PASS, audit L37 71/71 trước và sau. Không thay bản đang dùng.
+- Bản sao đầy đủ Center Stage09 có thêm luồng nhận gói tải thực tế, chỉ sau khi danh tính L37 và manifest schema 2 đã được xác minh bằng khóa RSA công khai hiện hữu, người dùng tự bấm tải và xác nhận (mặc định Không). Kênh tắt/manifest sai không tải. Khóa cài đặt giữ nguyên.
+- Tải HTTPS đường dẫn chính xác đã ký, giới hạn chuyển hướng sang hai host asset GitHub, không proxy tự động/không giải nén HTTP, HTTP 200, giới hạn 256 MiB, kiểm tra kích thước và SHA-256; thư mục tạm mới, tệp .part tạo độc quyền, Sync, đọc lại SHA-256, kiểm tra PE x86/x64 có đặc tính executable (không phải DLL), kiểm tra manifest có chữ ký và cùng thông tin ủy quyền trước/sau tải. Ghi chú không thuộc trường có chữ ký. Nếu lỗi, dọn tệp tạm do chính phiên kiểm thử tạo. Sau khi xác minh thành công cũng dọn, không có đường chạy bộ cài. Tiến độ theo byte thực tế; nếu không có tổng kích thước thì không bịa tỷ lệ phần trăm.
+- Chỉ thay Center TEST, không ghi receipt, Registry, Word STARTUP hoặc gói cài chính thức. Không chạy chương trình tải được.
+- Linux Go 1.27.5, SDK SHA xác minh. 21 nhóm/83 ca con PASS, 0 FAIL/SKIP. Mới 2 nhóm/28 ca con bao gồm vận chuyển có chữ ký TEST, thu hồi/thay đổi manifest, nội dung sai, giới hạn tải, PE sai, chuyển hướng sai và gói PE Stage09 đã biên dịch thật (không chạy). Các ca HTTP dùng vận chuyển giả lập; khóa TEST sinh trong ca kiểm thử, binary chỉ dùng khóa công khai cũ.
+- Windows x86 go vet, test cross-compile, Windows GUI PE32 build PASS. Chưa thực thi bảng giao diện hay kiểm thử luồng mạng trên Windows; chưa có manifest chính thức bật và signed release asset. Không tuyên bố tải/cài thật đã hoàn tất. File Center TEST nội bộ 7,226,368 byte, SHA-256 7925a52b75bbbe7c70da989c48312b199cc58decd44bdd24f61fba53c7b744e9. Không phải EXE cài đặt, không phát hành.
+- L37 491/491 tệp so byte/hash với L37.zip chính xác, SHA-256 7dd5266b930872f5266f87da16e163287df246018c33c05ab21fcf06ba469bd6. Stage10 source/evidence giữ nguyên.
+
+## Các điều kiện chưa đạt và bước tiếp theo
+- Wrapper L37 ControlPanelSetup.cs Main (dòng 344 trở đi) chỉ xử lý cài tương tác, selftest và gỡ; chưa nhận cơ chế OTA được xác thực. Không gọi tắt engine bỏ qua wrapper. Stage08/10 là các giao dịch trong fixture, chưa là cài thật. Cần ghép handoff có chữ ký, scope xác minh, khóa cập nhật, sao lưu/durable rollback của toàn wrapper và xử lý phục hồi sau crash trước khi cho phép cài. Cần thẩm định cả đường cài mặc định/tùy chọn; không làm mất dữ liệu.
+- Kiểm tra quyền sở hữu khóa ký phát hành tương ứng khóa public đã pin. Không gửi/upload private key. Không tự thay khóa, không mô phỏng khóa TEST thành khóa chính thức. Sau khi có ứng viên cài thật, thử ở Windows L37 và kiểm tra hồi quy chức năng Word; chủ dự án mới nghiệm thu, phê duyệt EXE rồi bật kênh.
+- Stage11 là bước TEST tải/xác minh, chưa là OTA hoàn chỉnh, chưa phải bản nghiệm thu. Không cần người dùng lặp lại Stage08-10. Hạn mức tải/allowlist và khả năng dùng mạng doanh nghiệp cần rà khi có asset thật; nếu không kết nối thì dừng an toàn. Không khẳng định cache/thu hồi tức thời, chống sửa file bởi tiến trình cùng quyền, hoặc rollback production đã được kiểm chứng. Nếu tiến trình bị cưỡng bức đóng, tệp tạm có thể còn lại nhưng không có đường thực thi trong TEST.
+- Không thay V1 L37, V2, R47, legacy OTA, link EXE, PDF, cẩm nang; V1 feed tiếp tục tắt. Tài liệu hướng dẫn công khai chưa cập nhật vì chưa có nâng cấp đã nghiệm thu. Không lưu vào GPT Library.
+
+## Lưu hồ sơ
+- ZIP đầy đủ source L37 + source Center Stage11 TEST + Stage10 source/rollback reference + build evidence nội bộ: SHA-256 `63ce836d5cf393a066c19974830678376a31fcdcd218fb4c18ffece78ed349a4`, 52,134,440 bytes; Drive owner-only, metadata SHA đã xác minh. [Kho lưu Stage11 (riêng tư)](https://drive.google.com/file/d/1YmyoxG4fwjfpdGzyEIkIz5oC9-ZMM4Yq/view).
+- L37 official index và cả 2 OTA feed giữ nguyên; không kích hoạt release.
