@@ -16,3 +16,7 @@ Kiểm thử Windows Stage15B đạt: xác minh chữ ký và giao tiếp chỉ 
 ## Stage17 TEST tích hợp (28/12/2026)
 
 Đã lưu Stage16 trên Drive riêng của dự án. Tiếp tục nối kiểm tra gói có xác thực và quy trình cập nhật/hoàn nguyên hai tệp OTA trên bản sao L37 cô lập. Kiểm thử offline gồm cập nhật và hoàn nguyên, thu hồi giữa chừng, từ chối gói sai; đã biên dịch Windows TEST, chờ kết quả chạy thực tế. Không coi đây là triển khai OTA chính thức: L37 giữ nguyên, kênh V1 chưa mở, không thay EXE/PDF/link tải chính thức, V2, R47 hoặc OTA cũ. Hồ sơ và toàn bộ nguồn riêng trên Drive.
+
+## Kết quả kiểm thử Windows Stage17 (28/12/2026)
+
+Đã đối chiếu kết quả: 71/71 mục L37 trước/sau giống nhau; xác thực, cập nhật hai tệp OTA trên bản sao, hoàn nguyên và thu hồi giữa chừng đều đạt. Chốt giai đoạn TEST tích hợp, không lặp lại các bài đã đạt. Chưa phát hành chính thức: cần xác nhận khả năng ký và nghiệm thu gói nâng cấp cụ thể với hồi quy toàn bộ chức năng liên quan. Kênh V1 vẫn giữ tắt, không thay các bản công khai hoặc OTA cũ. Hồ sơ chi tiết được lưu trên Drive riêng.
