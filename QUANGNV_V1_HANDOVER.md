@@ -25,3 +25,6 @@ Chủ dự án đã yêu cầu tiếp tục phát triển OTA V1. [Checkpoint gi
 
 ### OTA V1 – giai đoạn 02
 [Checkpoint giai đoạn 02](QUANGNV_V1_OTA_STAGE02.md): ảnh chủ dự án xác nhận bước kiểm tra phiên bản hoàn tất, chưa phát hành bản OTA. Đã xác định sai lệch nhãn sản phẩm và version kỹ thuật 1.0.8; mã ứng viên nhận diện L37 và kiểm thử offline lưu đầy đủ Drive riêng, SHA-256 đã xác minh. Chưa biên dịch/chưa tích hợp vào Center hiện hành. Feed tiếp tục tắt; L37, link EXE/PDF, V2/R47/OTA legacy giữ nguyên.
+
+### OTA V1 – giai đoạn 03 TEST
+[Checkpoint giai đoạn 03](QUANGNV_V1_OTA_STAGE03.md): 23 test giao dịch OTA cô lập Linux đạt, chạy lại 14 test Stage01 và 7 test Stage02; 491 tệp nguồn L37, 38 tài nguyên EXE, 16 mẫu trộn nguyên vẹn. Toàn bộ nguồn và bộ kiểm thử Windows riêng đã lưu Drive owner-only, SHA xác minh. Chưa biên dịch Windows, chưa thử cài OTA thật; nguồn chính xác bị chặn truy cập, không vượt cảnh báo. Giữ RELEASE HOLD, không sửa feed hoặc L37/V2/R47/OTA legacy, link và cẩm nang giữ nguyên.
