@@ -1,3 +1,11 @@
+# Cẩm nang toàn diện QuangNV Word Add-in V1 — L37 TEST, 28/12/2026
+
+- Bản L37 TEST: 66 trang/20 chương, 3 trang phụ lục. Cập nhật mục cài đặt, tên menu **Thêm QHTN + Nơi nhận - Hành chính/Đảng**, thanh tiêu đề hộp thoại, QR ngân hàng ẩn BIN. Cẩm nang giữ nguyên 56 trang so với L36, sửa 10 trang; 91 vùng liên kết nội bộ, 3 ngoài, đích mục lục và phụ lục đúng. Render LibreOffice, chưa nghiệm thu Word Windows.
+- Word và PDF L37 TEST lưu riêng cho chủ dự án cùng mã nguồn; không đưa thông tin truy cập riêng vào GitHub. Nút L37 mở đúng PDF TEST; chưa công bố PDF TEST mới ra thư mục phân phối công khai.
+- **[Cẩm nang L35 chính thức](https://drive.google.com/file/d/1_QbxIpC2yv85Qrf3jQsrtXFEtOL20iMQ/view)** vẫn 66 trang, đúng bản đã nghiệm thu; ID/quyền/hash không đổi. Không phát hành EXE L37; V2/R47/OTA giữ nguyên.
+
+## Lịch sử cẩm nang trước L37
+
 # Cẩm nang toàn diện QuangNV Word Add-in V1 — 27/12/2026
 
 **Cập nhật tài liệu, không thay đổi phần mềm.** Cả L35 chính thức và L36 TEST: 66 trang, 20 chương, phụ lục 3 trang tra cứu từng nút. Đối chiếu mã nguồn L35 và L36: Home và tab Thể thức Văn bản, 113 vị trí có hành động (108 tổ hợp callback/nút riêng, gồm các vị trí trùng và 9 mục đơn vị có nhãn động), cộng dòng phiên bản. Các mục nhỏ, tùy chọn hộp thoại, 38 mẫu văn bản, 7 chỉ dấu, 5 lệnh ngắt/xóa ngắt, 10 mẫu bìa, 9 loại QR, 8 mẫu trộn và trường Excel được giải thích riêng; 20 thông số thể thức hành chính, 9 thông số Đảng, 7 trường đơn vị; tiếp tục hướng dẫn chuyên sâu chuẩn hóa và soát lỗi AI. Nội dung phần mềm không thay đổi.
