@@ -52,3 +52,7 @@ Khôi phục SDK chính thức có kiểm SHA và 55 tệp nền L37 exact trên
 ## Stage23 Windows thật đạt – 28/12/2026
 
 Đã đối chiếu nhật ký chủ dự án: 5/5 nhóm, 43/43 ca con (20 bootstrap, 15 lịch sử Stage22, 8 worker), hai nhóm độc lập gồm thử ứng viên đã biên dịch và kiểm tra đọc-only L37; 0 FAIL/SKIP. Kết quả STAGE23_NATIVE_TEST_PASS; READ_ONLY_LIVE_INSTALL, thời lượng cộng các nhóm 289,25 giây. Nhật ký Stage22 đã phục hồi, L37 READY, các giao dịch mới chỉ trên bản sao. Bằng chứng riêng Drive đã xác minh SHA-256. Không yêu cầu chạy lại Stage18/22/23. Lần sau hiển thị tiến trình trực tiếp đồng thời lưu log. Chưa nghiệm thu deploy bootstrap/worker thực tế, gate khởi động Word và hồi quy chức năng. Giữ HOLD, không thay L37, feed, link công khai, V2/R47/legacy; không phát hành khi chưa được duyệt.
+
+## Kiểm tra điều kiện phát hành V1 – 28/12/2026
+
+Mục tiêu chuyển sang OTA chính thức đã được ghi nhận. Kiểm tra thực tế: V1 feed vẫn tắt, chưa có URL, SHA-256 và chữ ký của gói phát hành; ứng viên hiện tại vẫn là TEST chỉ kiểm tra trên bản sao. Không mở kênh khi chưa có ứng viên cài đặt đã xác minh, kiểm thử đường cập nhật thực tế và hồi quy chức năng Word. Giữ L37 và các đường dẫn chính thức, V2/R47/legacy nguyên vẹn; tiếp tục Stage24 trước khi phát hành.
