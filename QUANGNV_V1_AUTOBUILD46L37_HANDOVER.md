@@ -1,3 +1,15 @@
+# QuangNV Word Add-in V1 — R46 L37 phát hành 28/12/2026
+
+- Chủ dự án gửi EXE L37 TEST, xác nhận “cơ bản ổn rồi, đẩy lên link tải đi”. Phát hành theo xác nhận thực tế của chủ dự án; chưa nhận GUI_LAI_R46_Auto46L37.zip, không tuyên bố đã kiểm tra log native hoặc nghiệm thu toàn bộ ca trên Windows độc lập.
+- **[Tải EXE L37](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view)** — QuangNV_Add-in_1.0.9_R46_L37.exe, 72.762.368 byte, SHA-256 `ddf0db63a95587de7dab2c5dc442b56cc536629221ea80d4b2f2ed41176b0fdd`. Thay nội dung đúng ID tải chính thức cũ, quyền anyone-reader xác minh; không sửa nhị phân đã kiểm thử. Nhãn TEST trong wizard/metadata nội bộ còn nguyên để không đóng gói lại; tên file phát hành bỏ TEST.
+- **[Cẩm nang PDF L37](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** — 66 trang/20 chương, 91 liên kết nội bộ + 3 ngoài, SHA-256 `22c6110956e7572031def2101f47b84ca11be9b4b1c2abb403f2614701682e99`. Đúng ID PDF nhúng trong L37, chuyển vào thư mục PDF công khai, quyền anyone-reader xác minh. DOCX/PDF phát hành lưu riêng. 7 trang đổi status/tên file, 59 trang pixel-identical; render LibreOffice, kiểm tra 94 đích link. L35 PDF version-specific tiếp tục cho người dùng còn cài L35.
+- Static EXE: 38/38 tài nguyên và manifest hash khớp; 36 resource không thay đổi so với engine phụ thuộc; 2 Ribbon XML, 2 rels, 5 icon khớp byte mã nguồn; 16 mẫu tích hợp khớp byte; điều khoản 1.3, email tác giả, không phone dạng plaintext; hash engine và Home nhúng khớp. Kiểm tra tĩnh không thay thế native Windows.
+- Đã lưu riêng EXE L37 TEST nguyên gốc và 491 tệp mã nguồn ZIP SHA-256 `7dd5266b930872f5266f87da16e163287df246018c33c05ab21fcf06ba469bd6`. L35 EXE/PDF fallback lưu riêng nguyên SHA; EXE L36 TEST phát hiện trong thư mục công khai đã chuyển về kho riêng, hash giữ nguyên, quyền owner-only xác minh. Thư mục tải EXE chỉ còn L37.
+- Không thay đổi mã nguồn, V2, R47, OTA, hoặc lưu GPT Library. Khi làm tiếp dùng L37 làm mốc mới.
+
+
+## Hồ sơ lịch sử trước khi phát hành
+
 # QuangNV Word Add-in V1 — 1.0.9 R46 L37 TEST (28/12/2026)
 
 - Cha chính xác L36 TEST SHA-256 `9574afcb7f86f3330e9a71f0939121e3b5a67eeb4b3d1f5d03fc16d5f9c0982b`. L36 native bị chặn CHECK_EXISTING_WORD; chưa compile. L35 chính thức giữ nguyên EXE/PDF.
