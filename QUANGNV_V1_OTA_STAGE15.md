@@ -203,4 +203,6 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 
 ### Stage46 — Kênh chờ 1.1.0 và kiểm tra một lần
 - Đã tạo ota-baseline-v1/from/1.1.0.json theo phê duyệt của chủ dự án, commit 8f56ddc00872c5c9302d94758dd036b5f21a53df. Đã đọc lại đúng địa chỉ raw của P30. Schema 3, enabled=false, không chứa gói. Đã thử bộ đọc ngoại tuyến và nhận “Chưa có bản cập nhật mới”.
-- Đã lưu bộ kiểm tra Windows và mã nguồn bổ sung trên Drive riêng. SHA-256 ZIP 21755b3c503845194717803429ca4a470c82a52211f17cf8ebb6755c1b2c3058. Chờ kết quả tại máy. Không thay đổi P30. Chưa kích hoạt OTA, chưa nghiệm thu bản vá thật hoặc gỡ và cài mới.
+- Đã lưu bộ kiểm tra Windows và mã nguồn bổ sung trên Drive riêng. SHA-256 ZIP 21755b3c503845194717803429ca4a470c82a52211f17cf8ebb6755c1b2c3058. Không thay đổi P30.
+- Nghiệm thu trên Windows ngày 29/12/2026 lúc 13:34 đạt cho bản cài P30 và kênh chờ. Center và chữ ký đạt. Control Panel và thuộc tính Ribbon đúng 1.1.0. Chủ dự án xác nhận Ribbon và một chức năng hoạt động. Kênh V1 trả HTTP 200. Trung tâm cập nhật báo “Chưa có bản cập nhật mới”. Đã hết lỗi 404. Không lặp các bước đã đạt.
+- Không tải bản vá hoặc thay đổi bản cài trong lượt này. Chưa phát hành chính thức. Còn thử bản vá có chữ ký trên kênh cách ly, phục hồi, gỡ và cài mới, hoàn thiện bảo trì tổng quát.
