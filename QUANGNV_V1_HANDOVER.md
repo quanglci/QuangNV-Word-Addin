@@ -1,6 +1,19 @@
-# QuangNV Word Add-in V1 — 1.0.9 R46
+# QuangNV Word Add-in V1 — 1.1.0
 
-**Mốc làm tiếp và bản phát hành hiện tại: L37, ngày 28/12/2026.** Chủ dự án xác nhận cơ bản ổn và yêu cầu công bố EXE. [Tải EXE L37](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang PDF L37](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view). Đã xác minh SHA-256 và quyền anyone-reader; link EXE cũ giữ nguyên. Native log chưa nhận, không đánh đồng kiểm tra thực tế của chủ dự án với nghiệm thu độc lập đầy đủ. Bản EXE giữ byte bản TEST đã kiểm thử, tên phát hành bỏ TEST; nhãn TEST nội bộ vẫn còn.
+## Phát hành 1.1.0 ngày 29/12/2026
+
+Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hiện hành bằng đúng P33 đã được xác nhận cài thành công, không nhấp nháy, hiển thị đúng 1.1.0. Đã lưu riêng EXE L37 để phục hồi. [Tải phần mềm](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang 69 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view). Giữ nguyên hai ID, xác nhận quyền đọc công khai và đối chiếu SHA-256.
+
+- QuangNV_Word_Add-in_1.1.0.exe `23b3fb256006847a994f7a45fd60c3de571cd095d94dbeecd90040bbcd3a8390`
+- QuangNV_Cam_nang_1.1.0.pdf `ffaa133e5850fb3195a403c0f969a5304e475ce7f119ddb98915de27b72d55d3`
+- Cẩm nang bổ sung cài đặt, OTA và xử lý sự cố ở trang 67–69. Bản Word và nguồn lưu riêng.
+- Hai chữ ký OTA của thành phần nhúng đã xác minh. EXE chưa ký Authenticode. Chưa thử trên máy hoàn toàn mới hoặc phát gói vá 1.1.1 thật. Kênh V1 tiếp tục ở trạng thái chờ.
+
+[Nhật ký OTA và nghiệm thu](QUANGNV_V1_OTA_STAGE15.md)
+
+## Lịch sử L37 và các mốc trước
+
+**Bản phát hành trước đây: L37, ngày 28/12/2026.** Chủ dự án xác nhận cơ bản ổn và yêu cầu công bố EXE. [Liên kết EXE hiện hành](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang hiện hành](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view). Đã xác minh SHA-256 và quyền anyone-reader; link EXE cũ giữ nguyên. Native log chưa nhận, không đánh đồng kiểm tra thực tế của chủ dự án với nghiệm thu độc lập đầy đủ. Bản EXE giữ byte bản TEST đã kiểm thử, tên phát hành bỏ TEST; nhãn TEST nội bộ vẫn còn.
 
 **Cẩm nang:** 66 trang, 20 chương, 3 trang phụ lục, 91 liên kết nội bộ và 3 liên kết ngoài; Word/PDF gốc lưu riêng. L35 fallback lưu riêng nguyên EXE, PDF L35 vẫn truy cập theo link phiên bản cũ.
 
