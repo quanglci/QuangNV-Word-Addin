@@ -251,3 +251,8 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 ## Stage53 • 29/12/2026 • Giữ kênh chờ
 - Bản vá 1.1.1 đầu tiên có hai chữ ký hợp lệ. Mã P33 thử phục hồi và cập nhật trên bản sao đạt 55/55 tệp nhưng kiểm tra mã trong mẫu Word phát hiện hai mô-đun QR và bìa bị cắt giữa hàm. Loại gói này, không phát hành.
 - R2 khôi phục hai mô-đun từ nguồn L37, chia nhỏ các dòng dữ liệu nhúng, kiểm tra nội dung ghép lại và bổ sung kiểm tra biên dịch cùng mã đã lưu trước khi ký. Bộ kiểm tra R2 từ chối đúng bản lỗi. Đã lưu nguồn và bộ công cụ trên Drive riêng, đối chiếu SHA-256. Chờ dựng và ký R2 tại máy chủ dự án. Giữ P33 công khai, chưa thay đổi kênh.
+
+## Stage54 • 29/12/2026 • Dựng lại mẫu OTA 1.1.1
+
+- R2 dừng khi Word báo lỗi nạp QNV28_TextTools. R3 tạo mẫu trống trong phiên Word riêng, nhập 7 mô-đun và 7 biểu mẫu từ nguồn đã lưu. Kiểm tra lại nội dung VBA trong tệp trước khi cho phép ký.
+- Bộ kiểm tra đã từ chối gói đầu tiên và ba trường hợp mô phỏng cắt mã. Đã lưu bộ dựng và nguồn R3 trên Drive riêng, đối chiếu SHA-256. Chờ biên dịch bằng Word trên Windows, ký tại máy chủ dự án và nghiệm thu gói mới. Chưa phát hành 1.1.1. Giữ kênh 1.1.0 ở trạng thái chờ.
