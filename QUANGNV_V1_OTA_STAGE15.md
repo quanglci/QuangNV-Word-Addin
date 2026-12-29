@@ -216,3 +216,9 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 - P30 dừng khi thiếu mục Control Panel nhưng còn dấu vết V1. Bộ gỡ giữ thư mục cha dùng chung trong khi hai lớp cài đặt đều chặn cả thư mục. Chẩn đoán xác nhận thư mục cha còn 1 mục ngoài 13 mục V1, không có liên kết, không còn admin, DOTM hay backup. Có 5 mục nhật ký phục hồi, chưa xác minh nội dung trên máy.
 - P31 sửa bộ cài và helper để phân biệt 13 mục V1 với dữ liệu khác. Chặn xung đột, liên kết, đăng ký còn sót. 22 ca mới trên bản sao đạt. Giữ nguyên tệp Center đã ký của P30, mẫu Word và anchor. Khi dựng Center phải dùng nguồn P30 gốc. P31 chỉ dựng lại bộ cài và helper.
 - Đã xác minh chữ ký P31 bằng Python và Go, khớp 7 thành phần nhúng và hai lần biên dịch. Trên bản sao với năm nhật ký giả lập hợp lệ, giữ dữ liệu và cài lại đạt READY 1.1.0. ZIP nghiệm thu và nguồn đã ký đã lưu Drive riêng và kiểm tra SHA-256. Chờ cài lại trên Windows thật. Chưa thay L37 hoặc bật OTA.
+
+## Stage49 P32 • 29/12/2026
+- Tái hiện lỗi P31 khi dùng đúng năm tên thư mục. Bộ thử cũ có thêm một thư mục SignedBootstrap đã phục hồi và thiếu Stage13.
+- P32 nhận diện chính xác tên Stage13 theo giới hạn nhật ký hai tệp của Stage18, báo rõ mục lạ. Giữ kiểm tra đăng ký và dữ liệu V1, chỉ chuyển nhật ký sau khi người dùng đồng ý.
+- Bảy ca kiểm tra mới đạt. Cài trên bản sao Linux với dữ liệu mô phỏng và cloneL37 đạt READY 1.1.0. Hai chữ ký OTA hợp lệ, bảy thành phần nhúng giữ nguyên, hai lần dựng EXE khớp. Đã lưu ZIP nghiệm thu và nguồn trên Drive riêng, kiểm tra SHA-256.
+- Chờ nghiệm thu cài lại trên Windows và kiểm tra Word nạp bản mới. Giữ L37 và kênh chờ.
