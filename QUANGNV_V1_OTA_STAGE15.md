@@ -237,3 +237,7 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - QuangNV_Cam_nang_1.1.0.pdf `ffaa133e5850fb3195a403c0f969a5304e475ce7f119ddb98915de27b72d55d3`
 - Cẩm nang bổ sung cài đặt, OTA và xử lý sự cố ở trang 67–69. Bản Word và nguồn lưu riêng.
 - Hai chữ ký OTA của thành phần nhúng đã xác minh. EXE chưa ký Authenticode. Chưa thử trên máy hoàn toàn mới hoặc phát gói vá 1.1.1 thật. Kênh V1 tiếp tục ở trạng thái chờ.
+
+## Stage51 • Trang Tải phần mềm, 29/12/2026
+- Đã sửa nguồn trang tạo cục bộ trong Word theo mẫu L36. Cột trái giữ nội dung thương hiệu, phần phải chỉ có liên kết tới EXE chính thức. Bỏ số phiên bản tĩnh.
+- Đã đối chiếu HTML với nội dung tạo từ mã nguồn, kiểm tra liên kết, lưu riêng nguồn và ảnh xem trước. Chưa dựng mẫu mới bằng Word trên Windows, chưa ký hoặc phát hành thay đổi này. EXE 1.1.0 công khai vẫn là P33. Không thay kênh OTA.
