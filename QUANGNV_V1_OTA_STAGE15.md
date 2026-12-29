@@ -243,3 +243,7 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Đã đối chiếu HTML với nội dung tạo từ mã nguồn, kiểm tra liên kết, lưu riêng nguồn và ảnh xem trước. Chưa dựng mẫu mới bằng Word trên Windows, chưa ký hoặc phát hành thay đổi này. EXE 1.1.0 công khai vẫn là P33. Không thay kênh OTA.
 - Stage51B/C • Đổi nhãn thành “Tải phần mềm QuangNV Word Add-in”, giữ nguyên cột xanh. Nút yêu cầu tải trực tiếp EXE từ ID hiện hành. Đã kiểm tra đích liên kết trong HTML và lưu các mốc nguồn riêng. Chưa xác nhận lượt tải trong trình duyệt hoặc Word. Chưa phát hành thay đổi này.
 - Stage51D • Theo yêu cầu mới nhất, chỉ sửa giao diện. Nút “Tải phần mềm QuangNV Word Add-in” mở lại đúng thư mục Drive như P33. Bỏ phương án tải tự động Stage51C. Ảnh giữ nguyên như Stage51B. Đã lưu riêng mã nguồn, chưa phát hành thay đổi giao diện.
+
+## Stage52 • Chuẩn bị OTA 1.1.0 lên 1.1.1 ngày 29/12/2026
+- Nền P33 và giao diện Stage51D. Dự kiến chỉ thay mẫu Word ở vị trí 037 trong 55 tệp, cập nhật số phiên bản và giao diện Tải phần mềm. Giữ liên kết thư mục.
+- Đã đối chiếu thông tin nền có chữ ký, mã VBA trong mẫu thật và kiểm tra cấu trúc đóng gói bằng khóa thử trong bộ nhớ. Đã lưu riêng công cụ tạo gói và nguồn, đối chiếu SHA-256. Chờ Word trên Windows tạo bản sao và chủ dự án ký gói cùng thông tin phát hành tại máy. Chưa nghiệm thu gói thật hoặc công bố 1.1.1. Kênh 1.1.0 vẫn chờ.
