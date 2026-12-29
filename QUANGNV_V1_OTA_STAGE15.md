@@ -262,3 +262,8 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Xác minh đạt cả hai chữ ký và đối chiếu đủ mã của 14 thành phần VBA với nguồn đã lưu. Chỉ thay mẫu Word tại vị trí 037. Giao diện Tải phần mềm giữ nguyên thư mục Drive.
 - Trên bản sao Linux dùng mã P33, thử ngắt khi ghi và khôi phục 1.1.0 đủ 55/55 tệp, sau đó cập nhật lên 1.1.1 đạt 55/55. Tệp Word sau cập nhật trùng từng byte với mẫu đã ký. Đã thử từ chối áp dụng lặp.
 - Lưu riêng gói ký, nguồn, nhật ký và bộ nghiệm thu Windows. Đã đối chiếu SHA-256 trên Drive. Chờ kết quả mở lại mẫu từ bản sao sau cập nhật trong Word thực tế. Giữ kênh 1.1.0 ở trạng thái chờ. Chưa công bố 1.1.1.
+
+## Stage56 • 29/12/2026 • Nghiệm thu kỹ thuật Windows đạt
+
+- Bản sao Windows từ P33 đã nhận gói ký 1.1.1 R3. Cả hai chữ ký hợp lệ, kết quả 55/55 tệp, chặn cập nhật lặp. Word mở lại mẫu chỉ đọc, nhận đúng phiên bản và đủ 14 thành phần VBA, kiểm tra mô-đun QR, bìa và tham chiếu đạt. SHA-256 của gói và mẫu khớp với hồ sơ đã ký.
+- Đã lưu hồ sơ nghiệm thu riêng. Chưa xác nhận thao tác bấm nút trên Ribbon sau cập nhật trực tuyến. Giữ nguyên bộ cài P33. Kênh từ 1.1.0 đang chờ phát hành.
