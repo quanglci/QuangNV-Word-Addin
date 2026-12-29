@@ -84,3 +84,12 @@ Bổ sung bảo toàn phần chuẩn bị .preparing chưa công bố journal v�
 ## Stage29 – thông báo cập nhật không gián đoạn – 29/12/2026 – TEST / HOLD
 
 Chủ dự án yêu cầu bảng báo cập nhật tắt được, không ảnh hưởng việc đang làm. --notify dùng popup Win32 nhỏ góc dưới phải, NOACTIVATE/TOOLWINDOW, không modal/không tự mở Center, không tự tải/cài. X/Để sau đóng, tự ẩn 20 giây, Xem cập nhật mới mở Center và xác minh lại; chống đồng thời và lặp cùng version/ngày. Tôn trọng AutoCheck hiện có (mặc định tắt, không sửa VBA hay tự bật), dùng AutoExec lúc mở Word một lần/ngày. Chỉ gói V1 schema3 đã xác minh chữ ký, phiên bản mới, nền 1.1.0+ READY, không HOLD; lỗi mạng/chữ ký/opt-out im lặng. Static audit launcher exact xác nhận tham số --notify/--check được chuyển đến Center sau SHA check. 17/17 policy, 6/6 hành động, 5/5 hồi quy gói biên dịch mới PASS trên Linux; Windows x86 compile và vet PASS. Bộ xem thử/kịch bản native 4 ca không cài, không mạng đã đóng gói TEST, chưa chạy Windows. P13 source và kit riêng Drive đã kiểm SHA; chưa nghiệm thu bộ cài thật, còn gỡ/cài lại, wizard/handoff, bảo trì chuỗi, ký owner-local và nghiệm thu Windows. Giữ chính thức L37, link, V2/R47/legacy feed, V1 disabled, khóa hiện tại; không GPT Library.
+
+
+## Stage29 native – kết quả 29/12/2026 (chưa đạt hoàn toàn)
+
+Nhận log Windows thật: 3/4 ca đạt (close, later, open-request); timer FAIL sau 4,61 giây vì trả về noticeOpen=2. Không xác định được nguyên nhân thao tác, không coi timer đã đạt. Log gốc lưu riêng Drive, đối chiếu SHA và quyền.
+
+## Stage30 – chống nhấn nhầm, xác minh tự ẩn – 29/12/2026 – TEST / HOLD
+
+Chỉ thay nhóm notification Go: đòi nhấn/nhả cùng nút, hủy khi rê ra ngoài/leave/cancel, bỏ mouse-up đơn lẻ, bảo vệ 500ms đầu nút Xem cập nhật, timer tính từ lúc hiển thị và trả noticeTimeout riêng (20 giây); giữ NOACTIVATE, không tự tải/cài. 16/16 ca gesture mới + 5/5 hồi quy bộ gói binary mới PASS Linux fixture; vet và compile Windows x86/held setup PASS. Một kit native timer riêng inject orphan mouse-up, chờ tự ẩn; chưa có log Windows Stage30, không yêu cầu chạy lại 3 ca Stage29 đã đạt. P14 (166 tệp) và kit lưu riêng Drive, ZIP + SHA + quyền xác minh. Không sửa VBA/L37, link hoặc khóa; V1 feed disabled, V2/R47/legacy nguyên vẹn. Còn native timer, wizard/handoff, gỡ/cài lại, bảo trì chain, ký owner-local và nghiệm thu cài mới/nâng L37/OTA thật. Không GPT Library, chưa phát hành EXE chính thức hoặc bật feed.
