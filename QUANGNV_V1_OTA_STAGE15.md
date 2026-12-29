@@ -68,3 +68,11 @@ Chủ dự án chốt mục tiêu bộ cài đầy đủ 1.1.0 cho máy mới v�
 ## Stage26 – 1.1.0, vị trí cài tùy chọn và thử lại (28/12/2026) – TEST / HOLD
 
 Đã bổ sung xác minh bố cục L37 tùy chọn và đường dẫn thực, journal binding theo vị trí + token sở hữu; kiểm tra đủ chín liên kết. Đã thêm lưu lịch sử hoàn nguyên để thử lại dưới guard và gói được xác minh; không xóa nhật ký. Supervisor lock dùng chung, chuẩn bị chế độ notify không tự cài đặt. Linux fixture 9/9 ca layout, 5/5 ca thử lại, kiểm tra descriptor và hồi quy đích đạt; ứng viên Center Windows x86 và gói review một tệp đã biên dịch, HOLD vẫn khóa. Bộ kiểm thử native Stage26 mới chỉ trên bản sao, nhật ký hiện trực tiếp; chờ một lượt kiểm thử Windows về junction NTFS và retry. Chưa có chữ ký sản xuất hay nghiệm thu cài đặt/OTA thực tế, còn gate Word/handoff, hoàn thiện wizard và quy trình bảo trì dài hạn (giới hạn chain, protected slot, gỡ/cài lại). V1 latest disabled, link chính thức và V2/R47/legacy nguyên vẹn. Không GPT Library, không yêu cầu khóa riêng.
+
+## Stage26 native PASS – 29/12/2026
+
+Đã nhận nhật ký kiểm thử Windows thật của chủ dự án, marker RESULT=STAGE26_NATIVE_TEST_PASS; FIXTURES_ONLY. Ba nhóm đạt, 14/14 ca con (9 layout, 5 retry), descriptor PASS, 0 FAIL, tổng thời lượng 50,25 giây. Nhật ký gốc đã lưu riêng trên Drive, kiểm SHA-256 và quyền truy cập. Không yêu cầu chạy lại Stage26. Kết quả chỉ chứng minh giao dịch trên fixture, chưa nghiệm thu bộ cài thật.
+
+## Stage27 – retry nâng nền 1.1.0 – 29/12/2026 – INTERNAL TEST / HOLD
+
+Tiếp nối Stage26, bổ sung khả năng thử lại bootstrap L37 → 1.1.0 đã hoàn nguyên, lưu nguyên journal xác minh vào archive liên tiếp (tối đa 8), giữ guard và kiểm tra signature/binding/backup/marker/pending; không xóa lịch sử, không dùng archive làm đích ghi hay phiên bản. 7/7 ca mới và 5/5 ca hồi quy gói vừa biên dịch đạt trên Linux fixture, vet và Windows x86 build đạt; không chạy lại native suite đã đạt. Chưa ký/cài thật, HOLD vẫn bật. Mã nguồn P11 và hồ sơ lưu riêng Drive; giữ nguyên L37, V1 feed disabled, link tải chính thức, V2/R47/legacy OTA và khóa OTA. Còn wizard/handoff Word, gỡ/cài lại, recovery preparation, bảo trì chain (16 patch, protected slot), nghiệm thu native cài mới/nâng cấp và OTA ký thật. Không GPT Library; không yêu cầu private key.
