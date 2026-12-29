@@ -136,3 +136,8 @@ Chủ dự án xác nhận Stage36 chạy OK, yêu cầu bỏ chữ Bạn có th
 ## Stage38 – thu gọn chiều cao 30%, chiều ngang 20% – 29/12/2026 – TEST/HOLD
 
 Chủ dự án xác nhận Stage37 OK trên Windows. Thu canvas 508x216 -> 406x151, 96 DPI 447x190 -> 357x132, giữ cỡ chữ danh định/scale 0.88, nội dung và phong cách trắng xanh; căn lại các hàng, nút và hit rectangles. 23/23 ca kích thước/bố cục + 15 assertion DPI + 5/5 exact bundle binary PASS; vet/cross-compile Windows x86 PASS. Preview mô phỏng và kit riêng, chưa xem Stage38 native. P22 full source và kit Drive riêng, ZIP/SHA/permission khớp. Không đổi timer 20s/noactivate/gesture/consent/policy, Word/installer/V2/R47/legacy/link/key. HOLD true, V1 feed disabled; không GPT Library, chưa phát hành. Còn nghiệm thu bộ cài và OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi, ký owner-local.
+
+
+## Stage39 – đổi nhãn phiên bản hiện tại – 29/12/2026 – TEST/HOLD
+
+Theo yêu cầu chủ dự án, đổi đúng một dòng từ Phiên bản hiện có: thành Phiên bản hiện tại:. Giữ bố cục và cỡ chữ Stage38, timer/noactivate/gesture/consent/policy, Word/installer/V2/R47/legacy/link/key. 5/5 hồi quy exact binary PASS, vet/cross-compile x86 PASS, không lặp native test đã đạt; preview mô phỏng, native Stage39 chưa kiểm tra. P23 full source và kit Drive riêng ZIP/SHA/quyền khớp. HOLD true, V1 disabled; chưa phát hành, không GPT Library. Còn nghiệm thu bộ cài/OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi, ký owner-local.
