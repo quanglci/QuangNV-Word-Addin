@@ -256,3 +256,9 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 
 - R2 dừng khi Word báo lỗi nạp QNV28_TextTools. R3 tạo mẫu trống trong phiên Word riêng, nhập 7 mô-đun và 7 biểu mẫu từ nguồn đã lưu. Kiểm tra lại nội dung VBA trong tệp trước khi cho phép ký.
 - Bộ kiểm tra đã từ chối gói đầu tiên và ba trường hợp mô phỏng cắt mã. Đã lưu bộ dựng và nguồn R3 trên Drive riêng, đối chiếu SHA-256. Chờ biên dịch bằng Word trên Windows, ký tại máy chủ dự án và nghiệm thu gói mới. Chưa phát hành 1.1.1. Giữ kênh 1.1.0 ở trạng thái chờ.
+
+## Stage55 • 29/12/2026 • Đã nhận gói OTA 1.1.1 R3 có chữ ký
+
+- Xác minh đạt cả hai chữ ký và đối chiếu đủ mã của 14 thành phần VBA với nguồn đã lưu. Chỉ thay mẫu Word tại vị trí 037. Giao diện Tải phần mềm giữ nguyên thư mục Drive.
+- Trên bản sao Linux dùng mã P33, thử ngắt khi ghi và khôi phục 1.1.0 đủ 55/55 tệp, sau đó cập nhật lên 1.1.1 đạt 55/55. Tệp Word sau cập nhật trùng từng byte với mẫu đã ký. Đã thử từ chối áp dụng lặp.
+- Lưu riêng gói ký, nguồn, nhật ký và bộ nghiệm thu Windows. Đã đối chiếu SHA-256 trên Drive. Chờ kết quả mở lại mẫu từ bản sao sau cập nhật trong Word thực tế. Giữ kênh 1.1.0 ở trạng thái chờ. Chưa công bố 1.1.1.
