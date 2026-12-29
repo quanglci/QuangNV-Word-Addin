@@ -1,0 +1,51 @@
+name: QuangNV V1 1.1.2 maintenance release
+on:
+  push:
+    branches: [release/maintenance-112-r3]
+    paths: ['.github/workflows/maintenance-112-r3.yml']
+permissions:
+  contents: write
+concurrency: quangnv-maintenance-112-r3
+jobs:
+  publish:
+    if: github.repository == 'quanglci/QuangNV-Word-Addin'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Verify exact accepted maintenance kit and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: quanglci/QuangNV-Word-Addin
+        run: |
+          set -euo pipefail
+          asset=QuangNV_Nang_cap_1.1.2.zip
+          digest=863a8623f051ad794447f492964f0550532810793ca2c613d0b874b926fbcc9f
+          target=721c106899941a154673527e83a8c7992fc6e8e0
+          test "$(gh api repos/$GH_REPO/commits/main --jq .sha)" = "$target"
+          gh api -H 'Accept: application/vnd.github.raw+json' repos/$GH_REPO/git/blobs/043ade210b9e7daac3053cd6d4b6434c14dbed7f > part00
+          gh api -H 'Accept: application/vnd.github.raw+json' repos/$GH_REPO/git/blobs/a1092f9fafec898b495e0148b0212826862175d5 > part01
+          gh api -H 'Accept: application/vnd.github.raw+json' repos/$GH_REPO/git/blobs/d17b2efb140acea990c9e1d59c0470ef2c882117 > part02
+          echo 'b80d2caa62b31044967db0bd58a871bef355ae63b5949673364930eed2adbbca  part00' | sha256sum -c -
+          echo 'a2860bf3efcc9811b9bf1e1f72fff9eed0b38f15474d390b15a8e1dbaa893b5f  part01' | sha256sum -c -
+          echo '8d8b82238652bc2679368690ad02fa4ebb07e98fbb5b9a8b3b14416fdf9283ed  part02' | sha256sum -c -
+          cat part00 part01 part02 > "$asset"
+          echo "$digest  $asset" | sha256sum -c -
+          unzip -tq "$asset"
+          cat > notes.md <<'EOF'
+          QuangNV Word Add-in 1.1.2 – bản nâng cấp chính thức.
+
+          - Cải tiến giao diện cập nhật, bỏ nút Chi tiết và thông tin dư thừa. Nút Cập nhật sau giữ chức năng đóng.
+          - Khi bật kiểm tra tự động, Word kiểm tra một lần mỗi phiên mở; thông báo bản mới tự ẩn sau 20 giây.
+          - Giữ nguyên các tính năng soạn thảo hiện có.
+
+          Dành cho bản 1.1.0 P33 hoặc 1.1.1 đã xác minh. Lưu tài liệu, đóng Word, giải nén ZIP ngoài thư mục cài và chạy QuangNV_Nang_cap_112_R3.exe. Giữ hai ZIP đã ký bên cạnh EXE. Với 1.1.0, cần kết nối Internet để xác minh kênh OTA 1.1.1. Chỉ xác nhận một lần.
+
+          Đây là lần nâng cấp bảo trì trình OTA, không phải bộ cài máy mới. Máy mới cài bộ EXE P33 trước. Không bật file patch từ 1.1.1 vì Center hiện tại cần được nâng cấp bằng công cụ riêng.
+          EOF
+          if gh release view v1.1.2 >/dev/null 2>&1; then exit 1; fi
+          gh release create v1.1.2 "$asset" --target "$target" --title 'QuangNV Word Add-in 1.1.2' --notes-file notes.md
+      - name: Download public release with no credentials and verify SHA-256
+        run: |
+          set -euo pipefail
+          curl --proto '=https' --proto-redir '=https' -fsSL --retry 5 --retry-all-errors --max-time 120 'https://github.com/quanglci/QuangNV-Word-Addin/releases/download/v1.1.2/QuangNV_Nang_cap_1.1.2.zip' -o public.zip
+          echo '863a8623f051ad794447f492964f0550532810793ca2c613d0b874b926fbcc9f  public.zip' | sha256sum -c -
