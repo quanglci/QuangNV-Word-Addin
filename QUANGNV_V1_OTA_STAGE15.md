@@ -241,3 +241,4 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 ## Stage51 • Trang Tải phần mềm, 29/12/2026
 - Đã sửa nguồn trang tạo cục bộ trong Word theo mẫu L36. Cột trái giữ nội dung thương hiệu, phần phải chỉ có liên kết tới EXE chính thức. Bỏ số phiên bản tĩnh.
 - Đã đối chiếu HTML với nội dung tạo từ mã nguồn, kiểm tra liên kết, lưu riêng nguồn và ảnh xem trước. Chưa dựng mẫu mới bằng Word trên Windows, chưa ký hoặc phát hành thay đổi này. EXE 1.1.0 công khai vẫn là P33. Không thay kênh OTA.
+- Stage51B/C • Đổi nhãn thành “Tải phần mềm QuangNV Word Add-in”, giữ nguyên cột xanh. Nút yêu cầu tải trực tiếp EXE từ ID hiện hành. Đã kiểm tra đích liên kết trong HTML và lưu các mốc nguồn riêng. Chưa xác nhận lượt tải trong trình duyệt hoặc Word. Chưa phát hành thay đổi này.
