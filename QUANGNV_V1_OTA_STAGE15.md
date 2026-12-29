@@ -247,3 +247,7 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 ## Stage52 • Chuẩn bị OTA 1.1.0 lên 1.1.1 ngày 29/12/2026
 - Nền P33 và giao diện Stage51D. Dự kiến chỉ thay mẫu Word ở vị trí 037 trong 55 tệp, cập nhật số phiên bản và giao diện Tải phần mềm. Giữ liên kết thư mục.
 - Đã đối chiếu thông tin nền có chữ ký, mã VBA trong mẫu thật và kiểm tra cấu trúc đóng gói bằng khóa thử trong bộ nhớ. Đã lưu riêng công cụ tạo gói và nguồn, đối chiếu SHA-256. Chờ Word trên Windows tạo bản sao và chủ dự án ký gói cùng thông tin phát hành tại máy. Chưa nghiệm thu gói thật hoặc công bố 1.1.1. Kênh 1.1.0 vẫn chờ.
+
+## Stage53 • 29/12/2026 • Giữ kênh chờ
+- Bản vá 1.1.1 đầu tiên có hai chữ ký hợp lệ. Mã P33 thử phục hồi và cập nhật trên bản sao đạt 55/55 tệp nhưng kiểm tra mã trong mẫu Word phát hiện hai mô-đun QR và bìa bị cắt giữa hàm. Loại gói này, không phát hành.
+- R2 khôi phục hai mô-đun từ nguồn L37, chia nhỏ các dòng dữ liệu nhúng, kiểm tra nội dung ghép lại và bổ sung kiểm tra biên dịch cùng mã đã lưu trước khi ký. Bộ kiểm tra R2 từ chối đúng bản lỗi. Đã lưu nguồn và bộ công cụ trên Drive riêng, đối chiếu SHA-256. Chờ dựng và ký R2 tại máy chủ dự án. Giữ P33 công khai, chưa thay đổi kênh.
