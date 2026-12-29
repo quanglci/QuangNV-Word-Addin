@@ -228,3 +228,12 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 - Ẩn nút khi cài, vẽ qua bộ đệm và bỏ lượt vẽ khi trạng thái không đổi. Mô phỏng điều hướng và 400 nhịp chờ ở 35% đạt. Hai lần dựng khớp, 7 thành phần nhúng giữ nguyên P32, hai chữ ký OTA hợp lệ.
 - Đã lưu ZIP nghiệm thu và mã nguồn riêng, đối chiếu SHA-256.  
 - Ngày 29/12/2026, chủ dự án xác nhận cài P33 thành công trên Windows. Đã lưu biên bản riêng. Không yêu cầu cài lại hoặc lặp Stage45–47. Chủ dự án xác nhận quá trình cài không còn nhấp nháy và Word hiển thị đúng 1.1.0. Đạt nghiệm thu cài đặt và hiển thị P33 trên máy đã thử. Bản tải L37 và kênh chờ giữ nguyên.
+
+## Phát hành 1.1.0 ngày 29/12/2026
+
+Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hiện hành bằng đúng P33 đã được xác nhận cài thành công, không nhấp nháy, hiển thị đúng 1.1.0. Đã lưu riêng EXE L37 để phục hồi. [Tải phần mềm](https://drive.google.com/file/d/1HNViihycpm8WuH_-FbAWuSzld4qtXr-6/view) · [Cẩm nang 69 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view). Giữ nguyên hai ID, xác nhận quyền đọc công khai và đối chiếu SHA-256.
+
+- QuangNV_Word_Add-in_1.1.0.exe `23b3fb256006847a994f7a45fd60c3de571cd095d94dbeecd90040bbcd3a8390`
+- QuangNV_Cam_nang_1.1.0.pdf `ffaa133e5850fb3195a403c0f969a5304e475ce7f119ddb98915de27b72d55d3`
+- Cẩm nang bổ sung cài đặt, OTA và xử lý sự cố ở trang 67–69. Bản Word và nguồn lưu riêng.
+- Hai chữ ký OTA của thành phần nhúng đã xác minh. EXE chưa ký Authenticode. Chưa thử trên máy hoàn toàn mới hoặc phát gói vá 1.1.1 thật. Kênh V1 tiếp tục ở trạng thái chờ.
