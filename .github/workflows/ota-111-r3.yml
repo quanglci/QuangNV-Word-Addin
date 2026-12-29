@@ -1,33 +1,28 @@
-name: QuangNV OTA 1.1.1 R3
+name: QuangNV OTA 1.1.1 public verification
 on:
   push:
     branches: [release/ota-111-r3]
     paths: ['.github/workflows/ota-111-r3.yml']
-permissions:
-  contents: write
-concurrency: quangnv-ota-111-r3
+permissions: {}
 jobs:
-  publish:
-    if: github.repository == 'quanglci/QuangNV-Word-Addin'
+  verify:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Verify signed package and publish v1.1.1
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: quanglci/QuangNV-Word-Addin
+      - name: Check both public routes and download via the live signed feed
         run: |
           set -euo pipefail
-          asset=QuangNV_V1_FilePatch_1.1.1.zip
-          digest=b09d7817fbb18a2b5808b9eb8bdac1c85fe80fc8859a668f256d4ad6c9b17e61
-          target=66a069872d8330888be70cd9b66a188b170c7e10
-          test "$(gh api repos/$GH_REPO/commits/main --jq .sha)" = "$target"
-          gh api -H 'Accept: application/vnd.github.raw+json' repos/$GH_REPO/git/blobs/823cb70b97caf19919a369fd6cc4b9e11ae531fe > "$asset"
-          echo "$digest  $asset" | sha256sum -c -
-          if gh release view v1.1.1 >/dev/null 2>&1; then exit 1; fi
-          gh release create v1.1.1 "$asset" --target "$target" --title 'QuangNV Word Add-in 1.1.1' --notes 'Bản OTA dành cho QuangNV Word Add-in 1.1.0. Giao diện Tải phần mềm mới giữ nguyên thư mục tải chính thức. Trong Word, chọn Kiểm tra cập nhật. Lưu tài liệu và đóng Word khi được yêu cầu. Không giải nén gói OTA để cài thủ công.'
-      - name: Verify public download without credentials
-        run: |
-          set -euo pipefail
-          curl --proto '=https' --proto-redir '=https' -fsSL --retry 5 --retry-all-errors --max-time 90 'https://github.com/quanglci/QuangNV-Word-Addin/releases/download/v1.1.1/QuangNV_V1_FilePatch_1.1.1.zip' -o public.zip
-          echo "b09d7817fbb18a2b5808b9eb8bdac1c85fe80fc8859a668f256d4ad6c9b17e61  public.zip" | sha256sum -c -
+          base='https://raw.githubusercontent.com/quanglci/QuangNV-Word-Addin/main/ota-baseline-v1/from'
+          getfile() {
+            curl --proto '=https' --proto-redir '=https' -fsSL --max-time 60 --retry 3 --retry-all-errors "$1" -o "$2"
+          }
+          for attempt in {1..20}; do
+            getfile "$base/1.1.0.json" current.json
+            if echo '3aafac2a47bd13f77d2e2284b4893f04f45ac68d32481bdb445d198cb62f4b2b  current.json' | sha256sum -c -; then break; fi
+            sleep 15
+          done
+          echo '3aafac2a47bd13f77d2e2284b4893f04f45ac68d32481bdb445d198cb62f4b2b  current.json' | sha256sum -c -
+          getfile "$base/1.1.1.json" next.json
+          echo '40fa6f1df1ba8ae0c7dbf480fc0378952890c3b7de67fd205d72492c55997d9a  next.json' | sha256sum -c -
+          getfile "$(jq -er .url current.json)" live.zip
+          echo "$(jq -er .sha256 current.json)  live.zip" | sha256sum -c -
