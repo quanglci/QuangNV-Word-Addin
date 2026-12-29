@@ -308,3 +308,14 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Nhật ký R3 Windows 19:24:30–19:25:11 xác nhận nền 1.1.0 P33, hai gói chữ ký hợp lệ, online feed 1.1.1 hợp lệ, consent, commit 1.1.1 và đồng bộ Control Panel; tiếp tục commit 1.1.2, CURRENT=1.1.2 STATUS=READY và đồng bộ hiển thị, RESULT=PASS. Chủ dự án mở lại Word, xác nhận Ribbon 1.1.2 và chức năng chạy bình thường.
 - Đã lưu riêng kết quả nghiệm thu. Chủ dự án đồng ý công bố bộ nâng cấp 1.1.2 và tạo feed chờ từ 1.1.2. ZIP công bố chỉ sửa hướng dẫn; EXE R3 và hai gói ký giữ nguyên từng byte. SHA-256 bản công bố 863a8623f051ad794447f492964f0550532810793ca2c613d0b874b926fbcc9f.
 - Chuẩn bị Release v1.1.2 dưới dạng bộ nâng cấp bảo trì độc lập. Không đưa gói maintenance vào feed file patch 1.1.1. Giữ EXE P33 cho máy mới và tuyến OTA 1.1.0 → 1.1.1. Khi có bản mới sau 1.1.2, dùng feed của 1.1.2. Chưa có release 1.1.3 để kiểm chứng OTA online tiếp theo.
+
+
+## STAGE63 – 29/12/2026 – Công bố chính thức bộ nâng cấp 1.1.2
+
+- Windows thực tế: Stage62 PASS; người dùng xác nhận Ribbon 1.1.2 và chức năng hoạt động bình thường. Bộ công bố chứa đúng EXE R3 và hai gói đã ký đã nghiệm thu; chỉ thay hướng dẫn phát hành trong ZIP ngoài.
+- Release chính thức (không draft/prerelease): https://github.com/quanglci/QuangNV-Word-Addin/releases/tag/v1.1.2
+- Asset: QuangNV_Nang_cap_1.1.2.zip, 23,635,907 bytes; SHA-256: 863a8623f051ad794447f492964f0550532810793ca2c613d0b874b926fbcc9f.
+- GitHub Actions công bố và tải lại công khai đối chiếu SHA-256 thành công: https://github.com/quanglci/QuangNV-Word-Addin/actions/runs/52520683568
+- Kênh chờ `ota-baseline-v1/from/1.1.2.json` đã tạo, schema 3, enabled=false; đã đọc lại qua raw công khai. Kênh 1.1.0 → 1.1.1 giữ nguyên enabled=true và SHA-256 gói cũ; kênh 1.1.1 vẫn disabled. Không phát OTA trực tiếp 1.1.1 → 1.1.2 vì Center cũ không cho tự thay thế; dùng bộ nâng cấp bảo trì một lần. Máy mới vẫn cài nền 1.1.0 P33 trước khi nâng cấp.
+- Bản 1.1.2 sẵn sàng nhận OTA kế tiếp; chưa phát hành 1.1.3, chưa có kiểm thử nâng cấp 1.1.2 → 1.1.3 trên máy thật. Stage59 chỉ kiểm thử mô phỏng cơ chế.
+- Mã nguồn, chữ ký và hồ sơ riêng đã lưu Drive theo quy định; không công bố khóa PEM, mã nguồn bộ dựng hoặc nhật ký riêng.
