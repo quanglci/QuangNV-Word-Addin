@@ -102,3 +102,12 @@ Nhật ký Windows thật xác nhận POPUP_SHOWN_NO_ACTIVATE, orphan mouse-up k
 ## Stage31 – nhận diện tên phần mềm trên thông báo – 29/12/2026 – TEST/HOLD
 
 Theo yêu cầu chủ dự án, thêm QuangNV Word Add-in ở đầu nội dung popup, giữ title Thông báo cập nhật, 440x174 và các nút/hit region, timer/no-activate/gesture/policy không đổi. Chỉ sửa drawNotice, rút gọn lời nhắc cho vừa giao diện. 5/5 hồi quy bộ gói exact binary mới trên Linux fixture, vet và Windows x86 compile PASS; chưa quan sát render native Stage31, preview TEST tùy chọn, không yêu cầu chạy lại Stage30. P15 đầy đủ source/recipe và preview đã lưu Drive riêng, ZIP/SHA/permission khớp. HOLD vẫn true, anchor chưa ký; còn gỡ/cài lại, wizard/handoff Word, bảo trì chuỗi, ký owner-local, nghiệm thu native cài mới/nâng L37/OTA thật. Link chính thức, V2/R47/legacy feed, V1 disabled và khóa OTA giữ nguyên; không GPT Library, không phát hành chính thức.
+
+
+## Stage32 – thiết kế nháp (không dùng) – 29/12/2026
+
+Theo yêu cầu cân bố cục, thử màu bộ cài dải navy, logo resource và chữ giữa, 440x174, cơ chế giữ nguyên. 5/5 bundle exact PASS, nhưng chủ dự án chưa thích minh họa nên không chọn; P16 full source nháp lưu Drive riêng và SHA khớp, không cung cấp kit nháp.
+
+## Stage33 – thông báo nền trắng, cân giữa – 29/12/2026 – TEST/HOLD
+
+Bỏ dải tối; logo gốc ở giữa, tên sản phẩm, trạng thái, phiên bản trên nền xanh nhạt, lời nhắc và hai nút bằng nhau. 440x216 để đủ khoảng trắng; title cũ, hit regions dùng chung hằng giữa paint/hit test; đồng bộ tọa độ test cũ nhưng không chạy lại các ca đã đạt. 14/14 kiểm tra vùng bấm mới + 5/5 hồi quy gói exact mới trên Linux = 19/19 PASS; vet/Windows x86 compile PASS. Ảnh mô phỏng riêng, chưa render native Stage33; kit xem thử tùy chọn không cài/không mạng. P17 và kit lưu riêng Drive, ZIP/SHA/permission khớp. Timer 20s/noactivate/gesture, consent, policy, khóa OTA, Word, V2/R47/legacy/link giữ nguyên; HOLD true, V1 latest disabled. Còn nghiệm thu bộ cài/OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi và ký owner-local. Không GPT Library, chưa phát hành.
