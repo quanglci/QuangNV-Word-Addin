@@ -227,3 +227,4 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 - Đối chiếu nguồn R46 L36. Khôi phục nguyên văn thỏa thuận 1.3 và chuyển bố cục, trình tự của L36 sang bộ cài Win32 hiện hành. Giữ bước đồng ý riêng, nút xanh, trang phiên bản, thư mục, xác nhận, tiến độ và kết quả. Dùng các mốc thực của 1.1.0.
 - Ẩn nút khi cài, vẽ qua bộ đệm và bỏ lượt vẽ khi trạng thái không đổi. Mô phỏng điều hướng và 400 nhịp chờ ở 35% đạt. Hai lần dựng khớp, 7 thành phần nhúng giữ nguyên P32, hai chữ ký OTA hợp lệ.
 - Đã lưu ZIP nghiệm thu và mã nguồn riêng, đối chiếu SHA-256. Chờ kiểm tra giao diện và cài trên Windows thật. Chưa thay L37 hoặc bật OTA.
+- Ngày 29/12/2026, chủ dự án xác nhận cài P33 thành công trên Windows. Đã lưu biên bản riêng. Không yêu cầu cài lại hoặc lặp Stage45–47. Chờ xác nhận Word nạp tiện ích sau cài lại và tình trạng nhấp nháy. Bản tải L37 và kênh chờ giữ nguyên.
