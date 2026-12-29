@@ -267,3 +267,9 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 
 - Bản sao Windows từ P33 đã nhận gói ký 1.1.1 R3. Cả hai chữ ký hợp lệ, kết quả 55/55 tệp, chặn cập nhật lặp. Word mở lại mẫu chỉ đọc, nhận đúng phiên bản và đủ 14 thành phần VBA, kiểm tra mô-đun QR, bìa và tham chiếu đạt. SHA-256 của gói và mẫu khớp với hồ sơ đã ký.
 - Đã lưu hồ sơ nghiệm thu riêng. Chưa xác nhận thao tác bấm nút trên Ribbon sau cập nhật trực tuyến. Giữ nguyên bộ cài P33. Kênh từ 1.1.0 đang chờ phát hành.
+
+## Stage57 • 29/12/2026 • Đã phát hành chính thức OTA 1.1.1
+
+- [QuangNV Word Add-in 1.1.1](https://github.com/quanglci/QuangNV-Word-Addin/releases/tag/v1.1.1) thay giao diện Tải phần mềm theo bộ cài, giữ nguyên thư mục tải. Bộ cài mới máy vẫn là 1.1.0 P33. Người đang dùng 1.1.0 chọn Kiểm tra cập nhật, lưu tài liệu và đóng Word khi được yêu cầu.
+- [Đã tải lại gói công khai](https://github.com/quanglci/QuangNV-Word-Addin/actions/runs/52484033928) và xác minh SHA-256 b09d7817fbb18a2b5808b9eb8bdac1c85fe80fc8859a668f256d4ad6c9b17e61 trước khi kích hoạt. Tuyến từ 1.1.0 đang bật, tuyến 1.1.1 chờ bản kế tiếp.
+- [Kiểm tra qua địa chỉ công khai của add-in](https://github.com/quanglci/QuangNV-Word-Addin/actions/runs/52484276112) đạt cả hai tệp JSON và ZIP tải theo URL đã ký. Đã lưu hồ sơ riêng. Chưa có xác nhận thao tác Ribbon sau cập nhật trực tuyến trên máy chính.
