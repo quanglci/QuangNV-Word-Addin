@@ -196,3 +196,7 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 - Hai chữ ký OTA mới đã xác minh bằng Python và Go. Đã đối chiếu 7 thành phần nhúng, hai lần dựng khớp từng byte. Đã lưu riêng bộ cài và mã nguồn kèm hồ sơ trên Drive, xác minh SHA-256. Khôi phục mã nguồn cùng BaseHelper.bin lưu riêng cho kết quả giống bộ cài.
 - Trên bản sao Linux, chuyển từ P29 đã ký sang P30 đã ký đạt READY 1.1.0 và không gọi cài lại nền. Năm tình huống lỗi đọc mô phỏng bổ sung đạt.
 - Tiếp theo cần xác nhận trên Windows thật khi Word đang mở, kiểm tra Ribbon, Control Panel và một chức năng. Chưa nghiệm thu gỡ và cài mới, OTA thử biệt lập hay bảo trì tổng quát. Giữ nguyên kênh chính thức, khóa, V2, R47 và liên kết tải. Chưa phát hành chính thức.
+
+### Kết quả kiểm tra trên máy — Stage45/P30
+- Ảnh sau cài cho thấy Trung tâm cập nhật nhận đúng 1.1.0 và đến bước truy vấn kênh. Không còn thông báo lỗi xác minh bản đang dùng trong lượt này. Chưa tải hoặc cài bản vá. Cần xác nhận Word đang mở lúc bấm kiểm tra, phiên bản Ribbon, Control Panel và một tính năng.
+- GitHub trả 404 tại ota-baseline-v1/from/1.1.0.json. Thử ngoại tuyến dữ liệu schema 3 cho đúng 1.1.0 với enabled=false và các trường gói trống cho kết quả “Chưa có bản cập nhật mới”. Chưa đăng tệp kênh, chưa bật OTA, chưa nghiệm thu cập nhật thực tế.
