@@ -319,3 +319,11 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Kênh chờ `ota-baseline-v1/from/1.1.2.json` đã tạo, schema 3, enabled=false; đã đọc lại qua raw công khai. Kênh 1.1.0 → 1.1.1 giữ nguyên enabled=true và SHA-256 gói cũ; kênh 1.1.1 vẫn disabled. Không phát OTA trực tiếp 1.1.1 → 1.1.2 vì Center cũ không cho tự thay thế; dùng bộ nâng cấp bảo trì một lần. Máy mới vẫn cài nền 1.1.0 P33 trước khi nâng cấp.
 - Bản 1.1.2 sẵn sàng nhận OTA kế tiếp; chưa phát hành 1.1.3, chưa có kiểm thử nâng cấp 1.1.2 → 1.1.3 trên máy thật. Stage59 chỉ kiểm thử mô phỏng cơ chế.
 - Mã nguồn, chữ ký và hồ sơ riêng đã lưu Drive theo quy định; không công bố khóa PEM, mã nguồn bộ dựng hoặc nhật ký riêng.
+
+
+## STAGE64 – 29/12/2026 – Full Setup 1.1.2 (chờ nghiệm thu Windows)
+
+- Đóng gói ứng viên một EXE `QuangNV_Setup_1.1.2.exe` (89,695,232 bytes, SHA-256 `33a9e5e1b1873f40289d4227608350ef21eb87ce15e5db26e2d19b080e480e4c`). Giữ thiết kế R46 L36/P33 và điều khoản 1.3; không thay Center/mẫu Word 1.1.2 đã chốt. Nhúng nguyên nền P33 ký, gói OTA 1.1.1 và gói maintenance 1.1.2 đã ký. Nén riêng helper ở lớp vận chuyển, giải nén nguyên byte và kiểm tra chữ ký trước cài.
+- Máy mới cài nền và tự nâng cấp liên tiếp trong cùng wizard; nền 1.1.0 P33 nâng cấp tuần tự, nền 1.1.1 nâng thẳng 1.1.2; 1.1.2 READY chỉ xác minh/đồng bộ phiên bản. Bảo toàn nhật ký, cấu hình; không hạ cấp, không tự mở Word. Cần Internet xác minh kênh 1.1.1 khi cài mới hoặc đang dùng 1.1.0.
+- Test bản sao đầy đủ 55 mục: fresh, existing-110, existing-111, chạy lại 112, kiểm Ribbon, giữ tệp người dùng mô phỏng, chặn thiếu consent/feed disabled/gói hỏng; tất cả đạt. Kiểm thử tiến độ và cổng phiên bản đích, Windows 386 vet/build, 9 tài nguyên, giải nén/chữ ký: đạt. Chưa chạy chính EXE Full Setup trên Windows thật, chưa xác minh Control Panel thực; chưa ký Authenticode ngoài. Không nhầm nghiệm thu R3 với nghiệm thu Full Setup.
+- Đã lưu Drive riêng EXE và hai kho nguồn đầy đủ (nguồn hiện hành cùng payload ký, nguồn nền L37 nguyên gốc), kiểm tra SHA-256 cả ba bằng metadata Drive. Không công khai link riêng, mã nguồn hay khóa. Chưa thay EXE công khai; kênh OTA giữ nguyên Stage63. Chờ cài thực tế trên máy mới và máy nâng cấp, Ribbon/Control Panel đúng 1.1.2, một chức năng chạy thành công; giữ báo cáo GUI_LAI_SETUP112_*.txt.
