@@ -273,3 +273,9 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - [QuangNV Word Add-in 1.1.1](https://github.com/quanglci/QuangNV-Word-Addin/releases/tag/v1.1.1) thay giao diện Tải phần mềm theo bộ cài, giữ nguyên thư mục tải. Bộ cài mới máy vẫn là 1.1.0 P33. Người đang dùng 1.1.0 chọn Kiểm tra cập nhật, lưu tài liệu và đóng Word khi được yêu cầu.
 - [Đã tải lại gói công khai](https://github.com/quanglci/QuangNV-Word-Addin/actions/runs/52484033928) và xác minh SHA-256 b09d7817fbb18a2b5808b9eb8bdac1c85fe80fc8859a668f256d4ad6c9b17e61 trước khi kích hoạt. Tuyến từ 1.1.0 đang bật, tuyến 1.1.1 chờ bản kế tiếp.
 - [Kiểm tra qua địa chỉ công khai của add-in](https://github.com/quanglci/QuangNV-Word-Addin/actions/runs/52484276112) đạt cả hai tệp JSON và ZIP tải theo URL đã ký. Đã lưu hồ sơ riêng. Chưa có xác nhận thao tác Ribbon sau cập nhật trực tuyến trên máy chính.
+
+## Stage58 • 29/12/2026 • 1.1.2 REVIEW
+
+- Chủ dự án xác nhận OTA 1.1.1 hoạt động. Sửa giao diện Trung tâm cập nhật theo yêu cầu: bỏ nhãn kỹ thuật và nút Chi tiết, giữ bảng Nội dung cập nhật có cuộn, hai nút Cập nhật và Cập nhật sau, giữ logic đóng an toàn. Bỏ giới hạn ngày ở VBA và Center, giữ kiểm tra tự động theo tùy chọn, một lần mỗi phiên Word, thông báo tự ẩn 20 giây.
+- Đã đối chiếu nguồn R3, chỉ thay QNV_Update và các tệp liên quan giao diện/thông báo. Kiểm tra chính sách thông báo, bố cục, HOLD, Go vet và biên dịch Windows x86 đạt. Thử đích xác nhận Center bị từ chối khi đưa vào file patch thông thường, ngay cả khi có chữ ký hợp lệ bằng khóa thử. Mẫu Word 1.1.2 chưa biên dịch bằng Word thật.
+- Đã lưu riêng nguồn và bản dựng REVIEW có khóa cài đặt, đối chiếu SHA-256. Cần triển khai và nghiệm thu bảo trì có chữ ký để nâng chính thành phần OTA được bảo vệ. Chưa phát hành 1.1.2, giữ nguyên cả hai tuyến V1, EXE P33, V2 và kênh cũ.
