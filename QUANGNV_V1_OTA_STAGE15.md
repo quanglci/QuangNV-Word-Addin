@@ -93,3 +93,12 @@ Nhận log Windows thật: 3/4 ca đạt (close, later, open-request); timer FAI
 ## Stage30 – chống nhấn nhầm, xác minh tự ẩn – 29/12/2026 – TEST / HOLD
 
 Chỉ thay nhóm notification Go: đòi nhấn/nhả cùng nút, hủy khi rê ra ngoài/leave/cancel, bỏ mouse-up đơn lẻ, bảo vệ 500ms đầu nút Xem cập nhật, timer tính từ lúc hiển thị và trả noticeTimeout riêng (20 giây); giữ NOACTIVATE, không tự tải/cài. 16/16 ca gesture mới + 5/5 hồi quy bộ gói binary mới PASS Linux fixture; vet và compile Windows x86/held setup PASS. Một kit native timer riêng inject orphan mouse-up, chờ tự ẩn; chưa có log Windows Stage30, không yêu cầu chạy lại 3 ca Stage29 đã đạt. P14 (166 tệp) và kit lưu riêng Drive, ZIP + SHA + quyền xác minh. Không sửa VBA/L37, link hoặc khóa; V1 feed disabled, V2/R47/legacy nguyên vẹn. Còn native timer, wizard/handoff, gỡ/cài lại, bảo trì chain, ký owner-local và nghiệm thu cài mới/nâng L37/OTA thật. Không GPT Library, chưa phát hành EXE chính thức hoặc bật feed.
+
+
+## Stage30 native PASS – 29/12/2026
+
+Nhật ký Windows thật xác nhận POPUP_SHOWN_NO_ACTIVATE, orphan mouse-up không mở Center, ACTION=3 noticeTimeout, ELAPSED=20.0424606s; TestStage30NativeNoticeTimer PASS. Chủ dự án xác nhận ổn. Log gốc lưu riêng Drive và kiểm SHA; không chạy lại ca timer đã đạt. Chưa phải nghiệm thu cài đặt/OTA toàn bộ.
+
+## Stage31 – nhận diện tên phần mềm trên thông báo – 29/12/2026 – TEST/HOLD
+
+Theo yêu cầu chủ dự án, thêm QuangNV Word Add-in ở đầu nội dung popup, giữ title Thông báo cập nhật, 440x174 và các nút/hit region, timer/no-activate/gesture/policy không đổi. Chỉ sửa drawNotice, rút gọn lời nhắc cho vừa giao diện. 5/5 hồi quy bộ gói exact binary mới trên Linux fixture, vet và Windows x86 compile PASS; chưa quan sát render native Stage31, preview TEST tùy chọn, không yêu cầu chạy lại Stage30. P15 đầy đủ source/recipe và preview đã lưu Drive riêng, ZIP/SHA/permission khớp. HOLD vẫn true, anchor chưa ký; còn gỡ/cài lại, wizard/handoff Word, bảo trì chuỗi, ký owner-local, nghiệm thu native cài mới/nâng L37/OTA thật. Link chính thức, V2/R47/legacy feed, V1 disabled và khóa OTA giữ nguyên; không GPT Library, không phát hành chính thức.
