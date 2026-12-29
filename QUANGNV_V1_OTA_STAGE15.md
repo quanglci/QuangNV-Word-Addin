@@ -200,3 +200,7 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 ### Kết quả kiểm tra trên máy — Stage45/P30
 - Ảnh sau cài cho thấy Trung tâm cập nhật nhận đúng 1.1.0 và đến bước truy vấn kênh. Không còn thông báo lỗi xác minh bản đang dùng trong lượt này. Chưa tải hoặc cài bản vá. Chủ dự án xác nhận Word vẫn mở khi bấm kiểm tra. Đạt ca nghiệm thu P30 kiểm tra phiên bản khi Word mở trên máy thực tế ngày 29/12/2026. Không lặp lại ca này. Còn kiểm tra phiên bản Ribbon, Control Panel và một tính năng.
 - GitHub trả 404 tại ota-baseline-v1/from/1.1.0.json. Thử ngoại tuyến dữ liệu schema 3 cho đúng 1.1.0 với enabled=false và các trường gói trống cho kết quả “Chưa có bản cập nhật mới”. Chưa đăng tệp kênh, chưa bật OTA, chưa nghiệm thu cập nhật thực tế.
+
+### Stage46 — Kênh chờ 1.1.0 và kiểm tra một lần
+- Đã tạo ota-baseline-v1/from/1.1.0.json theo phê duyệt của chủ dự án, commit 8f56ddc00872c5c9302d94758dd036b5f21a53df. Đã đọc lại đúng địa chỉ raw của P30. Schema 3, enabled=false, không chứa gói. Đã thử bộ đọc ngoại tuyến và nhận “Chưa có bản cập nhật mới”.
+- Đã lưu bộ kiểm tra Windows và mã nguồn bổ sung trên Drive riêng. SHA-256 ZIP 21755b3c503845194717803429ca4a470c82a52211f17cf8ebb6755c1b2c3058. Chờ kết quả tại máy. Không thay đổi P30. Chưa kích hoạt OTA, chưa nghiệm thu bản vá thật hoặc gỡ và cài mới.
