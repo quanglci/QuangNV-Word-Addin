@@ -301,3 +301,10 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Kết quả R2 Windows: vượt kiểm tra thư mục khác ổ, SHA đúng, bản cài đã xác minh 1.1.0 READY; bộ bảo trì chỉ hiểu nền 1.1.1 nên dừng trước khi ghi. Không có xác nhận người dùng đang ở chính xác anchor P33; R3 phải đối chiếu đầy đủ trước khi chạy.
 - Worker R3 kiểm tra 1.1.0 P33, gói OTA 1.1.1 chính thức và gói bảo trì 1.1.2 đã ký trước khi hỏi một lần. Dùng luồng OTA hiện hành, feed đang bật và tái xác minh khi thực hiện, đồng bộ phiên bản sau mỗi bước; hai journal riêng. Nếu máy đã ở 1.1.1, chỉ áp gói bảo trì. Không đổi bất kỳ payload hoặc chữ ký nào.
 - Test đích trên bản sao đủ 55 mục với anchor P33 và cả hai gói production thật đạt: 1.1.0 → 1.1.1 → 1.1.2, chặn gói bị phá hoặc kênh bị vô hiệu hóa, bảo toàn nền khi từ chối. Cross-build/vet Windows x86 đạt. ARP/online trên Windows R3 chưa nghiệm thu. Đã chuẩn bị bộ nâng cấp một lượt và lưu nguồn riêng. Chưa phát hành 1.1.2, giữ nguyên các tuyến công khai.
+
+
+## Stage62 • 29/12/2026 • Windows thật nghiệm thu đạt 1.1.2
+
+- Nhật ký R3 Windows 19:24:30–19:25:11 xác nhận nền 1.1.0 P33, hai gói chữ ký hợp lệ, online feed 1.1.1 hợp lệ, consent, commit 1.1.1 và đồng bộ Control Panel; tiếp tục commit 1.1.2, CURRENT=1.1.2 STATUS=READY và đồng bộ hiển thị, RESULT=PASS. Chủ dự án mở lại Word, xác nhận Ribbon 1.1.2 và chức năng chạy bình thường.
+- Đã lưu riêng kết quả nghiệm thu. Chủ dự án đồng ý công bố bộ nâng cấp 1.1.2 và tạo feed chờ từ 1.1.2. ZIP công bố chỉ sửa hướng dẫn; EXE R3 và hai gói ký giữ nguyên từng byte. SHA-256 bản công bố 863a8623f051ad794447f492964f0550532810793ca2c613d0b874b926fbcc9f.
+- Chuẩn bị Release v1.1.2 dưới dạng bộ nâng cấp bảo trì độc lập. Không đưa gói maintenance vào feed file patch 1.1.1. Giữ EXE P33 cho máy mới và tuyến OTA 1.1.0 → 1.1.1. Khi có bản mới sau 1.1.2, dùng feed của 1.1.2. Chưa có release 1.1.3 để kiểm chứng OTA online tiếp theo.
