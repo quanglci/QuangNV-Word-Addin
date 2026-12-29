@@ -206,3 +206,8 @@ Tiếp P26, P27. Center phát hiện owned DisplayVersion lệch ở READY/RESTO
 - Đã lưu bộ kiểm tra Windows và mã nguồn bổ sung trên Drive riêng. SHA-256 ZIP 21755b3c503845194717803429ca4a470c82a52211f17cf8ebb6755c1b2c3058. Không thay đổi P30.
 - Nghiệm thu trên Windows ngày 29/12/2026 lúc 13:34 đạt cho bản cài P30 và kênh chờ. Center và chữ ký đạt. Control Panel và thuộc tính Ribbon đúng 1.1.0. Chủ dự án xác nhận Ribbon và một chức năng hoạt động. Kênh V1 trả HTTP 200. Trung tâm cập nhật báo “Chưa có bản cập nhật mới”. Đã hết lỗi 404. Không lặp các bước đã đạt.
 - Không tải bản vá hoặc thay đổi bản cài trong lượt này. Chưa phát hành chính thức. Còn thử bản vá có chữ ký trên kênh cách ly, phục hồi, gỡ và cài mới, hoàn thiện bảo trì tổng quát.
+
+### Stage47 — 29/12/2026 — Thử cập nhật và phục hồi trước phát hành
+- Chủ dự án yêu cầu phát hành 1.1.0. Đã xác minh chữ ký chủ dự án trên dữ liệu P30, thử bản vá 1.1.1 chỉ đổi thuộc tính phiên bản trong bản sao tạm dùng khóa thử độc lập. Máy chủ HTTPS nội bộ chỉ phục vụ bài thử. Đã xác nhận trình đọc chính thức từ chối gói thử.
+- Trên Linux, tải và kiểm tra chữ ký, SHA-256 đạt. Ngắt sau ghi tệp, phục hồi 1.1.0 đủ 55/55, thử lại lên 1.1.1 TEST đủ 55/55. Không thực thi macro. Windows x86 vet và dựng lại từ nguồn lưu trữ khớp từng byte. Mã nguồn và gói thử đã đối chiếu SHA-256 trên Drive riêng.
+- Chờ nhật ký chạy Stage47 trên Windows và nghiệm thu gỡ, cài mới trên Windows thật. Bài thử cách ly không xác nhận tải vá từ GitHub bằng khóa chính thức. Chưa hoàn tất bảo trì tổng quát. Chưa thay EXE L37 hoặc bật OTA. Không phát hành gói thử. Giữ nguyên kết quả Stage45/46.
