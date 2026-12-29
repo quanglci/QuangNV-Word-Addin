@@ -294,3 +294,10 @@ Theo yêu cầu của chủ dự án, đã thay EXE tại liên kết tải hi�
 - Chủ dự án gửi gói owner đã ký và kết quả Windows FAIL/EXIT=1. Xác minh anchor và plan 1.1.1, chữ ký owner của maintenance 1.1.2, 55 mục, đúng hai payload, SHA và Word Ribbon 1.1.2 đều đạt. Không cần dựng hay ký lại.
 - Ảnh lỗi cho thấy bộ nâng cấp bị chặn ở kiểm tra thư mục chạy, trước bước áp dụng. Worker R2 thay phép tính đường dẫn tương đối (báo lỗi khi khác ổ) bằng so sánh cây thư mục của dự án và danh tính thư mục; tiếp tục chặn chạy trong cây đã cài và giữ mọi guard. R2 chỉ thay worker độc lập, không thay payload đã ký. Bổ sung báo cáo checkpoint/lỗi, không chứa khóa. 
 - Test đích đường dẫn và gói owner thật đạt, cross-build/vet Windows x86 đạt; test C:/D: Windows đã biên dịch nhưng chưa chạy native. Chuẩn bị ZIP chạy ngay chứa worker R2 và nguyên gói đã ký. Chờ kết quả Windows R2. Chưa phát hành 1.1.2, không bật feed hay thay EXE P33.
+
+
+## Stage61 • 29/12/2026 • Worker 1.1.2 R3 — tự chọn tuyến nền
+
+- Kết quả R2 Windows: vượt kiểm tra thư mục khác ổ, SHA đúng, bản cài đã xác minh 1.1.0 READY; bộ bảo trì chỉ hiểu nền 1.1.1 nên dừng trước khi ghi. Không có xác nhận người dùng đang ở chính xác anchor P33; R3 phải đối chiếu đầy đủ trước khi chạy.
+- Worker R3 kiểm tra 1.1.0 P33, gói OTA 1.1.1 chính thức và gói bảo trì 1.1.2 đã ký trước khi hỏi một lần. Dùng luồng OTA hiện hành, feed đang bật và tái xác minh khi thực hiện, đồng bộ phiên bản sau mỗi bước; hai journal riêng. Nếu máy đã ở 1.1.1, chỉ áp gói bảo trì. Không đổi bất kỳ payload hoặc chữ ký nào.
+- Test đích trên bản sao đủ 55 mục với anchor P33 và cả hai gói production thật đạt: 1.1.0 → 1.1.1 → 1.1.2, chặn gói bị phá hoặc kênh bị vô hiệu hóa, bảo toàn nền khi từ chối. Cross-build/vet Windows x86 đạt. ARP/online trên Windows R3 chưa nghiệm thu. Đã chuẩn bị bộ nâng cấp một lượt và lưu nguồn riêng. Chưa phát hành 1.1.2, giữ nguyên các tuyến công khai.
