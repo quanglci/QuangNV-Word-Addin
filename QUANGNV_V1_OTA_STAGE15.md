@@ -126,3 +126,8 @@ Chủ dự án xác nhận bố cục trắng xanh Stage34 ổn trên Windows qu
 ## Stage36 – bỏ khung chữ nhật phiên bản – 29/12/2026 – TEST/HOLD
 
 Theo ảnh Windows Stage35 của chủ dự án, bỏ nền/viền chữ nhật và đường phân cách giữa 2 hàng phiên bản. Chỉ drawNotice đổi, giữ kích thước 447x190 tại 96 DPI, chữ/màu/vị trí/nút, timer 20s/noactivate/gesture/consent/policy. 5/5 hồi quy exact bundle binary PASS, vet/cross-compile Windows x86 PASS; preview mô phỏng, native Stage36 chưa xem. P20 đầy đủ source/kit Drive riêng ZIP/SHA/permission khớp, không lặp test đã đạt. HOLD true, Word/installer, V2/R47/legacy/link/key không đổi, V1 latest disabled. Còn nghiệm thu bộ cài OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi, ký owner-local. Không GPT Library, chưa phát hành.
+
+
+## Stage37 – bỏ dòng nhắc dưới phiên bản – 29/12/2026 – TEST/HOLD
+
+Chủ dự án xác nhận Stage36 chạy OK, yêu cầu bỏ chữ Bạn có thể tiếp tục làm việc. Chỉ xóa một dòng paint, không đổi bố cục/kích thước/nút, timer 20s/noactivate/gesture/consent/policy. 5/5 hồi quy exact binary PASS, vet và Windows x86 compile PASS; native Stage37 chưa chạy, preview tùy chọn. P21 đầy đủ source/kit Drive riêng ZIP/SHA/quyền khớp. Word/installer, V2/R47/legacy/link/key giữ nguyên, HOLD true, V1 disabled; không GPT Library, chưa phát hành. Còn nghiệm thu bộ cài và OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi, ký owner-local.
