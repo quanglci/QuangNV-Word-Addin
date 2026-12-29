@@ -141,3 +141,8 @@ Chủ dự án xác nhận Stage37 OK trên Windows. Thu canvas 508x216 -> 406x1
 ## Stage39 – đổi nhãn phiên bản hiện tại – 29/12/2026 – TEST/HOLD
 
 Theo yêu cầu chủ dự án, đổi đúng một dòng từ Phiên bản hiện có: thành Phiên bản hiện tại:. Giữ bố cục và cỡ chữ Stage38, timer/noactivate/gesture/consent/policy, Word/installer/V2/R47/legacy/link/key. 5/5 hồi quy exact binary PASS, vet/cross-compile x86 PASS, không lặp native test đã đạt; preview mô phỏng, native Stage39 chưa kiểm tra. P23 full source và kit Drive riêng ZIP/SHA/quyền khớp. HOLD true, V1 disabled; chưa phát hành, không GPT Library. Còn nghiệm thu bộ cài/OTA thật, wizard/handoff, gỡ/cài lại, bảo trì chuỗi, ký owner-local.
+
+
+## Chốt giao diện Stage39 – bàn giao chuyển chat 29/12/2026
+
+Chủ dự án phản hồi “ok rồi” và yêu cầu lưu hồ sơ, chuyển chat. Chốt giao diện thông báo P23; không mở lại các vòng chỉnh thẩm mỹ khi không có yêu cầu/lỗi mới. Đây là xác nhận giao diện của chủ dự án, không thay thế nghiệm thu cài đặt/OTA Windows thật; chưa có log native Stage39 riêng. Không có sửa mã mới; P23 giữ nguyên và đã kiểm SHA/size owner-only. Mốc kế tiếp Stage40: ưu tiên kiểm soát gỡ/cài lại sau OTA, wizard/handoff và bảo trì chuỗi có giới hạn; chuẩn bị ứng viên ký owner-local và gom một lượt nghiệm thu Windows cài mới/nâng cấp, vá ký thật, rollback và hồi quy Word. Không lặp các bài test đã đạt, không thay L37 chính thức/V2/R47/legacy/link/key; HOLD true, feed V1 disabled. Chỉ phát hành chính thức khi đủ nghiệm thu và được chủ dự án chấp thuận. Không GPT Library.
