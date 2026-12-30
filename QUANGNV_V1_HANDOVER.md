@@ -8,6 +8,8 @@
 
 **Stage93 · 1.1.3 R9 · 30/12/2026.** Đã tích hợp vào mã nguồn bộ cài thử bước kiểm tra kết nối Ribbon dành cho Word 16.x x64. Khi kết nối hoạt động, bước sửa bỏ qua việc ghi đăng ký. Đã lưu riêng mã nguồn và bộ tạo R9, đã đối chiếu nguồn ngoại tuyến. Còn chờ tạo EXE trên Windows, thử máy bình thường, máy gặp lỗi, kiểm tra hoàn tác và gỡ sau sửa. Chưa phát hành R9.
 
+**Stage93 · 1.1.3 R9B · 30/12/2026.** Mã nguồn thử mở rộng kiểm tra Ribbon sang Word 16.x 32-bit và 64-bit trên Windows x86/x64. Bước sửa bỏ qua cấu hình không xác định hoặc xung đột. Đã kiểm tra tĩnh các tệp tham chiếu. Chưa tạo EXE và chưa kiểm thử R9B trên Windows. Cần thử riêng Word 32-bit trên Windows 64-bit, máy đang hoạt động tốt và máy gặp lỗi. Không thay đổi OTA hoặc liên kết phát hành.
+
 Bước tiếp theo của Stage93 là kiểm tra nâng cấp tại chỗ từ 1.1.0, 1.1.1 và 1.1.2 trên Windows, đối chiếu dữ liệu và vị trí cài đặt sau nâng cấp, kiểm tra OTA và khả năng phục hồi khi bị gián đoạn. Kết quả cài và gỡ trên một máy chưa xác nhận các trường hợp này. Không thay đổi liên kết tải hay kênh OTA trong lần bàn giao.
 
 ## Lịch sử phát hành
