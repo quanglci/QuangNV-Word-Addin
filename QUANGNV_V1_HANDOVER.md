@@ -1,4 +1,12 @@
-# QuangNV Word Add-in V1 — 1.1.0
+# QuangNV Word Add-in V1
+
+## Mốc phát triển ngày 30/12/2026 · 1.1.3 R8 · Stage92
+
+**Bản thử nội bộ, chưa phát hành 1.1.3.** Chủ dự án xác nhận đã cài và gỡ thành công trên máy thử Windows. R8 tích hợp chức năng Gỡ sạch vào bộ gỡ trong Control Panel. Hồ sơ và mã nguồn R8 được lưu riêng theo [quy tắc V1](QUANGNV_V1_RULES.md).
+
+Bước tiếp theo của Stage93 là kiểm tra nâng cấp tại chỗ từ 1.1.0, 1.1.1 và 1.1.2 trên Windows, đối chiếu dữ liệu và vị trí cài đặt sau nâng cấp, kiểm tra OTA và khả năng phục hồi khi bị gián đoạn. Kết quả cài và gỡ trên một máy chưa xác nhận các trường hợp này. Không thay đổi liên kết tải hay kênh OTA trong lần bàn giao.
+
+## Lịch sử phát hành
 
 ## Phát hành 1.1.0 ngày 29/12/2026
 
