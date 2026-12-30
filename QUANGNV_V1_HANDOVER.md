@@ -4,7 +4,9 @@
 
 **Bản thử nội bộ, chưa phát hành 1.1.3.** Chủ dự án xác nhận đã cài và gỡ thành công trên máy thử Windows. R8 tích hợp chức năng Gỡ sạch vào bộ gỡ trong Control Panel. Hồ sơ và mã nguồn R8 được lưu riêng theo [quy tắc V1](QUANGNV_V1_RULES.md).
 
-**Kết quả Ribbon Fix 03 ngày 30/12/2026.** Chủ dự án xác nhận các nút đã hiện lại trên máy Word 16.0 x64 gặp lỗi. Word tự kết nối với tiện ích và yêu cầu nạp Ribbon khi mở bình thường. Công cụ sửa riêng đã được thử trên một máy. Việc tích hợp vào bộ cài và kiểm tra các cấu hình khác vẫn còn chờ.
+**Kết quả Ribbon Fix 03 ngày 30/12/2026.** Chủ dự án xác nhận các nút đã hiện lại trên máy Word 16.0 x64 gặp lỗi. Word tự kết nối với tiện ích và yêu cầu nạp Ribbon khi mở bình thường. Công cụ sửa riêng đã được thử trên một máy. Kết quả này chỉ áp dụng cho công cụ sửa riêng.
+
+**Stage93 · 1.1.3 R9 · 30/12/2026.** Đã tích hợp vào mã nguồn bộ cài thử bước kiểm tra kết nối Ribbon dành cho Word 16.x x64. Khi kết nối hoạt động, bước sửa bỏ qua việc ghi đăng ký. Đã lưu riêng mã nguồn và bộ tạo R9, đã đối chiếu nguồn ngoại tuyến. Còn chờ tạo EXE trên Windows, thử máy bình thường, máy gặp lỗi, kiểm tra hoàn tác và gỡ sau sửa. Chưa phát hành R9.
 
 Bước tiếp theo của Stage93 là kiểm tra nâng cấp tại chỗ từ 1.1.0, 1.1.1 và 1.1.2 trên Windows, đối chiếu dữ liệu và vị trí cài đặt sau nâng cấp, kiểm tra OTA và khả năng phục hồi khi bị gián đoạn. Kết quả cài và gỡ trên một máy chưa xác nhận các trường hợp này. Không thay đổi liên kết tải hay kênh OTA trong lần bàn giao.
 
