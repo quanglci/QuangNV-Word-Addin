@@ -1,5 +1,9 @@
 # QuangNV Word Add-in V1
 
+## Cẩm nang 1.1.5 – Stage109 · 31/12/2026
+
+- **[PDF cẩm nang 76 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** – cập nhật cùng ID, 20 chương cũ và phần thực hành mới trang 67–76; [hồ sơ tài liệu](QUANGNV_V1_STAGE109_115_USER_GUIDE.md). Bản Word, PDF và nguồn tài liệu lưu riêng. Không sửa bộ cài, OTA hoặc mã nguồn. Mốc kỹ thuật tiếp tục Stage108 dưới đây.
+
 ## Mốc hiện hành — 31/12/2026 · 1.1.5 R11 · Stage108
 
 **OTA 1.1.5 đã phát hành chính thức.** Chủ dự án xác nhận bật máy in báo xanh, rút kết nối báo đỏ, in bình thường. Máy 1.1.4 đã nhận thông báo OTA; chưa có xác nhận cài xong OTA trên máy đó. Full Setup Stage104 đã biên dịch, kiểm thử native Windows và được chủ dự án sử dụng trên máy thật; EXE còn trên máy gốc, chưa sao lưu chính binary lên Drive. Không thay liên kết tải EXE công khai trong mốc này.
