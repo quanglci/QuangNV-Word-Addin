@@ -1,5 +1,16 @@
 # QuangNV Word Add-in V1
 
+## Mốc hiện hành — 31/12/2026 · 1.1.5 R11 · Stage108
+
+**OTA 1.1.5 đã phát hành chính thức.** Chủ dự án xác nhận bật máy in báo xanh, rút kết nối báo đỏ, in bình thường. Máy 1.1.4 đã nhận thông báo OTA; chưa có xác nhận cài xong OTA trên máy đó. Full Setup Stage104 đã biên dịch, kiểm thử native Windows và được chủ dự án sử dụng trên máy thật; EXE còn trên máy gốc, chưa sao lưu chính binary lên Drive. Không thay liên kết tải EXE công khai trong mốc này.
+
+- [Bàn giao Stage108](QUANGNV_V1_STAGE108_HANDOVER.md) — điểm tiếp tục duy nhất.
+- [OTA Stage107](QUANGNV_V1_STAGE107_OTA_115_ACTIVE.md) — kênh 1.1.3 → 1.1.4 giữ nguyên, 1.1.4 → 1.1.5 hoạt động; 1.1.5 không có bản mới hơn.
+- [Stage104 R11 Setup](QUANGNV_V1_STAGE104_R11_SETUP_STATUS.md) · [Stage105A sửa CMD](QUANGNV_V1_STAGE105A_CMD_PATH_FIX.md) · [Quy tắc V1](QUANGNV_V1_RULES.md).
+- Mã nguồn và hồ sơ chi tiết của từng mốc đã lưu trên Drive riêng chủ dự án. Bảo toàn các chức năng đã nghiệm thu, UI, bộ gỡ sạch, OTA; không làm lại, không sửa V2/R47. Khi tiếp tục, ưu tiên xác nhận cài OTA thực tế và sao lưu bộ cài EXE đúng hash trước các bước phát triển mới.
+
+**Phần dưới là lịch sử các mốc trước, không phải điểm tiếp tục hiện hành. Các thông tin phát hành cũ chỉ có giá trị tại thời điểm ghi nhận.**
+
 ## Mốc phát triển ngày 30/12/2026 · 1.1.3 R8 · Stage92
 
 **Bản thử nội bộ, chưa phát hành 1.1.3.** Chủ dự án xác nhận đã cài và gỡ thành công trên máy thử Windows. R8 tích hợp chức năng Gỡ sạch vào bộ gỡ trong Control Panel. Hồ sơ và mã nguồn R8 được lưu riêng theo [quy tắc V1](QUANGNV_V1_RULES.md).
