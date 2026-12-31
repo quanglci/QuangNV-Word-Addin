@@ -1,0 +1,9 @@
+# Stage110 – Cẩm nang V1 1.1.5 nhiều hình minh họa – 31/12/2026
+
+**Chỉ cập nhật tài liệu** theo yêu cầu chủ dự án. Nguồn phần mềm vẫn Stage108/R11, OTA Stage107. Không đổi Setup/OTA/V2/R47.
+
+- [PDF công khai 76 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view) – cùng ID, quyền anyone-reader, SHA-256 `db3abd2b5cb2f4704b063dbe5d05dc40f65e5dc09aaa206406c84bfd354e09f8`, 3.739.808 bytes, đã xác minh metadata Drive sau khi thay nội dung.
+- Thêm 36 hình vào ngay phần hướng dẫn hiện có ở trang 4, 6, 7, 10, 11, 14, 15, 17, 18, 21, 22, 23, 24, 26, 28, 30, 31, 32, 35, 36, 37, 39, 41, 42, 43, 44, 46, 48, 50, 53, 54, 57, 58, 60, 62, 67. Hình minh họa menu/chức năng, trước/sau, in nhiều trang/hai mặt, AI, QR, tiền chữ, ký tự, làm sạch, mẫu bìa, trộn Word/Excel, cài đặt, hỗ trợ; vẽ giản lược chứ không phải ảnh chụp giao diện thật. Mẫu bìa 1/8 từ tài sản dự án; dữ liệu giả, QR thanh toán không có mã giao dịch.
+- Giữ 20 chương, 76 trang, 126 liên kết và đích trang, toàn bộ chữ và 7 hình riêng/8 vị trí Stage109. So sánh PDF: 39 trang không thay đổi pixel; phần cũ của 36 trang thêm hình pixel-identical; trang 68 dịch thân 3 pt, text/hình/đích trang giữ nguyên. Kiểm tra bố cục hình/caption, không tràn hoặc chồng; render LibreOffice, chưa thử DOCX trong Word Windows.
+- Word mới SHA-256 `7d7dadd825432a62c57e6fe1dd70ba58e2df111ad4ce172add22c646b8ca2934`; ZIP nguồn tài liệu `6b70b705fe0c1a0f72176a926c4facca16ee687f09cd8f03d7a16c4875e101d5`. Word/PDF/ZIP lưu riêng trên Drive, SHA-256 khớp, owner-only. Bản Stage109 trước khi thay được xác minh bản sao riêng nguyên hash `fd239275c34975311a841d2ffe3328fdf38c0498bb43229d29d5df00db38a073`. Không lưu GPT Library, không đăng liên kết riêng lên GitHub.
+- Xem [Stage109](QUANGNV_V1_STAGE109_115_USER_GUIDE.md) cho lịch sử cẩm nang và [Stage108](QUANGNV_V1_STAGE108_HANDOVER.md) để tiếp tục dự án. Chưa có xác nhận OTA hoàn tất trên máy 1.1.4; không phát hành EXE mới trong mốc tài liệu này.
