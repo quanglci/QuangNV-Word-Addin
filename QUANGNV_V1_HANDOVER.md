@@ -1,6 +1,10 @@
 # QuangNV Word Add-in V1
 
-## Cẩm nang 1.1.5 – Stage109 · 31/12/2026
+## Cẩm nang 1.1.5 – Stage110 · 31/12/2026
+
+- **[PDF cẩm nang 76 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** – thêm 36 hình vào các chương, giữ nguyên 126 liên kết, nội dung OTA và các trang cũ; [checkpoint Stage110](QUANGNV_V1_STAGE110_115_ILLUSTRATED_GUIDE.md). Tài liệu và nguồn lưu riêng, không đổi bản phần mềm.
+
+## Lịch sử cẩm nang 1.1.5 – Stage109 · 31/12/2026
 
 - **[PDF cẩm nang 76 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** – cập nhật cùng ID, 20 chương cũ và phần thực hành mới trang 67–76; [hồ sơ tài liệu](QUANGNV_V1_STAGE109_115_USER_GUIDE.md). Bản Word, PDF và nguồn tài liệu lưu riêng. Không sửa bộ cài, OTA hoặc mã nguồn. Mốc kỹ thuật tiếp tục Stage108 dưới đây.
 
