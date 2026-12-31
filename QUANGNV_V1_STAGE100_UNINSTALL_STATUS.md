@@ -1,0 +1,3 @@
+# QuangNV V1 – Stage100 (2026-12-31)
+
+A corrected 1.1.4 full Setup builder is archived privately. Adds exact orphan legacy backup deletion after guard checks in fresh install, explicit clean and verified stale admin cleanup. Existing runtime, signed inventory, UI and published 1.1.3→1.1.4 file patch remain unchanged. Local source reconstruction and embedded archive integrity passed. Windows build, new regression tests and live affected-machine validation remain pending. No new EXE has been published; no OTA feed or release asset has been replaced. Ordinary OTA cannot update the protected uninstaller slot or reapply the same version. No private files or links are included here.
