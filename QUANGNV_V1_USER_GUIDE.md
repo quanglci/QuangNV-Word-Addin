@@ -1,3 +1,25 @@
+# Cẩm nang toàn diện QuangNV Word Add-in V1 – 1.1.5 (31/12/2026)
+
+**[Cẩm nang PDF chính thức – 76 trang](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** — SHA-256 `fd239275c34975311a841d2ffe3328fdf38c0498bb43229d29d5df00db38a073`.
+
+Đã cập nhật đúng ID công khai, giữ toàn bộ 20 chương và phụ lục; thêm hướng dẫn chi tiết trang 67–76, 7 hình minh họa riêng. Xem [hồ sơ Stage109](QUANGNV_V1_STAGE109_115_USER_GUIDE.md). Các bản Word, PDF cũ/mới và nguồn tài liệu đã lưu riêng. Không thay bộ cài công khai hoặc OTA, không thay mốc mã nguồn R11/Stage108.
+
+| Nội dung thực hành | Trang |
+|---|---:|
+| Cài mới/nâng cấp | 67 |
+| OTA | 68 |
+| Xử lý lỗi | 69 |
+| Bật/tắt thông báo | 70 |
+| Cập nhật từng bước | 71–72 |
+| Gỡ Control Panel | 73 |
+| Gỡ sạch | 74 |
+| Ribbon và máy in | 75 |
+| Cải tiến đến 1.1.5 | 76 |
+
+## Lịch sử tài liệu
+
+Các tham chiếu hash và số trang bên dưới là lịch sử; đường dẫn chung mở bản 1.1.5 mới, bản cũ lưu riêng.
+
 # Cẩm nang toàn diện QuangNV Word Add-in V1 — L37 phát hành, 28/12/2026
 
 **[Tải cẩm nang PDF L37 (66 trang)](https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view)** — SHA-256 `22c6110956e7572031def2101f47b84ca11be9b4b1c2abb403f2614701682e99`.
