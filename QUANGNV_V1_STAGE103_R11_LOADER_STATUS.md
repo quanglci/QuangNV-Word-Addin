@@ -1,0 +1,3 @@
+# QuangNV V1 – Stage103 (2026-12-31)
+
+The original-machine R11 builder stopped before compiling due to isolated Python not adding the extracted sibling module to sys.path. The revised builder loads the verified helper by explicit absolute path. Exact embedded CMD bootstrap reached the Windows-only boundary in an isolated Python check; separately, isolated extraction, all source pins, helper loading, signed 1.1.4 verification and the unsigned two-slot 1.1.5 plan fixture passed. All C# source and signed assets remain identical to Stage102. Windows compilation and acceptance still pending. No release or OTA feed changes. Source and corrected CMD archived privately.
