@@ -1,0 +1,3 @@
+# Stage106 — public 1.1.5 OTA asset verified
+
+2026-12-31 Vietnam. Stage105A corrected CMD returned successfully. Its local status was MISSING at execution, but subsequent public download from the exact canonical GitHub release URL passed full byte comparison with the owner-signed 1.1.5 delta (8,982,982 bytes). Hash b7b0435107c6c2513022f48693da2a629b339634089cdb23009e8844e02371fa. Owner-signed prospective feed and payload signatures/inventory verified against the exact tested Stage104 candidate. The from/1.1.3 feed still points to 1.1.4; from/1.1.4 remains disabled. Physical printer / live Word acceptance requested, not yet recorded. No channel activation until acceptance. Signed return and prior source preserved on owner's private Drive.
