@@ -36,9 +36,11 @@
     "version": "1.1.5",
     "pages": 76,
     "pdf_url": "https://drive.google.com/file/d/1Scm4DwWtp-XBOHOQZZQQReJ6qtb5y4XA/view",
-    "pdf_sha256": "fd239275c34975311a841d2ffe3328fdf38c0498bb43229d29d5df00db38a073",
-    "checkpoint": "QUANGNV_V1_STAGE109_115_USER_GUIDE.md",
+    "pdf_sha256": "db3abd2b5cb2f4704b063dbe5d05dc40f65e5dc09aaa206406c84bfd354e09f8",
+    "checkpoint": "QUANGNV_V1_STAGE110_115_ILLUSTRATED_GUIDE.md",
     "private_editable_source_archived": true,
-    "public_pdf_id_unchanged": true
+    "public_pdf_id_unchanged": true,
+    "additional_illustrations": 36,
+    "previous_pdf_sha256": "fd239275c34975311a841d2ffe3328fdf38c0498bb43229d29d5df00db38a073"
   }
 }
